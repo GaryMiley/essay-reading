@@ -1,0 +1,2509 @@
+{
+  "metadata": {
+    "title": "Collective coupling of over 100 individually trapped atoms to a single cavity mode",
+    "title_zh": "100 多个独立俘获原子与单个腔模的集体耦合",
+    "authors": "Shijun Guan¹ʼ²ʼ†, Guansheng Teng¹ʼ²ʼ†, Zhiguo Huang³ʼ⁴ʼ†, Zhihui Wang¹ʼ²ʼ∗, Pengfei Yang¹ʼ²ʼ⁵, Pengfei Zhang¹ʼ², Gang Li¹ʼ²ʼ⁵ʼ∗ and Tiancai Zhang¹ʼ²ʼ∗",
+    "venue": "arXiv:2611.20393v1 [quant-ph]",
+    "date": "2026-11-16",
+    "url": "https://arxiv.org/abs/2611.20393v1",
+    "source_file": "2611.20393v1.pdf",
+    "pdf_sha256": "326a91638f784d6973fec26ec91c722ceaaea2dddb7c2276deac36a003ca2ec3",
+    "pdf_pages": 10
+  },
+  "page_index": [
+    {
+      "page": 1,
+      "printed_page": null,
+      "target": "S001",
+      "continued_from_previous_pdf_page": false
+    },
+    {
+      "page": 2,
+      "printed_page": 2,
+      "target": "S012",
+      "continued_from_previous_pdf_page": true
+    },
+    {
+      "page": 3,
+      "printed_page": 3,
+      "target": "S022",
+      "continued_from_previous_pdf_page": false
+    },
+    {
+      "page": 4,
+      "printed_page": 4,
+      "target": "S028",
+      "continued_from_previous_pdf_page": false
+    },
+    {
+      "page": 5,
+      "printed_page": 5,
+      "target": "S032",
+      "continued_from_previous_pdf_page": true
+    },
+    {
+      "page": 6,
+      "printed_page": 6,
+      "target": "S046",
+      "continued_from_previous_pdf_page": true
+    },
+    {
+      "page": 7,
+      "printed_page": 7,
+      "target": "S054",
+      "continued_from_previous_pdf_page": true
+    },
+    {
+      "page": 8,
+      "printed_page": 8,
+      "target": "S059",
+      "continued_from_previous_pdf_page": false
+    },
+    {
+      "page": 9,
+      "printed_page": 9,
+      "target": "S062",
+      "continued_from_previous_pdf_page": true
+    },
+    {
+      "page": 10,
+      "printed_page": 10,
+      "target": "R020",
+      "continued_from_previous_pdf_page": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "Author affiliations and notes",
+      "zh": "作者单位与附注",
+      "page": 1,
+      "id": "H001",
+      "section": "H001",
+      "reading_order_index": 1,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "1. State Key Laboratory of Quantum Optics Technologies and Devices and Institute of Opto-Electronics, Shanxi University, Taiyuan, 030006, Shanxi, China.",
+      "zh": "1. 山西大学光量子技术与器件全国重点实验室、光电研究所，中国山西太原 030006。",
+      "page": 1,
+      "id": "S001",
+      "section": "H001",
+      "reading_order_index": 2,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "2. Collaborative Innovation Center of Extreme Optics, Shanxi University, Taiyuan, 030006, Shanxi, China.",
+      "zh": "2. 山西大学极端光学省部共建协同创新中心，中国山西太原 030006。",
+      "page": 1,
+      "id": "S002",
+      "section": "H001",
+      "reading_order_index": 3,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "3. China Mobile (Suzhou) Software Technology Company Limited, Suzhou 215163, China.",
+      "zh": "3. 中移（苏州）软件技术有限公司，中国苏州 215163。",
+      "page": 1,
+      "id": "S003",
+      "section": "H001",
+      "reading_order_index": 4,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "4. China Mobile (Hong Kong) Innovation and Research Institute, Hong Kong, China.",
+      "zh": "4. 中国移动（香港）创新研究院，中国香港。",
+      "page": 1,
+      "id": "S004",
+      "section": "H001",
+      "reading_order_index": 5,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "5. Hefei Qianyuan Quantum Technology Co., Ltd., Hefei, 230088, Anhui, China.",
+      "zh": "5. 合肥乾元量子科技有限公司，中国安徽合肥 230088。",
+      "page": 1,
+      "id": "S005",
+      "section": "H001",
+      "reading_order_index": 6,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "† These authors contributed equally to this work.",
+      "zh": "† 这些作者对本工作贡献相同。",
+      "page": 1,
+      "id": "S006",
+      "section": "H001",
+      "reading_order_index": 7,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "∗ Correspondence: Zhihui Wang (wangzhihui7150@sxu.edu.cn), Gang Li (gangli@sxu.edu.cn), Tiancai Zhang (tczhang@sxu.edu.cn).",
+      "zh": "∗ 通讯作者：Zhihui Wang（wangzhihui7150@sxu.edu.cn）、Gang Li（gangli@sxu.edu.cn）、Tiancai Zhang（tczhang@sxu.edu.cn）。",
+      "page": 1,
+      "id": "S007",
+      "section": "H001",
+      "reading_order_index": 8,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "Abstract",
+      "zh": "摘要",
+      "page": 1,
+      "id": "H002",
+      "section": "H002",
+      "reading_order_index": 9,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "Coupling optical tweezer arrays to high-finesse cavities provides a shared optical interface for neutral-atom registers. Scaling this interface to large tweezer arrays requires placing many traps within the coupling region of a single cavity mode while maintaining uniform trapping and site-resolved detection. Here we match a two-dimensional array of 192 optical tweezers to the coupling profile of a millimeter-scale Fabry–Pérot cavity. To improve trap uniformity in the array generated by crossed acousto-optic deflectors, we combine optimization with optical feedback and atomic fluorescence feedback, achieving a mean cesium loading probability of approximately 58%. In each trial, fluorescence imaging determines whether each individual tweezer site is occupied, allowing the cavity transmission spectra to be grouped by atom number. The grouped spectra exhibit resolved normal-mode doublets, and the group with 120 imaged atoms yields an effective collective coupling of $G_{\\mathrm{eff}}/2\\pi = 21.30 \\pm 0.23\\ \\mathrm{MHz}$. A model based on the calculated coupling profile and measured site loading probabilities predicts that the mean squared coupling per occupied site changes little between 97 and 120 atoms. The fitted collective coupling is therefore consistent with square-root scaling with atom number despite the spatial variation in single-atom coupling. These results provides an experimental basis for studying photon-mediated many-body dynamics and developing cavity-assisted readout and optical links between neutral-atom registers.",
+      "zh": "把光镊阵列与高精细度光学腔耦合，可以为中性原子寄存器提供一个共享的光学接口。要将这一接口扩展到大规模光镊阵列，就必须在单个腔模的耦合区域内容纳大量阱，同时保持俘获均匀，并能逐位点探测。本文将由 192 个光镊组成的二维阵列与一个毫米尺度法布里–珀罗腔的耦合分布相匹配。为提高交叉声光偏转器所生成阵列的阱均匀性，我们结合数值优化、光学反馈和原子荧光反馈，使铯原子的平均装载概率达到约 58%。每轮实验都通过荧光成像判断各光镊位点是否有原子，据此按原子数对腔透射谱分组。分组光谱中可分辨出正常模双峰；成像计数为 120 个原子的那一组给出的有效集体耦合为 $G_{\\mathrm{eff}}/2\\pi = 21.30 \\pm 0.23\\ \\mathrm{MHz}$。基于计算所得耦合分布和实测逐位点装载概率的模型预测，当原子数为 97 至 120 时，在占据位点上对耦合强度平方取平均，所得数值变化很小。因此，虽然单原子耦合随空间位置而变，拟合得到的集体耦合仍与原子数的平方根标度相符。这些结果为研究光子介导的多体动力学，以及发展腔辅助读出和中性原子寄存器之间的光学链路，奠定了实验基础。",
+      "page": 1,
+      "id": "S008",
+      "section": "H002",
+      "reading_order_index": 10,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "I. INTRODUCTION",
+      "zh": "I. 引言",
+      "page": 1,
+      "id": "H003",
+      "section": "H003",
+      "reading_order_index": 11,
+      "printed_page": null,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "Two-dimensional optical tweezer arrays provide a versatile platform for neutral-atom quantum computing [1–3] and quantum simulation [4–6] by combining scalable trapping geometries with spatially resolved access to individual atoms [7–12]. Optical cavities offer complementary capabilities by enhancing atom–photon interactions [13, 14] and interfacing atomic states with propagating optical fields [15–17]. Integrating the two platforms brings individually trapped atoms into a common optical mode while preserving spatial access to the array. The shared mode can support cavity-assisted readout and photon-mediated interactions within an atomic register [18], as well as optical links between registers in modular quantum processors [19, 20].",
+      "zh": "二维光镊阵列既有可扩展的俘获几何，又能在空间上逐个寻址原子 [7–12]，因而是开展中性原子量子计算 [1–3] 和量子模拟 [4–6] 的通用平台。光学腔则能增强原子与光子的相互作用 [13, 14]，并为原子态与传播光场提供接口 [15–17]。将二者结合，可以让分别受俘的原子共享同一个光学模式，同时保留对阵列中各位置的访问能力。这一共享模式可支持原子寄存器中的腔辅助读出和光子介导相互作用 [18]，也可在模块化量子处理器的寄存器之间建立光学链路 [19, 20]。",
+      "page": 1,
+      "id": "S009",
+      "section": "H003",
+      "reading_order_index": 12,
+      "printed_page": null,
+      "confidence": "high",
+      "nearby_references": [
+        "R001",
+        "R003",
+        "R004",
+        "R006",
+        "R007",
+        "R012",
+        "R013",
+        "R014",
+        "R015",
+        "R017",
+        "R018",
+        "R019",
+        "R020"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "Experiments with intracavity arrays have demonstrated cavity-assisted mid-circuit measurements, collective coupling and geometry-dependent collective scattering [21–23]. The assembly of intracavity atomic registers and the subwavelength positioning of individual atoms with optical tweezers have highlighted the role of spatial control in cavity-based quantum network nodes [24, 25]. Related experiments have coupled defect-free arrays strongly to optical cavities [26] and combined cavity coupling with Rydberg excitation [27]. Extending collective cavity coupling to arrays of more than 100 individually trapped atoms requires placing many traps within the coupling region of a single mode while maintaining reliable trapping and site-resolved detection. As the array spans more of the mode profile, the collective optical response depends on both how many atoms are present and which sites they occupy.",
+      "zh": "腔内阵列实验已经展示了腔辅助的线路中途测量、集体耦合以及依赖阵列几何的集体散射 [21–23]。在腔内组装原子寄存器，以及利用光镊以亚波长精度定位单个原子，凸显了空间控制在基于光学腔的量子网络节点中的作用 [24, 25]。相关实验还实现了无缺陷阵列与光学腔的强耦合 [26]，以及腔耦合与里德伯激发的结合 [27]。要把集体腔耦合扩展到包含 100 多个独立俘获原子的阵列，必须在单个模式的耦合区域内布置大量阱，同时维持可靠俘获和位点分辨探测。当阵列覆盖更大范围的模式分布时，集体光学响应既取决于有多少原子，也取决于它们占据了哪些位点。",
+      "page": 1,
+      "id": "S010",
+      "section": "H003",
+      "reading_order_index": 13,
+      "printed_page": null,
+      "confidence": "high",
+      "nearby_references": [
+        "R021",
+        "R023",
+        "R024",
+        "R025",
+        "R026",
+        "R027"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "Maintaining uniform trap intensities is a further challenge when scaling intracavity tweezer arrays generated by crossed acousto-optic deflectors (AODs). Previous studies have improved array uniformity through multitone waveform optimization, suppression of intermodulation, and feedback based on atomic loading [28–31]. Successive diffraction by the two deflectors adds a constraint on the choice of radio-frequency (RF) tone spacings. Distinct pairs of tones can impart the same net optical frequency shift to beams directed to different sites, allowing those beams to interfere where their fields overlap [32]. The axial and radial tone spacings must therefore be chosen together, taking into account both the array footprint within the cavity coupling region and the optical frequency separations between the diffracted beams.",
+      "zh": "扩大由交叉声光偏转器（AOD）生成的腔内光镊阵列时，另一个难点是让各阱的光强保持一致。以往研究通过多音波形优化、抑制互调和基于原子装载的反馈，提高了阵列均匀性 [28–31]。两级偏转器依次衍射，还对射频（RF）音调间距的选择施加了额外约束。不同频率的组合可能使射向不同位点的光束得到相同的净光学频移，这些光束便可能在场重叠处发生干涉 [32]。因此，必须联合选择轴向和径向的音调间距，同时考虑阵列在腔耦合区域内的覆盖范围，以及各衍射光束之间的光频差。",
+      "page": 1,
+      "id": "S011",
+      "section": "H003",
+      "reading_order_index": 14,
+      "printed_page": null,
+      "confidence": "high",
+      "nearby_references": [
+        "R028",
+        "R031",
+        "R032"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "Here we investigate collective coupling at the hundred-atom scale. We match the geometry of a $32\\times 6$ tweezer array to the coupling profile of a millimeter-scale Fabry–Pérot cavity. And we choose RF tone spacings to avoid exact frequency degeneracy among the target first-order beams. We combine optical optimization with camera and atomic feedback to improve array uniformity. Single-atom spectroscopy maps the spatial variation in coupling and guides alignment. In each trial, fluorescence imaging identifies the occupied sites and provides the atom count used to group the cavity transmission measurements. We then use the calculated coupling profile and measured site loading probabilities to examine how spatial variations in single-atom coupling affect the expected scaling with atom number.",
+      "zh": "本文研究百原子尺度的集体耦合。我们将 $32\\times 6$ 光镊阵列的几何分布与一个毫米尺度法布里–珀罗腔的耦合分布相匹配，并选择合适的射频音调间距，使目标一阶衍射光束之间不存在完全频率简并。我们将光学优化与相机反馈和原子反馈结合起来，提高阵列均匀性。采用单原子光谱测出耦合的空间变化，并以此指导对准。每轮实验都通过荧光成像识别占据位点，得到用于腔透射测量分组的原子数。随后，依据计算得到的耦合分布和实测逐位点装载概率，考察单原子耦合的空间变化会怎样影响集体耦合随原子数变化的预期标度。",
+      "page": 1,
+      "end_page": 2,
+      "id": "S012",
+      "section": "H003",
+      "reading_order_index": 15,
+      "printed_page": null,
+      "end_printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "II. EXPERIMENTAL SYSTEM AND ARRAY GEOMETRY",
+      "zh": "II. 实验系统与阵列几何",
+      "page": 2,
+      "id": "H004",
+      "section": "H004",
+      "reading_order_index": 16,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "original": "A. Intracavity tweezer array and optical detection",
+      "zh": "A. 腔内光镊阵列与光学探测",
+      "page": 2,
+      "id": "H005",
+      "section": "H005",
+      "reading_order_index": 17,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "We generate a two-dimensional array of 1064 nm optical tweezers with two crossed acousto-optic deflectors and focus it near the waist of the Fabry–Pérot cavity (Fig. 1(a)). The tweezers confine individual cesium atoms, while a blue-detuned intracavity lattice tightens axial confinement near antinodes of the probe mode. We measure the collective optical response through cavity probe transmission and identify the occupied traps by site-resolved fluorescence imaging.",
+      "zh": "我们用两个相互交叉的声光偏转器生成二维 1064 nm 光镊阵列，并将其聚焦于法布里–珀罗腔的束腰附近（图 1(a)）。光镊俘获单个铯原子，蓝失谐腔内光晶格则增强探测模波腹附近的轴向束缚。通过腔内探测光的透射测量集体光学响应，并用位点分辨荧光成像识别有原子的阱。",
+      "page": 2,
+      "id": "S013",
+      "section": "H005",
+      "reading_order_index": 18,
+      "printed_page": 2,
+      "confidence": "high",
+      "nearby_references": [
+        "F001"
+      ]
+    },
+    {
+      "type": "figure",
+      "page": 3,
+      "bbox": [
+        74.826,
+        50.478,
+        542.13,
+        292.13
+      ],
+      "asset": "assets/fig-1.png",
+      "short": "实验装置与阵列几何",
+      "id": "F001",
+      "number": 1,
+      "caption_id": "C001",
+      "placed_near": "S013",
+      "placed_near_page": 2,
+      "section": "H005",
+      "reading_order_index": 19,
+      "printed_page": 3,
+      "confidence": "high"
+    },
+    {
+      "type": "caption",
+      "id": "C001",
+      "page": 3,
+      "bbox": [
+        54.0,
+        302.815,
+        562.198,
+        353.625
+      ],
+      "figure_id": "F001",
+      "original": "FIG. 1. Experimental setup and array geometry. (a) Two-dimensional AOD-generated tweezer array inside the optical cavity. AOD1 and AOD2 control the radial and axial directions, respectively. The probe, cavity-locking, blue-detuned lattice, tweezer, and imaging beams and the fluorescence collection path are indicated. (b) Calculated coupling amplitude envelope sampled at the lattice nodes, with the 70% contour and the sites of a $32\\times 6$ array. (c) Measured diffraction efficiencies of the two AODs, with the RF intervals over which the efficiencies exceed 70% indicated.",
+      "zh": "图 1. 实验装置与阵列几何。（a）光腔内由声光偏转器（AOD）生成的二维光镊阵列。AOD1 和 AOD2 分别控制径向和轴向。图中标出了探测光、锁腔光、蓝失谐光晶格光、光镊光、成像光以及荧光收集光路。（b）在光晶格节点处采样得到的耦合振幅包络计算结果，图中标出了 70% 等值线和 $32\\times 6$ 阵列的各位点。（c）两台 AOD 的实测衍射效率，图中标出了效率超过 70% 的射频频段。",
+      "section": "H005",
+      "reading_order_index": 20,
+      "printed_page": 3,
+      "confidence": "high",
+      "nearby_references": [
+        "F001"
+      ]
+    },
+    {
+      "type": "note",
+      "id": "N010",
+      "page": 3,
+      "section": "H005",
+      "title": "图 1(a) 中各束光的作用",
+      "zh": "顺着装置图可以分出三条测量路径。交叉 AOD 控制两条阵列轴，1064 nm 光镊形成单原子俘获位点；蓝失谐晶格加紧沿腔轴的束缚，锁定光用于稳定腔长；弱探测光穿过腔，由单光子计数模块测透射，并在每轮实验中另用相机采集阵列的荧光占据图。这里的集体耦合测量依靠透射谱，逐位点成像则为每轮光谱提供原子数和占据记录。",
+      "reading_order_index": 21,
+      "printed_page": 3
+    },
+    {
+      "type": "paragraph",
+      "original": "The 1.315-mm-long cavity is formed by two mirrors, each with a radius of curvature of 50 mm. At 852 nm, the mirror transmissions are 0.23 ppm and 76.02 ppm, and the cavity finesse is about $8.1\\times10^{4}$. The fundamental transverse mode has a waist radius of 39.4 µm. For the cesium cycling transition $|g\\rangle \\equiv 6S_{1/2}|F=4,m_F=4\\rangle \\leftrightarrow |e\\rangle \\equiv 6P_{3/2}|F=5,m_F=5\\rangle$, the cavity QED parameters are $(\\gamma,\\kappa,g_0)=2\\pi\\times(2.617,0.7,3.64)\\ \\mathrm{MHz}$, where $\\gamma$ is the atomic polarization decay rate, $\\kappa$ is the cavity field amplitude decay rate, and $g_0$ is the theoretical maximum single-atom coupling strength. The corresponding maximum single-atom cooperativity is $C=g_0^2/(2\\kappa\\gamma)=3.6$.",
+      "zh": "长 1.315 mm 的光学腔由两面反射镜构成，每面的曲率半径均为 50 mm。在 852 nm 波长下，两面镜的透射率分别为 0.23 ppm 和 76.02 ppm，腔精细度约为 $8.1\\times10^{4}$。基横模的束腰半径为 39.4 µm。对铯的循环跃迁 $|g\\rangle \\equiv 6S_{1/2}|F=4,m_F=4\\rangle \\leftrightarrow |e\\rangle \\equiv 6P_{3/2}|F=5,m_F=5\\rangle$，腔量子电动力学参数为 $(\\gamma,\\kappa,g_0)=2\\pi\\times(2.617,0.7,3.64)\\ \\mathrm{MHz}$。其中 $\\gamma$ 是原子极化衰减率，$\\kappa$ 是腔场振幅衰减率，$g_0$ 是单原子耦合强度的理论最大值。相应的最大单原子协同因子为 $C=g_0^2/(2\\kappa\\gamma)=3.6$。",
+      "page": 2,
+      "id": "S014",
+      "section": "H005",
+      "reading_order_index": 22,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "A 1064 nm trapping beam passes through a fiber-coupled acousto-optic modulator and two crossed AODs. Additional relay optics direct the diffracted beams into the vacuum cell from below, perpendicular to the cavity axis. An objective with a numerical aperture of 0.44 focuses the beams near the cavity center to form the tweezer array. We define $z$ along the cavity axis and $x$ transverse to it in the array plane. AOD1 sets the trap positions along $x$, and AOD2 sets them along $z$. The relay optics give approximately the same displacement per unit radio-frequency shift along both axes. Both AODs are mounted on rotation stages to align the array with the cavity mode. Atomic light-shift and trap oscillation measurements give a tweezer waist radius of approximately 1.33 µm.",
+      "zh": "一束 1064 nm 俘获光依次通过一个光纤耦合的声光调制器和两个相互交叉的 AOD。后续中继光学系统从下方将衍射光束送入真空腔室，光束方向垂直于光学腔轴。数值孔径为 0.44 的物镜将光束聚焦于光学腔中心附近，形成光镊阵列。阵列平面内，$z$ 沿腔轴，$x$ 垂直于腔轴。AOD1 决定阱的 $x$ 向位置，AOD2 决定其 $z$ 向位置。两条轴上，单位射频偏移经中继光路产生的位移近似相同。两个 AOD 均安装在旋转台上，用于使阵列与腔模对准。由原子光移和阱内振荡测量得到的光镊束腰半径约为 1.33 µm。",
+      "page": 2,
+      "id": "S015",
+      "section": "H005",
+      "reading_order_index": 23,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "For cavity spectroscopy, a weak probe enters through the lower-transmission mirror. A single-photon counting module detects the light transmitted through the higher-transmission mirror, and a time tagger records the photon numbers and arrival times. A locking beam at 847.7 nm stabilizes the cavity length using the Pound–Drever–Hall technique, with the probe mode tuned to the cesium cycling transition near 852.356 nm. A blue-detuned beam near 851 nm forms an intracavity lattice that tightens axial confinement and helps localize the atoms near probe-mode antinodes [22]. The locking and blue-detuned lattice beams enter through the higher-transmission mirror via a beam splitter.",
+      "zh": "进行腔光谱测量时，弱探测光从透射率较低的一面镜入射。单光子计数模块探测从透射率较高的镜面射出的光，时间标记器记录光子数及到达时间。波长为 847.7 nm 的锁定光通过 Pound–Drever–Hall 技术稳定腔长，使探测模调谐到约 852.356 nm 的铯循环跃迁。波长约 851 nm 的蓝失谐光在腔内形成光晶格，增强轴向束缚，帮助将原子局域在探测模的波腹附近 [22]。锁定光和蓝失谐晶格光均经分束器从透射率较高的一面镜入射。",
+      "page": 2,
+      "id": "S016",
+      "section": "H005",
+      "reading_order_index": 24,
+      "printed_page": 2,
+      "confidence": "high",
+      "nearby_references": [
+        "R022"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "original": "B. Cavity coupling profile",
+      "zh": "B. 腔模耦合分布",
+      "page": 2,
+      "id": "H006",
+      "section": "H006",
+      "reading_order_index": 25,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "The tweezer array is centered near the cavity waist, and its axial extent is much shorter than the Rayleigh range. We therefore neglect the axial variation of the Gaussian mode envelope. In the array plane ($y=0$), the position-dependent single-atom coupling to the probe mode is",
+      "zh": "光镊阵列的中心靠近腔束腰，沿轴向的长度远小于瑞利长度。因此，我们忽略高斯模式包络沿轴向的变化。在阵列平面内（$y=0$），单原子与探测模的耦合随位置变化，表达式为",
+      "page": 2,
+      "id": "S017",
+      "section": "H006",
+      "reading_order_index": 26,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "equation",
+      "page": 2,
+      "bbox": [
+        356.735,
+        310.213,
+        565.004,
+        341.961
+      ],
+      "asset": "assets/eq-1.png",
+      "latex": "g(x,z)\\ = \\ g_{\\max}\\exp\\!\\left[ - \\frac{x^{2}}{{w_{c}}^{2}}\\right]\\cos(k_{c}z)",
+      "id": "E001",
+      "number": 1,
+      "section": "H006",
+      "reading_order_index": 27,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "Here, $w_c$ denotes the radius of the fundamental cavity mode, and $k_c=2\\pi/\\lambda_c$ is the probe wavenumber. We take $z=0$ at a probe antinode at the cavity center. Equation (1) describes the ideal spatial dependence. The effective coupling can also depend on atomic motion, internal-state preparation, and probe polarization. We set $g_{\\max}$ equal to the theoretical maximum $g_0$ for the cycling transition specified above.",
+      "zh": "这里，$w_c$ 为腔基模半径，$k_c=2\\pi/\\lambda_c$ 为探测光波数。我们将腔中心的一个探测模波腹取作 $z=0$。式 (1) 给出理想的空间依赖关系。有效耦合还可能受原子运动、内态制备和探测光偏振影响。对上文指定的循环跃迁，我们取 $g_{\\max}$ 等于理论最大值 $g_0$。",
+      "page": 2,
+      "id": "S018",
+      "section": "H006",
+      "reading_order_index": 28,
+      "printed_page": 2,
+      "confidence": "high",
+      "nearby_references": [
+        "E001"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "The blue-detuned intracavity lattice confines atoms near its intensity nodes. In the model, a lattice node coincides with the probe antinode at the cavity center. Because the lattice and probe wavelengths differ, the lattice nodes gradually shift relative to the nearest probe antinodes with increasing distance from the center. Sampling Eq. (1) at the lattice nodes gives a slowly varying envelope for the coupling magnitude,",
+      "zh": "蓝失谐的腔内光晶格将原子束缚在其光强节点附近。模型中，腔中心处的一个晶格节点与探测模波腹重合。由于晶格光和探测光的波长不同，越远离腔中心，晶格节点相对最近探测模波腹的偏移就越大。在晶格节点处对式 (1) 取样，可得到缓慢变化的耦合幅值包络，",
+      "page": 2,
+      "id": "S019",
+      "section": "H006",
+      "reading_order_index": 29,
+      "printed_page": 2,
+      "confidence": "high",
+      "nearby_references": [
+        "E001"
+      ]
+    },
+    {
+      "type": "equation",
+      "page": 2,
+      "bbox": [
+        341.083,
+        562.822,
+        565.004,
+        595.004
+      ],
+      "asset": "assets/eq-2.png",
+      "latex": "g_{\\mathrm{env}}(x,z)\\ = \\ g_{\\max}\\exp\\left\\lbrack - \\frac{x^{2}}{{w_{c}}^{2}} \\right\\rbrack\\left| \\cos(\\Delta k\\ z) \\right|.",
+      "id": "E002",
+      "number": 2,
+      "section": "H006",
+      "reading_order_index": 30,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "Here, $\\Delta k=k_L-k_c$ is the wave-vector difference between the lattice and probe fields. The Gaussian factor sets the transverse variation, while the difference in wavenumber sets the axial variation of the envelope.",
+      "zh": "这里 $\\Delta k=k_L-k_c$ 是晶格光与探测光的波矢差。高斯因子决定横向变化，波数差决定包络的轴向变化。",
+      "page": 2,
+      "id": "S020",
+      "section": "H006",
+      "reading_order_index": 31,
+      "printed_page": 2,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "For the coupling map in Fig. 1(b), we assign each axial tweezer center to the nearest lattice node, with lattice period $a_L=\\lambda_L/2$. In the experiment, the tweezers remain on, and the atomic positions and localization widths depend on the combined trapping potential and the atomic temperature.",
+      "zh": "绘制图 1(b) 的耦合分布时，我们将轴向每个光镊中心指派到最近的晶格节点，晶格周期为 $a_L=\\lambda_L/2$。实验中光镊始终开启，原子的位置和局域范围取决于合成俘获势与原子温度。",
+      "page": 2,
+      "id": "S021",
+      "section": "H006",
+      "reading_order_index": 32,
+      "printed_page": 2,
+      "confidence": "high",
+      "nearby_references": [
+        "F001"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "从驻波到拍频包络",
+      "page": 2,
+      "zh": "若中心晶格节点与探测模波腹重合，以此为坐标原点，则晶格节点满足 $z_j=j\\lambda_L/2$，所以 $k_Lz_j=j\\pi$。把 $k_cz_j=j\\pi-\\Delta k z_j$ 代入式 (1)，得 $\\cos(k_cz_j)=(-1)^j\\cos(\\Delta k z_j)$。取幅值后，逐节点交替的符号消失，留下式 (2) 的缓变因子。这个取样推导假设原子位于晶格节点，并在阵列范围内忽略高斯束沿轴向的变化。实际原子有有限的空间分布，因此计算包络用来指导阵列布局，单原子光谱则用来确定实际对准。",
+      "id": "N001",
+      "section": "H006",
+      "reading_order_index": 33,
+      "printed_page": 2,
+      "nearby_references": [
+        "E001",
+        "E002"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "original": "C. Selection of array geometry and RF spacings",
+      "zh": "C. 阵列几何与射频间距的选择",
+      "page": 3,
+      "id": "H007",
+      "section": "H007",
+      "reading_order_index": 34,
+      "printed_page": 3,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "We select the drive bands using the measured diffraction efficiencies of the two AODs [Fig. 1(c)] and the available trapping power. After two successive first-order diffractions, the RF shifts add, giving the optical frequency at site $(m,n)$,",
+      "zh": "我们依据两个 AOD 的实测衍射效率［图 1(c)］和可用俘获光功率来选择驱动频段。经过两次连续的一阶衍射，射频频移相加，给出位点 $(m,n)$ 的光频，",
+      "page": 3,
+      "id": "S022",
+      "section": "H007",
+      "reading_order_index": 35,
+      "printed_page": 3,
+      "confidence": "high",
+      "nearby_references": [
+        "F001"
+      ]
+    },
+    {
+      "type": "equation",
+      "page": 3,
+      "bbox": [
+        115.865,
+        462.822,
+        301.961,
+        480.222
+      ],
+      "asset": "assets/eq-3.png",
+      "latex": "\\nu_{mn} = \\nu_{00} + m\\delta f_z + n\\delta f_x,",
+      "id": "E003",
+      "number": 3,
+      "section": "H007",
+      "reading_order_index": 36,
+      "printed_page": 3,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "where $\\nu_{00}$ is the reference-site frequency and $\\delta f_z$ and $\\delta f_x$ are the signed RF increments along the axial and radial directions, respectively. Equal spacing magnitudes can give different sites the same optical frequency. If the beams overlap and share a polarization component, their interference can persist under time averaging [32]. In preliminary tests, we observed spot distortions with small, equal RF spacings. We seek well-formed spots with distinct optical frequencies and check the beat notes against the motional resonances. Where beams overlap, beating can drive motion through position modulation near a trap oscillation frequency or cause parametric heating through depth modulation near twice that frequency [33].",
+      "zh": "其中 $\\nu_{00}$ 是参考位点的光频，$\\delta f_z$ 和 $\\delta f_x$ 分别是轴向和径向带符号的射频步长。两个方向的间距若大小相同，不同位点可能具有相同的光频。若相应光束重叠，且共享某个偏振分量，那么经过时间平均后，干涉仍可存在 [32]。在初步测试中，我们曾在射频间距较小且两轴间距相同的情况下观察到光斑变形。我们希望得到形状良好、光频各异的光斑，同时核对拍频与原子运动共振的关系。在光束重叠处，若拍频接近阱内振荡频率，阱中心的位置调制可驱动原子运动；若接近两倍振荡频率，阱深调制可引起参量加热 [33]。",
+      "page": 3,
+      "id": "S023",
+      "section": "H007",
+      "reading_order_index": 37,
+      "printed_page": 3,
+      "confidence": "high",
+      "nearby_references": [
+        "R032",
+        "R033"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "The cavity coupling envelope then constrains the array footprint. The measured tweezer displacement per unit RF shift is approximately 4.274 µm/MHz along both axes. The calculated coupling envelope extends farther axially than radially [Fig. 1(b)]. We use its 70% amplitude contour, corresponding to about half the maximum single-atom cooperativity, to guide the placement of an array elongated along the cavity axis. Accommodating many sites in this region requires small spacings compatible with stable trapping.",
+      "zh": "腔耦合包络还限制了阵列覆盖范围。两条轴上，实测光镊位移率均约为 4.274 µm/MHz。计算表明，耦合包络沿轴向延伸得比沿径向更远［图 1(b)］。我们取耦合振幅的 70% 等值线作为布置依据，在腔轴方向拉长阵列。这一等值线约对应最大单原子协同因子的一半。要把大量位点放进这个范围，就需要缩小间距，同时还要确保稳定俘获。",
+      "page": 3,
+      "id": "S024",
+      "section": "H007",
+      "reading_order_index": 38,
+      "printed_page": 3,
+      "confidence": "high",
+      "nearby_references": [
+        "F001"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "Together, these constraints lead to a $32\\times 6$ array with axial and radial RF spacings of 0.90 MHz and 1.05 MHz, respectively. The outermost tweezer centers span 119.2 µm axially and 22.4 µm radially. For the nominal axial spacing of 3.85 µm, the modeled separations vary slightly around nine lattice periods. The axial tones span 60.05–87.95 MHz and the radial tones span 71.875–77.125 MHz, with most tones falling in the bands where the diffraction efficiency exceeds 70%.",
+      "zh": "综合这些约束，我们选用 $32\\times 6$ 阵列，轴向和径向射频间距分别为 0.90 MHz 和 1.05 MHz。最外侧光镊中心之间的跨度为轴向 119.2 µm、径向 22.4 µm。名义轴向间距为 3.85 µm 时，模型中的相邻间距以九个晶格周期为中心略有起伏。轴向音调覆盖 60.05–87.95 MHz，径向音调覆盖 71.875–77.125 MHz，其中大部分音调处于衍射效率超过 70% 的频段内。",
+      "page": 3,
+      "id": "S025",
+      "section": "H007",
+      "reading_order_index": 39,
+      "printed_page": 3,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "We take the site indices to increase with their respective optical frequency shifts. For the chosen spacings, Eq. (3) gives the condition for exact degeneracy,",
+      "zh": "我们规定，各位点下标随相应的光学频移增大而递增。按选定的间距，由式 (3) 可得完全简并的条件，",
+      "page": 3,
+      "id": "S026",
+      "section": "H007",
+      "reading_order_index": 40,
+      "printed_page": 3,
+      "confidence": "high",
+      "nearby_references": [
+        "E003"
+      ]
+    },
+    {
+      "type": "equation",
+      "page": 3,
+      "bbox": [
+        322.387,
+        602.387,
+        565.004,
+        619.787
+      ],
+      "asset": "assets/eq-4.png",
+      "latex": "6\\Delta m + 7\\Delta n = 0 \\quad\\Longleftrightarrow\\quad (\\Delta m,\\Delta n) = (7q,-6q),",
+      "id": "E004",
+      "number": 4,
+      "section": "H007",
+      "reading_order_index": 41,
+      "printed_page": 3,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "where $q$ is an integer. With six radial sites, $|\\Delta n|\\le5$ restricts the solution to $q=0$, so all intended beams have distinct optical frequencies. The minimum beat frequency is 0.15 MHz, above the estimated parametric resonance at twice the trap oscillation frequency (approximately 100 kHz).",
+      "zh": "其中 $q$ 为整数。径向只有六个位点，因此 $|\\Delta n|\\le5$，只允许 $q=0$，所以所有目标光束的光频各不相同。最小拍频为 0.15 MHz，高于估计的参量共振频率（约 100 kHz，对应阱内振荡频率的两倍）。",
+      "page": 3,
+      "id": "S027",
+      "section": "H007",
+      "reading_order_index": 42,
+      "printed_page": 3,
+      "confidence": "high"
+    },
+    {
+      "type": "note",
+      "title": "如何排除目标光束的频率简并",
+      "page": 3,
+      "zh": "两束光的频差为 $0.90\\,\\Delta m+1.05\\,\\Delta n$ MHz。将两项的公因子 $0.15$ MHz 提出，就得到式 (4) 的整数条件。由于 $6$ 与 $7$ 互素，非零简并至少要求径向下标相差 $6$，超出六行阵列的最大下标差 $5$。这种计数只覆盖目标的一阶衍射光束；拍频是否足以驱动原子运动还取决于光场重叠、偏振、阱频和调制深度。",
+      "id": "N002",
+      "section": "H007",
+      "reading_order_index": 43,
+      "printed_page": 3,
+      "nearby_references": [
+        "E004"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "III. ARRAY PREPARATION AND CALIBRATION",
+      "zh": "III. 阵列制备与标定",
+      "page": 4,
+      "id": "H008",
+      "section": "H008",
+      "reading_order_index": 44,
+      "printed_page": 4,
+      "confidence": "high"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "original": "A. Multitone drive optimization and intensity uniformity",
+      "zh": "A. 多音驱动优化与光强均匀性",
+      "page": 4,
+      "id": "H009",
+      "section": "H009",
+      "reading_order_index": 45,
+      "printed_page": 4,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "The RF drive determines both the optical power delivered to the array and the uniformity of the traps. For either AOD, the programmed waveform is a sum of tones,",
+      "zh": "射频驱动既决定输送到阵列的光功率，也影响各阱的均匀性。对任一个 AOD，编程写入的波形都是多条频率分量之和，",
+      "page": 4,
+      "id": "S028",
+      "section": "H009",
+      "reading_order_index": 46,
+      "printed_page": 4,
+      "confidence": "high"
+    },
+    {
+      "type": "equation",
+      "page": 4,
+      "bbox": [
+        105.865,
+        621.517,
+        301.961,
+        659.787
+      ],
+      "asset": "assets/eq-5.png",
+      "latex": "s(t)\\ = \\ \\sum_{j = 1}^{N}{A_{j}\\cos\\left( 2\\pi f_{j}t + \\varphi_{j} \\right)}",
+      "id": "E005",
+      "number": 5,
+      "section": "H009",
+      "reading_order_index": 47,
+      "printed_page": 4,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "where $A_j$, $f_j$, and $\\phi_j$ are the voltage amplitude, frequency, and phase of tone $j$, and $N$ is the number of tones. Large instantaneous peaks can drive the RF power amplifier into its nonlinear gain region. This compression and nonlinear acousto-optic responses can distort spot intensities, reduce usable drive power, and generate parasitic diffracted beams [28–30].",
+      "zh": "其中 $A_j$、$f_j$ 和 $\\phi_j$ 分别是第 $j$ 个音调的电压振幅、频率和相位，$N$ 是音调总数。过高的瞬时峰值可使射频功率放大器进入非线性增益区。增益压缩以及声光器件的非线性响应会改变光斑强度、压低可用驱动功率，并产生寄生衍射光束 [28–30]。",
+      "page": 4,
+      "id": "S029",
+      "section": "H009",
+      "reading_order_index": 48,
+      "printed_page": 4,
+      "confidence": "high",
+      "nearby_references": [
+        "R028",
+        "R030"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "Following the joint phase and amplitude optimization approach of Ref. [29], we quantify the maximum absolute voltage relative to the root-mean-square voltage by the crest factor",
+      "zh": "沿用文献 [29] 中联合优化相位和振幅的方法，我们用峰值因子衡量电压绝对值的峰值相对于电压均方根的大小，",
+      "page": 4,
+      "id": "S030",
+      "section": "H009",
+      "reading_order_index": 49,
+      "printed_page": 4,
+      "confidence": "high",
+      "nearby_references": [
+        "R029"
+      ]
+    },
+    {
+      "type": "equation",
+      "page": 4,
+      "bbox": [
+        386.3,
+        582.387,
+        565.004,
+        615.439
+      ],
+      "asset": "assets/eq-6.png",
+      "latex": "J\\ \\left( \\boldsymbol{\\varphi} \\right)\\ = \\ \\frac{\\max_{t}\\left| s(t) \\right|}{\\sqrt{\\left\\langle s^{2}(t) \\right\\rangle_{t}}}\\ .",
+      "id": "E006",
+      "number": 6,
+      "section": "H009",
+      "reading_order_index": 50,
+      "printed_page": 4,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "Changing the relative phases redistributes the instantaneous peaks of the waveform while leaving its root-mean-square voltage approximately unchanged. Reducing the crest factor allows the available output range of the AWG to be used more effectively and reduces the risk of driving the RF amplifier into a nonlinear regime.",
+      "zh": "改变相对相位可重新分配波形中的瞬时峰值，同时让电压均方根近似保持不变。降低峰值因子既能更充分地利用任意波形发生器（AWG）的可用输出范围，也能降低射频放大器进入非线性区的风险。",
+      "page": 4,
+      "id": "S031",
+      "section": "H009",
+      "reading_order_index": 51,
+      "printed_page": 4,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "To optimize the phases numerically, we normalize the sampled waveform by its root-mean-square voltage to obtain $u_n$ and approximate the maximum absolute sample value with the smooth objective",
+      "zh": "在数值优化相位时，我们用波形采样值的均方根进行归一化，得到 $u_n$，再用以下光滑目标函数近似绝对值最大的采样点，",
+      "page": 4,
+      "end_page": 5,
+      "id": "S032",
+      "section": "H009",
+      "reading_order_index": 52,
+      "printed_page": 4,
+      "end_printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "equation",
+      "page": 5,
+      "bbox": [
+        69.778,
+        78.039,
+        301.961,
+        115.439
+      ],
+      "asset": "assets/eq-7.png",
+      "latex": "F_{\\beta}\\left( \\boldsymbol{\\varphi} \\right)\\ = \\ \\frac{1}{\\beta}\\ln\\left\\lbrack \\frac{1}{N_{t}}\\sum_{n = 1}^{N_{t}}{\\exp\\left( \\beta\\sqrt{{u_{n}}^{2} + \\varepsilon^{2}} \\right)} \\right\\rbrack",
+      "id": "E007",
+      "number": 7,
+      "section": "H009",
+      "reading_order_index": 53,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "where $N_t$ is the number of optimization samples, $\\beta$ controls the approximation to the maximum, and $\\varepsilon$ smooths the absolute value. We use $\\beta=30$ and $\\varepsilon=10^{-6}$ and optimize all the phases jointly using analytical gradients.",
+      "zh": "其中 $N_t$ 是优化所用的采样点数，$\\beta$ 控制对最大值的近似程度，$\\varepsilon$ 将绝对值函数平滑化。我们取 $\\beta=30$、$\\varepsilon=10^{-6}$，通过解析梯度对全部相位进行联合优化。",
+      "page": 5,
+      "id": "S033",
+      "section": "H009",
+      "reading_order_index": 54,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "For each AOD, we run the optimization from six initial phase sets, including one Schroeder-type set, one Newman-type set, and four random sets. Each run ends at convergence or at the iteration limit. We select the candidate with the lowest sampled crest factor $J$ and reevaluate it over the full arbitrary waveform generator (AWG) record.",
+      "zh": "对每个 AOD，我们以六组相位为初值进行优化，包括一组 Schroeder 型相位、一组 Newman 型相位和四组随机相位。每次运行在收敛或达到迭代上限时结束。我们选取在采样点上峰值因子 $J$ 最低的方案，并在任意波形发生器（AWG）的完整波形记录上重新计算。",
+      "page": 5,
+      "id": "S034",
+      "section": "H009",
+      "reading_order_index": 55,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "note",
+      "title": "相位优化作用在哪里",
+      "page": 5,
+      "zh": "对于通带内不同频率的音调，如果采样时间足够覆盖它们的相对拍频，平方后出现的交叉项平均值近似为零，均方电压主要由各振幅平方和决定。此时调相可以拆散瞬时同相叠加形成的尖峰，而对均方根影响很小。在式 (7) 中，$\\sqrt{u_n^2+\\varepsilon^2}$ 平滑了绝对值，随 $\\beta$ 增大，指数和的对数更接近最大样本。最终在 AWG 的完整波形上复核，避免只凭优化采样点判断实际峰值。",
+      "id": "N003",
+      "section": "H009",
+      "reading_order_index": 56,
+      "printed_page": 5,
+      "nearby_references": [
+        "E007"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "At equal tone amplitudes and zero relative phases, the RF tones add constructively at certain times, producing large peaks in the programmed waveforms (Fig. 2(a) and 2(b)). We optimized the relative phases while holding the tone amplitudes fixed. The calculated crest factor, defined as the ratio of the peak absolute voltage to the root-mean-square voltage, decreased from 3.4641 to 1.7685 for the six-tone radial drive and from 8.0 to 1.6047 for the 32-tone axial drive (Fig. 2(c) and 2(d)). The lower crest factor increases the usable output range of the AWG and reduces the risk of RF amplifier compression.",
+      "zh": "各音调振幅相等、相对相位为零时，它们会在某些时刻相长叠加，使编程波形出现尖峰（图 2(a) 和 2(b)）。保持各音调振幅不变，只优化相对相位后，6 音径向驱动的峰值因子从 3.4641 降至 1.7685，32 音轴向驱动则从 8.0 降至 1.6047（图 2(c) 和 2(d)）。这里的峰值因子为电压绝对峰值与均方根电压之比。降低峰值因子可扩大 AWG 输出范围中实际可用的部分，并降低射频放大器发生增益压缩的风险。",
+      "page": 5,
+      "id": "S035",
+      "section": "H009",
+      "reading_order_index": 57,
+      "printed_page": 5,
+      "confidence": "high",
+      "nearby_references": [
+        "F002"
+      ]
+    },
+    {
+      "type": "figure",
+      "page": 4,
+      "bbox": [
+        77.435,
+        49.609,
+        539.522,
+        410.826
+      ],
+      "asset": "assets/fig-2.png",
+      "short": "多频射频波形与光强优化",
+      "id": "F002",
+      "number": 2,
+      "caption_id": "C002",
+      "placed_near": "S035",
+      "placed_near_page": 5,
+      "section": "H009",
+      "reading_order_index": 58,
+      "printed_page": 4,
+      "confidence": "high"
+    },
+    {
+      "type": "caption",
+      "id": "C002",
+      "page": 4,
+      "bbox": [
+        54.0,
+        422.861,
+        562.224,
+        473.671
+      ],
+      "figure_id": "F002",
+      "original": "FIG. 2. Multitone RF waveforms and intensity optimization. (a) and (b) Initial waveforms for the radial 6-tone and axial 32-tone channels, respectively, with equal relative amplitudes and zero relative phases. The red regions highlight large instantaneous peaks. (c) and (d) Corresponding waveforms after phase optimization at equal amplitudes. (e) and (f) Final waveforms after amplitude refinement using the optical intensity distribution and atomic fluorescence. All waveforms are calculated from the tone parameters programmed into the AWG. (g) Optical intensity nonuniformity during feedback optimization.",
+      "zh": "图 2. 多频射频波形与光强优化。（a）和（b）分别为径向 6 频和轴向 32 频通道的初始波形。各频率分量的相对振幅相同，相对相位均为零。红色区域突出显示较大的瞬时峰值。（c）和（d）为保持各分量等振幅、优化相位后得到的相应波形。（e）和（f）为根据光强分布和原子荧光进一步调节振幅后得到的最终波形。所有波形均根据写入任意波形发生器（AWG）的各频率分量参数计算得到。（g）反馈优化过程中光强的不均匀度。",
+      "section": "H009",
+      "reading_order_index": 59,
+      "printed_page": 4,
+      "confidence": "high",
+      "nearby_references": [
+        "F002"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "We then hold the phases fixed while adjusting the RF amplitudes using the measured spot intensities. With the camera operating in its linear, unsaturated regime, we obtain an intensity measure $I_i$ for each site by integrating a region of interest (ROI) and subtracting the local background using a common procedure. Each RF tone affects a full row or column, so we evaluate the response across the entire array after each adjustment. We quantify the relative spread of the integrated intensities as",
+      "zh": "接着保持相位不变，利用实测光斑强度调节射频振幅。相机在线性、无饱和的区间运行。对每个位点，我们按相同方法将感兴趣区域（ROI）的信号积分并扣除局部背景，得到光强指标 $I_i$。每个射频音调会影响一整行或一整列，因此每次调整后都要评估整个阵列的响应。积分光强的相对离散程度定义为",
+      "page": 5,
+      "id": "S036",
+      "section": "H009",
+      "reading_order_index": 60,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "equation",
+      "page": 5,
+      "bbox": [
+        135.43,
+        496.735,
+        301.961,
+        527.613
+      ],
+      "asset": "assets/eq-8.png",
+      "latex": "\\varepsilon_{I}\\ = \\ \\frac{\\operatorname{std}_{i}\\left( I_{i} \\right)}{\\operatorname{mean}_{i}\\left( I_{i} \\right)}",
+      "id": "E008",
+      "number": 8,
+      "section": "H009",
+      "reading_order_index": 61,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "We also inspect the spot shapes and widths and check for parasitic light, since the integrated intensities alone provide an incomplete measure of trap depth.",
+      "zh": "我们也会查看光斑的形状与宽度，并检查有无寄生光，因为仅凭积分光强无法完整衡量阱深。",
+      "page": 5,
+      "id": "S037",
+      "section": "H009",
+      "reading_order_index": 62,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "We recalculate $J$ after each amplitude update. If the crest factor increases appreciably or the waveform exceeds the preset peak limit at the required output power, we reoptimize the phases at the new amplitudes and remeasure the intensity distribution. We stop when both the intensity criterion $\\varepsilon_I<\\varepsilon_{\\rm set}$ and the RF peak limit are satisfied.",
+      "zh": "每次更新振幅后，我们都重新计算 $J$。如果峰值因子显著增大，或为达到所需输出功率而使波形超过预设峰值上限，就在新的振幅下重新优化相位，并重新测量强度分布。待强度满足 $\\varepsilon_I<\\varepsilon_{\\rm set}$ 且射频峰值也达标时，才停止调节。",
+      "page": 5,
+      "id": "S038",
+      "section": "H009",
+      "reading_order_index": 63,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "Finally, we refine the RF amplitudes using site-resolved atomic fluorescence under fixed loading, cooling, and imaging conditions. The fluorescence provides feedback on the combined effects of trap depth, light shifts, and cooling at the atoms. We select settings that favor trapping and retention and recalculate the crest factor after substantial amplitude updates.",
+      "zh": "最后，在装载、冷却和成像条件固定的情况下，利用位点分辨的原子荧光进一步微调射频振幅。原子荧光反映了各位点阱深、光移和冷却的综合效果。我们选择有利于俘获和留存原子的设置，并在振幅有较大更新后重新计算峰值因子。",
+      "page": 5,
+      "id": "S039",
+      "section": "H009",
+      "reading_order_index": 64,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "Camera-based feedback adjusts the RF tone amplitudes to compensate for the frequency-dependent optical response of the crossed deflectors. The relative standard deviation of the measured spot intensities reaches the 6% target after 36 iterations (Fig. 2(g)). After further amplitude refinement using atomic fluorescence, the final radial and axial crest factors are 1.8197 and 1.7765, respectively (Fig. 2(e) and 2(f)), both within the operating limits.",
+      "zh": "基于相机的反馈通过调整射频音调振幅，补偿交叉偏转器随频率变化的光学响应。经过 36 次迭代，实测光斑强度的相对标准差达到了 6% 的目标（图 2(g)）。再用原子荧光细调振幅后，径向和轴向最终峰值因子分别为 1.8197 和 1.7765（图 2(e) 和 2(f)），均在工作限值以内。",
+      "page": 5,
+      "id": "S040",
+      "section": "H009",
+      "reading_order_index": 65,
+      "printed_page": 5,
+      "confidence": "high",
+      "nearby_references": [
+        "F002"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "original": "B. Atom loading and site-resolved detection",
+      "zh": "B. 原子装载与位点分辨探测",
+      "page": 5,
+      "id": "H010",
+      "section": "H010",
+      "reading_order_index": 66,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "During loading, the diffraction efficiency under multitone drive is approximately 70%. An average optical power of about 5.6 mW per tweezer gives $U/k_B\\approx600\\ \\mu\\mathrm K$, where $U$ is the trap depth.",
+      "zh": "装载期间，多音驱动条件下的衍射效率约为 70%。每个光镊的平均光功率约为 5.6 mW，对应 $U/k_B\\approx600\\ \\mu\\mathrm K$，其中 $U$ 为阱深。",
+      "page": 5,
+      "id": "S041",
+      "section": "H010",
+      "reading_order_index": 67,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "A three-dimensional magneto-optical trap (3D MOT) prepares a cold cesium cloud near the cavity center for loading into the tweezers. Red-detuned light-assisted collisions suppress multiple occupancy, and polarization-gradient cooling reduces the temperature of the trapped atoms. For site-resolved detection, counterpropagating imaging beams with $\\mathrm{lin}\\perp\\mathrm{lin}$ polarizations excite atomic fluorescence. The same objective used to form the tweezers collects the fluorescence and images it onto an electron-multiplying charge-coupled device camera.",
+      "zh": "一个三维磁光阱（3D MOT）在光学腔中心附近制备冷铯原子云，以供装载到光镊。红失谐光辅助碰撞抑制同一位点的多原子占据，偏振梯度冷却则降低受俘原子的温度。为实现位点分辨探测，使用两束反向传播、线偏振方向互相垂直（$\\mathrm{lin}\\perp\\mathrm{lin}$）的成像光激发原子荧光。形成光镊的同一物镜也负责收集荧光，并将其成像至电子倍增电荷耦合器件相机。",
+      "page": 5,
+      "id": "S042",
+      "section": "H010",
+      "reading_order_index": 68,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "Figures 3(a) and 3(b) compare fluorescence accumulated over independent loading trials after camera-based intensity optimization and after further refinement using atomic fluorescence. Several sites give low signals after intensity optimization alone. With atomic feedback, the relative spread of the background-subtracted site fluorescence decreases from 40.43% to 15.58%. The accumulated fluorescence depends on both the occupation probability and the brightness of an occupied site.",
+      "zh": "图 3(a) 和 3(b) 对比了多轮独立装载累积的荧光：前者仅采用基于相机的光强优化，后者进一步采用原子荧光细调。只做光强优化时，有几个位点的信号较弱。加入原子反馈后，扣除背景的位点荧光相对离散程度从 40.43% 降到 15.58%。累积荧光同时取决于位点的占据概率和有原子时的亮度。",
+      "page": 5,
+      "id": "S043",
+      "section": "H010",
+      "reading_order_index": 69,
+      "printed_page": 5,
+      "confidence": "high",
+      "nearby_references": [
+        "F003"
+      ]
+    },
+    {
+      "type": "figure",
+      "page": 6,
+      "bbox": [
+        70.043,
+        50.913,
+        546.913,
+        295.174
+      ],
+      "asset": "assets/fig-3.png",
+      "short": "原子装载性能",
+      "id": "F003",
+      "number": 3,
+      "caption_id": "C003",
+      "placed_near": "S043",
+      "placed_near_page": 5,
+      "section": "H010",
+      "reading_order_index": 70,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "caption",
+      "id": "C003",
+      "page": 6,
+      "bbox": [
+        54.0,
+        309.732,
+        562.207,
+        350.082
+      ],
+      "figure_id": "F003",
+      "original": "FIG. 3. Atomic loading performance. Fluorescence images accumulated over several tens of independent loading trials after (a) optical intensity optimization and (b) further refinement using atomic fluorescence. Panels (c–e) summarize 30 000 loading trials. (c) site-resolved loading probabilities, (d) fluorescence histogram for the site in row 6, column 16, marked by the red circle in (b). The dashed line indicates the classification threshold. (e) distribution of the imaged atom number.",
+      "zh": "图 3. 原子装载性能。分别在（a）完成光强优化后和（b）利用原子荧光进一步优化后，将数十次独立装载试验获得的荧光图像累加，得到图中所示结果。（c）至（e）汇总 30 000 次装载试验。（c）各位点的装载概率。（d）第 6 行第 16 列位点的荧光直方图，该位点用红圈标在（b）中。虚线为分类阈值。（e）由图像识别得到的原子数分布。",
+      "section": "H010",
+      "reading_order_index": 71,
+      "printed_page": 6,
+      "confidence": "high",
+      "nearby_references": [
+        "F003"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "To quantify stochastic loading rate, we fit the fluorescence histogram from the spectroscopy trials for each site to determine a threshold that distinguishes an empty trap from one occupied by a single atom. Figure 3(d) shows the histogram and fit for the site in row 6, column 16. In each trial, we compare the fluorescence signal at each site with its threshold to identify the occupied sites and count the total number of loaded atoms. For each site, the loading probability is the fraction of trials in which it is classified as occupied.",
+      "zh": "为定量表征随机装载，我们对各位点光谱测量试次所得的荧光直方图进行拟合，找出区分空阱和单原子占据阱的阈值。图 3(d) 展示了第 6 行、第 16 列位点的直方图及拟合。每轮实验都将各位点的荧光信号与各自阈值比较，据此识别占据位点并统计装载的原子总数。对每个位点，装载概率就是被判为有原子的试次占全部试次的比例。",
+      "page": 5,
+      "id": "S044",
+      "section": "H010",
+      "reading_order_index": 72,
+      "printed_page": 5,
+      "confidence": "high",
+      "nearby_references": [
+        "F003"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "The mean loading probability across the 192 sites is approximately 58% (Fig. 3(c)). Over 30 000 trials, the atom number per trial has a mean of 111.66 and a standard deviation of 7.10 (Fig. 3(e)).",
+      "zh": "192 个位点的平均装载概率约为 58%（图 3(c)）。在 30 000 轮实验中，每轮原子数的均值为 111.66，标准差为 7.10（图 3(e)）。",
+      "page": 5,
+      "id": "S045",
+      "section": "H010",
+      "reading_order_index": 73,
+      "printed_page": 5,
+      "confidence": "high",
+      "nearby_references": [
+        "F003"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "光强、荧光和占据概率",
+      "page": 5,
+      "zh": "相机反馈先压低光斑强度的不均匀性，原子反馈再调整不同位点在实际装载、冷却和成像条件下的表现。对多轮荧光求和时，位点越常装载到原子，或单个原子成像越亮，累积信号都可能越强。因此，图 3(b) 的亮度均匀性与图 3(c) 逐轮判阈后得到的装载概率，分别检验不同的量。",
+      "id": "N004",
+      "section": "H010",
+      "reading_order_index": 74,
+      "printed_page": 5,
+      "nearby_references": [
+        "F003"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "original": "C. Spatial dependence of single-atom coupling and array alignment",
+      "zh": "C. 单原子耦合的空间依赖性与阵列对准",
+      "page": 5,
+      "id": "H011",
+      "section": "H011",
+      "reading_order_index": 75,
+      "printed_page": 5,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "We align the array with the cavity mode using the two AOD rotation stages. To determine the orientation of the axial array direction, we map the coupling of a single trapped atom to the cavity. At each axial position $z_j$, we scan the tweezer along the radial direction and extract the coupling from the cavity transmission spectra (Fig. 4(a)). Treating the atom as pointlike on the scale of the transverse mode profile, we fit each profile with",
+      "zh": "我们利用两个 AOD 的旋转台将阵列与腔模对准。为确定阵列轴向的朝向，我们测量一个受俘原子与腔的耦合随位置的变化。在每个轴向位置 $z_j$ 处，沿径向扫描光镊，再由腔透射谱提取耦合强度（图 4(a)）。在腔模横向尺寸的尺度上，将原子视为点状，对各条分布曲线用下式拟合，",
+      "page": 5,
+      "end_page": 6,
+      "id": "S046",
+      "section": "H011",
+      "reading_order_index": 76,
+      "printed_page": 5,
+      "end_printed_page": 6,
+      "confidence": "high",
+      "nearby_references": [
+        "F004"
+      ]
+    },
+    {
+      "type": "equation",
+      "page": 6,
+      "bbox": [
+        103.257,
+        445.43,
+        301.961,
+        479.352
+      ],
+      "asset": "assets/eq-9.png",
+      "latex": "g_{j}(x)\\ = \\ A_{j}\\exp\\lbrack - \\frac{{(x\\ - \\ x_{c,j})}^{2}}{{w_{j}}^{2}}\\rbrack",
+      "id": "E009",
+      "number": 9,
+      "section": "H011",
+      "reading_order_index": 77,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "where $x_{c,j}$ is the radial center, $A_j$ is the peak coupling strength, and $w_j$ is the radial distance from the center at which the fitted coupling falls to $1/e$ of its peak. We fit the radial centers as a function of axial position to determine the tilt of the axial array direction relative to the cavity axis.",
+      "zh": "其中 $x_{c,j}$ 为径向中心，$A_j$ 为峰值耦合强度，$w_j$ 为拟合耦合强度降到峰值 $1/e$ 处距中心的径向距离。将各径向中心位置随轴向位置的变化进行拟合，可确定阵列轴向相对于腔轴的倾斜程度。",
+      "page": 6,
+      "id": "S047",
+      "section": "H011",
+      "reading_order_index": 78,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "figure",
+      "page": 7,
+      "bbox": [
+        83.957,
+        52.217,
+        530.826,
+        379.522
+      ],
+      "asset": "assets/fig-4.png",
+      "short": "单原子耦合的空间变化与阵列对准",
+      "id": "F004",
+      "number": 4,
+      "caption_id": "C004",
+      "placed_near": "S046",
+      "placed_near_page": 6,
+      "section": "H011",
+      "reading_order_index": 79,
+      "printed_page": 7,
+      "confidence": "high"
+    },
+    {
+      "type": "caption",
+      "id": "C004",
+      "page": 7,
+      "bbox": [
+        54.0,
+        393.58,
+        562.242,
+        433.929
+      ],
+      "figure_id": "F004",
+      "original": "FIG. 4. Spatial variation of single-atom coupling and array alignment. (a) Radial scans of the single-atom coupling in megahertz at several axial positions, with Gaussian fits. (b) Fitted radial centers $x_c$ versus axial position z. Shading indicates the 95% confidence interval of the linear fit. (c) Site centers and fitted grid for a $3\\times 3$ calibration array imaged by fluorescence. The axial and radial RF spacings are 11.2 and 2.4 MHz, corresponding to approximately 47.9 and 10.3 µm, respectively.",
+      "zh": "图 4. 单原子耦合的空间变化与阵列对准。（a）在多个轴向位置沿径向扫描得到的单原子耦合强度（单位为 MHz），以及相应的高斯拟合。（b）拟合所得的径向中心 $x_c$ 随轴向位置 $z$ 的变化。阴影表示线性拟合的 95% 置信区间。（c）利用荧光成像得到的 $3\\times 3$ 标定阵列各位点的中心位置及拟合网格。轴向和径向射频间隔分别为 11.2 和 2.4 MHz，对应的空间间距分别约为 47.9 和 10.3 µm。",
+      "section": "H011",
+      "reading_order_index": 80,
+      "printed_page": 7,
+      "confidence": "high",
+      "nearby_references": [
+        "F004"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "The scans cover most of the array’s axial extent and extend across its radial span. At each axial position, a Gaussian fit gives the radial center of the mode. The fitted peak coupling also varies across the sampled axial positions.",
+      "zh": "扫描覆盖了阵列的大部分轴向范围，并横跨其径向跨度。在每个轴向位置，用高斯拟合求得腔模的径向中心；拟合得到的峰值耦合也随采样位置而变化。",
+      "page": 6,
+      "id": "S048",
+      "section": "H011",
+      "reading_order_index": 81,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "The fitted centers are plotted in Fig. 4(b). A linear fit of radial centers to $x_c(z)=a+bz$ yields $b=0.0057\\pm0.0103$, corresponding to an axial tilt $\\theta=\\arctan(b)=0.33^\\circ\\pm0.59^\\circ$. Over the 119.2 µm axial span of the array, the fitted slope corresponds to a change $|b|L_z=0.68\\ \\mu\\mathrm m$ in the radial mode center, about 1.7% of the cavity waist radius. The fitted tilt is consistent with zero within its uncertainty.",
+      "zh": "拟合得到的中心位置绘于图 4(b)。将这些径向中心用直线 $x_c(z)=a+bz$ 拟合，得到 $b=0.0057\\pm0.0103$，对应的轴向倾角为 $\\theta=\\arctan(b)=0.33^\\circ\\pm0.59^\\circ$。在阵列 119.2 µm 的轴向跨度上，拟合斜率对应的径向模中心变化量为 $|b|L_z=0.68\\ \\mu\\mathrm m$，约为腔束腰半径的 1.7%。在测量不确定度内，所拟合的倾角与零相符。",
+      "page": 6,
+      "id": "S049",
+      "section": "H011",
+      "reading_order_index": 82,
+      "printed_page": 6,
+      "confidence": "high",
+      "nearby_references": [
+        "F004"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "original": "We adjust AOD1 so that the radial array direction is orthogonal to the axial direction set by AOD2. To measure this angle, we extract the site centers of a $3\\times3$ calibration array from fluorescence images and fit them to an affine grid,",
+      "zh": "我们调整 AOD1，使阵列径向与 AOD2 所设定的轴向正交。为测量两者夹角，从 $3\\times3$ 标定阵列的荧光图像中提取各位点中心，并将其拟合成一个仿射网格，",
+      "page": 6,
+      "id": "S050",
+      "section": "H011",
+      "reading_order_index": 83,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "equation",
+      "page": 6,
+      "bbox": [
+        318.474,
+        422.387,
+        565.004,
+        453.7
+      ],
+      "asset": "assets/eq-10.png",
+      "latex": "r_{mn}\\ = \\ r_{0}\\ + \\ mu\\ + \\ nv,\\ \\ \\ \\ \\alpha\\ = \\ \\cos^{- 1}\\left( \\frac{u\\ \\cdot \\ v}{|u||v|} \\right)",
+      "id": "E010",
+      "number": 10,
+      "section": "H011",
+      "reading_order_index": 84,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "where the two basis vectors describe the axial and radial directions of the fitted grid, and $\\alpha$ is the angle between them.",
+      "zh": "其中两个基矢分别表示拟合网格的轴向和径向，$\\alpha$ 为二者夹角。",
+      "page": 6,
+      "id": "S051",
+      "section": "H011",
+      "reading_order_index": 85,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "original": "The grid fit to the site positions in a separate $3\\times3$ calibration array gives an angle of $(90.0\\pm0.3)^\\circ$ between the two array axes (Fig. 4(c)). The two calibrations show that the long axis is aligned with the cavity axis and that the array axes are orthogonal within the measurement uncertainties.",
+      "zh": "对独立的 $3\\times3$ 标定阵列的位点位置进行网格拟合，得到两条阵列轴线的夹角为 $(90.0\\pm0.3)^\\circ$（图 4(c)）。两项标定表明，在测量不确定度内，阵列长轴与腔轴对准，且阵列的两条轴线相互正交。",
+      "page": 6,
+      "id": "S052",
+      "section": "H011",
+      "reading_order_index": 86,
+      "printed_page": 6,
+      "confidence": "high",
+      "nearby_references": [
+        "F004"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "两项标定各检验一个角度",
+      "page": 6,
+      "zh": "图 4(a–b) 测的是阵列长轴相对腔轴的方向：在不同 $z_j$ 处，用横向高斯剖面定位腔模中心，再看中心是否随 $z_j$ 系统性漂移。图 4(c) 比较的是光镊网格的两条轴线，点积关系式 (10) 直接给出夹角。两种标定合起来，分别确定网格内部的轴间夹角和网格相对腔轴的方位。",
+      "id": "N005",
+      "section": "H011",
+      "reading_order_index": 87,
+      "printed_page": 6,
+      "nearby_references": [
+        "F004",
+        "E010"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "IV. COLLECTIVE ATOM–CAVITY COUPLING",
+      "zh": "IV. 原子与光腔的集体耦合",
+      "page": 6,
+      "bbox": [
+        319,
+        581,
+        560,
+        595
+      ],
+      "id": "H012",
+      "section": "H012",
+      "reading_order_index": 88,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "original": "A. Cavity transmission spectra",
+      "zh": "A. 腔透射谱",
+      "page": 6,
+      "bbox": [
+        363,
+        607,
+        516,
+        619
+      ],
+      "id": "H013",
+      "section": "H013",
+      "reading_order_index": 89,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "page": 6,
+      "original": "For spectroscopy, we reduce the average tweezer depth from 600 $\\mu\\mathrm{K}$ to approximately 200 $\\mu\\mathrm{K}$ and increase the depth of the blue-detuned lattice to improve axial localization near the probe-mode antinodes.",
+      "zh": "测量光谱时，我们将光镊的平均阱深从 $600\\,\\mu\\mathrm{K}$ 降至约 $200\\,\\mu\\mathrm{K}$，同时加深蓝失谐光晶格，使原子在轴向上更紧密地局域于探测模的波腹附近。",
+      "bbox": [
+        316,
+        632,
+        563,
+        678
+      ],
+      "id": "S053",
+      "section": "H013",
+      "reading_order_index": 90,
+      "printed_page": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "page": 6,
+      "original": "In the weak-excitation regime, we describe the cavity transmission using the linear response of the Tavis–Cummings model [34]. We define the probe–cavity and probe–atom detunings as $\\Delta_c=\\omega_p-\\omega_c$ and $\\Delta_a=\\omega_p-\\omega_a$, respectively, where the subscripts p, c, and a denote the probe, empty cavity, and atomic resonance. For a collective coupling strength $G$, the transmission normalized to the empty-cavity peak is",
+      "zh": "在弱激发区间，我们用 Tavis–Cummings 模型 [34] 的线性响应描述腔透射。探测光相对于光腔和原子共振的失谐分别定义为 $\\Delta_c=\\omega_p-\\omega_c$ 和 $\\Delta_a=\\omega_p-\\omega_a$，其中下标 $p$、$c$ 和 $a$ 分别指探测光、空腔和原子共振。集体耦合强度为 $G$ 时，将透射归一化到空腔的透射峰值，可得",
+      "bbox": [
+        316,
+        678,
+        563,
+        725
+      ],
+      "end_page": 7,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            316,
+            678,
+            563,
+            725
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            53,
+            456,
+            300,
+            503
+          ]
+        }
+      ],
+      "id": "S054",
+      "section": "H013",
+      "reading_order_index": 91,
+      "printed_page": 6,
+      "end_printed_page": 7,
+      "confidence": "high",
+      "nearby_references": [
+        "R034"
+      ]
+    },
+    {
+      "type": "equation",
+      "page": 7,
+      "bbox": [
+        97.17,
+        529.343,
+        301.961,
+        570.657
+      ],
+      "asset": "assets/eq-11.png",
+      "latex": "T(\\omega_{p})\\ = \\ \\frac{\\kappa^{2}}{\\left|\\kappa\\ - \\ i\\Delta_{c}\\ + \\ \\frac{G^{2}}{\\gamma\\ - \\ i\\Delta_{a}}\\right|^{2}}",
+      "id": "E011",
+      "number": 11,
+      "section": "H013",
+      "reading_order_index": 92,
+      "printed_page": 7,
+      "confidence": "high"
+    },
+    {
+      "type": "note",
+      "title": "从线性响应到透射双峰",
+      "zh": "弱探测使原子远离饱和，可将腔场幅度 $a$ 与归一化的集体原子相干幅度 $b$ 视为两个线性耦合的自由度。把驱动项记为 $\\eta$，稳态满足 $(\\kappa-i\\Delta_c)a+iGb=\\eta$ 和 $(\\gamma-i\\Delta_a)b+iGa=0$。消去 $b$，腔场分母中就多出 $G^2/(\\gamma-i\\Delta_a)$。空腔共振时 $|a|^2=|\\eta/\\kappa|^2$，用它归一化便得到式 (11)。若光腔与原子的共振频率一致，且损耗足够小，两支混合模的频移约为 $\\pm G$。实验采用完整线型来拟合 $G$，以纳入有限衰减和失谐的影响。",
+      "page": 7,
+      "id": "N006",
+      "section": "H013",
+      "reading_order_index": 93,
+      "printed_page": 7,
+      "nearby_references": [
+        "E011"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "page": 7,
+      "original": "We group the cavity transmission spectra by the number of atoms identified in the fluorescence images. The mean spectra for groups with 100, 110, and 120 imaged atoms show resolved normal-mode doublets (Fig. 5(a)–5(c)). Fits to the weak-probe transmission model in Eq. (11) give effective collective couplings $G_{\\mathrm{eff}}/2\\pi$ of $19.22\\pm0.20$, $20.21\\pm0.16$, and $21.30\\pm0.23$ MHz, respectively. Figures 5(b) and 5(c) also show representative single-shot fluorescence images and the corresponding occupation patterns. Over the full analyzed range of 97–120 imaged atoms, $G_{\\mathrm{eff}}/2\\pi$ ranges from 18.9 to 21.3 MHz.",
+      "zh": "我们按荧光图像中识别出的原子数对腔透射谱分组。在成像原子数为 100、110 和 120 的三组中，平均透射谱均呈现清晰可分辨的正常模双峰（图 5(a)–5(c)）。用式 (11) 的弱探测透射模型拟合后，得到的有效集体耦合 $G_{\\mathrm{eff}}/2\\pi$ 分别为 $19.22\\pm0.20$、$20.21\\pm0.16$ 和 $21.30\\pm0.23\\,\\mathrm{MHz}$。图 5(b) 和 5(c) 还给出了有代表性的单次荧光图像及相应的占据图样。在所分析的全部范围内，成像原子数为 97–120，$G_{\\mathrm{eff}}/2\\pi$ 介于 18.9 至 21.3 MHz。",
+      "bbox": [
+        53,
+        587,
+        300,
+        725
+      ],
+      "id": "S055",
+      "section": "H013",
+      "reading_order_index": 94,
+      "printed_page": 7,
+      "confidence": "high",
+      "nearby_references": [
+        "F005",
+        "E011"
+      ]
+    },
+    {
+      "type": "figure",
+      "page": 8,
+      "bbox": [
+        100.478,
+        50.913,
+        516.043,
+        411.261
+      ],
+      "asset": "assets/fig-5.png",
+      "short": "与单个腔模的集体耦合",
+      "id": "F005",
+      "number": 5,
+      "caption_id": "C005",
+      "placed_near": "S055",
+      "placed_near_page": 7,
+      "section": "H013",
+      "reading_order_index": 95,
+      "printed_page": 8,
+      "confidence": "high"
+    },
+    {
+      "type": "caption",
+      "id": "C005",
+      "page": 8,
+      "bbox": [
+        54.0,
+        425.834,
+        562.188,
+        476.644
+      ],
+      "figure_id": "F005",
+      "original": "FIG. 5. Collective coupling to a single cavity mode. (a–c) Mean transmission spectra and fits for groups with 100, 110, and 120 imaged atoms, respectively. The images in (b) and (c) show representative single-shot fluorescence images and the corresponding grayscale reconstruction of the identified site occupations. (d) Effective collective coupling strength $G_{\\mathrm{eff}}/2\\pi$ as a function of imaged atom number N. The solid blue curve is a fit based on the calculated coupling envelope and measured site-resolved loading probabilities. The dashed orange curve is a square-root fit.",
+      "zh": "图 5. 与单个腔模的集体耦合。（a）至（c）分别为图像中识别出 100、110 和 120 个原子的各组试验的平均透射谱及拟合结果。（b）和（c）还给出了有代表性的单次荧光图像，以及据此识别的位点占据情况的灰度重建图。（d）有效集体耦合强度 $G_{\\mathrm{eff}}/2\\pi$ 随图像识别原子数 $N$ 的变化。蓝色实线为基于计算得到的耦合包络与实测的各位点装载概率所得的拟合。橙色虚线为平方根拟合。",
+      "section": "H013",
+      "reading_order_index": 96,
+      "printed_page": 8,
+      "confidence": "high",
+      "nearby_references": [
+        "F005"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "original": "B. Spatially weighted coupling model",
+      "zh": "B. 空间加权耦合模型",
+      "page": 7,
+      "bbox": [
+        347,
+        457,
+        532,
+        470
+      ],
+      "id": "H014",
+      "section": "H014",
+      "reading_order_index": 97,
+      "printed_page": 7,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "page": 7,
+      "original": "Because the single-atom coupling varies with position (Fig. 4(a)), configurations with equal atom numbers can have different collective couplings. To estimate how spatial weighting affects the atom-number dependence, we combine the calculated coupling envelope (Fig. 1(b)) with the measured site loading probabilities (Fig. 3(c)). The model uses occupation probabilities conditioned on total atom number.",
+      "zh": "由于单原子耦合随位置变化（图 4(a)），即使原子总数相同，只要占据的位点不同，集体耦合也可能不同。为估计空间权重如何改变集体耦合对原子数的依赖，我们将计算得到的耦合包络（图 1(b)）与测得的位点装载概率（图 3(c)）结合起来。模型使用给定总原子数时各位点的条件占据概率。",
+      "bbox": [
+        316,
+        483,
+        563,
+        575
+      ],
+      "id": "S056",
+      "section": "H014",
+      "reading_order_index": 98,
+      "printed_page": 7,
+      "confidence": "high",
+      "nearby_references": [
+        "F004",
+        "F001",
+        "F003"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "page": 7,
+      "original": "For a particular configuration of occupied sites, the collective coupling is the quadrature sum of the single-atom couplings,",
+      "zh": "对于某个具体的位点占据构型，集体耦合等于各单原子耦合的平方和开方，",
+      "bbox": [
+        316,
+        575,
+        563,
+        610
+      ],
+      "id": "S057",
+      "section": "H014",
+      "reading_order_index": 99,
+      "printed_page": 7,
+      "confidence": "high"
+    },
+    {
+      "type": "equation",
+      "page": 7,
+      "bbox": [
+        393.257,
+        627.604,
+        565.004,
+        670.657
+      ],
+      "asset": "assets/eq-12.png",
+      "latex": "G_{\\mathrm{eff}} = \\sqrt{\\sum_{i = 1}^{M}n_{i}\\left| g_{i} \\right|^{2}}",
+      "id": "E012",
+      "number": 12,
+      "section": "H014",
+      "reading_order_index": 100,
+      "printed_page": 7,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "page": 7,
+      "original": "where $M$ is the total number of sites, $n_i\\in\\{0,1\\}$ is the occupation of site $i$, and $g_i$ is its single-atom coupling strength. For the idealized spatial profile used in the theoretical comparison,",
+      "zh": "其中 $M$ 是位点总数，$n_i\\in\\{0,1\\}$ 表示位点 $i$ 的占据情况，$g_i$ 是该点的单原子耦合强度。作理论比较时，我们采用如下理想化的空间分布，",
+      "bbox": [
+        316,
+        678,
+        563,
+        725
+      ],
+      "id": "S058",
+      "section": "H014",
+      "reading_order_index": 101,
+      "printed_page": 7,
+      "confidence": "high"
+    },
+    {
+      "type": "equation",
+      "page": 8,
+      "bbox": [
+        75.865,
+        514.126,
+        301.961,
+        535.004
+      ],
+      "asset": "assets/eq-13.png",
+      "latex": "g_{i}^{\\mathrm{th}} = g_{0}h_{i},\\quad\\quad h_{i} = e^{- x_{i}^{2}/w^{2}}\\left| \\cos\\left( \\Delta kz_{i} \\right) \\right|",
+      "id": "E013",
+      "number": 13,
+      "section": "H014",
+      "reading_order_index": 102,
+      "printed_page": 8,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "page": 8,
+      "original": "where $h_i$ is the spatial coupling factor at site $i$ and $w$ is the cavity waist radius used in Eq. (2). At a fixed total atom number $N$, $q_i(N)$ is the conditional probability that the site is occupied, with $\\sum_iq_i(N)=N$. The root-mean-square collective coupling predicted by the model is",
+      "zh": "其中 $h_i$ 为位点 $i$ 的空间耦合因子，$w$ 为式 (2) 中的光腔束腰半径。总原子数固定为 $N$ 时，$q_i(N)$ 是该位点被占据的条件概率，并满足 $\\sum_iq_i(N)=N$。模型预测的集体耦合均方根为",
+      "bbox": [
+        53,
+        539,
+        300,
+        599
+      ],
+      "id": "S059",
+      "section": "H014",
+      "reading_order_index": 103,
+      "printed_page": 8,
+      "confidence": "high",
+      "nearby_references": [
+        "E002"
+      ]
+    },
+    {
+      "type": "equation",
+      "page": 8,
+      "bbox": [
+        94.126,
+        612.387,
+        301.961,
+        661.961
+      ],
+      "asset": "assets/eq-14.png",
+      "latex": "\\begin{aligned} G_{\\mathrm{th,rms}}(N) &\\equiv \\sqrt{\\langle G^{2}\\rangle_{N}} = g_{0}\\sqrt{N\\mathcal{A}_{N}}, \\\\ \\mathcal{A}_{N} &= \\frac{1}{N}\\sum_{i}q_{i}(N)\\left| h_{i} \\right|^{2} \\end{aligned}",
+      "id": "E014",
+      "number": 14,
+      "section": "H014",
+      "reading_order_index": 104,
+      "printed_page": 8,
+      "confidence": "high"
+    },
+    {
+      "type": "note",
+      "title": "单个腔模耦合到原子的哪一种集体激发",
+      "zh": "若已占据位点的原子近似同频、探测足够弱，腔场连接共同基态与由各位点单激发态按 $g_i$ 加权叠加成的一个归一化亮态。耦合矩阵元的大小就是这组振幅的范数 $\\sqrt{\\sum_i n_i|g_i|^2}$。与亮态正交的单激发组合在线性模型中与这个腔模解耦。式 (13) 中，高斯因子给出径向包络，余弦因子描述轴向位点处的相对耦合。若已占据位点的耦合强度相同，令 $|g_i|=g$，式 (12) 就化为 $G_{\\mathrm{eff}}=g\\sqrt N$。",
+      "page": 8,
+      "id": "N007",
+      "section": "H014",
+      "reading_order_index": 105,
+      "printed_page": 8,
+      "nearby_references": [
+        "E013",
+        "E012"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "page": 8,
+      "original": "We model site occupations as independent Bernoulli variables with the measured loading probabilities as their parameters. At fixed N, the conditional occupation probability of a site is its measured loading probability multiplied by the probability of one fewer occupied site among the remaining sites and divided by the probability of that total among all sites. The spatially weighted fit uses the atom-number dependence in Eq. (14) with an overall fitted scale. For the ideal reference, we evaluate Eq. (14) with the theoretical maximum single-atom coupling.",
+      "zh": "我们将各位点的占据建模为相互独立的伯努利变量，参数取各位点实测的装载概率。总原子数固定为 $N$ 时，某位点被占据的条件概率等于该点的实测装载概率乘以其余位点恰有 $N-1$ 个被占据的概率，再除以所有位点中恰有 $N$ 个被占据的概率。空间加权拟合沿用式 (14) 对原子数的依赖关系，并拟合一个总体尺度因子。计算理想参考值时，式 (14) 采用理论上的最大单原子耦合。",
+      "bbox": [
+        53,
+        666,
+        300,
+        725
+      ],
+      "source_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            53,
+            666,
+            300,
+            725
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            316,
+            499,
+            563,
+            558
+          ]
+        }
+      ],
+      "id": "S060",
+      "section": "H014",
+      "reading_order_index": 106,
+      "printed_page": 8,
+      "confidence": "high",
+      "nearby_references": [
+        "E014"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "固定原子数后如何计算位置权重",
+      "zh": "令 $p_i$ 为位点 $i$ 的实测装载概率，$K=\\sum_j n_j$。在无条件的独立装载模型中，事件 $n_i=1$ 的概率为 $p_i$，且与剩余位点的占据独立。于是 $q_i(N)=p_i\\,P(K-n_i=N-1)/P(K=N)$。给定 $K=N$ 后，位点占据彼此受到总数约束。对式 (12) 的平方取条件期望，利用 $\\mathbb E[n_i\\mid K=N]=q_i(N)$，就得到 $g_0^2\\sum_iq_i(N)|h_i|^2=g_0^2N\\mathcal{A}_N$，再开方即得式 (14)。",
+      "page": 8,
+      "id": "N008",
+      "section": "H014",
+      "reading_order_index": 107,
+      "printed_page": 8,
+      "nearby_references": [
+        "E012",
+        "E014"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "page": 8,
+      "original": "The root-mean-square coupling of the configurations at a given atom number provides a reference for the scaling. The effective coupling obtained from the averaged spectrum can differ from that root-mean-square value because the transmission in Eq. (11) is a nonlinear function of the coupling.",
+      "zh": "在给定原子数下，对各个占据构型的耦合取均方根，可作为判断标度关系的参考。平均透射谱拟合得到的有效耦合可能偏离这个均方根值，因为式 (11) 中的透射是耦合强度的非线性函数。",
+      "bbox": [
+        316,
+        559,
+        563,
+        629
+      ],
+      "id": "S061",
+      "section": "H014",
+      "reading_order_index": 108,
+      "printed_page": 8,
+      "confidence": "high",
+      "nearby_references": [
+        "E011"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "page": 8,
+      "original": "Figure 5(d) compares the spatially weighted fit with a fit proportional to $\\sqrt{N}$. The two curves have nearly the same shape over the measured range. The square-root fit gives $G_{\\mathrm{eff}}/(2\\pi)=(1.9073\\pm0.0032)\\sqrt{N}\\,\\mathrm{MHz}$. Using the theoretical maximum single-atom coupling $g_{0,\\mathrm{th}}/(2\\pi)=3.64\\,\\mathrm{MHz}$, the spatial model gives an ideal reference coefficient $g_{0,\\mathrm{eff}}/(2\\pi)=g_{0,\\mathrm{th}}\\sqrt{\\mathcal{A}_N}/(2\\pi)=3.21\\,\\mathrm{MHz}$. The measured coefficient is approximately 59.3% of this reference value.",
+      "zh": "图 5(d) 将空间加权拟合与正比于 $\\sqrt{N}$ 的拟合进行比较。在测量范围内，两条曲线的形状几乎相同。平方根拟合得到 $G_{\\mathrm{eff}}/(2\\pi)=(1.9073\\pm0.0032)\\sqrt{N}\\,\\mathrm{MHz}$。将理论最大单原子耦合 $g_{0,\\mathrm{th}}/(2\\pi)=3.64\\,\\mathrm{MHz}$ 代入空间模型，得到理想参考系数 $g_{0,\\mathrm{eff}}/(2\\pi)=g_{0,\\mathrm{th}}\\sqrt{\\mathcal{A}_N}/(2\\pi)=3.21\\,\\mathrm{MHz}$。测得的系数约为该参考值的 59.3%。",
+      "bbox": [
+        316,
+        630,
+        563,
+        725
+      ],
+      "end_page": 9,
+      "source_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            316,
+            630,
+            563,
+            725
+          ]
+        },
+        {
+          "page": 9,
+          "bbox": [
+            53,
+            53,
+            111,
+            65
+          ]
+        }
+      ],
+      "id": "S062",
+      "section": "H014",
+      "reading_order_index": 109,
+      "printed_page": 8,
+      "end_printed_page": 9,
+      "confidence": "high",
+      "nearby_references": [
+        "F005"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "V. DISCUSSION AND CONCLUSION",
+      "zh": "V. 讨论与结论",
+      "page": 9,
+      "bbox": [
+        80,
+        86,
+        274,
+        98
+      ],
+      "id": "H015",
+      "section": "H015",
+      "reading_order_index": 110,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "page": 9,
+      "original": "Under the independent-loading model, the mean squared spatial coupling factor $\\mathcal{A}_N$ in Eq. (14) varies from 0.77984 to 0.78010 for groups with 97–120 imaged atoms, a relative change of approximately $3.3\\times10^{-4}$. The model therefore predicts that the mean squared collective coupling grows nearly linearly with atom number even though the single-atom coupling varies across the array. Its root-mean-square prediction and the square-root fit have nearly identical shapes over this interval (Fig. 5(d)). At the precision of the measurement, the spectra are consistent with both trends.",
+      "zh": "在独立装载模型下，成像原子数为 97–120 的各组中，式 (14) 的空间耦合因子平方均值 $\\mathcal{A}_N$ 介于 0.77984 至 0.78010，变化幅度约为 $3.3\\times10^{-4}$（相对值）。因此，尽管单原子耦合随位点位置而变化，模型仍预测集体耦合的平方均值几乎随原子数线性增长。在这一区间内，模型预测的均方根曲线与平方根拟合曲线的形状近乎相同（图 5(d)）。在当前测量精度下，透射谱与这两种趋势均相符。",
+      "bbox": [
+        53,
+        111,
+        300,
+        238
+      ],
+      "id": "S063",
+      "section": "H015",
+      "reading_order_index": 111,
+      "printed_page": 9,
+      "confidence": "high",
+      "nearby_references": [
+        "E014",
+        "F005"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "page": 9,
+      "original": "The measured scaling coefficient is approximately 59% of the ideal spatially weighted reference. Finite axial motion, atom loss between imaging and probing, and imperfect internal-state preparation may contribute to the discrepancy. Measuring atom survival across the spectroscopy sequence and calibrating single-atom couplings under the same conditions would help identify the dominant contributions. More effective axial cooling could increase the coupling by localizing the atoms closer to the probe-mode antinodes. Generating the array with a static hologram on a spatial light modulator would remove the beat notes associated with the differential optical frequency shifts of the crossed deflectors and provide a way to assess their contribution to heating.",
+      "zh": "实测标度系数约为理想空间加权参考值的 59%。轴向运动、成像与探测之间的原子损失以及内态制备不完美，都可能造成这一差距。若测量整个光谱序列中的原子存活率，并在相同条件下标定单原子耦合，就有助于找出主要影响因素。更有效的轴向冷却能使原子局域在更靠近探测模波腹的位置，从而有望增强耦合。若用空间光调制器上的静态全息图生成阵列，就可以消除交叉偏转器的光学频移差所产生的拍频，并据此评估这些拍频对加热的贡献。",
+      "bbox": [
+        53,
+        238,
+        300,
+        399
+      ],
+      "id": "S064",
+      "section": "H015",
+      "reading_order_index": 112,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "note",
+      "title": "如何理解曲线形状和耦合系数",
+      "zh": "$\\mathcal{A}_N$ 在 97–120 个成像原子的范围内几乎不变，因此位置加权主要影响整体幅度。两条曲线形状近乎重合，表明现有数据的精度不足以区分这两种拟合趋势。59.3% 比较的是实验拟合系数与理想模型的耦合系数，成像至探测之间的损失只是论文提出的可能原因之一。由于所拟合的是分组平均透射谱，且透射对耦合的依赖是非线性的，模型的均方根与谱线给出的有效耦合应分别理解。",
+      "page": 9,
+      "id": "N009",
+      "section": "H015",
+      "reading_order_index": 113,
+      "printed_page": 9
+    },
+    {
+      "type": "paragraph",
+      "page": 9,
+      "original": "In conclusion, we extend collective strong coupling to the hundred-atom scale in a two-dimensional array with stochastic loading and site-resolved occupation detection. The combination of site-resolved detection and collective strong coupling provides a basis for using a single optical mode to probe and manipulate a large neutral-atom array. For quantum simulation, suitable optical drives could turn the shared mode into a mediator of long-range spin exchange. State-resolved imaging could then reveal how correlations develop across the array under the combined effects of photon-mediated interactions and cavity loss. For quantum computing, state-selective coupling could enable cavity-assisted readout of selected atoms within a register. With the addition of coherent atom–photon interfaces at selected sites, the same architecture could provide optical links between registers, extending the role of the cavity from collective operations within a processor to quantum communication between processors.",
+      "zh": "综上，我们在一个采用随机装载、能够逐位点检测占据的二维阵列中，将集体强耦合拓展到百原子量级。逐位点探测与集体强耦合相结合，为用单个光学模式探测和操控大型中性原子阵列奠定了基础。在量子模拟方面，合适的光学驱动有望让共用模式介导长程自旋交换。随后可用内态分辨成像，观察在光子介导的相互作用和光腔损耗共同作用下，关联如何在阵列中发展。在量子计算方面，态选择性耦合有望支持借助光腔读出寄存器中选定的原子。若再在选定位点加入相干的原子–光子接口，同一架构还有望在寄存器之间建立光学链路，使光腔除了支持处理器内部的集体操作，还能用于处理器之间的量子通信。",
+      "bbox": [
+        316,
+        53,
+        563,
+        272
+      ],
+      "id": "S065",
+      "section": "H015",
+      "reading_order_index": 114,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "ACKNOWLEDGEMENTS",
+      "zh": "致谢",
+      "page": 9,
+      "bbox": [
+        376,
+        302,
+        505,
+        315
+      ],
+      "id": "H016",
+      "section": "H016",
+      "reading_order_index": 115,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "paragraph",
+      "page": 9,
+      "original": "This work was supported by Innovation Program for Quantum Science and Technology (Grant No. 2023ZD0300400); National Key Research and Development Program of China (2021YFA1402002); National Natural Science Foundation of China (NSFC) (Grants No. 92465201, 12474360, and 92265108).",
+      "zh": "本研究获量子科技创新专项（项目编号 2023ZD0300400）、中国国家重点研发计划（2021YFA1402002）及国家自然科学基金（NSFC，项目编号 92465201、12474360 和 92265108）资助。",
+      "bbox": [
+        316,
+        329,
+        563,
+        400
+      ],
+      "id": "S066",
+      "section": "H016",
+      "reading_order_index": 116,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "original": "References",
+      "zh": "参考文献",
+      "page": 9,
+      "bbox": null,
+      "id": "H017",
+      "section": "H017",
+      "reading_order_index": 117,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 1,
+      "page": 9,
+      "bbox": [
+        58.61,
+        442.19,
+        299.14,
+        472.08
+      ],
+      "original": "[1] S. J. Evered et al., High-fidelity parallel entangling gates on a neutral-atom quantum computer, Nature 622, 268–272 (2023).",
+      "zh": "[1] S. J. Evered et al., 《中性原子量子计算机上的高保真并行纠缠门》, Nature 622, 268–272 (2023).",
+      "id": "R001",
+      "section": "H017",
+      "reading_order_index": 118,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 2,
+      "page": 9,
+      "bbox": [
+        58.61,
+        473.57,
+        299.14,
+        503.46
+      ],
+      "original": "[2] W. C. Chung et al., Fault-tolerant operation and materials science with neutral atom logical qubits, npj Quantum Inf. 11, 193 (2025).",
+      "zh": "[2] W. C. Chung et al., 《利用中性原子逻辑量子比特开展容错操作和材料科学研究》, npj Quantum Inf. 11, 193 (2025).",
+      "id": "R002",
+      "section": "H017",
+      "reading_order_index": 119,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 3,
+      "page": 9,
+      "bbox": [
+        58.61,
+        504.96,
+        299.16,
+        534.84
+      ],
+      "original": "[3] D. Bluvstein et al., A fault-tolerant neutral-atom architecture for universal quantum computation, Nature 649, 39–46 (2026).",
+      "zh": "[3] D. Bluvstein et al., 《用于通用量子计算的容错中性原子架构》, Nature 649, 39–46 (2026).",
+      "id": "R003",
+      "section": "H017",
+      "reading_order_index": 120,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 4,
+      "page": 9,
+      "bbox": [
+        58.61,
+        536.34,
+        299.14,
+        566.23
+      ],
+      "original": "[4] S. Ebadi et al., Quantum phases of matter on a 256-atom programmable quantum simulator, Nature 595, 227–232 (2021).",
+      "zh": "[4] S. Ebadi et al., 《256 原子可编程量子模拟器上的量子物态》, Nature 595, 227–232 (2021).",
+      "id": "R004",
+      "section": "H017",
+      "reading_order_index": 121,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 5,
+      "page": 9,
+      "bbox": [
+        58.61,
+        567.72,
+        299.15,
+        597.61
+      ],
+      "original": "[5] P. Scholl et al., Quantum simulation of 2D antiferromagnets with hundreds of Rydberg atoms, Nature 595, 233–238 (2021).",
+      "zh": "[5] P. Scholl et al., 《利用数百个里德伯原子对二维反铁磁体进行量子模拟》, Nature 595, 233–238 (2021).",
+      "id": "R005",
+      "section": "H017",
+      "reading_order_index": 122,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 6,
+      "page": 9,
+      "bbox": [
+        58.61,
+        599.1,
+        299.14,
+        628.99
+      ],
+      "original": "[6] T. Manovitz et al., Quantum coarsening and collective dynamics on a programmable simulator, Nature 638, 86–92 (2025).",
+      "zh": "[6] T. Manovitz et al., 《可编程模拟器上的量子粗化与集体动力学》, Nature 638, 86–92 (2025).",
+      "id": "R006",
+      "section": "H017",
+      "reading_order_index": 123,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 7,
+      "page": 9,
+      "bbox": [
+        58.61,
+        630.49,
+        299.13,
+        670.83
+      ],
+      "original": "[7] D. Barredo, S. de Léséleuc, V. Lienhard, T. Lahaye, and A. Browaeys, An atom-by-atom assembler of defect-free arbitrary two-dimensional atomic arrays, Science 354, 1021–1023 (2016).",
+      "zh": "[7] D. Barredo, S. de Léséleuc, V. Lienhard, T. Lahaye, and A. Browaeys, 《逐原子组装任意无缺陷二维原子阵列的装置》, Science 354, 1021–1023 (2016).",
+      "id": "R007",
+      "section": "H017",
+      "reading_order_index": 124,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 8,
+      "page": 9,
+      "bbox": [
+        58.61,
+        672.33,
+        299.13,
+        702.22
+      ],
+      "original": "[8] M. Endres et al., Atom-by-atom assembly of defect-free one-dimensional cold atom arrays, Science 354, 1024–1027 (2016).",
+      "zh": "[8] M. Endres et al., 《逐原子组装无缺陷一维冷原子阵列》, Science 354, 1024–1027 (2016).",
+      "id": "R008",
+      "section": "H017",
+      "reading_order_index": 125,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 9,
+      "page": 9,
+      "bbox": [
+        58.61,
+        442.19,
+        520.68,
+        723.14
+      ],
+      "original": "[9] C. Sheng et al., Efficient preparation of two-dimensional defect-free atom arrays with near-fewest sorting-atom moves, Phys. Rev. Research 3, 023008 (2021).",
+      "zh": "[9] C. Sheng et al., 《通过接近最少次数的原子排序搬运，高效制备无缺陷二维原子阵列》, Phys. Rev. Research 3, 023008 (2021).",
+      "id": "R009",
+      "section": "H017",
+      "reading_order_index": 126,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 10,
+      "page": 9,
+      "bbox": [
+        317.01,
+        452.65,
+        562.13,
+        482.54
+      ],
+      "original": "[10] R. Lin et al., AI-Enabled Parallel Assembly of Thousands of Defect-Free Neutral Atom Arrays, Phys. Rev. Lett. 135, 060602 (2025).",
+      "zh": "[10] R. Lin et al., 《借助人工智能并行组装数千个无缺陷中性原子阵列》, Phys. Rev. Lett. 135, 060602 (2025).",
+      "id": "R010",
+      "section": "H017",
+      "reading_order_index": 127,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 11,
+      "page": 9,
+      "bbox": [
+        317.01,
+        484.03,
+        562.15,
+        503.46
+      ],
+      "original": "[11] X. Li et al., A fiber array architecture for atom quantum computing, Nat. Commun. 16, 9728 (2025).",
+      "zh": "[11] X. Li et al., 《用于原子量子计算的光纤阵列架构》, Nat. Commun. 16, 9728 (2025).",
+      "id": "R011",
+      "section": "H017",
+      "reading_order_index": 128,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 12,
+      "page": 9,
+      "bbox": [
+        317.01,
+        504.96,
+        562.14,
+        524.38
+      ],
+      "original": "[12] H. J. Manetsch et al., A tweezer array with 6,100 highly coherent atomic qubits, Nature 647, 60–67 (2025).",
+      "zh": "[12] H. J. Manetsch et al., 《含 6,100 个高相干原子量子比特的光镊阵列》, Nature 647, 60–67 (2025).",
+      "id": "R012",
+      "section": "H017",
+      "reading_order_index": 129,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 13,
+      "page": 9,
+      "bbox": [
+        317.01,
+        525.88,
+        562.17,
+        555.77
+      ],
+      "original": "[13] R. J. Thompson, G. Rempe, and H. J. Kimble, Observation of normal-mode splitting for an atom in an optical cavity, Phys. Rev. Lett. 68, 1132–1135 (1992).",
+      "zh": "[13] R. J. Thompson, G. Rempe, and H. J. Kimble, 《观测光腔中单原子的正常模劈裂》, Phys. Rev. Lett. 68, 1132–1135 (1992).",
+      "id": "R013",
+      "section": "H017",
+      "reading_order_index": 130,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 14,
+      "page": 9,
+      "bbox": [
+        317.01,
+        557.26,
+        562.17,
+        587.15
+      ],
+      "original": "[14] S.-H. Oh, J. Kim, J. Ha, G. Son, and K. An, Thresholdless coherence in a superradiant laser, Light Sci. Appl. 13, 239 (2024).",
+      "zh": "[14] S.-H. Oh, J. Kim, J. Ha, G. Son, and K. An, 《超辐射激光中的无阈值相干性》, Light Sci. Appl. 13, 239 (2024).",
+      "id": "R014",
+      "section": "H017",
+      "reading_order_index": 131,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 15,
+      "page": 9,
+      "bbox": [
+        317.01,
+        588.64,
+        562.14,
+        608.07
+      ],
+      "original": "[15] S. Ritter et al., An elementary quantum network of single atoms in optical cavities, Nature 484, 195–200 (2012).",
+      "zh": "[15] S. Ritter et al., 《由光腔中的单原子组成的基本量子网络》, Nature 484, 195–200 (2012).",
+      "id": "R015",
+      "section": "H017",
+      "reading_order_index": 132,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 16,
+      "page": 9,
+      "bbox": [
+        317.01,
+        609.56,
+        562.15,
+        628.99
+      ],
+      "original": "[16] S. Daiss et al., A quantum-logic gate between distant quantum-network modules, Science 371, 614–617 (2021).",
+      "zh": "[16] S. Daiss et al., 《远距离量子网络模块之间的量子逻辑门》, Science 371, 614–617 (2021).",
+      "id": "R016",
+      "section": "H017",
+      "reading_order_index": 133,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 17,
+      "page": 9,
+      "bbox": [
+        317.01,
+        630.49,
+        562.16,
+        660.37
+      ],
+      "original": "[17] S. Ghosh, N. Rivera, G. Eisenstein, and I. Kaminer, Creating heralded hyper-entangled photons using Rydberg atoms, Light Sci. Appl. 10, 100 (2021).",
+      "zh": "[17] S. Ghosh, N. Rivera, G. Eisenstein, and I. Kaminer, 《利用里德伯原子产生预示型超纠缠光子》, Light Sci. Appl. 10, 100 (2021).",
+      "id": "R017",
+      "section": "H017",
+      "reading_order_index": 134,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 18,
+      "page": 9,
+      "bbox": [
+        317.01,
+        661.87,
+        562.16,
+        691.76
+      ],
+      "original": "[18] D.-S. Ding et al., High-dimensional entanglement between distant atomic-ensemble memories, Light Sci. Appl. 5, e16157 (2016).",
+      "zh": "[18] D.-S. Ding et al., 《远距离原子系综量子存储器之间的高维纠缠》, Light Sci. Appl. 5, e16157 (2016).",
+      "id": "R018",
+      "section": "H017",
+      "reading_order_index": 135,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 19,
+      "page": 9,
+      "bbox": [
+        317.01,
+        693.25,
+        562.15,
+        723.14
+      ],
+      "original": "[19] G. Wachter et al., Silicon microcavity arrays with open access and a finesse of half a million, Light Sci. Appl. 8, 37 (2019).",
+      "zh": "[19] G. Wachter et al., 《开放式、精细度达五十万的硅微腔阵列》, Light Sci. Appl. 8, 37 (2019).",
+      "id": "R019",
+      "section": "H017",
+      "reading_order_index": 136,
+      "printed_page": 9,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 20,
+      "page": 10,
+      "bbox": [
+        54.0,
+        55.03,
+        299.13,
+        74.46
+      ],
+      "original": "[20] A. L. Shaw et al., A cavity-array microscope for parallel single-atom interfacing, Nature 650, 320–326 (2026).",
+      "zh": "[20] A. L. Shaw et al., 《用于并行建立单原子接口的腔阵列显微镜》, Nature 650, 320–326 (2026).",
+      "id": "R020",
+      "section": "H017",
+      "reading_order_index": 137,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 21,
+      "page": 10,
+      "bbox": [
+        54.0,
+        75.95,
+        299.13,
+        105.84
+      ],
+      "original": "[21] E. Deist et al., Mid-Circuit Cavity Measurement in a Neutral Atom Array, Phys. Rev. Lett. 129, 203602 (2022).",
+      "zh": "[21] E. Deist et al., 《中性原子阵列中利用光腔进行的线路中途测量》, Phys. Rev. Lett. 129, 203602 (2022).",
+      "id": "R021",
+      "section": "H017",
+      "reading_order_index": 138,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 22,
+      "page": 10,
+      "bbox": [
+        54.0,
+        107.33,
+        299.13,
+        147.68
+      ],
+      "original": "[22] Y. Liu et al., Realization of Strong Coupling between Deterministic Single-Atom Arrays and a High-Finesse Miniature Optical Cavity, Phys. Rev. Lett. 130, 173601 (2023).",
+      "zh": "[22] Y. Liu et al., 《实现确定性单原子阵列与高精细度微型光腔的强耦合》, Phys. Rev. Lett. 130, 173601 (2023).",
+      "id": "R022",
+      "section": "H017",
+      "reading_order_index": 139,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 23,
+      "page": 10,
+      "bbox": [
+        54.0,
+        149.18,
+        299.12,
+        179.06
+      ],
+      "original": "[23] Z. Yan et al., Superradiant and Subradiant Cavity Scattering by Atom Arrays, Phys. Rev. Lett. 131, 253603 (2023).",
+      "zh": "[23] Z. Yan et al., 《原子阵列在光腔中的超辐射与亚辐射散射》, Phys. Rev. Lett. 131, 253603 (2023).",
+      "id": "R023",
+      "section": "H017",
+      "reading_order_index": 140,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 24,
+      "page": 10,
+      "bbox": [
+        54.0,
+        180.56,
+        299.13,
+        220.91
+      ],
+      "original": "[24] L. Hartung, M. Seubert, S. Welte, E. Distante, and G. Rempe, A quantum-network register assembled with optical tweezers in an optical cavity, Science 385, 179–183 (2024).",
+      "zh": "[24] L. Hartung, M. Seubert, S. Welte, E. Distante, and G. Rempe, 《在光腔内利用光镊组装量子网络寄存器》, Science 385, 179–183 (2024).",
+      "id": "R024",
+      "section": "H017",
+      "reading_order_index": 141,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 25,
+      "page": 10,
+      "bbox": [
+        54.0,
+        222.4,
+        299.15,
+        262.75
+      ],
+      "original": "[25] M. Seubert, L. Hartung, S. Welte, G. Rempe, and E. Distante, Tweezer-Assisted Subwavelength Positioning of Atomic Arrays in an Optical Cavity, PRX Quantum 6, 010322 (2025).",
+      "zh": "[25] M. Seubert, L. Hartung, S. Welte, G. Rempe, and E. Distante, 《借助光镊实现光腔中原子阵列的亚波长定位》, PRX Quantum 6, 010322 (2025).",
+      "id": "R025",
+      "section": "H017",
+      "reading_order_index": 142,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 26,
+      "page": 10,
+      "bbox": [
+        54.0,
+        264.25,
+        299.13,
+        294.13
+      ],
+      "original": "[26] Z. Wang et al., A cavity QED system with defect-free single-atom array strongly coupled to an optical cavity, Quantum Front. 4, 10 (2025).",
+      "zh": "[26] Z. Wang et al., 《无缺陷单原子阵列与光腔强耦合的腔量子电动力学系统》, Quantum Front. 4, 10 (2025).",
+      "id": "R026",
+      "section": "H017",
+      "reading_order_index": 143,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 27,
+      "page": 10,
+      "bbox": [
+        317.01,
+        55.03,
+        562.16,
+        74.46
+      ],
+      "original": "[27] J. De Santis et al., Realization of a cavity-coupled Rydberg array, Phys. Rev. X (accepted 2 October 2026).",
+      "zh": "[27] J. De Santis et al., 《实现与光腔耦合的里德伯原子阵列》, Phys. Rev. X (2026 年 10 月 2 日录用).",
+      "id": "R027",
+      "section": "H017",
+      "reading_order_index": 144,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 28,
+      "page": 10,
+      "bbox": [
+        317.01,
+        75.95,
+        562.16,
+        105.84
+      ],
+      "original": "[28] S. Wang, J. Chen, D. Li, and Z. Xu, Optical tweezer array with suppressed frequency intermodulation, Infrared Laser Eng. 52, 20230128 (2023).",
+      "zh": "[28] S. Wang, J. Chen, D. Li, and Z. Xu, 《抑制频率互调的光镊阵列》, Infrared Laser Eng. 52, 20230128 (2023).",
+      "id": "R028",
+      "section": "H017",
+      "reading_order_index": 145,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 29,
+      "page": 10,
+      "bbox": [
+        317.01,
+        107.33,
+        562.16,
+        137.22
+      ],
+      "original": "[29] S. Sun et al., Collaborative optimization of phase and amplitude of composite signals for acousto-optic beam splitting technology, Opt. Express 32, 31621–31632 (2024).",
+      "zh": "[29] S. Sun et al., 《面向声光分束技术的复合信号相位与振幅协同优化》, Opt. Express 32, 31621–31632 (2024).",
+      "id": "R029",
+      "section": "H017",
+      "reading_order_index": 146,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 30,
+      "page": 10,
+      "bbox": [
+        317.01,
+        138.72,
+        562.16,
+        179.06
+      ],
+      "original": "[30] M. Mittenbühler, L. Sturm, M. Schlosser, and G. Birkl, Model-based real-time synthesis of acousto-optically generated laser-beam patterns and tweezer arrays, Phys. Rev. Applied 24, 064046 (2025).",
+      "zh": "[30] M. Mittenbühler, L. Sturm, M. Schlosser, and G. Birkl, 《基于模型实时合成声光生成的激光束图样和光镊阵列》, Phys. Rev. Applied 24, 064046 (2025).",
+      "id": "R030",
+      "section": "H017",
+      "reading_order_index": 147,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 31,
+      "page": 10,
+      "bbox": [
+        317.01,
+        180.56,
+        562.16,
+        210.45
+      ],
+      "original": "[31] K.-N. Schymik et al., In situ equalization of single-atom loading in large-scale optical tweezer arrays, Phys. Rev. A 106, 022611 (2022).",
+      "zh": "[31] K.-N. Schymik et al., 《大规模光镊阵列中的单原子装载原位均衡》, Phys. Rev. A 106, 022611 (2022).",
+      "id": "R031",
+      "section": "H017",
+      "reading_order_index": 148,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 32,
+      "page": 10,
+      "bbox": [
+        317.01,
+        211.94,
+        562.15,
+        252.29
+      ],
+      "original": "[32] R. Decruyenaere, C. Tanghe, S. Van Wellen, and K. Van Acoleyen, Fast projections of two-dimensional light patterns using acousto-optical deflectors, Opt. Express 34, 36224–36243 (2026).",
+      "zh": "[32] R. Decruyenaere, C. Tanghe, S. Van Wellen, and K. Van Acoleyen, 《利用声光偏转器快速投射二维光图样》, Opt. Express 34, 36224–36243 (2026).",
+      "id": "R032",
+      "section": "H017",
+      "reading_order_index": 149,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 33,
+      "page": 10,
+      "bbox": [
+        317.01,
+        253.78,
+        562.14,
+        283.67
+      ],
+      "original": "[33] T. A. Savard, K. M. O’Hara, and J. E. Thomas, Laser-noise-induced heating in far-off resonance optical traps, Phys. Rev. A 56, R1095–R1098 (1997).",
+      "zh": "[33] T. A. Savard, K. M. O’Hara, and J. E. Thomas, 《远失谐光阱中激光噪声引起的加热》, Phys. Rev. A 56, R1095–R1098 (1997).",
+      "id": "R033",
+      "section": "H017",
+      "reading_order_index": 150,
+      "printed_page": 10,
+      "confidence": "high"
+    },
+    {
+      "type": "reference",
+      "ref": 34,
+      "page": 10,
+      "bbox": [
+        317.01,
+        285.17,
+        562.18,
+        315.05
+      ],
+      "original": "[34] M. Tavis and F. W. Cummings, Exact Solution for an N-Molecule—Radiation-Field Hamiltonian, Phys. Rev. 170, 379–384 (1968).",
+      "zh": "[34] M. Tavis and F. W. Cummings, 《N 分子–辐射场哈密顿量的精确解》, Phys. Rev. 170, 379–384 (1968).",
+      "id": "R034",
+      "section": "H017",
+      "reading_order_index": 151,
+      "printed_page": 10,
+      "confidence": "high"
+    }
+  ]
+}

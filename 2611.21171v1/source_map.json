@@ -1,0 +1,3855 @@
+{
+  "metadata": {
+    "title": "Observation of Crossover from Repulsive to Attractive Interactions between Two nS-Rydberg Atoms in Dual-Species Atom Arrays",
+    "zh_title": "双组分原子阵列中两个 nS 里德伯原子相互作用由排斥转为吸引的观测",
+    "authors": "Yi Chen, Kun-Peng Wang, Ming-Rui Wei, Peng Zhang, Yang Wang, Yi-Bo Wang, Min Liu, Peng Xu, Xue-Yuan Wang, Xiang Gao, Chengshu Li, Xiao-Dong He, Ming-Sheng Zhan",
+    "arxiv": "2611.21171v1",
+    "arxiv_url": "https://arxiv.org/abs/2611.21171v1",
+    "venue": "arXiv:2611.21171v1 [physics.atom-ph] · PDF 文稿日期 2026 年 11 月 17 日",
+    "source_file": "2611.21171v1.pdf",
+    "pdf_date": "2026-11-17",
+    "arxiv_v1_date": "2026-11-16",
+    "pdf_pages": 6,
+    "source_sha256": "35ae576478bcf74804265b3e0c7eec199fb87087379debc6b0a56910f9e67a4e"
+  },
+  "sections": [
+    {
+      "id": "sec-meta",
+      "zh": "作者与机构",
+      "en": "Authors and affiliations"
+    },
+    {
+      "id": "sec-abstract",
+      "zh": "摘要",
+      "en": "Abstract"
+    },
+    {
+      "id": "sec-intro",
+      "zh": "引言",
+      "en": "Introduction"
+    },
+    {
+      "id": "sec-setup",
+      "zh": "实验装置",
+      "en": "Experimental Setup"
+    },
+    {
+      "id": "sec-spectrum",
+      "zh": "相互作用光谱",
+      "en": "Interaction spectroscopy"
+    },
+    {
+      "id": "sec-mechanism",
+      "zh": "微观起源",
+      "en": "Microscopic origin"
+    },
+    {
+      "id": "sec-dynamics",
+      "zh": "双组分集体激发",
+      "en": "Dual-species collective excitation"
+    },
+    {
+      "id": "sec-summary",
+      "zh": "总结",
+      "en": "Summary"
+    },
+    {
+      "id": "sec-ack",
+      "zh": "致谢",
+      "en": "Acknowledgments"
+    },
+    {
+      "id": "sec-refs",
+      "zh": "参考文献",
+      "en": "References"
+    },
+    {
+      "id": "sec-reading",
+      "zh": "阅读提示与术语",
+      "en": "Reading notes & terminology"
+    }
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "printed_page": null,
+      "anchor": "S001"
+    },
+    {
+      "pdf_page": 2,
+      "printed_page": 2,
+      "anchor": "S005"
+    },
+    {
+      "pdf_page": 3,
+      "printed_page": 3,
+      "anchor": "S007"
+    },
+    {
+      "pdf_page": 4,
+      "printed_page": 4,
+      "anchor": "S008"
+    },
+    {
+      "pdf_page": 5,
+      "printed_page": 5,
+      "anchor": "S010"
+    },
+    {
+      "pdf_page": 6,
+      "printed_page": 6,
+      "anchor": "R021"
+    }
+  ],
+  "assets": [
+    {
+      "id": "F001",
+      "kind": "figure",
+      "page": 2,
+      "bbox": [
+        93,
+        49,
+        521,
+        276
+      ],
+      "asset": "assets/f001.png",
+      "label": "Fig. 1"
+    },
+    {
+      "id": "F002",
+      "kind": "figure",
+      "page": 3,
+      "bbox": [
+        53,
+        51,
+        298,
+        239
+      ],
+      "asset": "assets/f002.png",
+      "label": "Fig. 2"
+    },
+    {
+      "id": "F003",
+      "kind": "figure",
+      "page": 3,
+      "bbox": [
+        317,
+        207,
+        561,
+        410
+      ],
+      "asset": "assets/f003.png",
+      "label": "Fig. 3"
+    },
+    {
+      "id": "F004",
+      "kind": "figure",
+      "page": 4,
+      "bbox": [
+        317,
+        124,
+        561,
+        330
+      ],
+      "asset": "assets/f004.png",
+      "label": "Fig. 4"
+    },
+    {
+      "id": "E001",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        152.75,
+        593.53,
+        212.77,
+        605.73
+      ],
+      "asset": "assets/e001.png",
+      "label": "B_{z}="
+    },
+    {
+      "id": "E002",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        78.39,
+        617.31,
+        224.49,
+        629.95
+      ],
+      "asset": "assets/e002.png",
+      "label": "|g_{A}"
+    },
+    {
+      "id": "E003",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        80.22,
+        629.26,
+        219.94,
+        641.9
+      ],
+      "asset": "assets/e003.png",
+      "label": "|g_{B}"
+    },
+    {
+      "id": "E004",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        417.29,
+        383.62,
+        562.9,
+        396.26
+      ],
+      "asset": "assets/e004.png",
+      "label": "|n_{1}S_{1/2}"
+    },
+    {
+      "id": "E005",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        387.39,
+        395.58,
+        536.54,
+        408.21
+      ],
+      "asset": "assets/e005.png",
+      "label": "|n_{2}S_{1/2}"
+    },
+    {
+      "id": "E006",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        463.0,
+        430.0,
+        479.0,
+        441.0
+      ],
+      "asset": "assets/e006.png",
+      "label": "\\sqrt{2}"
+    },
+    {
+      "id": "E007",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        254.36,
+        296.57,
+        311.77,
+        307.4
+      ],
+      "asset": "assets/e007.png",
+      "label": "|n_{1}S"
+    },
+    {
+      "id": "E008",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        210.0,
+        338.0,
+        226.0,
+        349.0
+      ],
+      "asset": "assets/e008.png",
+      "label": "\\sqrt{2}"
+    },
+    {
+      "id": "E009",
+      "kind": "equation",
+      "page": 2,
+      "bbox": [
+        418.45,
+        701.12,
+        438.01,
+        712.49
+      ],
+      "asset": "assets/e009.png",
+      "label": "U/h"
+    },
+    {
+      "id": "E010",
+      "kind": "equation",
+      "page": 3,
+      "bbox": [
+        104.51,
+        580.29,
+        141.94,
+        593.78
+      ],
+      "asset": "assets/e010.png",
+      "label": "-C_{6}/R^{6}"
+    },
+    {
+      "id": "E011",
+      "kind": "equation",
+      "page": 3,
+      "bbox": [
+        80.84,
+        290.13,
+        147.86,
+        300.96
+      ],
+      "asset": "assets/e011.png",
+      "label": "\\Delta n=|n_{2}"
+    },
+    {
+      "id": "E012",
+      "kind": "equation",
+      "page": 3,
+      "bbox": [
+        317.0,
+        594.0,
+        563.0,
+        619.0
+      ],
+      "asset": "assets/e012.png",
+      "label": "V_{dd}="
+    },
+    {
+      "id": "E013",
+      "kind": "equation",
+      "page": 3,
+      "bbox": [
+        316.0,
+        700.0,
+        432.0,
+        727.0
+      ],
+      "asset": "assets/e013.png",
+      "label": "H_{orb}="
+    },
+    {
+      "id": "E014",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        53.0,
+        100.0,
+        279.0,
+        124.5
+      ],
+      "asset": "assets/e014.png",
+      "label": "H_{spin}="
+    },
+    {
+      "id": "E015",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        53.0,
+        184.0,
+        300.0,
+        207.0
+      ],
+      "asset": "assets/e015.png",
+      "label": "J_{orb}="
+    },
+    {
+      "id": "E016",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        53.3,
+        207.73,
+        274.5,
+        220.07
+      ],
+      "asset": "assets/e016.png",
+      "label": "J_{xy}=2"
+    },
+    {
+      "id": "E017",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        205.55,
+        339.37,
+        299.89,
+        351.57
+      ],
+      "asset": "assets/e017.png",
+      "label": "J_{xy}(0)/"
+    },
+    {
+      "id": "E018",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        182.5,
+        482.7,
+        279.33,
+        495.03
+      ],
+      "asset": "assets/e018.png",
+      "label": "J_{z}(0)/"
+    },
+    {
+      "id": "E019",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        53.3,
+        494.79,
+        154.9,
+        506.99
+      ],
+      "asset": "assets/e019.png",
+      "label": "J_{z}(\\pi/2)/"
+    },
+    {
+      "id": "E020",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        339.3,
+        485.8,
+        454.34,
+        497.29
+      ],
+      "asset": "assets/e020.png",
+      "label": "d\\rho/dt"
+    },
+    {
+      "id": "E021",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        376.74,
+        509.71,
+        428.58,
+        522.04
+      ],
+      "asset": "assets/e021.png",
+      "label": "|s_{A}"
+    },
+    {
+      "id": "E022",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        465.68,
+        509.71,
+        523.08,
+        522.04
+      ],
+      "asset": "assets/e022.png",
+      "label": "s_{i}\\in"
+    },
+    {
+      "id": "E023",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        376.12,
+        533.62,
+        477.37,
+        545.95
+      ],
+      "asset": "assets/e023.png",
+      "label": "|\\psi(0)"
+    },
+    {
+      "id": "E024",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        316.0,
+        546.0,
+        563.0,
+        570.0
+      ],
+      "asset": "assets/e024.png",
+      "label": "P_{rr}(t)="
+    },
+    {
+      "id": "E025",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        316.31,
+        569.62,
+        484.36,
+        581.82
+      ],
+      "asset": "assets/e025.png",
+      "label": "H=H_"
+    },
+    {
+      "id": "E026",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        317.0,
+        581.0,
+        563.0,
+        607.0
+      ],
+      "asset": "assets/e026.png",
+      "label": "H_{\\mathrm{laser}}="
+    },
+    {
+      "id": "E027",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        436.49,
+        605.48,
+        536.05,
+        617.69
+      ],
+      "asset": "assets/e027.png",
+      "label": "H_{\\mathrm{det}}="
+    },
+    {
+      "id": "E028",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        316.31,
+        617.31,
+        415.76,
+        629.64
+      ],
+      "asset": "assets/e028.png",
+      "label": "N_{i}="
+    },
+    {
+      "id": "E029",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        467.78,
+        617.44,
+        523.02,
+        629.64
+      ],
+      "asset": "assets/e029.png",
+      "label": "\\delta_{A}=\\delta_{B}"
+    },
+    {
+      "id": "E030",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        478.51,
+        653.3,
+        559.08,
+        665.51
+      ],
+      "asset": "assets/e030.png",
+      "label": "H_{\\mathrm{int}}="
+    },
+    {
+      "id": "E031",
+      "kind": "equation",
+      "page": 3,
+      "bbox": [
+        369.62,
+        504.05,
+        427.6,
+        514.83
+      ],
+      "asset": "assets/e031.png",
+      "label": "J(0)/"
+    },
+    {
+      "id": "E032",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        328.7,
+        381.39,
+        441.58,
+        391.82
+      ],
+      "asset": "assets/e032.png",
+      "label": "\\Omega_{A}=\\Omega_{B}=2\\pi*2.87"
+    },
+    {
+      "id": "E033",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        328.28,
+        402.31,
+        439.93,
+        412.74
+      ],
+      "asset": "assets/e033.png",
+      "label": "\\Omega_{A}=\\Omega_{B}=2\\pi*2.56"
+    },
+    {
+      "id": "E034",
+      "kind": "equation",
+      "page": 4,
+      "bbox": [
+        507.6,
+        422.0,
+        522.0,
+        434.0
+      ],
+      "asset": "assets/e034.png",
+      "label": "\\sqrt{2}"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "M001",
+      "kind": "metadata",
+      "section": "sec-meta",
+      "pdf_page": 1,
+      "pdf_pages": [
+        1
+      ],
+      "printed_pages": [
+        null
+      ],
+      "segments": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "bbox": [
+            60.11,
+            88.99,
+            555.99,
+            223.4
+          ],
+          "text": "Yi Chen,1, 2 Kun-Peng Wang,1, ∗Ming-Rui Wei,1, 2 Peng Zhang,1, 2 Yang Wang,1, 2 Yi-Bo Wang,1 Min Liu,1 Peng\nXu,1, 3 Xue-Yuan Wang,4 Xiang Gao,4 Chengshu Li,5, 6 Xiao-Dong He,1, 3, † and Ming-Sheng Zhan1, 3, 7, ‡\n1Innovation Academy for Precision Measurement Science and Technology,\nChinese Academy of Sciences, Wuhan 430071, China\n2School of Physical Sciences, University of Chinese Academy of Sciences, Beijing 100049, China\n3Wuhan Institute of Quantum Technology, Wuhan 430206, China\n4National Key Laboratory of Computational Physics,\nInstitute of Applied Physics and Computational Mathematics, Beijing 100088, China\n5Chen-Ning Yang Institute for Advanced Study, Tsinghua University, Beijing, 100084, China\n6Beijing Key Laboratory of Cold Atom Quantum Computation, Tsinghua University, 100084, Beijing, China\n7Hefei National Laboratory, Hefei 230088, China\n(Dated: November 17, 2026)"
+        }
+      ],
+      "original": "Yi Chen$^{1,2}$, Kun-Peng Wang$^{1,*}$, Ming-Rui Wei$^{1,2}$, Peng Zhang$^{1,2}$, Yang Wang$^{1,2}$, Yi-Bo Wang$^{1}$, Min Liu$^{1}$, Peng Xu$^{1,3}$, Xue-Yuan Wang$^{4}$, Xiang Gao$^{4}$, Chengshu Li$^{5,6}$, Xiao-Dong He$^{1,3,\\dagger}$, and Ming-Sheng Zhan$^{1,3,7,\\ddagger}$\n\n1. Innovation Academy for Precision Measurement Science and Technology, Chinese Academy of Sciences, Wuhan 430071, China\n2. School of Physical Sciences, University of Chinese Academy of Sciences, Beijing 100049, China\n3. Wuhan Institute of Quantum Technology, Wuhan 430206, China\n4. National Key Laboratory of Computational Physics, Institute of Applied Physics and Computational Mathematics, Beijing 100088, China\n5. Chen-Ning Yang Institute for Advanced Study, Tsinghua University, Beijing, 100084, China\n6. Beijing Key Laboratory of Cold Atom Quantum Computation, Tsinghua University, 100084, Beijing, China\n7. Hefei National Laboratory, Hefei 230088, China\n\n(Dated: November 17, 2026)",
+      "translation": "Yi Chen$^{1,2}$, Kun-Peng Wang$^{1,*}$, Ming-Rui Wei$^{1,2}$, Peng Zhang$^{1,2}$, Yang Wang$^{1,2}$, Yi-Bo Wang$^{1}$, Min Liu$^{1}$, Peng Xu$^{1,3}$, Xue-Yuan Wang$^{4}$, Xiang Gao$^{4}$, Chengshu Li$^{5,6}$, Xiao-Dong He$^{1,3,\\dagger}$, and Ming-Sheng Zhan$^{1,3,7,\\ddagger}$\n\n1. 中国科学院精密测量科学与技术创新研究院，中国武汉 430071\n2. 中国科学院大学物理科学学院，中国北京 100049\n3. 武汉量子技术研究院，中国武汉 430206\n4. 北京应用物理与计算数学研究所计算物理全国重点实验室，中国北京 100088\n5. 清华大学杨振宁高等研究院，中国北京 100084\n6. 清华大学冷原子量子计算北京市重点实验室，中国北京 100084\n7. 合肥国家实验室，中国合肥 230088\n\n（文稿日期为 2026 年 11 月 17 日）",
+      "confidence": "high",
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 1
+    },
+    {
+      "id": "S001",
+      "kind": "paragraph",
+      "section": "sec-abstract",
+      "pdf_page": 1,
+      "pdf_pages": [
+        1
+      ],
+      "printed_pages": [
+        null
+      ],
+      "segments": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "bbox": [
+            108.79,
+            231.87,
+            507.39,
+            355.9
+          ],
+          "text": "Dual-species Rydberg atom arrays provide a flexible platform for engineering long-range interac-\ntions beyond the conventional isotropic blockade regime. We spectroscopically study interactions\nbetween different s-state Rydberg levels in a 87Rb–85Rb optical-tweezer array.\nBy varying the\nprincipal-quantum-number difference ∆n around 61S1/2, we observe a crossover from repulsive to\nattractive interactions. We identify a distinct regime at ∆n = 2 in which F¨orster-enhanced electronic\nspin exchange dominates over orbital exchange and produces a strongly bond-orientation-dependent\npair spectrum.\nTime-domain collective-excitation measurements reveal this geometry-dependent\nspin exchange through a pronounced anisotropy of the double-excitation probability. For ∆n = 1,\nby contrast, orbital exchange dominates and the interaction is nearly isotropic. These results es-\ntablish the principal-quantum-number difference and bond orientation as complementary control\nparameters for tailoring Rydberg interaction spectra and collective excitation dynamics, opening\nnew opportunities for engineering spin-dependent Hamiltonians in programmable atom arrays."
+        }
+      ],
+      "original": "Dual-species Rydberg atom arrays provide a flexible platform for engineering long-range interactions beyond the conventional isotropic blockade regime. We spectroscopically study interactions between different $s$-state Rydberg levels in a ${}^{87}\\mathrm{Rb}$–${}^{85}\\mathrm{Rb}$ optical-tweezer array. By varying the principal-quantum-number difference $\\Delta n$ around $61S_{1/2}$, we observe a crossover from repulsive to attractive interactions. We identify a distinct regime at $\\Delta n=2$ in which Förster-enhanced electronic spin exchange dominates over orbital exchange and produces a strongly bond-orientation-dependent pair spectrum. Time-domain collective-excitation measurements reveal this geometry-dependent spin exchange through a pronounced anisotropy of the double-excitation probability. For $\\Delta n=1$, by contrast, orbital exchange dominates and the interaction is nearly isotropic. These results establish the principal-quantum-number difference and bond orientation as complementary control parameters for tailoring Rydberg interaction spectra and collective excitation dynamics, opening new opportunities for engineering spin-dependent Hamiltonians in programmable atom arrays.",
+      "translation": "双组分里德伯原子阵列为调控长程相互作用提供了灵活的平台，可以突破常规各向同性阻塞的限制。我们在由铷-87 和铷-85 组成的光镊阵列中，用光谱测量研究了不同 $s$ 态里德伯能级之间的相互作用。在 $61S_{1/2}$ 附近改变主量子数差 $\\Delta n$，我们观察到相互作用由排斥跨越到吸引。$\\Delta n=2$ 时出现一个特有的区间：受 Förster 共振增强的电子自旋交换强于轨道交换，使双原子谱强烈依赖于两原子连线的取向。时域集体激发测量中，双激发概率表现出显著的各向异性，反映了这种依赖几何取向的自旋交换。$\\Delta n=1$ 时则由轨道交换主导，相互作用近似各向同性。这些结果表明，主量子数差和原子对取向是互补的控制参数，可用于调控里德伯相互作用谱和集体激发动力学，为在可编程原子阵列中构造自旋依赖的哈密顿量开辟新的途径。",
+      "confidence": "high",
+      "source_heading": null,
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 2
+    },
+    {
+      "id": "S002",
+      "kind": "paragraph",
+      "section": "sec-intro",
+      "pdf_page": 1,
+      "pdf_pages": [
+        1
+      ],
+      "printed_pages": [
+        null
+      ],
+      "segments": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "bbox": [
+            54.0,
+            377.79,
+            299.13,
+            579.03
+          ],
+          "text": "Introduction— Rydberg atoms in optical-tweezer ar-\nrays have emerged as a powerful platform for quantum\ncomputation [1, 2] and quantum simulation [3]. In the\nwidely used regime, atoms are excited to the same nS Ry-\ndberg state and interact through repulsive van der Waals\ninteractions arising from second-order dipole–dipole cou-\nplings [4, 5].\nThe resulting nearly isotropic Rydberg\nblockade provides local constraints that underpin high-\nfidelity entanglement [6], effective PXP models [7–10],\nand a broad range of many-body phenomena [11–16].\nRydberg interactions, however, are richer than a sim-\nple repulsive potential. Extending this interaction tool-\nbox to include controllable attractive interactions and\nspin-dependent exchange processes offers new opportu-\nnities for engineering quantum many-body models, tun-\ning quantum criticality, and exploring emergent quantum\nphases [17–21]."
+        }
+      ],
+      "original": "Rydberg atoms in optical-tweezer arrays have emerged as a powerful platform for quantum computation [1, 2] and quantum simulation [3]. In the widely used regime, atoms are excited to the same $nS$ Rydberg state and interact through repulsive van der Waals interactions arising from second-order dipole–dipole couplings [4, 5]. The resulting nearly isotropic Rydberg blockade provides local constraints that underpin high-fidelity entanglement [6], effective PXP models [7–10], and a broad range of many-body phenomena [11–16]. Rydberg interactions, however, are richer than a simple repulsive potential. Extending this interaction toolbox to include controllable attractive interactions and spin-dependent exchange processes offers new opportunities for engineering quantum many-body models, tuning quantum criticality, and exploring emergent quantum phases [17–21].",
+      "translation": "光镊阵列中的里德伯原子已成为量子计算 [1, 2] 和量子模拟 [3] 的重要平台。在广泛采用的工作区间，原子被激发到相同的 $nS$ 里德伯态，二阶偶极–偶极耦合产生排斥性的范德华相互作用 [4, 5]。由此产生的里德伯阻塞近乎各向同性，它施加的局域约束是实现高保真纠缠 [6]、有效 PXP 模型 [7–10] 和多种多体物理现象 [11–16] 的基础。里德伯相互作用远比简单的排斥势丰富。若能进一步控制吸引相互作用和依赖自旋的交换过程，就能拓展构造量子多体模型、调控量子临界性和探索涌现量子相的手段 [17–21]。",
+      "confidence": "high",
+      "source_heading": "Introduction—",
+      "figure_references": [],
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        16,
+        17,
+        21
+      ],
+      "reading_order": 3
+    },
+    {
+      "id": "S003",
+      "kind": "paragraph",
+      "section": "sec-intro",
+      "pdf_page": 1,
+      "pdf_pages": [
+        1
+      ],
+      "printed_pages": [
+        null
+      ],
+      "segments": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "bbox": [
+            54.0,
+            584.26,
+            299.14,
+            725.73
+          ],
+          "text": "The richness of Rydberg interactions arises from the\ninterplay of virtual dipole couplings, energy defects, and\nexchange processes, which jointly determine their sign,\nmagnitude, and angular dependence [5, 22]. In partic-\nular, preparing two atoms in different s-Rydberg levels\nprovides a direct route to tuning the interactions and\neven reversing their sign [23–28]. Microscopically, such\npairs can support two distinct exchange processes: or-\nbital exchange, in which the atoms exchange their prin-\ncipal quantum numbers, and electronic spin exchange,\nin which they exchange their spin projections.\nThese\nprocesses exhibit different dependences on the principal-"
+        },
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "bbox": [
+            317.01,
+            377.79,
+            562.13,
+            423.62
+          ],
+          "text": "quantum-number difference ∆n, fine structure, and bond\norientation, and their interplay is closely related to\nF¨orster resonances and anisotropic spin exchange [23–\n28], and lead to spin-position locked phenomena [28]."
+        }
+      ],
+      "original": "The richness of Rydberg interactions arises from the interplay of virtual dipole couplings, energy defects, and exchange processes, which jointly determine their sign, magnitude, and angular dependence [5, 22]. In particular, preparing two atoms in different $s$-Rydberg levels provides a direct route to tuning the interactions and even reversing their sign [23–28]. Microscopically, such pairs can support two distinct exchange processes: orbital exchange, in which the atoms exchange their principal quantum numbers, and electronic spin exchange, in which they exchange their spin projections. These processes exhibit different dependences on the principal-quantum-number difference $\\Delta n$, fine structure, and bond orientation, and their interplay is closely related to Förster resonances and anisotropic spin exchange [23–28], and lead to spin-position locked phenomena [28].",
+      "translation": "里德伯相互作用之所以丰富，是因为虚偶极耦合、能量失配与交换过程共同决定了相互作用的符号、大小和角度依赖 [5, 22]。特别是，将两个原子制备在不同的 $s$ 态里德伯能级，便可直接调节相互作用，甚至翻转其符号 [23–28]。从微观上看，这类原子对可支持两种不同的交换过程。轨道交换让两个原子互换主量子数，电子自旋交换则让它们互换自旋投影。两种过程对主量子数差 $\\Delta n$、精细结构和原子对取向的依赖各不相同。它们的相互影响与 Förster 共振和各向异性的自旋交换密切相关 [23–28]，并可导致自旋与位置锁定的现象 [28]。",
+      "confidence": "high",
+      "source_heading": null,
+      "figure_references": [],
+      "citations": [
+        5,
+        22,
+        23,
+        28,
+        23,
+        28,
+        28
+      ],
+      "reading_order": 4
+    },
+    {
+      "id": "S004",
+      "kind": "paragraph",
+      "section": "sec-intro",
+      "pdf_page": 1,
+      "pdf_pages": [
+        1
+      ],
+      "printed_pages": [
+        null
+      ],
+      "segments": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "bbox": [
+            317.01,
+            427.23,
+            562.15,
+            652.38
+          ],
+          "text": "Dual-species arrays [29–33] provide a versatile plat-\nform for exploring these interactions, as the two species\ncan be independently prepared, spectrally addressed,\nand excited to different Rydberg states [34–36].\nThis\nindependent control offers additional flexibility in en-\ngineering interspecies and intraspecies interactions and\ndesigning many-body dynamics [37–39].\nIn particular,\nthis independent control allows ∆n to be varied while\nmaintaining fixed target spin projections, facilitating\nthe identification of orbital- and spin-exchange contri-\nbutions. Although coherent orbital- and spin-exchange\ndynamics have been demonstrated in single-isotope sys-\ntems [40, 41], how these competing exchange processes\nshape the orientation-dependent interaction spectrum\nand govern collective Rydberg excitation remains insuf-\nficiently explored. Establishing this connection is impor-\ntant for engineering spin-dependent interactions [28] in\nprogrammable atom arrays and exploring nonequilibrium\nmany-body dynamics [12, 20, 28]."
+        }
+      ],
+      "original": "Dual-species arrays [29–33] provide a versatile platform for exploring these interactions, as the two species can be independently prepared, spectrally addressed, and excited to different Rydberg states [34–36]. This independent control offers additional flexibility in engineering interspecies and intraspecies interactions and designing many-body dynamics [37–39]. In particular, this independent control allows $\\Delta n$ to be varied while maintaining fixed target spin projections, facilitating the identification of orbital- and spin-exchange contributions. Although coherent orbital- and spin-exchange dynamics have been demonstrated in single-isotope systems [40, 41], how these competing exchange processes shape the orientation-dependent interaction spectrum and govern collective Rydberg excitation remains insufficiently explored. Establishing this connection is important for engineering spin-dependent interactions [28] in programmable atom arrays and exploring nonequilibrium many-body dynamics [12, 20, 28].",
+      "translation": "双组分阵列 [29–33] 为探索这些相互作用提供了灵活的平台。两种组分可以独立制备、在频谱上分别寻址，并激发到不同的里德伯态 [34–36]。这种独立控制让人们能更灵活地设计组分间和组分内的相互作用，以及多体动力学 [37–39]。尤其是，改变 $\\Delta n$ 时可以保持目标自旋投影不变，从而辨别轨道交换和自旋交换各自的贡献。此前已在单同位素系统中演示了相干的轨道交换与自旋交换动力学 [40, 41]，但这两种竞争的交换过程如何塑造随取向变化的相互作用谱，又如何支配集体里德伯激发，仍缺乏深入研究。厘清这层联系，对于在可编程原子阵列中构造自旋依赖相互作用 [28]、探索非平衡多体动力学 [12, 20, 28] 都很重要。",
+      "confidence": "high",
+      "source_heading": null,
+      "figure_references": [],
+      "citations": [
+        29,
+        33,
+        34,
+        36,
+        37,
+        39,
+        40,
+        41,
+        28,
+        12,
+        20,
+        28
+      ],
+      "reading_order": 5
+    },
+    {
+      "id": "S005",
+      "kind": "paragraph",
+      "section": "sec-intro",
+      "pdf_page": 1,
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "printed_pages": [
+        null,
+        2
+      ],
+      "segments": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "bbox": [
+            317.01,
+            655.99,
+            562.14,
+            725.73
+          ],
+          "text": "Here we investigate Rydberg interactions in a dual-\nisotope\n87Rb–85Rb optical-tweezer array using inter-\naction spectroscopy and collective-excitation measure-\nments.\nBy varying the principal-quantum-number dif-\nference ∆n around 61S1/2, we observe a crossover from\nrepulsive to attractive interactions and identify distinct"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": 2,
+          "bbox": [
+            54.0,
+            372.49,
+            299.12,
+            513.96
+          ],
+          "text": "orbital- and spin-exchange-dominated regimes. In par-\nticular, for ∆n = 2, F¨orster-enhanced electronic spin\nexchange produces a strongly orientation-dependent in-\nteraction spectrum, with a near-resonant branch appear-\ning for parallel alignment.\nThis spectral anisotropy is\nreflected in the collective-excitation dynamics, where ro-\ntating the interatomic axis switches the response between\nappreciable double excitation and strong Rydberg block-\nade.\nOur results establish principal-quantum-number\nand geometric control of spin-dependent Rydberg inter-\nactions, providing a route toward programmable many-\nbody Hamiltonians."
+        }
+      ],
+      "original": "Here we investigate Rydberg interactions in a dual-isotope ${}^{87}\\mathrm{Rb}$–${}^{85}\\mathrm{Rb}$ optical-tweezer array using interaction spectroscopy and collective-excitation measurements. By varying the principal-quantum-number difference $\\Delta n$ around $61S_{1/2}$, we observe a crossover from repulsive to attractive interactions and identify distinct orbital- and spin-exchange-dominated regimes. In particular, for $\\Delta n=2$, Förster-enhanced electronic spin exchange produces a strongly orientation-dependent interaction spectrum, with a near-resonant branch appearing for parallel alignment. This spectral anisotropy is reflected in the collective-excitation dynamics, where rotating the interatomic axis switches the response between appreciable double excitation and strong Rydberg blockade. Our results establish principal-quantum-number and geometric control of spin-dependent Rydberg interactions, providing a route toward programmable many-body Hamiltonians.",
+      "translation": "本文结合相互作用光谱和集体激发测量，研究了铷-87 和铷-85 双同位素光镊阵列中的里德伯相互作用。在 $61S_{1/2}$ 附近改变主量子数差 $\\Delta n$，我们观察到相互作用由排斥跨越到吸引，并辨别出分别由轨道交换和自旋交换主导的区间。特别是在 $\\Delta n=2$ 时，Förster 共振增强的电子自旋交换使相互作用谱强烈依赖取向。在平行构型中，谱上出现一条近共振分支。这种谱的各向异性也体现在集体激发动力学中。转动原子间连线，系统的响应便在明显的双激发和强里德伯阻塞之间切换。我们的结果表明，可通过主量子数和几何取向来调控自旋依赖的里德伯相互作用，为构造可编程多体哈密顿量提供了一条途径。",
+      "confidence": "high",
+      "source_heading": null,
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 6
+    },
+    {
+      "id": "S006",
+      "kind": "paragraph",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "segments": [
+        {
+          "pdf_page": 2,
+          "printed_page": 2,
+          "bbox": [
+            54.0,
+            522.5,
+            299.13,
+            724.89
+          ],
+          "text": "Experimental Setup— The experimental setup was de-\nscribed previously in Refs. [29, 42, 43], and the scheme\nfor dual-species Rydberg excitation is depicted Fig.1(a).\nWe prepare defect-free dual-species arrays by rearrang-\nment from a static 6×26 tweezer array. The tweezer trap\nspacings are tuned between 4.88(6) µm and 6.65(6) µm.\nA bias magnetic field Bz = 7.17 G defines the quanti-\nzation axis z. 87Rb (atom A) is prepared in the ground\nstate |gA⟩≡|5S1/2, F = 2, mF = +2⟩and 85Rb (atom\nB) in |gB⟩≡|5S1/2, F = 3, mF = −3⟩. These two states\nhave opposite electronic-spin projections, thus, they can\nbe coupled to Rydberg states in opposite mJ state by\ntwo-photon excitations.\nThe two-photon excitation is\nspecies-selective: the 420-nm laser that couples ground\n|5S1/2⟩and intermediate |6P3/2⟩states is σ+ (σ−) po-\nlarized and detuned by about 630 MHz (−600 MHz), for\natom A (B), while the 1013-nm laser that couples |6P3/2⟩"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": 2,
+          "bbox": [
+            317.01,
+            371.12,
+            562.13,
+            597.65
+          ],
+          "text": "and Rydberg levels is σ−(σ+) polarized respectively.\nThis drives atom A to |n1S1/2, mJ = +1/2⟩A ≡|n1S, ↑⟩\nand atom B to |n2S1/2, mJ = −1/2⟩B ≡|n2S, ↓⟩. The\natoms are arranged that the interatomic axis is oriented\nat an angle θ with respect to the quantization axis z.\nSingle-atom calibrations and the\n√\n2 collective Rabi en-\nhancement for same-species pairs establish coherent ex-\ncitation, as shown in Fig.\n1(b).\nCollective excitation\nis monitored by preparing two closely spaced atoms of\n4.88µm, and measuring the probability of single excita-\ntion Pgr + Prg that one atom is in Rydberg states. Be-\ncause the lasers are fixed at the single-atom resonances,\nthe double-Rydberg state Prr is suppressed due to Ry-\ndberg interactions in the same s-state and only coupled\nwhen the interaction energy Vint is small compared to\ntwo-photon Rabi frequency [44].\nWe vary the second\nprincipal quantum number n2 from 59 to 65 while holding\nn1 = 61, and compare interaction spectra with different\ngeometries and spacing."
+        }
+      ],
+      "original": "The experimental setup was described previously in Refs. [29, 42, 43], and the scheme for dual-species Rydberg excitation is depicted Fig.1(a). We prepare defect-free dual-species arrays by rearrangment from a static $6\\times 26$ tweezer array. The tweezer trap spacings are tuned between $4.88(6)~\\mu\\mathrm{m}$ and $6.65(6)~\\mu\\mathrm{m}$. A bias magnetic field $B_{z}=7.17\\,\\mathrm{G}$ defines the quantization axis $z$. ${}^{87}\\mathrm{Rb}$ (atom $A$) is prepared in the ground state $|g_{A}\\rangle\\equiv|5S_{1/2},F=2,m_{F}=+2\\rangle$ and ${}^{85}\\mathrm{Rb}$ (atom $B$) in $|g_{B}\\rangle\\equiv|5S_{1/2},F=3,m_{F}=-3\\rangle$. These two states have opposite electronic-spin projections, thus, they can be coupled to Rydberg states in opposite $m_{J}$ state by two-photon excitations. The two-photon excitation is species-selective: the 420-nm laser that couples ground $|5S_{1/2}\\rangle$ and intermediate $|6P_{3/2}\\rangle$ states is $\\sigma^{+}$ ($\\sigma^{-}$) polarized and detuned by about $630$ MHz ($-600$ MHz), for atom $A$ ($B$), while the 1013-nm laser that couples $|6P_{3/2}\\rangle$ and Rydberg levels is $\\sigma^{-}$ ($\\sigma^{+}$) polarized respectively. This drives atom $A$ to $|n_{1}S_{1/2},m_{J}=+1/2\\rangle_{A}\\equiv|n_{1}S,\\uparrow\\rangle$ and atom $B$ to $|n_{2}S_{1/2},m_{J}=-1/2\\rangle_{B}\\equiv|n_{2}S,\\downarrow\\rangle$. The atoms are arranged that the interatomic axis is oriented at an angle $\\theta$ with respect to the quantization axis $z$. Single-atom calibrations and the $\\sqrt{2}$ collective Rabi enhancement for same-species pairs establish coherent excitation, as shown in Fig. 1(b). Collective excitation is monitored by preparing two closely spaced atoms of $4.88\\mu\\mathrm{m}$, and measuring the probability of single excitation $P_{gr}+P_{rg}$ that one atom is in Rydberg states. Because the lasers are fixed at the single-atom resonances, the double-Rydberg state $P_{rr}$ is suppressed due to Rydberg interactions in the same $s$-state and only coupled when the interaction energy $V_{\\mathrm{int}}$ is small compared to two-photon Rabi frequency [44]. We vary the second principal quantum number $n_{2}$ from 59 to 65 while holding $n_{1}=61$, and compare interaction spectra with different geometries and spacing.",
+      "translation": "实验装置已经在文献 [29, 42, 43] 中介绍过。双组分里德伯激发方案如图 1(a) 所示。我们对静态 $6\\times26$ 光镊阵列中的原子进行重排，制备无缺陷的双组分阵列。光镊阱间距可在 $4.88(6)\\,\\mu\\mathrm{m}$ 与 $6.65(6)\\,\\mu\\mathrm{m}$ 之间调节。偏置磁场 $B_{z}=7.17\\,\\mathrm{G}$ 定义量子化轴 $z$。铷-87（原子 $A$）制备在基态 $|g_{A}\\rangle\\equiv|5S_{1/2},F=2,m_{F}=+2\\rangle$，铷-85（原子 $B$）制备在 $|g_{B}\\rangle\\equiv|5S_{1/2},F=3,m_{F}=-3\\rangle$。这两个态的电子自旋投影相反，因此可通过双光子激发分别耦合至 $m_J$ 相反的里德伯态。双光子激发具有组分选择性。连接基态 $|5S_{1/2}\\rangle$ 和中间态 $|6P_{3/2}\\rangle$ 的 420 nm 激光，对原子 $A$（$B$）采用 $\\sigma^+$（$\\sigma^-$）偏振，失谐约为 $630$ MHz（$-600$ MHz）。连接 $|6P_{3/2}\\rangle$ 与里德伯能级的 1013 nm 激光则分别采用 $\\sigma^-$（$\\sigma^+$）偏振。由此将原子 $A$ 驱动至 $|n_{1}S_{1/2},m_{J}=+1/2\\rangle_{A}\\equiv|n_{1}S,\\uparrow\\rangle$，并将原子 $B$ 驱动至 $|n_{2}S_{1/2},m_{J}=-1/2\\rangle_{B}\\equiv|n_{2}S,\\downarrow\\rangle$。布置两原子的位置，使其连线与量子化轴 $z$ 夹角为 $\\theta$。单原子标定和同组分原子对中观测到的 $\\sqrt{2}$ 倍集体拉比增强证实了相干激发，见图 1(b)。为监测集体激发，我们制备间距为 $4.88\\,\\mu\\mathrm{m}$ 的两个原子，测量恰有一个原子处于里德伯态的概率 $P_{gr}+P_{rg}$。由于激光锁定在单原子共振处，同一 $s$ 态的里德伯相互作用会抑制双激发概率 $P_{rr}$。只有相互作用能 $V_{\\mathrm{int}}$ 相对于双光子拉比频率足够小时，双里德伯态才会被耦合 [44]。我们将第二个主量子数 $n_2$ 从 59 调至 65，同时保持 $n_1=61$，并比较不同取向和间距下的相互作用谱。",
+      "confidence": "high",
+      "source_heading": "Experimental Setup—",
+      "figure_references": [
+        "F001"
+      ],
+      "citations": [
+        29,
+        42,
+        43,
+        44
+      ],
+      "reading_order": 7
+    },
+    {
+      "id": "F001",
+      "kind": "figure",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "segments": [],
+      "original": "Fig. 1",
+      "translation": "双同位素的里德伯激发",
+      "confidence": "high",
+      "figure_number": 1,
+      "caption_id": "C001",
+      "placed_near": "S006",
+      "asset": "assets/f001.png",
+      "bbox": [
+        93,
+        49,
+        521,
+        276
+      ],
+      "reading_order": 8
+    },
+    {
+      "id": "C001",
+      "kind": "caption",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "segments": [
+        {
+          "pdf_page": 2,
+          "printed_page": 2,
+          "bbox": [
+            54.0,
+            285.46,
+            562.22,
+            349.2
+          ],
+          "text": "FIG. 1. Dual-species Rydberg excitation of 87Rb and 85Rb. (a) Schematic diagram of dual-species Rydberg excitation and\nrelevant energy levels. 87Rb atoms are excited to |n1S⟩= |61S⟩state with mJ = 1/2 denoted by | ↑⟩. 85Rb atoms are excited\nto |n2S⟩, ranging from |59S⟩to |65S⟩, with mJ = −1/2 denoted by | ↓⟩. The excitations are driven by two-photon transitions\nwith 420-nm and 1013-nm lasers both with linewidths of less than 1 kHz. (b) Coherent Rabi oscillations of single atoms (upper\npanel, 85Rb: |59S⟩) and collective excitation of single-species atom pairs (lower panel, Atom B). The collective oscillation\nfrequency of Pgr + Prg is enhanced by\n√\n2 relative to the single-atom Rabi frequency."
+        }
+      ],
+      "original": "Dual-species Rydberg excitation of ${}^{87}\\mathrm{Rb}$ and ${}^{85}\\mathrm{Rb}$. (a) Schematic diagram of dual-species Rydberg excitation and relevant energy levels. ${}^{87}\\mathrm{Rb}$ atoms are excited to $|n_{1}S\\rangle=|61S\\rangle$ state with $m_{J}=1/2$ denoted by $|\\uparrow\\rangle$. ${}^{85}\\mathrm{Rb}$ atoms are excited to $|n_{2}S\\rangle$, ranging from $|59S\\rangle$ to $|65S\\rangle$, with $m_{J}=-1/2$ denoted by $|\\downarrow\\rangle$. The excitations are driven by two-photon transitions with 420-nm and 1013-nm lasers both with linewidths of less than 1 kHz. (b) Coherent Rabi oscillations of single atoms (upper panel, ${}^{85}\\mathrm{Rb}$: $|59S\\rangle$) and collective excitation of single-species atom pairs (lower panel, Atom $B$). The collective oscillation frequency of $P_{gr}+P_{rg}$ is enhanced by $\\sqrt{2}$ relative to the single-atom Rabi frequency.",
+      "translation": "铷-87 和铷-85 的双组分里德伯激发。**(a)** 双组分里德伯激发方案及相关能级示意图。铷-87 原子被激发到 $|n_{1}S\\rangle=|61S\\rangle$ 态，其 $m_J=1/2$，记作 $|\\uparrow\\rangle$。铷-85 原子被激发至 $|n_2S\\rangle$，范围为 $|59S\\rangle$ 至 $|65S\\rangle$，其 $m_J=-1/2$，记作 $|\\downarrow\\rangle$。这些激发由 420 nm 和 1013 nm 激光驱动的双光子跃迁实现，两束激光的线宽都小于 1 kHz。**(b)** 单原子的相干拉比振荡（上图，铷-85 对应 $|59S\\rangle$）与同组分原子对的集体激发（下图，原子 $B$）。$P_{gr}+P_{rg}$ 的集体振荡频率为单原子拉比频率的 $\\sqrt{2}$ 倍。",
+      "confidence": "high",
+      "figure_number": 1,
+      "figure_id": "F001",
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 9
+    },
+    {
+      "id": "N001",
+      "kind": "reading_note",
+      "section": "sec-setup",
+      "related_source": "S006",
+      "title": "双光子激发与 $\\sqrt{2}$ 增强",
+      "original": null,
+      "translation": "> [图 1(a)](#F001) 的两条能级路径分别从铷-87 和铷-85 的基态出发，经 $6P_{3/2}$ 到达目标 $nS$ 态。组分寻址同时用到了跃迁频率和光偏振：同位素决定共振频率，偏振与初态共同决定可耦合的自旋投影。[图 1(b)](#F001) 下图是**同组分**阻塞标定。对两原子等强且相干地驱动，在双激发失谐远大于驱动能量的极限，$|gg\\rangle$ 主要与单激发亮态 $\\lvert W\\rangle=(|gr\\rangle+|rg\\rangle)/\\sqrt2$ 耦合。两条激发路径的矩阵元分别为 $\\hbar\\Omega/2$，投影到亮态后相加为 $\\hbar\\sqrt2\\Omega/2$，所以集体拉比频率是 $\\sqrt2\\Omega$。这里取两路相位相同或将相位吸收到基矢中。",
+      "pdf_pages": [],
+      "printed_pages": [],
+      "segments": [],
+      "reading_order": 10
+    },
+    {
+      "id": "S007",
+      "kind": "paragraph",
+      "section": "sec-spectrum",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2,
+        3
+      ],
+      "printed_pages": [
+        2,
+        3
+      ],
+      "segments": [
+        {
+          "pdf_page": 2,
+          "printed_page": 2,
+          "bbox": [
+            317.01,
+            606.18,
+            562.15,
+            723.74
+          ],
+          "text": "Interaction spectroscopy— We spectroscopically mea-\nsure interactions between n1S-n2S states by first excit-\ning atom A with a resonant π pulse, then scanning the\ndetuning of atom B and probing the double excitation\nprobabilities Prr for the A-B pairs. This sequential pro-\ntocol separates the pair-interaction shift from the single-\nparticle optical resonance. For an interaction eigenstate\nof shift U, the second excitation is favored when its\ndetuning compensates U/h; a positive (negative) reso-\nnance shift therefore indicates a repulsive (attractive)"
+        },
+        {
+          "pdf_page": 3,
+          "printed_page": 3,
+          "bbox": [
+            54.0,
+            426.85,
+            299.14,
+            723.74
+          ],
+          "text": "branch.\nBecause the laser couples to a superposition\nof pair eigenstates, the spectrum contains both energy\nand optical overlap rather than a single scalar interac-\ntion coefficient. We study two configurations: parallel\nconfiguration, θ = 0 (atoms aligned parallel to z) and\nperpendicular configuration θ = π/2. As shown in Fig.2,\nwhen varying ∆n from 0 to 4, we observe a crossover\nfrom repulsive to attractive interactions.\nAt ∆n = 0,\ndouble excitation is shifted to the repulsive side and is\nstrongly blockaded close to the single-atom resonance.\nAt ∆n = 4, the prominent feature moves to negative\ndetuning, indicating attractive interactions.\nFor these\ntwo cases, the measured interaction energy is in accor-\ndance with −C6/R6, where C6 is the calculated van der\nWaals coefficients with PairInteraction or ARC package\n[45, 46]. Between these limits, the ∆n = 1 and 2 mani-\nfolds show richer structures, including branches near the\nbare single-atom resonance.\nThe central distinction is\ngeometric: for ∆n = 1 the response changes compara-\ntively little between the two bond orientations, whereas\nat ∆n = 2 a near-resonant branch is visible for θ = 0 but\nthe perpendicular configuration is strongly shifted and\nsuppresses resonant double excitation. Thus the change\nof ∆n controls not only the sign but also the spin selectiv-\nity and angular contrast of the pair spectrum. We then"
+        },
+        {
+          "pdf_page": 3,
+          "printed_page": 3,
+          "bbox": [
+            317.01,
+            54.25,
+            562.13,
+            195.72
+          ],
+          "text": "measure the interaction spectra at distinct interatomic\ndistances and extract interaction peaks as shown in Fig.\n3(a) and 3(b) (Spectrum for n2 = 61 was not shown in\nFig. 2). The measured values are comparable with ab\ninitio calculations The calculations are performed in full\ntwo-atom basis that contains pair-state combinations re-\ngardless spin projections and its exchanges.\nThus full\nspectra exhibit minor splittings, e.g.\norbital (spin) -\nexchange effect in ∆n = 2 (1), which were not clearly\nresolved from measured spectra. Second-order approxi-\nmation can be applied to get effective Hamiltonians to\nstudy the microscopic origin and dynamics below."
+        }
+      ],
+      "original": "We spectroscopically measure interactions between $n_{1}S$-$n_{2}S$ states by first exciting atom $A$ with a resonant $\\pi$ pulse, then scanning the detuning of atom $B$ and probing the double excitation probabilities $P_{rr}$ for the $A$-$B$ pairs. This sequential protocol separates the pair-interaction shift from the single-particle optical resonance. For an interaction eigenstate of shift $U$, the second excitation is favored when its detuning compensates $U/h$; a positive (negative) resonance shift therefore indicates a repulsive (attractive) branch. Because the laser couples to a superposition of pair eigenstates, the spectrum contains both energy and optical overlap rather than a single scalar interaction coefficient. We study two configurations: parallel configuration, $\\theta=0$ (atoms aligned parallel to $z$) and perpendicular configuration $\\theta=\\pi/2$. As shown in Fig.2, when varying $\\Delta n$ from 0 to 4, we observe a crossover from repulsive to attractive interactions. At $\\Delta n=0$, double excitation is shifted to the repulsive side and is strongly blockaded close to the single-atom resonance. At $\\Delta n=4$, the prominent feature moves to negative detuning, indicating attractive interactions. For these two cases, the measured interaction energy is in accordance with $-C_{6}/R^{6}$, where $C_{6}$ is the calculated van der Waals coefficients with PairInteraction or ARC package [45, 46]. Between these limits, the $\\Delta n=1$ and $2$ manifolds show richer structures, including branches near the bare single-atom resonance. The central distinction is geometric: for $\\Delta n=1$ the response changes comparatively little between the two bond orientations, whereas at $\\Delta n=2$ a near-resonant branch is visible for $\\theta=0$ but the perpendicular configuration is strongly shifted and suppresses resonant double excitation. Thus the change of $\\Delta n$ controls not only the sign but also the spin selectivity and angular contrast of the pair spectrum. We then measure the interaction spectra at distinct interatomic distances and extract interaction peaks as shown in Fig. 3(a) and 3(b) (Spectrum for $n_{2}$ = 61 was not shown in Fig. 2). The measured values are comparable with ab initio calculations The calculations are performed in full two-atom basis that contains pair-state combinations regardless spin projections and its exchanges. Thus full spectra exhibit minor splittings, e.g. orbital (spin) -exchange effect in $\\Delta n$ = 2 (1), which were not clearly resolved from measured spectra. Second-order approximation can be applied to get effective Hamiltonians to study the microscopic origin and dynamics below.",
+      "translation": "我们用光谱测量 $n_1S$–$n_2S$ 态之间的相互作用。首先以共振 $\\pi$ 脉冲激发原子 $A$，再扫描原子 $B$ 的激发失谐，测量 $A$–$B$ 原子对的双激发概率 $P_{rr}$。这一先后激发的方案将原子对的相互作用频移与单粒子光学共振分离开来。对于能移为 $U$ 的相互作用本征态，第二次激发在失谐补偿 $U/h$ 时更容易发生。因此，正（负）共振频移对应排斥（吸引）分支。激光耦合到原子对本征态的叠加，因而谱线既包含能量信息，也反映激发通道与本征态的重叠。我们研究两种构型，即 $\\theta=0$ 的平行构型（沿 $z$ 排列）与 $\\theta=\\pi/2$ 的垂直构型。如图 2 所示，将 $\\Delta n$ 从 0 改为 4 时，我们观察到相互作用由排斥跨越到吸引。$\\Delta n=0$ 时，双激发移至排斥侧，在单原子共振附近受到强阻塞。$\\Delta n=4$ 时，主要谱峰移至负失谐，表明相互作用为吸引。在这两种情况下，测得的相互作用能与 $-C_{6}/R^{6}$ 一致，其中范德华系数 $C_6$ 用 PairInteraction 或 ARC 软件包计算 [45, 46]。在这两个极限之间，$\\Delta n=1$ 和 $2$ 的能级流形呈现更丰富的结构，包括靠近裸单原子共振的分支。两者的主要差别在于对几何取向的响应。$\\Delta n=1$ 时，两种取向下的响应变化较小。$\\Delta n=2$ 时，$\\theta=0$ 下可见一条近共振分支，而垂直构型的谱线偏移很大，抑制了共振双激发。因此，改变 $\\Delta n$ 既能调控相互作用的符号，也能改变双原子谱的自旋选择性和取向对比度。随后，我们在不同原子间距下测量相互作用谱，并提取谱峰，如图 3(a) 和 3(b) 所示（原文称图 2 未展示 $n_2=61$ 的谱）。测量值与从头计算得到的值相近。计算采用完整的双原子基底，纳入了各类自旋投影及其交换对应的原子对态组合。因此，完整计算谱呈现出较小的劈裂，例如 $\\Delta n=2$（$1$）时的轨道（自旋）交换效应，实验谱未能清楚分辨这些劈裂。下文将用二阶近似得到有效哈密顿量，研究其微观起源和动力学。",
+      "confidence": "high",
+      "source_heading": "Interaction spectroscopy—",
+      "figure_references": [
+        "F002",
+        "F003"
+      ],
+      "citations": [
+        45,
+        46
+      ],
+      "reading_order": 11
+    },
+    {
+      "id": "F002",
+      "kind": "figure",
+      "section": "sec-spectrum",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "segments": [],
+      "original": "Fig. 2",
+      "translation": "双原子里德伯相互作用谱",
+      "confidence": "high",
+      "figure_number": 2,
+      "caption_id": "C002",
+      "placed_near": "S007",
+      "asset": "assets/f002.png",
+      "bbox": [
+        53,
+        51,
+        298,
+        239
+      ],
+      "reading_order": 12
+    },
+    {
+      "id": "C002",
+      "kind": "caption",
+      "section": "sec-spectrum",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "segments": [
+        {
+          "pdf_page": 3,
+          "printed_page": 3,
+          "bbox": [
+            54.0,
+            249.1,
+            299.18,
+            404.52
+          ],
+          "text": "FIG. 2.\nTwo-body Rydberg interaction spectra in a dual-\nspecies 87Rb-85Rb optical-tweezer array with a spacing of 4.88\nµm. Measured double-excitation probability Prr versus the\ntwo-photon detuning of the atom B excitation for ∆n = 1−4,\nwhere ∆n = |n2 −n1|, n1 = 61. Solid lines are Gaussian-\nfitting to the data. Detunings are relative to corresponding\nsingle atom transition frequencies (gray circles, only n2 =\n59 was shown). (a) The atoms are arranged in the parallel\nconfiguration θ = 0 (atoms aligned parallel to z). The fitted\npeaks are ∆n = 0: 11.6(2) MHz, ∆n = 1: [3.58(9), 37.5(8)]\nMHz, ∆n = 2: [-25.9(6), -1.6(2)] MHz, ∆n = 4: -4.63(1)\nMHz. (b) Perpendicular configuration θ = π/2. The fitted\npeaks are ∆n = 0: 12.4(3) MHz, ∆n = 1: [3.44(9), 35.3(8)]\nMHz, ∆n = 2: [-24.6(7), -17.1(6)] MHz, ∆n = 4: -4.1(1)\nMHz."
+        }
+      ],
+      "original": "Two-body Rydberg interaction spectra in a dual-species ${}^{87}\\mathrm{Rb}$-${}^{85}\\mathrm{Rb}$ optical-tweezer array with a spacing of 4.88 $\\mu\\mathrm{m}$. Measured double-excitation probability $P_{rr}$ versus the two-photon detuning of the atom $B$ excitation for $\\Delta n=1-4$, where $\\Delta n=|n_{2}-n_{1}|$, $n_{1}=61$. Solid lines are Gaussian-fitting to the data. Detunings are relative to corresponding single atom transition frequencies (gray circles, only $n_{2}=59$ was shown). (a) The atoms are arranged in the parallel configuration $\\theta=0$ (atoms aligned parallel to $z$). The fitted peaks are $\\Delta n=0$: 11.6(2) MHz, $\\Delta n=1$: [3.58(9), 37.5(8)] MHz, $\\Delta n=2$: [-25.9(6), -1.6(2)] MHz, $\\Delta n=4$: -4.63(1) MHz. (b) Perpendicular configuration $\\theta=\\pi/2$. The fitted peaks are $\\Delta n=0$: 12.4(3) MHz, $\\Delta n=1$: [3.44(9), 35.3(8)] MHz, $\\Delta n=2$: [-24.6(7), -17.1(6)] MHz, $\\Delta n=4$: -4.1(1) MHz.",
+      "translation": "间距为 $4.88\\,\\mu\\mathrm{m}$ 的铷-87–铷-85 双组分光镊阵列中的双体里德伯相互作用谱。在 $\\Delta n=1\\text{–}4$ 下，测量双激发概率 $P_{rr}$ 随原子 $B$ 激发的双光子失谐的变化，其中 $\\Delta n=|n_{2}-n_{1}|$，$n_1=61$。实线为对数据的高斯拟合。失谐以相应的单原子跃迁频率为零点（灰色圆点，仅展示了 $n_2=59$）。**(a)** 原子沿 $z$ 排列，对应平行构型 $\\theta=0$。拟合峰位为 $\\Delta n=0$ 时 11.6(2) MHz，$\\Delta n=1$ 时 [3.58(9), 37.5(8)] MHz，$\\Delta n=2$ 时 [-25.9(6), -1.6(2)] MHz，$\\Delta n=4$ 时 -4.63(1) MHz。**(b)** 垂直构型 $\\theta=\\pi/2$。拟合峰位为 $\\Delta n=0$ 时 12.4(3) MHz，$\\Delta n=1$ 时 [3.44(9), 35.3(8)] MHz，$\\Delta n=2$ 时 [-24.6(7), -17.1(6)] MHz，$\\Delta n=4$ 时 -4.1(1) MHz。",
+      "confidence": "high",
+      "figure_number": 2,
+      "figure_id": "F002",
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 13
+    },
+    {
+      "id": "F003",
+      "kind": "figure",
+      "section": "sec-spectrum",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "segments": [],
+      "original": "Fig. 3",
+      "translation": "相互作用能与交换系数",
+      "confidence": "high",
+      "figure_number": 3,
+      "caption_id": "C003",
+      "placed_near": "S007",
+      "asset": "assets/f003.png",
+      "bbox": [
+        317,
+        207,
+        561,
+        410
+      ],
+      "reading_order": 14
+    },
+    {
+      "id": "C003",
+      "kind": "caption",
+      "section": "sec-spectrum",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "segments": [
+        {
+          "pdf_page": 3,
+          "printed_page": 3,
+          "bbox": [
+            317.01,
+            421.07,
+            562.15,
+            566.02
+          ],
+          "text": "FIG. 3. Measured interaction energies and exchange coeffi-\ncients (Solid lines are ab initio calculations). Measured in-\nteraction energies for ∆n = 1 and 2 are extracted by fitting\nspectra at three distances for (a) θ = 0 and (b) θ = π/2. (c)\nand (d), orbital- and spin- exchange coefficients for |nS⟩+\n|(n + ∆n)S⟩pairs, which are calculated from measured in-\nteraction energies in (a) and (b). (c) The exchange strength\nθ = 0 is characterized by the ratio to diagonal van der Waals\ninteractions, J(0)/UvdW (0). Spin exchange for ∆n = 1 and\nOrbital exchange for ∆n = 2 are very weak.\nData points\nare experimental values at three distances extracted from (a),\nSquares (Filled circles) represent ∆n = 1 (2). (d) Anisotropy\nis characterized by the ratio of Jxy in the θ = 0 and π/2 di-\nrections. Data points are experimental values at 4.88µm."
+        }
+      ],
+      "original": "Measured interaction energies and exchange coefficients (Solid lines are ab initio calculations). Measured interaction energies for $\\Delta n=1$ and 2 are extracted by fitting spectra at three distances for (a) $\\theta=0$ and (b) $\\theta=\\pi/2$. (c) and (d), orbital- and spin- exchange coefficients for $|nS\\rangle$ + $|(n+\\Delta n)S\\rangle$ pairs, which are calculated from measured interaction energies in (a) and (b). (c) The exchange strength $\\theta=0$ is characterized by the ratio to diagonal van der Waals interactions, $J(0)/U_{vdW}(0)$. Spin exchange for $\\Delta n=1$ and Orbital exchange for $\\Delta n=2$ are very weak. Data points are experimental values at three distances extracted from (a), Squares (Filled circles) represent $\\Delta n=1$ (2). (d) Anisotropy is characterized by the ratio of $J_{xy}$ in the $\\theta=0$ and $\\pi/2$ directions. Data points are experimental values at $4.88\\mu\\mathrm{m}$.",
+      "translation": "测得的相互作用能与交换系数（实线为从头计算结果）。对三个间距的光谱进行拟合，提取 $\\Delta n=1$ 和 2 时的相互作用能，**(a)** 对应 $\\theta=0$，**(b)** 对应 $\\theta=\\pi/2$。**(c)** 和 **(d)** 为 $|nS\\rangle+|(n+\\Delta n)S\\rangle$ 原子对的轨道和自旋交换系数，根据 (a) 和 (b) 中测得的相互作用能计算。**(c)** 在 $\\theta=0$ 时，用交换系数与对角范德华相互作用的比值 $J(0)/U_{vdW}(0)$ 表征交换强度。$\\Delta n=1$ 时的自旋交换和 $\\Delta n=2$ 时的轨道交换都很弱。数据点为由 (a) 提取的三个间距下的实验值，方块（实心圆）表示 $\\Delta n=1$（2）。**(d)** 以 $J_{xy}$ 在 $\\theta=0$ 和 $\\pi/2$ 两个方向的比值表征各向异性。数据点为间距 $4.88\\,\\mu\\mathrm{m}$ 时的实验值。",
+      "confidence": "high",
+      "figure_number": 3,
+      "figure_id": "F003",
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 15
+    },
+    {
+      "id": "N002",
+      "kind": "reading_note",
+      "section": "sec-spectrum",
+      "related_source": "S007",
+      "title": "用谱峰的符号和位置区分相互作用",
+      "original": null,
+      "translation": "> 先把 $A$ 激发到里德伯态，再用 $B$ 的激光探测双激发态。以 $B$ 的单原子跃迁为频率零点，能量相差 $U$ 的双原子本征态出现在普通频率失谐 $U/h$ 附近。各峰能否看见还受本征态与光学制备态的重叠、线宽及邻近峰影响。[图 2](#F002) 在 $\\Delta n=0$ 时的主峰约为 $+12\\,\\mathrm{MHz}$，在 $\\Delta n=4$ 时约为 $-4\\,\\mathrm{MHz}$。特别值得对照的是 $\\Delta n=2$：平行构型的近零峰在 $-1.6(2)\\,\\mathrm{MHz}$，垂直构型最靠近零的拟合峰在 $-17.1(6)\\,\\mathrm{MHz}$。这正是[图 4](#F004) 中两种取向在单原子共振驱动下表现不同的谱学依据。[图 3](#F003) 的连续曲线来自完整基底计算，细小分裂的可分辨程度受实验谱宽限制。",
+      "pdf_pages": [],
+      "printed_pages": [],
+      "segments": [],
+      "reading_order": 16
+    },
+    {
+      "id": "S008",
+      "kind": "paragraph",
+      "section": "sec-mechanism",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "printed_pages": [
+        3,
+        4
+      ],
+      "segments": [
+        {
+          "pdf_page": 3,
+          "printed_page": 3,
+          "bbox": [
+            317.01,
+            582.33,
+            562.16,
+            724.98
+          ],
+          "text": "Microscopic origin—For an interatomic displacement\nR, the electric dipole interaction is Vdd = [dA · dB −\n3(dA · ˆR)(dB · ˆR)]/(4πϵ0R3) [5]. Its second-order cou-\npling through nearby P1/2 and P3/2 pair manifolds gen-\nerates the effective S–S interaction. For atom A-B pairs\nin different Rydberg s-states, except for diagonal van\nder Waals interactions, they can exchange their principal\nquantum number (orbit) through virtual P −P channels,\nas observed in Ref. [40], and resulting a XXZ Hamilto-\nnian with matrix element in opposite-state subspace of\nHorb =\n\u0012 UvdW\nJorb/2\nJorb/2 UvdW\n\u0013\nregardless of interaction an-"
+        },
+        {
+          "pdf_page": 4,
+          "printed_page": 4,
+          "bbox": [
+            54.0,
+            54.25,
+            299.15,
+            529.36
+          ],
+          "text": "gle [47].\nIn addition, for two atoms in opposite mJ\nstates, they can in principle exchange their electronic-\nspin projection directly and resulting a orientation θ-\ndependent Hamiltonian in opposite-spin subspace of\nHspin =\n\u0012UvdW (θ) −Jz(θ)/4\nJxy(θ)/2\nJxy(θ)/2\nUvdW (θ) −Jz(θ)/4\n\u0013\n. To\nunderstand the underlying difference for the spectrum\nwith ∆n = 1 and 2, we perform ab initio calculations [45]\nof the orbital- and spin-exchange coefficients and com-\npare their strengths and anisotropy with measured val-\nues, as shown in Fig.3(c) and Fig.3(d). Orbital exchange\ncoefficient is calculated by Jorb = 2⟨nS, ↑; (n + ∆n)S, ↓\n|H|(n + ∆n)S, ↑; nS, ↓⟩and spin-exchange coefficients\nJxy = 2⟨nS, ↑; (n + ∆n)S, ↓|H|nS, ↓; (n + ∆n)S, ↑⟩. Cal-\nculations show that the orbital exchange is dominant and\nnearly isotropic for ∆n = 1; the electronic-spin exchange\nis enhanced and anisotropic for ∆n = 2.\nCoefficients\nfor other combinations are at least one order of mag-\nnitude smaller. Orbital-exchange for ∆n = 1 is strong\nand nearly isotropic, Jorb is nearly the same for θ = 0\nand π/2. The corresponding experimental values are ob-\ntained by solving equations of the measured peaks with\nthe eigenvalues of matrix Horb . The isotropy is a di-\nrect reflection of the interaction spectrum in Fig.2. Spin-\nexchange has a universal ratio of Jxy(0)/Jxy(π/2) = 4\nthat determined by angular-momentum coupling coeffi-\ncients. For ∆n = 2, spin exchange is F¨orster enhanced\ncompared with other ∆n values due to electronic spin-\norbit coupling of underlying interaction channels, that\ncontain both |P1/2⟩and |P3/2⟩states and resulting in a\nspin-dependent interaction. The resulting exchange term\nin Hspin is close to diagonal elements for θ = 0, lead-\ning to a near zero eigenvalue, whereas for θ = π/2, ex-\nchange term is much smaller than diagonal elements. The\nexperimental Jxy ratios are obtained by solving equa-\ntions of the measured peaks with the eigenvalues of ma-\ntrix Hspin with the relation Jz(0)/Jxy(0) = −1/2 and\nJz(π/2)/Jxy(π/2) = 4.\nThe strong deviation from an\nisotropic ratio of 1 provides spectroscopic evidence for\nelectronic-spin exchange when ∆n = 2."
+        }
+      ],
+      "original": "For an interatomic displacement $\\mathbf R$, the electric dipole interaction is $V_{dd}=[\\mathbf d_{A}\\cdot\\mathbf d_{B}-3(\\mathbf d_{A}\\cdot\\hat{\\mathbf R})(\\mathbf d_{B}\\cdot\\hat{\\mathbf R})]/(4\\pi\\epsilon_{0}R^{3})$ [5]. Its second-order coupling through nearby $P_{1/2}$ and $P_{3/2}$ pair manifolds generates the effective $S$–$S$ interaction. For atom $A$-$B$ pairs in different Rydberg $s$-states, except for diagonal van der Waals interactions, they can exchange their principal quantum number (orbit) through virtual $P-P$ channels, as observed in Ref. [40], and resulting a XXZ Hamiltonian with matrix element in opposite-state subspace of $H_{orb}=\\begin{pmatrix}U_{vdW}&J_{orb}/2\\\\ J_{orb}/2&U_{vdW}\\end{pmatrix}$ regardless of interaction angle [47]. In addition, for two atoms in opposite $m_{J}$ states, they can in principle exchange their electronic-spin projection directly and resulting a orientation $\\theta$-dependent Hamiltonian in opposite-spin subspace of $H_{spin}=\\begin{pmatrix}U_{vdW}(\\theta)-J_{z}(\\theta)/4&J_{xy}(\\theta)/2\\\\ J_{xy}(\\theta)/2&U_{vdW}(\\theta)-J_{z}(\\theta)/4\\end{pmatrix}$. To understand the underlying difference for the spectrum with $\\Delta n$ = 1 and 2, we perform ab initio calculations [45] of the orbital- and spin-exchange coefficients and compare their strengths and anisotropy with measured values, as shown in Fig.3(c) and Fig.3(d). Orbital exchange coefficient is calculated by $J_{orb}=2\\langle nS,\\uparrow;(n+\\Delta n)S,\\downarrow|H|(n+\\Delta n)S,\\uparrow;nS,\\downarrow\\rangle$ and spin-exchange coefficients $J_{xy}=2\\langle nS,\\uparrow;(n+\\Delta n)S,\\downarrow|H|nS,\\downarrow;(n+\\Delta n)S,\\uparrow\\rangle$. Calculations show that the orbital exchange is dominant and nearly isotropic for $\\Delta n=1$; the electronic-spin exchange is enhanced and anisotropic for $\\Delta n=2$. Coefficients for other combinations are at least one order of magnitude smaller. Orbital-exchange for $\\Delta n=1$ is strong and nearly isotropic, $J_{orb}$ is nearly the same for $\\theta=0$ and $\\pi/2$. The corresponding experimental values are obtained by solving equations of the measured peaks with the eigenvalues of matrix $H_{orb}$ . The isotropy is a direct reflection of the interaction spectrum in Fig.2. Spin-exchange has a universal ratio of $J_{xy}(0)/J_{xy}(\\pi/2)=4$ that determined by angular-momentum coupling coefficients. For $\\Delta n=2$, spin exchange is Förster enhanced compared with other $\\Delta n$ values due to electronic spin-orbit coupling of underlying interaction channels, that contain both $|P_{1/2}\\rangle$ and $|P_{3/2}\\rangle$ states and resulting in a spin-dependent interaction. The resulting exchange term in $H_{spin}$ is close to diagonal elements for $\\theta=0$, leading to a near zero eigenvalue, whereas for $\\theta=\\pi/2$, exchange term is much smaller than diagonal elements. The experimental $J_{xy}$ ratios are obtained by solving equations of the measured peaks with the eigenvalues of matrix $H_{spin}$ with the relation $J_{z}(0)/J_{xy}(0)=-1/2$ and $J_{z}(\\pi/2)/J_{xy}(\\pi/2)=4$. The strong deviation from an isotropic ratio of 1 provides spectroscopic evidence for electronic-spin exchange when $\\Delta n=2$.",
+      "translation": "对原子间位移 $\\mathbf R$，电偶极相互作用为 $V_{dd}=[\\mathbf d_{A}\\cdot\\mathbf d_{B}-3(\\mathbf d_{A}\\cdot\\hat{\\mathbf R})(\\mathbf d_{B}\\cdot\\hat{\\mathbf R})]/(4\\pi\\epsilon_{0}R^{3})$ [5]。经邻近的 $P_{1/2}$ 和 $P_{3/2}$ 双原子能级流形发生二阶耦合，由此产生有效的 $S$–$S$ 相互作用。对于处在不同里德伯 $s$ 态的 $A$–$B$ 原子对，除了对角范德华相互作用之外，它们还可经虚 $P$–$P$ 通道互换主量子数（轨道），这一过程已在文献 [40] 中观测到。轨道交换给出一个 XXZ 哈密顿量，在两原子轨道态相反的子空间中，其矩阵表示为 $H_{orb}=\\begin{pmatrix}U_{vdW}&J_{orb}/2\\\\ J_{orb}/2&U_{vdW}\\end{pmatrix}$，与相互作用角度无关 [47]。此外，对于 $m_J$ 相反的两个原子，原则上也可直接交换电子自旋投影，从而在自旋投影相反的子空间中得到依赖取向 $\\theta$ 的哈密顿量 $H_{spin}=\\begin{pmatrix}U_{vdW}(\\theta)-J_{z}(\\theta)/4&J_{xy}(\\theta)/2\\\\ J_{xy}(\\theta)/2&U_{vdW}(\\theta)-J_{z}(\\theta)/4\\end{pmatrix}$。为弄清 $\\Delta n=1$ 与 $2$ 的谱为何不同，我们从头计算 [45] 了轨道交换和自旋交换系数，并将它们的强度及各向异性与测量值比较，见图 3(c) 和图 3(d)。轨道交换系数由 $J_{orb}=2\\langle nS,\\uparrow;(n+\\Delta n)S,\\downarrow|H|(n+\\Delta n)S,\\uparrow;nS,\\downarrow\\rangle$ 给出，自旋交换系数由 $J_{xy}=2\\langle nS,\\uparrow;(n+\\Delta n)S,\\downarrow|H|nS,\\downarrow;(n+\\Delta n)S,\\uparrow\\rangle$ 给出。计算显示，$\\Delta n=1$ 时轨道交换占主导，且近似各向同性。$\\Delta n=2$ 时，电子自旋交换增强，并呈现各向异性。其他组合对应的系数至少小一个数量级。$\\Delta n=1$ 时轨道交换强且近似各向同性，$J_{orb}$ 在 $\\theta=0$ 与 $\\pi/2$ 时几乎一样。令矩阵 $H_{orb}$ 的本征值与测得的峰位相等，即可解得相应的实验值。图 2 的相互作用谱直接反映了这种各向同性。自旋交换有一个由角动量耦合系数决定的普适比值 $J_{xy}(0)/J_{xy}(\\pi/2)=4$。与其他 $\\Delta n$ 相比，$\\Delta n=2$ 时自旋交换受 Förster 共振增强。这源于相互作用通道中的电子自旋–轨道耦合，这些通道同时包含 $|P_{1/2}\\rangle$ 和 $|P_{3/2}\\rangle$ 态，产生依赖自旋的相互作用。在 $\\theta=0$ 时，$H_{spin}$ 的交换项与对角项接近，使一个本征值趋近于零。在 $\\theta=\\pi/2$ 时，交换项则比对角项小得多。利用 $J_{z}(0)/J_{xy}(0)=-1/2$ 和 $J_{z}(\\pi/2)/J_{xy}(\\pi/2)=4$，令矩阵 $H_{spin}$ 的本征值与测得的峰位相等，即可解得实验的 $J_{xy}$ 比值。该比值明显偏离各向同性对应的 1，为 $\\Delta n=2$ 时的电子自旋交换提供了光谱证据。",
+      "confidence": "high",
+      "source_heading": "Microscopic origin—",
+      "figure_references": [
+        "F002",
+        "F003"
+      ],
+      "citations": [
+        5,
+        40,
+        47,
+        45
+      ],
+      "reading_order": 17
+    },
+    {
+      "id": "N003",
+      "kind": "reading_note",
+      "section": "sec-mechanism",
+      "related_source": "S008",
+      "title": "从虚跃迁到交换矩阵",
+      "original": null,
+      "translation": "> 令 $a,b$ 表示近简并的双 $S$ 态，$k$ 表示中间 $P$–$P$ 态。以 $\\Delta_k=E_k-E_0$ 表示中间态相对双 $S$ 态共同参考能量的失配，二阶有效矩阵元近似为\n\n$$\n(H_{\\mathrm{eff}}^{(2)})_{ab}\n\\simeq-\\sum_k\\frac{\\langle a|V_{dd}|k\\rangle\\langle k|V_{dd}|b\\rangle}{\\Delta_k}.\n$$\n\n> $a=b$ 给出对角能移，$a\\ne b$ 给出交换项。每个 $V_{dd}$ 带有 $R^{-3}$，所以在失配近似固定且耦合远小于失配时，二阶项带有 $R^{-6}$。较小的 Förster 能量失配可以放大特定通道。若某通道的偶极耦合已与失配相当，二阶消元的可靠性下降，需要显式保留近简并态。轨道交换互换 $n_1,n_2$ 而保持原子上的自旋标签，自旋交换则固定主量子数并互换自旋投影。两种矩阵元的初末态见原文。\n\n> 在文中等对角元的两态近似中，矩阵 $D I+K\\sigma_x$ 的本征能为 $D\\pm K$，对称和反对称叠加对应两个谱分支。轨道块的 $D=U_{vdW}$、$K=J_{orb}/2$。自旋块的 $D=U_{vdW}(\\theta)-J_z(\\theta)/4$、$K=J_{xy}(\\theta)/2$。两峰中点给出 $D$，峰间距给出 $2|K|=|J|$，仅凭峰位不能确定交换矩阵元的符号。平行构型中 $|K|$ 与 $|D|$ 接近，一个分支便可落在零附近。[图 3(d)](#F003) 比较的是两种指定几何方向的交换强度，实验量由峰位结合文中的有效模型关系反推。",
+      "pdf_pages": [],
+      "printed_pages": [],
+      "segments": [],
+      "reading_order": 18
+    },
+    {
+      "id": "S009",
+      "kind": "paragraph",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "segments": [
+        {
+          "pdf_page": 4,
+          "printed_page": 4,
+          "bbox": [
+            54.0,
+            534.45,
+            299.12,
+            723.74
+          ],
+          "text": "Dual-species collective excitation—To further charac-\nterize the dual-species interaction, we prepare A-B pairs\nand drive both species simultaneously at their single-\natom resonances and observe the collective excitation dy-\nnamics. The time-domain measurement probes physics\nthat a static interaction spectrum cannot resolve.\nIn\nthe absence of interactions, the two drives populate the\ndoubly excited state through the two single-excitation\npathways.\nA large interaction shift detunes the final\nstep and yields blockade, whereas a near-resonant eigen-\nbranch restores a coherent pathway to double excitation.\nAs shown in Fig.\n4, the near-zero branch leads to a\nhigh Prr probability compared with conventional single-\nspecies collective excitation. While the dynamics shows\nnearly isotropic for ∆n = 1, it is strongly geometry de-\npendent for ∆n = 2. For ∆n = 2 in the perpendicular"
+        },
+        {
+          "pdf_page": 4,
+          "printed_page": 4,
+          "bbox": [
+            317.01,
+            52.88,
+            562.12,
+            112.03
+          ],
+          "text": "configuration (θ = 90◦), where no near-zero branch ex-\nists, the Prr is strongly suppressed as in conventional\nsingle-species Rydberg blockade. This qualitative trend\nis the experimental signature of the spin-position-coupled\nRydberg interaction in the dual-species system."
+        }
+      ],
+      "original": "To further characterize the dual-species interaction, we prepare $A$-$B$ pairs and drive both species simultaneously at their single-atom resonances and observe the collective excitation dynamics. The time-domain measurement probes physics that a static interaction spectrum cannot resolve. In the absence of interactions, the two drives populate the doubly excited state through the two single-excitation pathways. A large interaction shift detunes the final step and yields blockade, whereas a near-resonant eigenbranch restores a coherent pathway to double excitation. As shown in Fig. 4, the near-zero branch leads to a high $P_{rr}$ probability compared with conventional single-species collective excitation. While the dynamics shows nearly isotropic for $\\Delta n=1$, it is strongly geometry dependent for $\\Delta n=2$. For $\\Delta n=2$ in the perpendicular configuration ($\\theta=90^{\\circ}$), where no near-zero branch exists, the $P_{rr}$ is strongly suppressed as in conventional single-species Rydberg blockade. This qualitative trend is the experimental signature of the spin-position-coupled Rydberg interaction in the dual-species system.",
+      "translation": "为进一步表征双组分相互作用，我们制备 $A$–$B$ 原子对，同时在各自的单原子共振处驱动两种组分，观察集体激发动力学。时域测量可以探查静态相互作用谱无法分辨的动力学过程。在没有相互作用时，两束驱动光通过两条经过单激发态的路径使双激发态获得布居。较大的相互作用能移会使最后一步偏离共振，造成阻塞。若有近共振的本征分支，则重新打开通往双激发的相干通道。如图 4 所示，与常规单组分集体激发相比，近零能移分支使 $P_{rr}$ 较高。$\\Delta n=1$ 时动力学近似各向同性，$\\Delta n=2$ 时则强烈依赖几何取向。对于 $\\Delta n=2$ 的垂直构型（$\\theta=90^\\circ$），不存在近零能移分支，$P_{rr}$ 像常规单组分里德伯阻塞中那样受到强烈抑制。这一趋势是双组分系统中自旋–位置耦合里德伯相互作用的实验特征。",
+      "confidence": "high",
+      "source_heading": "Dual-species collective excitation—",
+      "figure_references": [
+        "F004"
+      ],
+      "citations": [],
+      "reading_order": 19
+    },
+    {
+      "id": "F004",
+      "kind": "figure",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "segments": [],
+      "original": "Fig. 4",
+      "translation": "双同位素原子对的集体激发动力学",
+      "confidence": "high",
+      "figure_number": 4,
+      "caption_id": "C004",
+      "placed_near": "S009",
+      "asset": "assets/f004.png",
+      "bbox": [
+        317,
+        124,
+        561,
+        330
+      ],
+      "reading_order": 20
+    },
+    {
+      "id": "C004",
+      "kind": "caption",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "segments": [
+        {
+          "pdf_page": 4,
+          "printed_page": 4,
+          "bbox": [
+            317.01,
+            340.37,
+            562.15,
+            443.48
+          ],
+          "text": "FIG. 4. Collective excitation dynamics of dual-species A-B\npairs with spacing of 4.88 µm.\nSolid lines are simulations\nwith experimental parameters for each ∆n. Rabi couplings\nare tuned to be balanced. (a) and (b), n2 = 60 and ∆n =\n1. ΩA = ΩB = 2π ∗2.87 MHz. Prr oscillations have similar\nbehavior for θ = 0 and π/2. (c) and (d), n2 = 59 and ∆n =\n2. ΩA = ΩB = 2π ∗2.56 MHz. For θ = 0, significant double\nexcitation probability Prr is observed. And for θ = π/2, Prr\nis suppressed, Pgg oscillates at a frequency of\n√\n2 times the\nsingle-atom Rabi frequency."
+        }
+      ],
+      "original": "Collective excitation dynamics of dual-species $A$-$B$ pairs with spacing of $4.88$ $\\mu\\mathrm{m}$. Solid lines are simulations with experimental parameters for each $\\Delta n$. Rabi couplings are tuned to be balanced. (a) and (b), $n_{2}=60$ and $\\Delta n$ = 1. $\\Omega_{A}=\\Omega_{B}=2\\pi*2.87\\,\\mathrm{MHz}$. $P_{rr}$ oscillations have similar behavior for $\\theta=0$ and $\\pi/2$. (c) and (d), $n_{2}=59$ and $\\Delta n$ = 2. $\\Omega_{A}=\\Omega_{B}=2\\pi*2.56\\,\\mathrm{MHz}$. For $\\theta=0$, significant double excitation probability $P_{rr}$ is observed. And for $\\theta=\\pi/2$, $P_{rr}$ is suppressed, $P_{gg}$ oscillates at a frequency of $\\sqrt{2}$ times the single-atom Rabi frequency.",
+      "translation": "间距为 $4.88\\,\\mu\\mathrm{m}$ 的双组分 $A$–$B$ 原子对的集体激发动力学。实线是对各 $\\Delta n$ 采用相应实验参数所得的模拟结果。两组分的拉比耦合已调至相等。**(a)** 和 **(b)** 对应 $n_2=60$、$\\Delta n=1$，$\\Omega_{A}=\\Omega_{B}=2\\pi*2.87\\,\\mathrm{MHz}$。$P_{rr}$ 振荡在 $\\theta=0$ 和 $\\pi/2$ 时表现相近。**(c)** 和 **(d)** 对应 $n_2=59$、$\\Delta n=2$，$\\Omega_{A}=\\Omega_{B}=2\\pi*2.56\\,\\mathrm{MHz}$。$\\theta=0$ 时，观察到明显的双激发概率 $P_{rr}$。$\\theta=\\pi/2$ 时，$P_{rr}$ 受到抑制，$P_{gg}$ 以单原子拉比频率的 $\\sqrt{2}$ 倍振荡。",
+      "confidence": "high",
+      "figure_number": 4,
+      "figure_id": "F004",
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 21
+    },
+    {
+      "id": "N004",
+      "kind": "reading_note",
+      "section": "sec-dynamics",
+      "related_source": "S009",
+      "title": "从双原子谱到时域双激发",
+      "original": null,
+      "translation": "> 两束激光同时作用时，$|g_Ag_B\\rangle$ 可以先激发 $A$ 或先激发 $B$。两个单激发态都可以再耦合到双里德伯流形。能移接近零且与光学目标态有足够重叠的双激发本征态，可以接受两条路径的振幅。若所有可达的双激发态都偏离共振，偏移远大于耦合能量时只留下小的非共振布居。[图 4(c)](#F004) 和 (d) 的对比保持 $\\Delta n=2$ 和近似相等的两组分拉比频率，改变的是原子对取向。[图 4(d)](#F004) 的 $P_{gg}$ 快振荡与双激发受阻塞时的集体增强相符。",
+      "pdf_pages": [],
+      "printed_pages": [],
+      "segments": [],
+      "reading_order": 22
+    },
+    {
+      "id": "S010",
+      "kind": "paragraph",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4,
+        5
+      ],
+      "printed_pages": [
+        4,
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 4,
+          "printed_page": 4,
+          "bbox": [
+            317.01,
+            462.72,
+            562.13,
+            723.74
+          ],
+          "text": "To quantify the collective excitation dynamics, we\nperform numerical simulations with the master equa-\ntion dρ/dt = −i[H, ρ] + L[ρ] .\nWe study the two-\natom system in a Hilbert space spanned by the in-\nternal states |sA⟩⊗|sB⟩, where si ∈{gi, ri} and the\nRydberg states carry spin mJ\n=\n±1/2.\nThe ini-\ntial state is |ψ(0)⟩= |gA⟩⊗|gB⟩.\nThe probability\nof double Rydberg excitation is evaluated as Prr(t) =\n⟨n1n2⟩(t). The Hamiltonian in the rotating frame reads\nH = Hlaser + Hdet + HZeeman + Hint.\nThe laser term\nis spin-selective: Hlaser = ΩA/2 (|n1S, ↑⟩⟨gA| + h.c.) +\nΩB/2 (|n2S, ↓⟩⟨gB| + h.c.), with Rabi frequencies ΩA and\nΩB. The detuning term is Hdet = δANA + δBNB, with\nNi = |ri⟩⟨ri|(i = A, B), and we set δA = δB = 0 to repre-\nsent lasers tuned to single-atom resonances. HZeeman is\nthe Zeeman term. The interaction term acts only when\nboth atoms are in Rydberg states: Hint = nAnB Heff,\nwhere Heff is the effective spin-interaction Hamiltonian\nin the projected subspace of orbital exchange for ∆n = 1\n(Horb) and spin exchange for ∆n = 2 (Hspin) and the cor-\nresponding matrix elements are calculated numerically .\nFor each ∆n and angle θ, we calculate the interaction"
+        },
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            54.0,
+            54.25,
+            299.13,
+            183.77
+          ],
+          "text": "matrix accordingly as input parameters.\nAnd dissipa-\ntion term in the master equation is added especially the\ninteraction spectrum broadening . The simulation qual-\nitatively captures the experimental observation in inter-\naction spectra. For ∆n = 2, Prr is substantially larger\nfor θ = 0 than for θ = π/2.\nThis confirms that the\nnear-zero interaction branch in the parallel configuration\nmakes the double-Rydberg state near resonant with the\nsingle-atom transitions, thereby enhancing collective ex-\ncitation, while the perpendicular configuration remains\nstrongly blockaded."
+        }
+      ],
+      "original": "To quantify the collective excitation dynamics, we perform numerical simulations with the master equation $d\\rho/dt=-i[H,\\rho]+L[\\rho]$ . We study the two-atom system in a Hilbert space spanned by the internal states $|s_{A}\\rangle\\otimes|s_{B}\\rangle$, where $s_{i}\\in\\{g_{i},r_{i}\\}$ and the Rydberg states carry spin $m_{J}=\\pm 1/2$. The initial state is $|\\psi(0)\\rangle=|g_{A}\\rangle\\otimes|g_{B}\\rangle$. The probability of double Rydberg excitation is evaluated as $P_{rr}(t)=\\langle n_{1}n_{2}\\rangle(t)$. The Hamiltonian in the rotating frame reads $H=H_{\\mathrm{laser}}+H_{\\mathrm{det}}+H_{\\mathrm{Zeeman}}+H_{\\mathrm{int}}$. The laser term is spin-selective: $H_{\\mathrm{laser}}=\\Omega_{A}/2\\left(|n_{1}S,\\uparrow\\rangle\\langle g_{A}|+\\mathrm{h.c.}\\right)+\\Omega_{B}/2\\left(|n_{2}S,\\downarrow\\rangle\\langle g_{B}|+\\mathrm{h.c.}\\right)$, with Rabi frequencies $\\Omega_{A}$ and $\\Omega_{B}$. The detuning term is $H_{\\mathrm{det}}=\\delta_{A}N_{A}+\\delta_{B}N_{B}$, with $N_{i}=|r_{i}\\rangle\\langle r_{i}|(i=A,B)$, and we set $\\delta_{A}=\\delta_{B}=0$ to represent lasers tuned to single-atom resonances. $H_{\\mathrm{Zeeman}}$ is the Zeeman term. The interaction term acts only when both atoms are in Rydberg states: $H_{\\mathrm{int}}=n_{A}n_{B}\\,H_{\\mathrm{eff}}$, where $H_{\\mathrm{eff}}$ is the effective spin-interaction Hamiltonian in the projected subspace of orbital exchange for $\\Delta n=1$ ($H_{orb}$) and spin exchange for $\\Delta n=2$ ($H_{spin}$) and the corresponding matrix elements are calculated numerically . For each $\\Delta n$ and angle $\\theta$, we calculate the interaction matrix accordingly as input parameters. And dissipation term in the master equation is added especially the interaction spectrum broadening . The simulation qualitatively captures the experimental observation in interaction spectra. For $\\Delta n=2$, $P_{rr}$ is substantially larger for $\\theta=0$ than for $\\theta=\\pi/2$. This confirms that the near-zero interaction branch in the parallel configuration makes the double-Rydberg state near resonant with the single-atom transitions, thereby enhancing collective excitation, while the perpendicular configuration remains strongly blockaded.",
+      "translation": "为定量描述集体激发动力学，我们用主方程 $d\\rho/dt=-i[H,\\rho]+L[\\rho]$ 进行数值模拟。双原子系统的希尔伯特空间由内态 $|s_{A}\\rangle\\otimes|s_{B}\\rangle$ 张成，其中 $s_{i}\\in\\{g_{i},r_{i}\\}$，里德伯态的自旋投影为 $m_J=\\pm 1/2$。初态为 $|\\psi(0)\\rangle=|g_{A}\\rangle\\otimes|g_{B}\\rangle$。双里德伯激发概率按 $P_{rr}(t)=\\langle n_{1}n_{2}\\rangle(t)$ 计算。旋转参考系中的哈密顿量为 $H=H_{\\mathrm{laser}}+H_{\\mathrm{det}}+H_{\\mathrm{Zeeman}}+H_{\\mathrm{int}}$。激光耦合项具有自旋选择性，其形式为 $H_{\\mathrm{laser}}=\\Omega_{A}/2\\left(|n_{1}S,\\uparrow\\rangle\\langle g_{A}|+\\mathrm{h.c.}\\right)+\\Omega_{B}/2\\left(|n_{2}S,\\downarrow\\rangle\\langle g_{B}|+\\mathrm{h.c.}\\right)$，其中 $\\Omega_A$ 和 $\\Omega_B$ 为拉比频率。失谐项为 $H_{\\mathrm{det}}=\\delta_{A}N_{A}+\\delta_{B}N_{B}$，其中 $N_{i}=|r_{i}\\rangle\\langle r_{i}|(i=A,B)$，我们取 $\\delta_{A}=\\delta_{B}=0$，表示激光调至单原子共振。$H_{\\mathrm{Zeeman}}$ 是塞曼项。相互作用项仅在两个原子均处于里德伯态时起作用，即 $H_{\\mathrm{int}}=n_{A}n_{B}\\,H_{\\mathrm{eff}}$。这里的 $H_{\\mathrm{eff}}$ 是投影到相应子空间后的有效自旋相互作用哈密顿量，$\\Delta n=1$ 时取轨道交换子空间（$H_{orb}$），$\\Delta n=2$ 时取自旋交换子空间（$H_{spin}$），相应矩阵元由数值计算获得。对每组 $\\Delta n$ 和夹角 $\\theta$，计算相应的相互作用矩阵作为输入参数。主方程也加入耗散项，尤其用于考虑相互作用谱的展宽。模拟在定性上再现了相互作用谱中的实验结果。$\\Delta n=2$ 时，$\\theta=0$ 的 $P_{rr}$ 明显高于 $\\theta=\\pi/2$。这证实，平行构型中近零能移的分支使双里德伯态接近单原子跃迁的共振条件，因而增强了集体激发，而垂直构型仍处于强阻塞状态。",
+      "confidence": "high",
+      "source_heading": null,
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 23
+    },
+    {
+      "id": "N005",
+      "kind": "reading_note",
+      "section": "sec-dynamics",
+      "related_source": "S010",
+      "title": "主方程中的投影与模拟范围",
+      "original": null,
+      "translation": "> 原文以 $N_i$ 表示局域里德伯投影，并在可观测量、相互作用项中分别写作 $n_1n_2$、$n_An_B$。计算双激发概率时可将两原子的里德伯占据投影相乘，再对 $\\rho(t)$ 取期望。若原子 $i$ 的模型含多个里德伯内态，投影应覆盖所计入的里德伯子空间。主方程按原文采用 $\\hbar=1$ 形式。[图 4](#F004) 的对照体现模型对取向差异的定性再现。正文将耗散与谱展宽联系起来，具体耗散算符和参数未在这 6 页中逐项列出。",
+      "pdf_pages": [],
+      "printed_pages": [],
+      "segments": [],
+      "reading_order": 24
+    },
+    {
+      "id": "S011",
+      "kind": "paragraph",
+      "section": "sec-summary",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            54.0,
+            189.0,
+            299.11,
+            342.42
+          ],
+          "text": "In summary, we have observed geometry-dependent\ntwo-body Rydberg interactions in a dual-species 87Rb-\n85Rb optical-tweezer array.\nBy varying the principal-\nquantum-number difference between two s-state Rydberg\natoms around 61S1/2, we observe a crossover from re-\npulsive to attractive interactions. For ∆n = 2, the in-\nteraction becomes strongly orientation-dependent due to\nenhanced electronic-spin exchange, which has distinct\nspectra and collective excitation behavior.\nThese ob-\nservations motivate geometry-programmable interactions\nfor dual-species Rydberg arrays, and provide a versa-\ntile resource for engineering many-body Hamiltonians\n[19, 20, 28] and quantum gates [24, 25]."
+        }
+      ],
+      "original": "In summary, we have observed geometry-dependent two-body Rydberg interactions in a dual-species ${}^{87}\\mathrm{Rb}$-${}^{85}\\mathrm{Rb}$ optical-tweezer array. By varying the principal-quantum-number difference between two $s$-state Rydberg atoms around $61S_{1/2}$, we observe a crossover from repulsive to attractive interactions. For $\\Delta n$ = 2, the interaction becomes strongly orientation-dependent due to enhanced electronic-spin exchange, which has distinct spectra and collective excitation behavior. These observations motivate geometry-programmable interactions for dual-species Rydberg arrays, and provide a versatile resource for engineering many-body Hamiltonians [19, 20, 28] and quantum gates [24, 25].",
+      "translation": "总之，我们在铷-87 和铷-85 双组分光镊阵列中观测到了依赖几何取向的双体里德伯相互作用。将两个 $s$ 态里德伯原子的主量子数差在 $61S_{1/2}$ 附近调节时，相互作用由排斥跨越到吸引。$\\Delta n=2$ 时，电子自旋交换增强，使相互作用强烈依赖原子对的取向，呈现出特有的谱线和集体激发行为。这些观测为在双组分里德伯阵列中按几何构型编程相互作用提供了依据，也为构造多体哈密顿量 [19, 20, 28] 和量子门 [24, 25] 提供了一种灵活的资源。",
+      "confidence": "high",
+      "source_heading": null,
+      "figure_references": [],
+      "citations": [
+        19,
+        20,
+        28,
+        24,
+        25
+      ],
+      "reading_order": 25
+    },
+    {
+      "id": "N006",
+      "kind": "reading_note",
+      "section": "sec-summary",
+      "related_source": "S011",
+      "title": "结论适用的参数范围",
+      "original": null,
+      "translation": "> 符号跨越来自改变两原子的主量子数差后对比谱峰。几何效应则来自固定主量子数差后对比 $\\theta=0$ 与 $\\pi/2$。这里的证据对应铷-87–铷-85、制备的反向自旋投影、约 $61S_{1/2}$ 的所选能级及实验间距。结论段把可编程多体哈密顿量和量子门列为这套调控手段的应用方向。",
+      "pdf_pages": [],
+      "printed_pages": [],
+      "segments": [],
+      "reading_order": 26
+    },
+    {
+      "id": "S012",
+      "kind": "paragraph",
+      "section": "sec-ack",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            54.0,
+            347.65,
+            299.13,
+            501.08
+          ],
+          "text": "Acknowledgments— We thank Hui Zhai for discus-\nsions. This work is supported by the National Natural\nScience Foundation of China under grants No. 12241410,\n12374251, U22A20257, 12504307, the National Key Re-\nsearch and Development Program of China under Grant\nNo. 2021YFA1402001, the National Innovation Program\nfor Quantum Science and Technology of China under\nGrant No. 2023ZD0300401, 2025ZD0300400, the Strate-\ngic Priority Research Program of the Chinese Academy of\nSciences XDB1690202, XDB1690201, the Major Program\n(JD) of Hubei Province under Grant No. 2023BAA020.\nC.L. is also supported by the Tsinghua University Dushi\nprogram."
+        }
+      ],
+      "original": "We thank Hui Zhai for discussions. This work is supported by the National Natural Science Foundation of China under grants No. 12241410, 12374251, U22A20257, 12504307, the National Key Research and Development Program of China under Grant No. 2021YFA1402001, the National Innovation Program for Quantum Science and Technology of China under Grant No. 2023ZD0300401, 2025ZD0300400, the Strategic Priority Research Program of the Chinese Academy of Sciences XDB1690202, XDB1690201, the Major Program (JD) of Hubei Province under Grant No. 2023BAA020. C.L. is also supported by the Tsinghua University Dushi program.",
+      "translation": "我们感谢翟荟参与讨论。本工作得到国家自然科学基金（项目编号 12241410、12374251、U22A20257、12504307）、国家重点研发计划（项目编号 2021YFA1402001）、国家量子科技创新项目（项目编号 2023ZD0300401、2025ZD0300400）、中国科学院战略性先导科技专项（项目编号 XDB1690202、XDB1690201）和湖北省重大项目（JD，项目编号 2023BAA020）的资助。C. L. 还获得清华大学 Dushi 计划的资助。",
+      "confidence": "high",
+      "source_heading": "Acknowledgments—",
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 27
+    },
+    {
+      "id": "M002",
+      "kind": "author_note",
+      "section": "sec-ack",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            64.02,
+            545.63,
+            179.59,
+            577.07
+          ],
+          "text": "∗wangkunpeng@wipm.ac.cn\n† hexd@wipm.ac.cn\n‡ mszhan@apm.ac.cn"
+        }
+      ],
+      "original": "∗ wangkunpeng@wipm.ac.cn  \n† hexd@wipm.ac.cn  \n‡ mszhan@apm.ac.cn",
+      "translation": "∗ wangkunpeng@wipm.ac.cn  \n† hexd@wipm.ac.cn  \n‡ mszhan@apm.ac.cn",
+      "confidence": "high",
+      "figure_references": [],
+      "citations": [],
+      "reading_order": 28
+    },
+    {
+      "id": "R001",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            58.61,
+            578.57,
+            299.16,
+            597.99
+          ],
+          "text": "[1] M. Saffman, Neutral atom quantum computing, arXiv:\n2608.30783 (2026)."
+        }
+      ],
+      "original": "M. Saffman, Neutral atom quantum computing, arXiv: 2608.30783 (2026).",
+      "translation": "M. Saffman, 中性原子量子计算, arXiv: 2608.30783 (2026).",
+      "confidence": "high",
+      "reference_number": 1,
+      "reading_order": 29
+    },
+    {
+      "id": "R002",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            58.61,
+            599.49,
+            299.12,
+            618.91
+          ],
+          "text": "[2] A. J. Menssen et al, Strategic Plan for Neutral Atom\nQuantum Computation, arXiv: 2607.21554 (2026)."
+        }
+      ],
+      "original": "A. J. Menssen et al, Strategic Plan for Neutral Atom Quantum Computation, arXiv: 2607.21554 (2026).",
+      "translation": "A. J. Menssen et al, 中性原子量子计算战略规划, arXiv: 2607.21554 (2026).",
+      "confidence": "high",
+      "reference_number": 2,
+      "reading_order": 30
+    },
+    {
+      "id": "R003",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            58.61,
+            620.41,
+            299.13,
+            650.3
+          ],
+          "text": "[3] A. Browaeys and T. Lahaye, Many-body physics with\nindividually controlled Rydberg atoms. Nat. Phys. 16,\n132-142 (2020)."
+        }
+      ],
+      "original": "A. Browaeys and T. Lahaye, Many-body physics with individually controlled Rydberg atoms. Nat. Phys. 16, 132-142 (2020).",
+      "translation": "A. Browaeys and T. Lahaye, 可逐个操控的里德伯原子的多体物理. Nat. Phys. 16, 132-142 (2020).",
+      "confidence": "high",
+      "reference_number": 3,
+      "reading_order": 31
+    },
+    {
+      "id": "R004",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            58.61,
+            651.79,
+            299.15,
+            681.68
+          ],
+          "text": "[4] D. Jaksch, J. I. Cirac, P. Zoller, S. L. Rolston, R.\nCˆot´e, and M. D. Lukin, Fast Quantum Gates for Neu-\ntral Atoms, Phys. Rev. Lett. 85, 2208 (2000)."
+        }
+      ],
+      "original": "D. Jaksch, J. I. Cirac, P. Zoller, S. L. Rolston, R. Côté, and M. D. Lukin, Fast Quantum Gates for Neutral Atoms, Phys. Rev. Lett. 85, 2208 (2000).",
+      "translation": "D. Jaksch, J. I. Cirac, P. Zoller, S. L. Rolston, R. Côté, and M. D. Lukin, 中性原子的快速量子门, Phys. Rev. Lett. 85, 2208 (2000).",
+      "confidence": "high",
+      "reference_number": 4,
+      "reading_order": 32
+    },
+    {
+      "id": "R005",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            58.61,
+            683.17,
+            299.14,
+            713.06
+          ],
+          "text": "[5] M. Saffman, T. G. Walker, and K. Mølmer, Quantum\ninformation with Rydberg atoms, Rev. Mod. Phys. 82,\n2313 (2010)."
+        }
+      ],
+      "original": "M. Saffman, T. G. Walker, and K. Mølmer, Quantum information with Rydberg atoms, Rev. Mod. Phys. 82, 2313 (2010).",
+      "translation": "M. Saffman, T. G. Walker, and K. Mølmer, 基于里德伯原子的量子信息, Rev. Mod. Phys. 82, 2313 (2010).",
+      "confidence": "high",
+      "reference_number": 5,
+      "reading_order": 33
+    },
+    {
+      "id": "R006",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            58.61,
+            714.56,
+            299.16,
+            723.52
+          ],
+          "text": "[6] S. J. Evered, M. Xu, S. H. Li, A. A. Geim, J. P. B."
+        },
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            335.33,
+            55.03,
+            562.17,
+            95.38
+          ],
+          "text": "Ataides, M. Kalinowski, D. Bluvstein, N. Maskara, C.\nKokail, M. Greiner, V. Vuleti´c, and M. D. Lukin, High-\nfidelity entangling gates and nonlocal circuits with neu-\ntral atoms, Science 394, 197 (2026)."
+        }
+      ],
+      "original": "S. J. Evered, M. Xu, S. H. Li, A. A. Geim, J. P. B. Ataides, M. Kalinowski, D. Bluvstein, N. Maskara, C. Kokail, M. Greiner, V. Vuletić, and M. D. Lukin, High-fidelity entangling gates and nonlocal circuits with neutral atoms, Science 394, 197 (2026).",
+      "translation": "S. J. Evered, M. Xu, S. H. Li, A. A. Geim, J. P. B. Ataides, M. Kalinowski, D. Bluvstein, N. Maskara, C. Kokail, M. Greiner, V. Vuletić, and M. D. Lukin, 利用中性原子实现高保真纠缠门和非局域线路, Science 394, 197 (2026).",
+      "confidence": "high",
+      "reference_number": 6,
+      "reading_order": 34
+    },
+    {
+      "id": "R007",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            321.62,
+            96.87,
+            562.18,
+            126.76
+          ],
+          "text": "[7] C. J. Turner, A. A. Michailidis, D. A. Abanin, M. Serbyn,\nand Z. Papi´c, Weak ergodicity breaking from quantum\nmany-body scars, Nat. Phys. 14, 745 (2018)."
+        }
+      ],
+      "original": "C. J. Turner, A. A. Michailidis, D. A. Abanin, M. Serbyn, and Z. Papić, Weak ergodicity breaking from quantum many-body scars, Nat. Phys. 14, 745 (2018).",
+      "translation": "C. J. Turner, A. A. Michailidis, D. A. Abanin, M. Serbyn, and Z. Papić, 量子多体疤痕导致的弱遍历性破缺, Nat. Phys. 14, 745 (2018).",
+      "confidence": "high",
+      "reference_number": 7,
+      "reading_order": 35
+    },
+    {
+      "id": "R008",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            321.62,
+            128.26,
+            562.15,
+            168.6
+          ],
+          "text": "[8] W. W. Ho, S. Choi, H. Pichler, and M. D. Lukin, Pe-\nriodic orbits, entanglement, and quantum many-body\nscars in constrained models: Matrix product state ap-\nproach, Phys. Rev. Lett. 122, 040603 (2019)."
+        }
+      ],
+      "original": "W. W. Ho, S. Choi, H. Pichler, and M. D. Lukin, Periodic orbits, entanglement, and quantum many-body scars in constrained models: Matrix product state approach, Phys. Rev. Lett. 122, 040603 (2019).",
+      "translation": "W. W. Ho, S. Choi, H. Pichler, and M. D. Lukin, 受约束模型中的周期轨道、纠缠与量子多体疤痕：矩阵乘积态方法, Phys. Rev. Lett. 122, 040603 (2019).",
+      "confidence": "high",
+      "reference_number": 8,
+      "reading_order": 36
+    },
+    {
+      "id": "R009",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            321.62,
+            170.1,
+            562.15,
+            199.99
+          ],
+          "text": "[9] M. Serbyn, D. A. Abanin, and Z. Papi´c, Quantum many-\nbody scars and weak breaking of ergodicity, Nat. Phys.\n17, 675 (2021)."
+        }
+      ],
+      "original": "M. Serbyn, D. A. Abanin, and Z. Papić, Quantum many-body scars and weak breaking of ergodicity, Nat. Phys. 17, 675 (2021).",
+      "translation": "M. Serbyn, D. A. Abanin, and Z. Papić, 量子多体疤痕与弱遍历性破缺, Nat. Phys. 17, 675 (2021).",
+      "confidence": "high",
+      "reference_number": 9,
+      "reading_order": 37
+    },
+    {
+      "id": "R010",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            201.48,
+            562.16,
+            231.37
+          ],
+          "text": "[10] Y. Cheng and H. Zhai, Emergent U(1) lattice gauge the-\nory in Rydberg atom arrays, Nat. Rev. Phys. 6, 566\n(2024)."
+        }
+      ],
+      "original": "Y. Cheng and H. Zhai, Emergent U(1) lattice gauge theory in Rydberg atom arrays, Nat. Rev. Phys. 6, 566 (2024).",
+      "translation": "Y. Cheng and H. Zhai, 里德伯原子阵列中涌现的 U(1) 格点规范理论, Nat. Rev. Phys. 6, 566 (2024).",
+      "confidence": "high",
+      "reference_number": 10,
+      "reading_order": 38
+    },
+    {
+      "id": "R011",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            232.86,
+            562.16,
+            283.67
+          ],
+          "text": "[11] H. Bernien, S. Schwartz, A. Keesling, H. Levine, A. Om-\nran, H. Pichler, S. Choi, A. S. Zibrov, M. Endres, M.\nGreiner, V. Vuleti´c, and M. D. Lukin, Probing many-\nbody dynamics on a 51-atom quantum simulator, Nature\n551, 579 (2017)."
+        }
+      ],
+      "original": "H. Bernien, S. Schwartz, A. Keesling, H. Levine, A. Omran, H. Pichler, S. Choi, A. S. Zibrov, M. Endres, M. Greiner, V. Vuletić, and M. D. Lukin, Probing many-body dynamics on a 51-atom quantum simulator, Nature 551, 579 (2017).",
+      "translation": "H. Bernien, S. Schwartz, A. Keesling, H. Levine, A. Omran, H. Pichler, S. Choi, A. S. Zibrov, M. Endres, M. Greiner, V. Vuletić, and M. D. Lukin, 在 51 原子量子模拟器上探测多体动力学, Nature 551, 579 (2017).",
+      "confidence": "high",
+      "reference_number": 11,
+      "reading_order": 39
+    },
+    {
+      "id": "R012",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            285.17,
+            562.17,
+            346.44
+          ],
+          "text": "[12] A. Keesling, A. Omran, H. Levine, H. Bernien, H. Pich-\nler, S. Choi, R. Samajdar, S. Schwartz, P. Silvi, S.\nSachdev, P. Zoller, M. Endres, M. Greiner, V. Vuleti´c,\nand M. D. Lukin, Quantum Kibble–Zurek mechanism\nand critical dynamics on a programmable Rydberg sim-\nulator, Nature 568, 207 (2019)."
+        }
+      ],
+      "original": "A. Keesling, A. Omran, H. Levine, H. Bernien, H. Pichler, S. Choi, R. Samajdar, S. Schwartz, P. Silvi, S. Sachdev, P. Zoller, M. Endres, M. Greiner, V. Vuletić, and M. D. Lukin, Quantum Kibble–Zurek mechanism and critical dynamics on a programmable Rydberg simulator, Nature 568, 207 (2019).",
+      "translation": "A. Keesling, A. Omran, H. Levine, H. Bernien, H. Pichler, S. Choi, R. Samajdar, S. Schwartz, P. Silvi, S. Sachdev, P. Zoller, M. Endres, M. Greiner, V. Vuletić, and M. D. Lukin, 可编程里德伯模拟器上的量子 Kibble–Zurek 机制与临界动力学, Nature 568, 207 (2019).",
+      "confidence": "high",
+      "reference_number": 12,
+      "reading_order": 40
+    },
+    {
+      "id": "R013",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            347.93,
+            562.17,
+            388.28
+          ],
+          "text": "[13] F. M. Surace, P. P. Mazza, G. Giudici, A. Lerose, A.\nGambassi, and M. Dalmonte, Lattice Gauge Theories and\nString Dynamics in Rydberg Atom Quantum Simulators,\nPhys. Rev. X 10, 021041 (2020)."
+        }
+      ],
+      "original": "F. M. Surace, P. P. Mazza, G. Giudici, A. Lerose, A. Gambassi, and M. Dalmonte, Lattice Gauge Theories and String Dynamics in Rydberg Atom Quantum Simulators, Phys. Rev. X 10, 021041 (2020).",
+      "translation": "F. M. Surace, P. P. Mazza, G. Giudici, A. Lerose, A. Gambassi, and M. Dalmonte, 里德伯原子量子模拟器中的格点规范理论与弦动力学, Phys. Rev. X 10, 021041 (2020).",
+      "confidence": "high",
+      "reference_number": 13,
+      "reading_order": 41
+    },
+    {
+      "id": "R014",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            389.77,
+            562.15,
+            419.66
+          ],
+          "text": "[14] D. Gonz´alez-Cuadra et al., Observation of string break-\ning on a (2 + 1)D Rydberg quantum simulator, Nature\n642, 321 (2025)."
+        }
+      ],
+      "original": "D. González-Cuadra et al., Observation of string breaking on a (2 + 1)D Rydberg quantum simulator, Nature 642, 321 (2025).",
+      "translation": "D. González-Cuadra et al., 在 (2 + 1) 维里德伯量子模拟器上观测弦断裂, Nature 642, 321 (2025).",
+      "confidence": "high",
+      "reference_number": 14,
+      "reading_order": 42
+    },
+    {
+      "id": "R015",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            421.16,
+            562.16,
+            482.43
+          ],
+          "text": "[15] G. Semeghini, H. Levine, A. Keesling, S. Ebadi, T. T.\nWang, D. Bluvstein, R. Verresen, H. Pichler, M. Kali-\nnowski, R. Samajdar, A. Omran, S. Sachdev, A. Vish-\nwanath, M. Greiner, V. Vuleti´c, and M. D. Lukin, Prob-\ning topological spin liquids on a programmable quantum\nsimulator, Science 374, 1242 (2021)."
+        }
+      ],
+      "original": "G. Semeghini, H. Levine, A. Keesling, S. Ebadi, T. T. Wang, D. Bluvstein, R. Verresen, H. Pichler, M. Kalinowski, R. Samajdar, A. Omran, S. Sachdev, A. Vishwanath, M. Greiner, V. Vuletić, and M. D. Lukin, Probing topological spin liquids on a programmable quantum simulator, Science 374, 1242 (2021).",
+      "translation": "G. Semeghini, H. Levine, A. Keesling, S. Ebadi, T. T. Wang, D. Bluvstein, R. Verresen, H. Pichler, M. Kalinowski, R. Samajdar, A. Omran, S. Sachdev, A. Vishwanath, M. Greiner, V. Vuletić, and M. D. Lukin, 在可编程量子模拟器上探测拓扑自旋液体, Science 374, 1242 (2021).",
+      "confidence": "high",
+      "reference_number": 15,
+      "reading_order": 43
+    },
+    {
+      "id": "R016",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            483.92,
+            562.17,
+            545.19
+          ],
+          "text": "[16] M. Qiao, G. Emperauger, C. Chen, L. Homeier, S. Hol-\nlerith, G. Bornet, R. Martin, B. G´ely, L. Klein, D.\nBarredo, S. Geier, N.-C. Chiu, F. Grusdt, A. Bohrdt, T.\nLahaye, and A. Browaeys, Realization of a doped quan-\ntum antiferromagnet in a Rydberg tweezer array, Nature\n644, 889 (2025)."
+        }
+      ],
+      "original": "M. Qiao, G. Emperauger, C. Chen, L. Homeier, S. Hollerith, G. Bornet, R. Martin, B. Gély, L. Klein, D. Barredo, S. Geier, N.-C. Chiu, F. Grusdt, A. Bohrdt, T. Lahaye, and A. Browaeys, Realization of a doped quantum antiferromagnet in a Rydberg tweezer array, Nature 644, 889 (2025).",
+      "translation": "M. Qiao, G. Emperauger, C. Chen, L. Homeier, S. Hollerith, G. Bornet, R. Martin, B. Gély, L. Klein, D. Barredo, S. Geier, N.-C. Chiu, F. Grusdt, A. Bohrdt, T. Lahaye, and A. Browaeys, 在里德伯光镊阵列中实现掺杂量子反铁磁体, Nature 644, 889 (2025).",
+      "confidence": "high",
+      "reference_number": 16,
+      "reading_order": 44
+    },
+    {
+      "id": "R017",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            546.69,
+            562.13,
+            576.57
+          ],
+          "text": "[17] Z. Lan, W. Li, and I. Lesanovsky, Quantum melting\nof two-component Rydberg crystals, Phys. Rev. A 94,\n051603(R) (2016)."
+        }
+      ],
+      "original": "Z. Lan, W. Li, and I. Lesanovsky, Quantum melting of two-component Rydberg crystals, Phys. Rev. A 94, 051603(R) (2016).",
+      "translation": "Z. Lan, W. Li, and I. Lesanovsky, 双组分里德伯晶体的量子熔化, Phys. Rev. A 94, 051603(R) (2016).",
+      "confidence": "high",
+      "reference_number": 17,
+      "reading_order": 45
+    },
+    {
+      "id": "R018",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            578.07,
+            562.17,
+            618.42
+          ],
+          "text": "[18] K. Slagle, D. Aasen, H. Pichler, R. S. K. Mong, P. Fend-\nley, X. Chen, M. Endres, and J. Alicea, Microscopic char-\nacterization of Ising conformal field theory in Rydberg\nchains, Phys. Rev. B 104, 235109 (2021)."
+        }
+      ],
+      "original": "K. Slagle, D. Aasen, H. Pichler, R. S. K. Mong, P. Fendley, X. Chen, M. Endres, and J. Alicea, Microscopic characterization of Ising conformal field theory in Rydberg chains, Phys. Rev. B 104, 235109 (2021).",
+      "translation": "K. Slagle, D. Aasen, H. Pichler, R. S. K. Mong, P. Fendley, X. Chen, M. Endres, and J. Alicea, 里德伯原子链中伊辛共形场论的微观表征, Phys. Rev. B 104, 235109 (2021).",
+      "confidence": "high",
+      "reference_number": 18,
+      "reading_order": 46
+    },
+    {
+      "id": "R019",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            619.91,
+            562.18,
+            660.26
+          ],
+          "text": "[19] C. Li, S. Liu, H. Wang, W. Zhang, Z.-X. Li, H. Zhai,\nand Y. Gu, Uncovering Emergent Spacetime Supersym-\nmetry with Rydberg Atom Arrays, Phys. Rev. Lett. 133,\n223401 (2024)."
+        }
+      ],
+      "original": "C. Li, S. Liu, H. Wang, W. Zhang, Z.-X. Li, H. Zhai, and Y. Gu, Uncovering Emergent Spacetime Supersymmetry with Rydberg Atom Arrays, Phys. Rev. Lett. 133, 223401 (2024).",
+      "translation": "C. Li, S. Liu, H. Wang, W. Zhang, Z.-X. Li, H. Zhai, and Y. Gu, 利用里德伯原子阵列揭示涌现的时空超对称性, Phys. Rev. Lett. 133, 223401 (2024).",
+      "confidence": "high",
+      "reference_number": 19,
+      "reading_order": 47
+    },
+    {
+      "id": "R020",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        5
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            661.76,
+            562.17,
+            691.64
+          ],
+          "text": "[20] H. Wang, X. Li, C. Li, Tricritical Kibble-Zurek Scal-\ning in Rydberg Atom Ladders, Nat. Commun. 16, 10584\n(2025)."
+        }
+      ],
+      "original": "H. Wang, X. Li, C. Li, Tricritical Kibble-Zurek Scaling in Rydberg Atom Ladders, Nat. Commun. 16, 10584 (2025).",
+      "translation": "H. Wang, X. Li, C. Li, 里德伯原子梯中的三临界 Kibble–Zurek 标度, Nat. Commun. 16, 10584 (2025).",
+      "confidence": "high",
+      "reference_number": 20,
+      "reading_order": 48
+    },
+    {
+      "id": "R021",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 5,
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "printed_pages": [
+        5,
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "bbox": [
+            317.01,
+            693.14,
+            562.2,
+            723.02
+          ],
+          "text": "[21] L.-Y.-N. Liu, S.-Y. Yu, S.-R. Peng, J. Sheng, S. Yi, P.\nXu, S.-S. Gong, T. Shi, and J. Cui, Distinct many-body\nscars and emergent quantum phases driven by competing"
+        },
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            72.32,
+            55.03,
+            299.1,
+            74.46
+          ],
+          "text": "interactions in two-species Rydberg arrays, Phys. Rev. B\n114, 115406 (2026)."
+        }
+      ],
+      "original": "L.-Y.-N. Liu, S.-Y. Yu, S.-R. Peng, J. Sheng, S. Yi, P. Xu, S.-S. Gong, T. Shi, and J. Cui, Distinct many-body scars and emergent quantum phases driven by competing interactions in two-species Rydberg arrays, Phys. Rev. B 114, 115406 (2026).",
+      "translation": "L.-Y.-N. Liu, S.-Y. Yu, S.-R. Peng, J. Sheng, S. Yi, P. Xu, S.-S. Gong, T. Shi, and J. Cui, 双组分里德伯阵列中由竞争相互作用驱动的不同多体疤痕和涌现量子相, Phys. Rev. B 114, 115406 (2026).",
+      "confidence": "high",
+      "reference_number": 21,
+      "reading_order": 49
+    },
+    {
+      "id": "R022",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            75.95,
+            299.11,
+            105.84
+          ],
+          "text": "[22] T. G. Walker and M. Saffman, Consequences of Zeeman\ndegeneracy for the van der Waals blockade between Ry-\ndberg atoms, Phys. Rev. A 77, 032723 (2008)."
+        }
+      ],
+      "original": "T. G. Walker and M. Saffman, Consequences of Zeeman degeneracy for the van der Waals blockade between Rydberg atoms, Phys. Rev. A 77, 032723 (2008).",
+      "translation": "T. G. Walker and M. Saffman, 塞曼简并对里德伯原子间范德华阻塞的影响, Phys. Rev. A 77, 032723 (2008).",
+      "confidence": "high",
+      "reference_number": 22,
+      "reading_order": 50
+    },
+    {
+      "id": "R023",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            107.33,
+            299.13,
+            126.76
+          ],
+          "text": "[23] D. Cano and J. Fort´agh, Nonadditive potentials between\nthree Rydberg atoms, Phys. Rev. A 86, 043422 (2012)."
+        }
+      ],
+      "original": "D. Cano and J. Fortágh, Nonadditive potentials between three Rydberg atoms, Phys. Rev. A 86, 043422 (2012).",
+      "translation": "D. Cano and J. Fortágh, 三个里德伯原子间的非加性相互作用势, Phys. Rev. A 86, 043422 (2012).",
+      "confidence": "high",
+      "reference_number": 23,
+      "reading_order": 51
+    },
+    {
+      "id": "R024",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            128.26,
+            299.16,
+            158.14
+          ],
+          "text": "[24] X.-F. Shi, F. Bariani, and T. A. B. Kennedy, Entangle-\nment of neutral-atom chains by spin-exchange Rydberg\ninteraction, Phys. Rev. A 90, 062327 (2014)."
+        }
+      ],
+      "original": "X.-F. Shi, F. Bariani, and T. A. B. Kennedy, Entanglement of neutral-atom chains by spin-exchange Rydberg interaction, Phys. Rev. A 90, 062327 (2014).",
+      "translation": "X.-F. Shi, F. Bariani, and T. A. B. Kennedy, 利用里德伯自旋交换相互作用使中性原子链纠缠, Phys. Rev. A 90, 062327 (2014).",
+      "confidence": "high",
+      "reference_number": 24,
+      "reading_order": 52
+    },
+    {
+      "id": "R025",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            159.64,
+            299.12,
+            189.53
+          ],
+          "text": "[25] I. I. Beterov and M. Saffman, Rydberg blockade, F¨orster\nresonances, and quantum state measurements with dif-\nferent atomic species, Phys. Rev. A 92, 042710 (2015)."
+        }
+      ],
+      "original": "I. I. Beterov and M. Saffman, Rydberg blockade, Förster resonances, and quantum state measurements with different atomic species, Phys. Rev. A 92, 042710 (2015).",
+      "translation": "I. I. Beterov and M. Saffman, 不同原子组分的里德伯阻塞、Förster 共振与量子态测量, Phys. Rev. A 92, 042710 (2015).",
+      "confidence": "high",
+      "reference_number": 25,
+      "reading_order": 53
+    },
+    {
+      "id": "R026",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            191.02,
+            299.14,
+            241.83
+          ],
+          "text": "[26] A. Paris-Mandoki, H. Gorniaczyk, C. Tresp, I. Mirgorod-\nskiy and S. Hofferberth, Tailoring Rydberg interactions\nvia F¨orster resonances: state combinations, hopping and\nangular dependence, J. Phys. B: At. Mol. Opt. Phys. 49,\n164001 (2016)."
+        }
+      ],
+      "original": "A. Paris-Mandoki, H. Gorniaczyk, C. Tresp, I. Mirgorodskiy and S. Hofferberth, Tailoring Rydberg interactions via Förster resonances: state combinations, hopping and angular dependence, J. Phys. B: At. Mol. Opt. Phys. 49, 164001 (2016).",
+      "translation": "A. Paris-Mandoki, H. Gorniaczyk, C. Tresp, I. Mirgorodskiy and S. Hofferberth, 通过 Förster 共振调控里德伯相互作用：态组合、跃迁和角度依赖, J. Phys. B: At. Mol. Opt. Phys. 49, 164001 (2016).",
+      "confidence": "high",
+      "reference_number": 26,
+      "reading_order": 54
+    },
+    {
+      "id": "R027",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            243.32,
+            299.12,
+            273.21
+          ],
+          "text": "[27] K. Wadenpfuhl and C. S. Adams, Unraveling the struc-\ntures in the van der Waals interactions of alkali-metal\nRydberg atoms, Phys. Rev. A 111, 062803 (2025)."
+        }
+      ],
+      "original": "K. Wadenpfuhl and C. S. Adams, Unraveling the structures in the van der Waals interactions of alkali-metal Rydberg atoms, Phys. Rev. A 111, 062803 (2025).",
+      "translation": "K. Wadenpfuhl and C. S. Adams, 解析碱金属里德伯原子范德华相互作用的结构, Phys. Rev. A 111, 062803 (2025).",
+      "confidence": "high",
+      "reference_number": 27,
+      "reading_order": 55
+    },
+    {
+      "id": "R028",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            274.71,
+            299.13,
+            294.13
+          ],
+          "text": "[28] C. Li and H. Zhai, Universal Spin-Position Coupled Ry-\ndberg Interactions, arXiv: 2608.23694 (2026)."
+        }
+      ],
+      "original": "C. Li and H. Zhai, Universal Spin-Position Coupled Rydberg Interactions, arXiv: 2608.23694 (2026).",
+      "translation": "C. Li and H. Zhai, 普适的自旋–位置耦合里德伯相互作用, arXiv: 2608.23694 (2026).",
+      "confidence": "high",
+      "reference_number": 28,
+      "reading_order": 56
+    },
+    {
+      "id": "R029",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            295.63,
+            299.18,
+            346.44
+          ],
+          "text": "[29] C. Sheng, J.-Y. Hou, X.-D. He, K.-P. Wang, R.-J. Guo,\nJ. Zhuang, B. Mamat, P. Xu, M. Liu, J. Wang, and\nM.-S. Zhan, Defect-Free Arbitrary-Geometry Assembly\nof Mixed-Species Atom Arrays, Phys. Rev. Lett. 128,\n083202 (2022)."
+        }
+      ],
+      "original": "C. Sheng, J.-Y. Hou, X.-D. He, K.-P. Wang, R.-J. Guo, J. Zhuang, B. Mamat, P. Xu, M. Liu, J. Wang, and M.-S. Zhan, Defect-Free Arbitrary-Geometry Assembly of Mixed-Species Atom Arrays, Phys. Rev. Lett. 128, 083202 (2022).",
+      "translation": "C. Sheng, J.-Y. Hou, X.-D. He, K.-P. Wang, R.-J. Guo, J. Zhuang, B. Mamat, P. Xu, M. Liu, J. Wang, and M.-S. Zhan, 无缺陷、任意几何的混合组分原子阵列组装, Phys. Rev. Lett. 128, 083202 (2022).",
+      "confidence": "high",
+      "reference_number": 29,
+      "reading_order": 57
+    },
+    {
+      "id": "R030",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            347.93,
+            299.15,
+            388.28
+          ],
+          "text": "[30] K. Singh, S. Anand, A. Pocklington, J. T. Kemp, and\nH. Bernien, Dual-Element, Two-Dimensional Atom Ar-\nray with Continuous-Mode Operation, Phys. Rev. X 12,\n011040 (2022)."
+        }
+      ],
+      "original": "K. Singh, S. Anand, A. Pocklington, J. T. Kemp, and H. Bernien, Dual-Element, Two-Dimensional Atom Array with Continuous-Mode Operation, Phys. Rev. X 12, 011040 (2022).",
+      "translation": "K. Singh, S. Anand, A. Pocklington, J. T. Kemp, and H. Bernien, 可连续运行的双元素二维原子阵列, Phys. Rev. X 12, 011040 (2022).",
+      "confidence": "high",
+      "reference_number": 30,
+      "reading_order": 58
+    },
+    {
+      "id": "R031",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            389.77,
+            299.14,
+            430.12
+          ],
+          "text": "[31] J. T. Zhang, L. R. B. Picard, W. B. Cairncross, K. Wang,\nY. Yu, F. Fang, and K.-K. Ni, An optical tweezer array\nof ground-state polar molecules, Quantum Sci. Technol.\n7, 035006 (2022)."
+        }
+      ],
+      "original": "J. T. Zhang, L. R. B. Picard, W. B. Cairncross, K. Wang, Y. Yu, F. Fang, and K.-K. Ni, An optical tweezer array of ground-state polar molecules, Quantum Sci. Technol. 7, 035006 (2022).",
+      "translation": "J. T. Zhang, L. R. B. Picard, W. B. Cairncross, K. Wang, Y. Yu, F. Fang, and K.-K. Ni, 基态极性分子的光镊阵列, Quantum Sci. Technol. 7, 035006 (2022).",
+      "confidence": "high",
+      "reference_number": 31,
+      "reading_order": 59
+    },
+    {
+      "id": "R032",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            431.62,
+            299.15,
+            471.97
+          ],
+          "text": "[32] Y. Nakamura, T. Kusano, R. Yokoyama, K. Saito, K.\nHigashi, N. Ozawa, T. Takano, Y. Takasu, and Y. Taka-\nhashi, Hybrid Atom Tweezer Array of Nuclear Spin and\nOptical Clock Qubits, Phys. Rev. X 14, 041062 (2024)."
+        }
+      ],
+      "original": "Y. Nakamura, T. Kusano, R. Yokoyama, K. Saito, K. Higashi, N. Ozawa, T. Takano, Y. Takasu, and Y. Takahashi, Hybrid Atom Tweezer Array of Nuclear Spin and Optical Clock Qubits, Phys. Rev. X 14, 041062 (2024).",
+      "translation": "Y. Nakamura, T. Kusano, R. Yokoyama, K. Saito, K. Higashi, N. Ozawa, T. Takano, Y. Takasu, and Y. Takahashi, 结合核自旋与光钟量子比特的混合原子光镊阵列, Phys. Rev. X 14, 041062 (2024).",
+      "confidence": "high",
+      "reference_number": 32,
+      "reading_order": 60
+    },
+    {
+      "id": "R033",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            473.46,
+            299.12,
+            503.35
+          ],
+          "text": "[33] C. Fang et al., Interleaved dual-species arrays of single\natoms using a passive optical element and one trapping\nlaser, Sci. Adv. 11, eadw4166 (2025)."
+        }
+      ],
+      "original": "C. Fang et al., Interleaved dual-species arrays of single atoms using a passive optical element and one trapping laser, Sci. Adv. 11, eadw4166 (2025).",
+      "translation": "C. Fang et al., 利用无源光学元件与单束俘获激光构建交错排列的双组分单原子阵列, Sci. Adv. 11, eadw4166 (2025).",
+      "confidence": "high",
+      "reference_number": 33,
+      "reading_order": 61
+    },
+    {
+      "id": "R034",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            504.84,
+            299.15,
+            534.73
+          ],
+          "text": "[34] S. Anand, C. E. Bradley, R. White, V. Ramesh, K.\nSingh, and H. Bernien, A dual-species Rydberg array,\nNat. Phys. 20, 1744 (2024)."
+        }
+      ],
+      "original": "S. Anand, C. E. Bradley, R. White, V. Ramesh, K. Singh, and H. Bernien, A dual-species Rydberg array, Nat. Phys. 20, 1744 (2024).",
+      "translation": "S. Anand, C. E. Bradley, R. White, V. Ramesh, K. Singh, and H. Bernien, 双组分里德伯阵列, Nat. Phys. 20, 1744 (2024).",
+      "confidence": "high",
+      "reference_number": 34,
+      "reading_order": 62
+    },
+    {
+      "id": "R035",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            54.0,
+            536.23,
+            299.11,
+            545.19
+          ],
+          "text": "[35] J. Miles et al, Qubit syndrome measurements with a high"
+        },
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            335.33,
+            55.03,
+            530.28,
+            64.0
+          ],
+          "text": "fidelity Rb-Cs Rydberg gate, arXiv: 2603.13492."
+        }
+      ],
+      "original": "J. Miles et al, Qubit syndrome measurements with a high fidelity Rb-Cs Rydberg gate, arXiv: 2603.13492.",
+      "translation": "J. Miles et al, 利用高保真铷–铯里德伯门测量量子比特错误校验子, arXiv: 2603.13492.",
+      "confidence": "high",
+      "reference_number": 35,
+      "reading_order": 63
+    },
+    {
+      "id": "R036",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            65.49,
+            562.16,
+            116.3
+          ],
+          "text": "[36] Yu Wang, Ryan Cimmino, Kenneth Wang, Santiago\nLopez, Jeffrey Li, Jin Ming Koh, Jonathan N. Hall´en,\nAnne Matthies, Norman Y. Yao, Kang-Kuen Ni, Multi-\nQubit Stabilizer Readout on a Dual-Species Rydberg Ar-\nray, arXiv: 2605.10924 (2026)."
+        }
+      ],
+      "original": "Yu Wang, Ryan Cimmino, Kenneth Wang, Santiago Lopez, Jeffrey Li, Jin Ming Koh, Jonathan N. Hallén, Anne Matthies, Norman Y. Yao, Kang-Kuen Ni, Multi-Qubit Stabilizer Readout on a Dual-Species Rydberg Array, arXiv: 2605.10924 (2026).",
+      "translation": "Yu Wang, Ryan Cimmino, Kenneth Wang, Santiago Lopez, Jeffrey Li, Jin Ming Koh, Jonathan N. Hallén, Anne Matthies, Norman Y. Yao, Kang-Kuen Ni, 双组分里德伯阵列上的多量子比特稳定子读出, arXiv: 2605.10924 (2026).",
+      "confidence": "high",
+      "reference_number": 36,
+      "reading_order": 64
+    },
+    {
+      "id": "R037",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            117.79,
+            562.18,
+            147.68
+          ],
+          "text": "[37] N. Chepiga, Tunable quantum criticality in multicom-\nponent Rydberg arrays, Phys. Rev. Lett. 132, 076505\n(2024)."
+        }
+      ],
+      "original": "N. Chepiga, Tunable quantum criticality in multicomponent Rydberg arrays, Phys. Rev. Lett. 132, 076505 (2024).",
+      "translation": "N. Chepiga, 多组分里德伯阵列中可调的量子临界性, Phys. Rev. Lett. 132, 076505 (2024).",
+      "confidence": "high",
+      "reference_number": 37,
+      "reading_order": 65
+    },
+    {
+      "id": "R038",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            149.18,
+            562.16,
+            179.06
+          ],
+          "text": "[38] J. Dobrzyniecki, P. Heim, and M. Tomza, Tunable two-\nspecies spin models with Rydberg atoms in circular and\nelliptical states, Phys. Rev. Res. 7, 013321 (2025)."
+        }
+      ],
+      "original": "J. Dobrzyniecki, P. Heim, and M. Tomza, Tunable two-species spin models with Rydberg atoms in circular and elliptical states, Phys. Rev. Res. 7, 013321 (2025).",
+      "translation": "J. Dobrzyniecki, P. Heim, and M. Tomza, 基于圆形和椭圆形里德伯态的可调双组分自旋模型, Phys. Rev. Res. 7, 013321 (2025).",
+      "confidence": "high",
+      "reference_number": 38,
+      "reading_order": 66
+    },
+    {
+      "id": "R039",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            180.56,
+            562.18,
+            220.91
+          ],
+          "text": "[39] F. Cesa, A. D. Fini, D. A. Korbany, R. Tricarico, H.\nBernien, H. Pichler, and L. Piroli, Engineering discrete\nlocal dynamics in globally driven dual-species atom ar-\nrays, arXiv: 2601.16961 (2026)."
+        }
+      ],
+      "original": "F. Cesa, A. D. Fini, D. A. Korbany, R. Tricarico, H. Bernien, H. Pichler, and L. Piroli, Engineering discrete local dynamics in globally driven dual-species atom arrays, arXiv: 2601.16961 (2026).",
+      "translation": "F. Cesa, A. D. Fini, D. A. Korbany, R. Tricarico, H. Bernien, H. Pichler, and L. Piroli, 在全局驱动双组分原子阵列中设计离散局域动力学, arXiv: 2601.16961 (2026).",
+      "confidence": "high",
+      "reference_number": 39,
+      "reading_order": 67
+    },
+    {
+      "id": "R040",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            222.4,
+            562.17,
+            274.71
+          ],
+          "text": "[40] G. Emperauger, M. Qiao, G. Bornet, C. Chen, R. Martin,\nY. T. Chew, B. G´ely, L. Klein, D. Barredo, A. Browaeys,\nand T. Lahaye, Benchmarking direct and indirect dipolar\nspin-exchange interactions between two Rydberg atoms,\nPhys. Rev. A 111, 062806 (2025)."
+        }
+      ],
+      "original": "G. Emperauger, M. Qiao, G. Bornet, C. Chen, R. Martin, Y. T. Chew, B. Gély, L. Klein, D. Barredo, A. Browaeys, and T. Lahaye, Benchmarking direct and indirect dipolar spin-exchange interactions between two Rydberg atoms, Phys. Rev. A 111, 062806 (2025).",
+      "translation": "G. Emperauger, M. Qiao, G. Bornet, C. Chen, R. Martin, Y. T. Chew, B. Gély, L. Klein, D. Barredo, A. Browaeys, and T. Lahaye, 两个里德伯原子间直接与间接偶极自旋交换相互作用的基准测量, Phys. Rev. A 111, 062806 (2025).",
+      "confidence": "high",
+      "reference_number": 40,
+      "reading_order": 68
+    },
+    {
+      "id": "R041",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            276.2,
+            562.16,
+            306.09
+          ],
+          "text": "[41] L. Ruan, Z. Zhou, Y. Guo, C. Li, and C. Chen, Ob-\nservation of electron spin interactions between Rydberg\natoms, arXiv: 2608.23711 (2026)."
+        }
+      ],
+      "original": "L. Ruan, Z. Zhou, Y. Guo, C. Li, and C. Chen, Observation of electron spin interactions between Rydberg atoms, arXiv: 2608.23711 (2026).",
+      "translation": "L. Ruan, Z. Zhou, Y. Guo, C. Li, and C. Chen, 观测里德伯原子之间的电子自旋相互作用, arXiv: 2608.23711 (2026).",
+      "confidence": "high",
+      "reference_number": 41,
+      "reading_order": 69
+    },
+    {
+      "id": "R042",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            307.58,
+            562.13,
+            337.47
+          ],
+          "text": "[42] K.-P. Wang et al., Preparation of a heteronuclear two-\natom system in the three-dimensional ground state in an\noptical tweezer, Phys. Rev. A 100, 063429 (2019)."
+        }
+      ],
+      "original": "K.-P. Wang et al., Preparation of a heteronuclear two-atom system in the three-dimensional ground state in an optical tweezer, Phys. Rev. A 100, 063429 (2019).",
+      "translation": "K.-P. Wang et al., 在光镊中制备处于三维基态的异核双原子系统, Phys. Rev. A 100, 063429 (2019).",
+      "confidence": "high",
+      "reference_number": 42,
+      "reading_order": 70
+    },
+    {
+      "id": "R043",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            338.97,
+            562.15,
+            368.85
+          ],
+          "text": "[43] M.-R. Wei et al., Enhanced atom-by-atom assembly of\ndefect-free two-dimensional mixed-species atomic arrays,\nPhys. Rev. Applied 25, 034009 (2026)."
+        }
+      ],
+      "original": "M.-R. Wei et al., Enhanced atom-by-atom assembly of defect-free two-dimensional mixed-species atomic arrays, Phys. Rev. Applied 25, 034009 (2026).",
+      "translation": "M.-R. Wei et al., 改进无缺陷二维混合组分原子阵列的逐原子组装, Phys. Rev. Applied 25, 034009 (2026).",
+      "confidence": "high",
+      "reference_number": 43,
+      "reading_order": 71
+    },
+    {
+      "id": "R044",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            370.35,
+            562.16,
+            421.16
+          ],
+          "text": "[44] A. Ga¨etan, Y. Miroshnychenko, T. Wilk, A. Chotia, M.\nViteau, D. Comparat, P. Pillet, A. Browaeys, and P.\nGrangier, Observation of collective excitation of two indi-\nvidual atoms in the Rydberg blockade regime, Nat. Phys.\n5, 115 (2009)."
+        }
+      ],
+      "original": "A. Gaëtan, Y. Miroshnychenko, T. Wilk, A. Chotia, M. Viteau, D. Comparat, P. Pillet, A. Browaeys, and P. Grangier, Observation of collective excitation of two individual atoms in the Rydberg blockade regime, Nat. Phys. 5, 115 (2009).",
+      "translation": "A. Gaëtan, Y. Miroshnychenko, T. Wilk, A. Chotia, M. Viteau, D. Comparat, P. Pillet, A. Browaeys, and P. Grangier, 在里德伯阻塞区间观测两个独立原子的集体激发, Nat. Phys. 5, 115 (2009).",
+      "confidence": "high",
+      "reference_number": 44,
+      "reading_order": 72
+    },
+    {
+      "id": "R045",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            422.65,
+            562.17,
+            473.46
+          ],
+          "text": "[45] J. M¨ogerle, F. Hummel, A. Keil, T. Legrand, E. J. Braun,\nH. Menke, J. King, B. Olmos, S. Hofferberth, H. P.\nB¨uchler, and S. Weber, The PairInteraction toolkit for\nmodeling Rydberg physics in alkali and alkaline-earth-\nlike atoms, Sci. Rep. 16, 31484 (2026)."
+        }
+      ],
+      "original": "J. Mögerle, F. Hummel, A. Keil, T. Legrand, E. J. Braun, H. Menke, J. King, B. Olmos, S. Hofferberth, H. P. Büchler, and S. Weber, The PairInteraction toolkit for modeling Rydberg physics in alkali and alkaline-earth-like atoms, Sci. Rep. 16, 31484 (2026).",
+      "translation": "J. Mögerle, F. Hummel, A. Keil, T. Legrand, E. J. Braun, H. Menke, J. King, B. Olmos, S. Hofferberth, H. P. Büchler, and S. Weber, 用于模拟碱金属和类碱土原子里德伯物理的 PairInteraction 工具包, Sci. Rep. 16, 31484 (2026).",
+      "confidence": "high",
+      "reference_number": 45,
+      "reading_order": 73
+    },
+    {
+      "id": "R046",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            472.69,
+            562.17,
+            515.3
+          ],
+          "text": "[46] N. ˇSibali´c, J. D. Pritchard, K. J. Weatherill, C. S. Adams,\nARC: An open-source library for calculating properties\nof alkali Rydberg atoms, Comput. Phys. Commun. 220,\n319 (2017)"
+        }
+      ],
+      "original": "N. Šibalić, J. D. Pritchard, K. J. Weatherill, C. S. Adams, ARC: An open-source library for calculating properties of alkali Rydberg atoms, Comput. Phys. Commun. 220, 319 (2017)",
+      "translation": "N. Šibalić, J. D. Pritchard, K. J. Weatherill, C. S. Adams, ARC：计算碱金属里德伯原子性质的开源程序库, Comput. Phys. Commun. 220, 319 (2017)",
+      "confidence": "high",
+      "reference_number": 46,
+      "reading_order": 74
+    },
+    {
+      "id": "R047",
+      "kind": "reference",
+      "section": "sec-refs",
+      "pdf_page": 6,
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        6
+      ],
+      "segments": [
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "bbox": [
+            317.01,
+            516.8,
+            562.18,
+            557.15
+          ],
+          "text": "[47] A. Signoles, T. Franz, R. F. Alves, M. G¨arttner, S. Whit-\nlock, G. Z¨urn, and M. Weidem¨uller, Glassy Dynamics in\na Disordered Heisenberg Quantum Spin System, Phys.\nRev. X 11, 011011 (2021)."
+        }
+      ],
+      "original": "A. Signoles, T. Franz, R. F. Alves, M. Gärttner, S. Whitlock, G. Zürn, and M. Weidemüller, Glassy Dynamics in a Disordered Heisenberg Quantum Spin System, Phys. Rev. X 11, 011011 (2021).",
+      "translation": "A. Signoles, T. Franz, R. F. Alves, M. Gärttner, S. Whitlock, G. Zürn, and M. Weidemüller, 无序海森堡量子自旋系统中的玻璃态动力学, Phys. Rev. X 11, 011011 (2021).",
+      "confidence": "high",
+      "reference_number": 47,
+      "reading_order": 75
+    },
+    {
+      "id": "E001",
+      "kind": "equation",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "S006",
+      "source_number": null,
+      "original": "B_{z}=7.17\\,\\mathrm{G}",
+      "translation": "B_{z}=7.17\\,\\mathrm{G}",
+      "confidence": "high",
+      "asset": "assets/e001.png",
+      "bbox": [
+        152.75,
+        593.53,
+        212.77,
+        605.73
+      ],
+      "display": false,
+      "reading_order": 7
+    },
+    {
+      "id": "E002",
+      "kind": "equation",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "S006",
+      "source_number": null,
+      "original": "|g_{A}\\rangle\\equiv|5S_{1/2},F=2,m_{F}=+2\\rangle",
+      "translation": "|g_{A}\\rangle\\equiv|5S_{1/2},F=2,m_{F}=+2\\rangle",
+      "confidence": "high",
+      "asset": "assets/e002.png",
+      "bbox": [
+        78.39,
+        617.31,
+        224.49,
+        629.95
+      ],
+      "display": false,
+      "reading_order": 7
+    },
+    {
+      "id": "E003",
+      "kind": "equation",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "S006",
+      "source_number": null,
+      "original": "|g_{B}\\rangle\\equiv|5S_{1/2},F=3,m_{F}=-3\\rangle",
+      "translation": "|g_{B}\\rangle\\equiv|5S_{1/2},F=3,m_{F}=-3\\rangle",
+      "confidence": "high",
+      "asset": "assets/e003.png",
+      "bbox": [
+        80.22,
+        629.26,
+        219.94,
+        641.9
+      ],
+      "display": false,
+      "reading_order": 7
+    },
+    {
+      "id": "E004",
+      "kind": "equation",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "S006",
+      "source_number": null,
+      "original": "|n_{1}S_{1/2},m_{J}=+1/2\\rangle_{A}\\equiv|n_{1}S,\\uparrow\\rangle",
+      "translation": "|n_{1}S_{1/2},m_{J}=+1/2\\rangle_{A}\\equiv|n_{1}S,\\uparrow\\rangle",
+      "confidence": "high",
+      "asset": "assets/e004.png",
+      "bbox": [
+        417.29,
+        383.62,
+        562.9,
+        396.26
+      ],
+      "display": false,
+      "reading_order": 7
+    },
+    {
+      "id": "E005",
+      "kind": "equation",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "S006",
+      "source_number": null,
+      "original": "|n_{2}S_{1/2},m_{J}=-1/2\\rangle_{B}\\equiv|n_{2}S,\\downarrow\\rangle",
+      "translation": "|n_{2}S_{1/2},m_{J}=-1/2\\rangle_{B}\\equiv|n_{2}S,\\downarrow\\rangle",
+      "confidence": "high",
+      "asset": "assets/e005.png",
+      "bbox": [
+        387.39,
+        395.58,
+        536.54,
+        408.21
+      ],
+      "display": false,
+      "reading_order": 7
+    },
+    {
+      "id": "E006",
+      "kind": "equation",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "S006",
+      "source_number": null,
+      "original": "\\sqrt{2}",
+      "translation": "\\sqrt{2}",
+      "confidence": "high",
+      "asset": "assets/e006.png",
+      "bbox": [
+        463.0,
+        430.0,
+        479.0,
+        441.0
+      ],
+      "display": false,
+      "reading_order": 7
+    },
+    {
+      "id": "E007",
+      "kind": "equation",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "C001",
+      "source_number": null,
+      "original": "|n_{1}S\\rangle=|61S\\rangle",
+      "translation": "|n_{1}S\\rangle=|61S\\rangle",
+      "confidence": "high",
+      "asset": "assets/e007.png",
+      "bbox": [
+        254.36,
+        296.57,
+        311.77,
+        307.4
+      ],
+      "display": false,
+      "reading_order": 9
+    },
+    {
+      "id": "E008",
+      "kind": "equation",
+      "section": "sec-setup",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "C001",
+      "source_number": null,
+      "original": "\\sqrt{2}",
+      "translation": "\\sqrt{2}",
+      "confidence": "high",
+      "asset": "assets/e008.png",
+      "bbox": [
+        210.0,
+        338.0,
+        226.0,
+        349.0
+      ],
+      "display": false,
+      "reading_order": 9
+    },
+    {
+      "id": "E009",
+      "kind": "equation",
+      "section": "sec-spectrum",
+      "pdf_page": 2,
+      "pdf_pages": [
+        2
+      ],
+      "printed_pages": [
+        2
+      ],
+      "parent": "S007",
+      "source_number": null,
+      "original": "U/h",
+      "translation": "U/h",
+      "confidence": "high",
+      "asset": "assets/e009.png",
+      "bbox": [
+        418.45,
+        701.12,
+        438.01,
+        712.49
+      ],
+      "display": false,
+      "reading_order": 11
+    },
+    {
+      "id": "E010",
+      "kind": "equation",
+      "section": "sec-spectrum",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "parent": "S007",
+      "source_number": null,
+      "original": "-C_{6}/R^{6}",
+      "translation": "-C_{6}/R^{6}",
+      "confidence": "high",
+      "asset": "assets/e010.png",
+      "bbox": [
+        104.51,
+        580.29,
+        141.94,
+        593.78
+      ],
+      "display": false,
+      "reading_order": 11
+    },
+    {
+      "id": "E011",
+      "kind": "equation",
+      "section": "sec-spectrum",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "parent": "C002",
+      "source_number": null,
+      "original": "\\Delta n=|n_{2}-n_{1}|",
+      "translation": "\\Delta n=|n_{2}-n_{1}|",
+      "confidence": "high",
+      "asset": "assets/e011.png",
+      "bbox": [
+        80.84,
+        290.13,
+        147.86,
+        300.96
+      ],
+      "display": false,
+      "reading_order": 13
+    },
+    {
+      "id": "E012",
+      "kind": "equation",
+      "section": "sec-mechanism",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "parent": "S008",
+      "source_number": null,
+      "original": "V_{dd}=[\\mathbf d_{A}\\cdot\\mathbf d_{B}-3(\\mathbf d_{A}\\cdot\\hat{\\mathbf R})(\\mathbf d_{B}\\cdot\\hat{\\mathbf R})]/(4\\pi\\epsilon_{0}R^{3})",
+      "translation": "V_{dd}=[\\mathbf d_{A}\\cdot\\mathbf d_{B}-3(\\mathbf d_{A}\\cdot\\hat{\\mathbf R})(\\mathbf d_{B}\\cdot\\hat{\\mathbf R})]/(4\\pi\\epsilon_{0}R^{3})",
+      "confidence": "high",
+      "asset": "assets/e012.png",
+      "bbox": [
+        317.0,
+        594.0,
+        563.0,
+        619.0
+      ],
+      "display": false,
+      "reading_order": 17
+    },
+    {
+      "id": "E013",
+      "kind": "equation",
+      "section": "sec-mechanism",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "parent": "S008",
+      "source_number": null,
+      "original": "H_{orb}=\\begin{pmatrix}U_{vdW}&J_{orb}/2\\\\ J_{orb}/2&U_{vdW}\\end{pmatrix}",
+      "translation": "H_{orb}=\\begin{pmatrix}U_{vdW}&J_{orb}/2\\\\ J_{orb}/2&U_{vdW}\\end{pmatrix}",
+      "confidence": "high",
+      "asset": "assets/e013.png",
+      "bbox": [
+        316.0,
+        700.0,
+        432.0,
+        727.0
+      ],
+      "display": true,
+      "reading_order": 17
+    },
+    {
+      "id": "E014",
+      "kind": "equation",
+      "section": "sec-mechanism",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S008",
+      "source_number": null,
+      "original": "H_{spin}=\\begin{pmatrix}U_{vdW}(\\theta)-J_{z}(\\theta)/4&J_{xy}(\\theta)/2\\\\ J_{xy}(\\theta)/2&U_{vdW}(\\theta)-J_{z}(\\theta)/4\\end{pmatrix}",
+      "translation": "H_{spin}=\\begin{pmatrix}U_{vdW}(\\theta)-J_{z}(\\theta)/4&J_{xy}(\\theta)/2\\\\ J_{xy}(\\theta)/2&U_{vdW}(\\theta)-J_{z}(\\theta)/4\\end{pmatrix}",
+      "confidence": "high",
+      "asset": "assets/e014.png",
+      "bbox": [
+        53.0,
+        100.0,
+        279.0,
+        124.5
+      ],
+      "display": true,
+      "reading_order": 17
+    },
+    {
+      "id": "E015",
+      "kind": "equation",
+      "section": "sec-mechanism",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S008",
+      "source_number": null,
+      "original": "J_{orb}=2\\langle nS,\\uparrow;(n+\\Delta n)S,\\downarrow|H|(n+\\Delta n)S,\\uparrow;nS,\\downarrow\\rangle",
+      "translation": "J_{orb}=2\\langle nS,\\uparrow;(n+\\Delta n)S,\\downarrow|H|(n+\\Delta n)S,\\uparrow;nS,\\downarrow\\rangle",
+      "confidence": "high",
+      "asset": "assets/e015.png",
+      "bbox": [
+        53.0,
+        184.0,
+        300.0,
+        207.0
+      ],
+      "display": false,
+      "reading_order": 17
+    },
+    {
+      "id": "E016",
+      "kind": "equation",
+      "section": "sec-mechanism",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S008",
+      "source_number": null,
+      "original": "J_{xy}=2\\langle nS,\\uparrow;(n+\\Delta n)S,\\downarrow|H|nS,\\downarrow;(n+\\Delta n)S,\\uparrow\\rangle",
+      "translation": "J_{xy}=2\\langle nS,\\uparrow;(n+\\Delta n)S,\\downarrow|H|nS,\\downarrow;(n+\\Delta n)S,\\uparrow\\rangle",
+      "confidence": "high",
+      "asset": "assets/e016.png",
+      "bbox": [
+        53.3,
+        207.73,
+        274.5,
+        220.07
+      ],
+      "display": false,
+      "reading_order": 17
+    },
+    {
+      "id": "E017",
+      "kind": "equation",
+      "section": "sec-mechanism",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S008",
+      "source_number": null,
+      "original": "J_{xy}(0)/J_{xy}(\\pi/2)=4",
+      "translation": "J_{xy}(0)/J_{xy}(\\pi/2)=4",
+      "confidence": "high",
+      "asset": "assets/e017.png",
+      "bbox": [
+        205.55,
+        339.37,
+        299.89,
+        351.57
+      ],
+      "display": false,
+      "reading_order": 17
+    },
+    {
+      "id": "E018",
+      "kind": "equation",
+      "section": "sec-mechanism",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S008",
+      "source_number": null,
+      "original": "J_{z}(0)/J_{xy}(0)=-1/2",
+      "translation": "J_{z}(0)/J_{xy}(0)=-1/2",
+      "confidence": "high",
+      "asset": "assets/e018.png",
+      "bbox": [
+        182.5,
+        482.7,
+        279.33,
+        495.03
+      ],
+      "display": false,
+      "reading_order": 17
+    },
+    {
+      "id": "E019",
+      "kind": "equation",
+      "section": "sec-mechanism",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S008",
+      "source_number": null,
+      "original": "J_{z}(\\pi/2)/J_{xy}(\\pi/2)=4",
+      "translation": "J_{z}(\\pi/2)/J_{xy}(\\pi/2)=4",
+      "confidence": "high",
+      "asset": "assets/e019.png",
+      "bbox": [
+        53.3,
+        494.79,
+        154.9,
+        506.99
+      ],
+      "display": false,
+      "reading_order": 17
+    },
+    {
+      "id": "E020",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "d\\rho/dt=-i[H,\\rho]+L[\\rho]",
+      "translation": "d\\rho/dt=-i[H,\\rho]+L[\\rho]",
+      "confidence": "high",
+      "asset": "assets/e020.png",
+      "bbox": [
+        339.3,
+        485.8,
+        454.34,
+        497.29
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E021",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "|s_{A}\\rangle\\otimes|s_{B}\\rangle",
+      "translation": "|s_{A}\\rangle\\otimes|s_{B}\\rangle",
+      "confidence": "high",
+      "asset": "assets/e021.png",
+      "bbox": [
+        376.74,
+        509.71,
+        428.58,
+        522.04
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E022",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "s_{i}\\in\\{g_{i},r_{i}\\}",
+      "translation": "s_{i}\\in\\{g_{i},r_{i}\\}",
+      "confidence": "high",
+      "asset": "assets/e022.png",
+      "bbox": [
+        465.68,
+        509.71,
+        523.08,
+        522.04
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E023",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "|\\psi(0)\\rangle=|g_{A}\\rangle\\otimes|g_{B}\\rangle",
+      "translation": "|\\psi(0)\\rangle=|g_{A}\\rangle\\otimes|g_{B}\\rangle",
+      "confidence": "high",
+      "asset": "assets/e023.png",
+      "bbox": [
+        376.12,
+        533.62,
+        477.37,
+        545.95
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E024",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "P_{rr}(t)=\\langle n_{1}n_{2}\\rangle(t)",
+      "translation": "P_{rr}(t)=\\langle n_{1}n_{2}\\rangle(t)",
+      "confidence": "high",
+      "asset": "assets/e024.png",
+      "bbox": [
+        316.0,
+        546.0,
+        563.0,
+        570.0
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E025",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "H=H_{\\mathrm{laser}}+H_{\\mathrm{det}}+H_{\\mathrm{Zeeman}}+H_{\\mathrm{int}}",
+      "translation": "H=H_{\\mathrm{laser}}+H_{\\mathrm{det}}+H_{\\mathrm{Zeeman}}+H_{\\mathrm{int}}",
+      "confidence": "high",
+      "asset": "assets/e025.png",
+      "bbox": [
+        316.31,
+        569.62,
+        484.36,
+        581.82
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E026",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "H_{\\mathrm{laser}}=\\Omega_{A}/2\\left(|n_{1}S,\\uparrow\\rangle\\langle g_{A}|+\\mathrm{h.c.}\\right)+\\Omega_{B}/2\\left(|n_{2}S,\\downarrow\\rangle\\langle g_{B}|+\\mathrm{h.c.}\\right)",
+      "translation": "H_{\\mathrm{laser}}=\\Omega_{A}/2\\left(|n_{1}S,\\uparrow\\rangle\\langle g_{A}|+\\mathrm{h.c.}\\right)+\\Omega_{B}/2\\left(|n_{2}S,\\downarrow\\rangle\\langle g_{B}|+\\mathrm{h.c.}\\right)",
+      "confidence": "high",
+      "asset": "assets/e026.png",
+      "bbox": [
+        317.0,
+        581.0,
+        563.0,
+        607.0
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E027",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "H_{\\mathrm{det}}=\\delta_{A}N_{A}+\\delta_{B}N_{B}",
+      "translation": "H_{\\mathrm{det}}=\\delta_{A}N_{A}+\\delta_{B}N_{B}",
+      "confidence": "high",
+      "asset": "assets/e027.png",
+      "bbox": [
+        436.49,
+        605.48,
+        536.05,
+        617.69
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E028",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "N_{i}=|r_{i}\\rangle\\langle r_{i}|(i=A,B)",
+      "translation": "N_{i}=|r_{i}\\rangle\\langle r_{i}|(i=A,B)",
+      "confidence": "high",
+      "asset": "assets/e028.png",
+      "bbox": [
+        316.31,
+        617.31,
+        415.76,
+        629.64
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E029",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "\\delta_{A}=\\delta_{B}=0",
+      "translation": "\\delta_{A}=\\delta_{B}=0",
+      "confidence": "high",
+      "asset": "assets/e029.png",
+      "bbox": [
+        467.78,
+        617.44,
+        523.02,
+        629.64
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E030",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "S010",
+      "source_number": null,
+      "original": "H_{\\mathrm{int}}=n_{A}n_{B}\\,H_{\\mathrm{eff}}",
+      "translation": "H_{\\mathrm{int}}=n_{A}n_{B}\\,H_{\\mathrm{eff}}",
+      "confidence": "high",
+      "asset": "assets/e030.png",
+      "bbox": [
+        478.51,
+        653.3,
+        559.08,
+        665.51
+      ],
+      "display": false,
+      "reading_order": 23
+    },
+    {
+      "id": "E031",
+      "kind": "equation",
+      "section": "sec-spectrum",
+      "pdf_page": 3,
+      "pdf_pages": [
+        3
+      ],
+      "printed_pages": [
+        3
+      ],
+      "parent": "C003",
+      "source_number": null,
+      "original": "J(0)/U_{vdW}(0)",
+      "translation": "J(0)/U_{vdW}(0)",
+      "confidence": "high",
+      "asset": "assets/e031.png",
+      "bbox": [
+        369.62,
+        504.05,
+        427.6,
+        514.83
+      ],
+      "display": false,
+      "reading_order": 15
+    },
+    {
+      "id": "E032",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "C004",
+      "source_number": null,
+      "original": "\\Omega_{A}=\\Omega_{B}=2\\pi*2.87\\,\\mathrm{MHz}",
+      "translation": "\\Omega_{A}=\\Omega_{B}=2\\pi*2.87\\,\\mathrm{MHz}",
+      "confidence": "high",
+      "asset": "assets/e032.png",
+      "bbox": [
+        328.7,
+        381.39,
+        441.58,
+        391.82
+      ],
+      "display": false,
+      "reading_order": 21
+    },
+    {
+      "id": "E033",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "C004",
+      "source_number": null,
+      "original": "\\Omega_{A}=\\Omega_{B}=2\\pi*2.56\\,\\mathrm{MHz}",
+      "translation": "\\Omega_{A}=\\Omega_{B}=2\\pi*2.56\\,\\mathrm{MHz}",
+      "confidence": "high",
+      "asset": "assets/e033.png",
+      "bbox": [
+        328.28,
+        402.31,
+        439.93,
+        412.74
+      ],
+      "display": false,
+      "reading_order": 21
+    },
+    {
+      "id": "E034",
+      "kind": "equation",
+      "section": "sec-dynamics",
+      "pdf_page": 4,
+      "pdf_pages": [
+        4
+      ],
+      "printed_pages": [
+        4
+      ],
+      "parent": "C004",
+      "source_number": null,
+      "original": "\\sqrt{2}",
+      "translation": "\\sqrt{2}",
+      "confidence": "high",
+      "asset": "assets/e034.png",
+      "bbox": [
+        507.6,
+        422.0,
+        522.0,
+        434.0
+      ],
+      "display": false,
+      "reading_order": 21
+    }
+  ],
+  "coordinate_system": "PDF points, top-left origin. Bounding boxes are [x0,y0,x1,y1]. PDF file pages are 1-based. Unprinted page numbers are null."
+}
