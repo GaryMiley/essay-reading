@@ -1,0 +1,26 @@
+const { chromium } = require('C:/Users/31329/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs = require('fs');
+const path = require('path');
+const root = __dirname;
+(async () => {
+  const browser = await chromium.launch({headless:true, executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', args:['--disable-gpu']});
+  const page = await browser.newPage({viewport:{width:1560,height:1050},deviceScaleFactor:1});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto('file:///'+path.join(root,'reader.html').replace(/\\/g,'/'));
+  await page.screenshot({path:path.join(root,'qa_desktop.png')});
+  await page.locator('#S013').scrollIntoViewIfNeeded();
+  await page.screenshot({path:path.join(root,'qa_paragraph.png')});
+  await page.locator('#F002').scrollIntoViewIfNeeded();
+  await page.screenshot({path:path.join(root,'qa_figure.png')});
+  await page.locator('#analysis').scrollIntoViewIfNeeded();
+  await page.screenshot({path:path.join(root,'qa_analysis.png')});
+  const desktop=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,blocks:document.querySelectorAll('section.block').length,brokenImages:[...document.images].filter(i=>i.complete&&i.naturalWidth===0).length,anchors:[...document.querySelectorAll('a[href^="#"]')].map(a=>a.getAttribute('href').slice(1)).filter(id=>!document.getElementById(id))}));
+  await page.setViewportSize({width:390,height:844});
+  await page.locator('#S001').scrollIntoViewIfNeeded();
+  await page.screenshot({path:path.join(root,'qa_mobile.png')});
+  const mobile=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth}));
+  await browser.close();
+  const result={desktop,mobile,errors};
+  fs.writeFileSync(path.join(root,'qa_browser.json'),JSON.stringify(result,null,2));
+  console.log(JSON.stringify(result));
+})().catch(e=>{console.error(e);process.exit(1)});

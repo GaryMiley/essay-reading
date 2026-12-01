@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>@@title@@ · 论文精读</title>
+<style>
+:root {
+  --ink:#18242f; --sub:#556473; --navy:#173d66; --rule:#dce4eb;
+  --wash:#f4f7fa; --white:#fff; --sticky:60px;
+  --sans:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+  --serif:"Georgia","Noto Serif CJK SC","Songti SC","SimSun",serif;
+}
+* {box-sizing:border-box}
+body {margin:0;overflow-anchor:none;background:var(--white);color:var(--ink);font:15px/1.7 var(--sans)}
+a {color:var(--navy);text-decoration-color:#a4b7c9;text-underline-offset:3px}
+a:hover {text-decoration-color:currentColor}
+button {font:inherit;color:var(--navy);cursor:pointer}
+:focus-visible {outline:2px solid #2b67a2;outline-offset:3px}
+[hidden] {display:none!important}
+[id] {scroll-margin-top:calc(var(--sticky) + 20px)}
+.anchor {display:block;height:0}
+.frame {max-width:1400px;padding-inline:clamp(22px,4vw,64px);margin-inline:auto}
+.masthead {padding-block:30px 28px}
+.edition {display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:19px;color:var(--sub);font-size:13px}
+.edition .kind {color:var(--navy);font-weight:650;letter-spacing:.05em}
+.edition a {text-decoration:none}
+.masthead h1 {font:700 clamp(24px,3vw,40px)/1.3 var(--serif);letter-spacing:.01em;margin:0 0 6px;max-width:1100px}
+.masthead .subtitle {margin:0 0 13px;color:var(--navy);font:clamp(16px,1.6vw,22px)/1.35 Georgia,serif}
+.masthead .authors {color:var(--sub);margin:0;font-size:13px}
+.toolbar {position:sticky;z-index:5;top:0;background:var(--white);border-block:1px solid var(--rule)}
+.toolbar-inner {display:flex;min-height:58px;gap:12px;align-items:center;justify-content:space-between}
+.mode-group {display:inline-flex;border:1px solid var(--rule);padding:3px;gap:2px;border-radius:6px;background:var(--wash)}
+.mode-group button {background:transparent;border:0;border-radius:4px;padding:5px 13px;white-space:nowrap;font-size:13px}
+.mode-group button[aria-pressed="true"] {background:var(--navy);color:var(--white)}
+.location {font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+.nav-button {display:none;border:1px solid var(--rule);background:var(--white);border-radius:4px;padding:6px 9px;white-space:nowrap}
+.layout {display:grid;grid-template-columns:218px minmax(0,1fr);gap:clamp(24px,3.5vw,52px);padding-bottom:80px}
+.sidebar {position:sticky;top:calc(var(--sticky) + 22px);align-self:start;max-height:calc(100dvh - var(--sticky) - 38px);overflow:auto;margin-top:22px;padding-right:16px;border-right:1px solid var(--rule);scrollbar-width:thin}
+.sidebar h2 {font-size:13px;font-weight:650;letter-spacing:.04em;margin:0 0 10px;color:var(--navy)}
+.page-index {display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-bottom:24px}
+.page-index a {text-decoration:none;text-align:center;line-height:28px;border:1px solid var(--rule);border-radius:3px;font-size:13px;font-variant-numeric:tabular-nums}
+.page-index a[aria-current] {border-color:var(--navy);background:var(--navy);color:var(--white)}
+.sidebar ol {list-style:none;margin:0;padding:0 0 9px}
+.sidebar li a {display:block;padding:5px 7px 5px 9px;border-left:2px solid transparent;text-decoration:none;font-size:13px;line-height:1.45}
+.sidebar li a:hover,.sidebar li a[aria-current] {border-color:var(--navy);background:var(--wash)}
+.side-files {border-top:1px solid var(--rule);padding-top:10px;display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12px}
+main {min-width:0;padding-top:20px}
+.chapter {padding:23px 0 12px;border-bottom:1px solid var(--rule);margin:12px 0 3px}
+.chapter:first-child {padding-top:3px;margin-top:0}
+.chapter h2,.chapter h3 {font:700 clamp(18px,2vw,24px)/1.45 var(--serif);margin:0;color:#122e4b}
+.chapter h3 {font-size:17px}
+.chapter p {color:var(--sub);font:15px/1.4 Georgia,serif;margin:2px 0 0}
+.unit,.paper-figure {padding:20px 0;border-bottom:1px solid var(--rule);margin:0;min-width:0}
+.locator {display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--sub);font-size:12px;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.locator a,.reference-source a {text-decoration:none;font-family:Consolas,monospace}
+.pair {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-width:0}
+.language {min-width:0;overflow-wrap:anywhere}
+.language-label {font:600 11px/1.35 var(--sans);letter-spacing:.035em;color:var(--sub);display:block;margin-bottom:5px}
+.zh {padding-right:20px;line-height:1.85}
+.en {font:16px/1.65 Georgia,"Times New Roman",serif;border-left:1px solid var(--rule);padding-left:20px}
+.language p {margin:0 0 8px}
+.language p:last-child {margin-bottom:0}
+.interpretation {margin:14px 0 0;border-left:2px solid #7291af;padding:8px 13px 9px;background:var(--wash);font-size:14px;line-height:1.7;min-width:0}
+.interpretation h4 {font-size:13px;color:var(--navy);margin:0 0 5px}
+.interpretation p {margin:0 0 6px}
+.interpretation p:last-child {margin-bottom:0}
+.paper-figure h3 {color:#122e4b;font:700 19px/1.45 var(--serif);margin:0 0 10px}
+.figure-zoom {display:grid;justify-items:center;gap:5px;margin:0 auto 15px;width:100%;padding:12px;background:var(--white);border:1px solid var(--rule);border-radius:4px}
+.figure-zoom:hover {border-color:#7392af}
+.figure-zoom img {max-width:100%;max-height:575px;width:auto;height:auto;object-fit:contain}
+.figure-zoom span {font-size:12px;color:var(--sub)}
+figcaption .language {font-size:14px}
+.equation {margin:14px 0;padding:10px 13px 11px;border-block:1px solid var(--rule);background:#f9fbfd}
+.equation-head {display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--sub)}
+.equation-head a {font-weight:650;text-decoration:none}
+.source-button {background:var(--white);border:1px solid var(--rule);border-radius:4px;font-size:12px;padding:4px 9px}
+.source-button:hover {border-color:var(--navy)}
+.formula-scroll,.table-scroll {max-width:100%;overflow-x:auto;overflow-y:hidden}
+.formula-scroll p {margin:11px 0}
+math[display="block"] {display:block;max-width:none}
+.formula-scroll math[display="block"] {width:max-content;min-width:100%}
+.inline-scroll {display:inline-block;vertical-align:middle;max-width:100%;overflow-x:auto;overflow-y:hidden}
+.wide-content {margin:15px 0}
+.wide-content table {border-collapse:collapse;width:100%;font-size:14px}
+.wide-content th,.wide-content td {padding:8px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.wide-content th {background:var(--wash);color:var(--navy)}
+.reference {display:grid;grid-template-columns:37px minmax(0,1fr);gap:8px;border-bottom:1px solid var(--rule);padding:10px 0;overflow-wrap:anywhere}
+.reference-number {font:650 13px/1.7 var(--sans);color:var(--navy);font-variant-numeric:tabular-nums}
+.reference-source {font-size:11px;color:var(--sub);margin-bottom:2px}
+.reference p {margin:0}
+.reference-title {color:var(--sub);font-size:13px;margin-top:3px}
+.unit:target,.reference:target,.equation:target,.paper-figure:target {outline:1px solid #a0b8cf;outline-offset:5px}
+body[data-mode="zh"] .en,body[data-mode="en"] .zh {display:none}
+body[data-mode="zh"] .pair,body[data-mode="en"] .pair {grid-template-columns:minmax(0,1fr)}
+body[data-mode="zh"] .language,body[data-mode="en"] .language {padding:0;border:0;max-width:82ch}
+body[data-mode="en"] .interpretation {display:none}
+body[data-mode="zh"] .en-only,body[data-mode="en"] .zh-only,body:not([data-mode="both"]) .both-only {display:none}
+body:not([data-mode="en"]) .chapter-en-title,body:not([data-mode="en"]) .title-en-only {display:none}
+body[data-mode="en"] .chapter-zh-title,body[data-mode="en"] .chapter p {display:none}
+dialog {border:1px solid var(--rule);border-radius:6px;max-width:96vw;max-height:95dvh;overflow:auto;padding:0;background:var(--white);color:var(--ink)}
+dialog::backdrop {background:#0c1c2ed4}
+.viewer-head {display:flex;align-items:center;justify-content:space-between;gap:15px;padding:10px 15px;border-bottom:1px solid var(--rule);font-size:14px}
+.viewer-head button {border:1px solid var(--rule);border-radius:4px;background:var(--white);padding:3px 10px;white-space:nowrap}
+.viewer-body {display:grid;place-items:center;padding:12px}
+.viewer-body img {display:block;max-width:calc(96vw - 28px);max-height:calc(95dvh - 76px);object-fit:contain}
+@media(max-width:920px) {
+  .layout {grid-template-columns:minmax(0,1fr)}
+  .sidebar {display:none;position:fixed;top:var(--sticky);z-index:4;left:0;width:min(315px,88vw);padding:18px 20px;margin:0;background:var(--white);max-height:calc(100dvh - var(--sticky));border-bottom:1px solid var(--rule);box-shadow:0 8px 18px #173d6620}
+  .sidebar[data-open="true"] {display:block}
+  .nav-button {display:block}
+}
+@media(max-width:720px) {
+  .frame {padding-inline:18px}
+  .masthead {padding-block:22px 20px}
+  .edition {margin-bottom:13px;font-size:12px}
+  .pair {grid-template-columns:minmax(0,1fr)}
+  .language {padding:0}
+  .en {border-left:0;border-top:1px solid var(--rule);padding:11px 0 0;margin-top:11px}
+  body[data-mode="en"] .en {margin:0}
+  .location {display:none}
+  .toolbar-inner {justify-content:flex-start;gap:8px}
+  .mode-group button {padding-inline:8px}
+  .figure-zoom {padding:7px}
+}
+@media(max-width:370px) {.frame{padding-inline:12px}.mode-group button{padding-inline:6px}.nav-button{padding-inline:6px}}
+@media print {.toolbar,.sidebar,.source-button,.figure-zoom span{display:none!important}.layout{display:block}.frame{max-width:none;padding-inline:0}}
+</style>
+</head>
+<body data-mode="both">
+<header class="masthead frame">
+  <div class="edition"><span class="kind">论文精读</span><a href="https://arxiv.org/abs/2606.03922v1">arXiv:2606.03922v1</a><span>11 页 · 6 幅图</span></div>
+  <h1 class="zh-only">@@title@@</h1>
+  <h1 class="title-en-only" lang="en">@@en_title@@</h1>
+  <p class="subtitle both-only" lang="en">@@en_title@@</p>
+  <p class="authors">@@authors@@</p>
+</header>
+<div class="toolbar" id="toolbar">
+  <div class="toolbar-inner frame">
+    <button type="button" class="nav-button" id="nav-toggle" aria-controls="navigation" aria-expanded="false">目录</button>
+    <div class="mode-group" role="group" aria-label="阅读模式">
+      <button type="button" data-mode-button="both" aria-pressed="true">中英对照</button>
+      <button type="button" data-mode-button="zh" aria-pressed="false">只看中文</button>
+      <button type="button" data-mode-button="en" aria-pressed="false">只看英文</button>
+    </div>
+    <span class="location" id="current-page">PDF p.1</span>
+  </div>
+</div>
+<div class="layout frame">
+  <aside class="sidebar" id="navigation" aria-label="论文导航">
+    <nav aria-label="PDF 页码"><h2>PDF 页码</h2><div class="page-index">@@pages@@</div></nav>
+    <nav aria-label="章节目录"><h2>章节目录</h2><ol class="toc">@@toc@@</ol></nav>
+    <div class="side-files"><a href="paper.md">Markdown</a><a href="translation_notes.md">校对说明</a></div>
+  </aside>
+  <main id="reading">
+@@body@@
+  </main>
+</div>
+<dialog id="image-viewer" aria-labelledby="image-title">
+  <div class="viewer-head"><strong id="image-title"></strong><button id="image-close" type="button" autofocus>关闭</button></div>
+  <div class="viewer-body"><img id="image-large" alt=""></div>
+</dialog>
+<script type="application/json" id="source-crops">@@crops@@</script>
+<script>
+(() => {
+  const toolbar = document.getElementById("toolbar");
+  const nav = document.getElementById("navigation");
+  const navToggle = document.getElementById("nav-toggle");
+  const modeButtons = [...document.querySelectorAll("[data-mode-button]")];
+  const reading = document.getElementById("reading");
+  const toc = [...document.querySelectorAll(".toc a")];
+  const pageLinks = [...document.querySelectorAll("[data-pdf-page]")];
+  const positions = [...reading.querySelectorAll(".reading-position")];
+  const dialog = document.getElementById("image-viewer");
+  const large = document.getElementById("image-large");
+  const imageTitle = document.getElementById("image-title");
+  const crops = JSON.parse(document.getElementById("source-crops").textContent);
+
+  function closeNav() {
+    delete nav.dataset.open;
+    navToggle.setAttribute("aria-expanded", "false");
+  }
+  navToggle.addEventListener("click", () => {
+    if (nav.dataset.open) closeNav();
+    else {
+      nav.dataset.open = "true";
+      navToggle.setAttribute("aria-expanded", "true");
+    }
+  });
+  let selectedPage;
+  nav.addEventListener("click", event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    selectedPage = link.dataset.pdfPage;
+    closeNav();
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && nav.dataset.open) {
+      closeNav();
+      navToggle.focus();
+    }
+  });
+
+  function probeLine() {
+    return Math.max(20, toolbar.getBoundingClientRect().bottom + 18);
+  }
+  function readingPosition() {
+    const top = probeLine();
+    return positions.find(node => {
+      const rect = node.getBoundingClientRect();
+      return rect.height && rect.bottom > top;
+    });
+  }
+  function setMode(mode, preserve) {
+    const item = preserve && readingPosition();
+    const old = item && item.getBoundingClientRect();
+    const top = probeLine();
+    document.body.dataset.mode = mode;
+    modeButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.modeButton === mode)));
+    if (old && old.top < innerHeight && scrollY > 0) {
+      const next = item.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (top - old.top) / old.height));
+      const offset = old.top > top ? old.top : probeLine() - ratio * next.height;
+      window.scrollBy(0, next.top - offset);
+    }
+    updatePosition();
+  }
+  modeButtons.forEach(button => button.addEventListener("click", () => {
+    setMode(button.dataset.modeButton, true);
+    try { localStorage.setItem("reader-2606.03922v1-mode", button.dataset.modeButton); } catch {}
+  }));
+  function updatePosition() {
+    const item = readingPosition();
+    const page = item?.dataset.page || item?.closest(".unit")?.querySelector(".locator span")?.textContent || "PDF p.1";
+    document.getElementById("current-page").textContent = page;
+    const span = page.match(/PDF p\.(\d+)(?:–(\d+))?/);
+    const inRange = span && +selectedPage >= +span[1] && +selectedPage <= +(span[2] || span[1]);
+    if (!inRange) selectedPage = undefined;
+    const number = selectedPage || span?.[1];
+    for (const link of pageLinks) {
+      if (link.dataset.pdfPage === number) link.setAttribute("aria-current","location");
+      else link.removeAttribute("aria-current");
+    }
+    const line = probeLine() + 12;
+    let section;
+    for (const link of toc) {
+      if (document.getElementById(link.hash.slice(1)).getBoundingClientRect().top <= line) section = link;
+      else break;
+    }
+    for (const link of toc) {
+      if (link === section) link.setAttribute("aria-current","location");
+      else link.removeAttribute("aria-current");
+    }
+  }
+  let scheduled = false;
+  function onViewport() {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(() => { scheduled = false; updatePosition(); });
+  }
+  addEventListener("scroll", onViewport, {passive:true});
+  addEventListener("resize", onViewport);
+  addEventListener("hashchange", onViewport);
+
+  reading.addEventListener("click", event => {
+    const button = event.target.closest("[data-zoom],[data-crop]");
+    if (!button) return;
+    const asset = button.dataset.crop ? crops[button.dataset.crop] : {
+      src:button.querySelector("img").src, title:button.querySelector("img").alt
+    };
+    imageTitle.textContent = asset.title;
+    large.src = asset.src;
+    large.alt = asset.title;
+    dialog.showModal();
+  });
+  document.getElementById("image-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener("close", () => large.removeAttribute("src"));
+
+  reading.querySelectorAll("table").forEach(table => {
+    const holder = document.createElement("div");
+    holder.className = "table-scroll";
+    holder.tabIndex = 0;
+    holder.setAttribute("aria-label","表格");
+    table.before(holder);
+    holder.append(table);
+  });
+  reading.querySelectorAll('.interpretation math[display="block"]').forEach(math => {
+    const holder = document.createElement("div");
+    holder.className = "formula-scroll";
+    holder.tabIndex = 0;
+    math.before(holder);
+    holder.append(math);
+  });
+  // Wrap only formulas wider than their column. Inline formula baseline is otherwise unchanged.
+  function fitInlineMath() {
+    reading.querySelectorAll('math[display="inline"]').forEach(math => {
+      const col = math.closest(".language");
+      if (!col || math.parentElement.classList.contains("inline-scroll") || !col.clientWidth) return;
+      if (math.getBoundingClientRect().width > col.clientWidth - 10) {
+        const holder = document.createElement("span");
+        holder.className = "inline-scroll";
+        holder.tabIndex = 0;
+        math.before(holder);
+        holder.append(math);
+      }
+    });
+  }
+  new ResizeObserver(fitInlineMath).observe(reading);
+  let initial = "both";
+  try { initial = localStorage.getItem("reader-2606.03922v1-mode") || initial; } catch {}
+  if (!["both","zh","en"].includes(initial)) initial = "both";
+  setMode(initial, false);
+  fitInlineMath();
+  if (location.hash) requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
+})();
+</script>
+</body>
+</html>

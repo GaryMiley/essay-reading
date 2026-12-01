@@ -1,0 +1,339 @@
+[
+  {
+    "id": "F001",
+    "page": 3,
+    "bbox": [
+      213,
+      53,
+      363,
+      193
+    ],
+    "type": "figure",
+    "original": "Figure 1. In the geometric representation, the state of a qub it |ψ⟩ = cos θ 2 |0⟩ + eiφ sin θ 2 |1⟩ can be represented as a point on the surface of a Bloch sphere.",
+    "translation": "几何表示中，量子比特 |ψ⟩=cos(θ/2)|0⟩+e^(iφ)sin(θ/2)|1⟩ 对应 Bloch 球表面的一点。",
+    "note": "看 θ 控制两基态振幅比例，φ 控制相对相位；纯态位于球面。",
+    "title": "图 1｜Bloch 球",
+    "asset": "assets/f001.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C001"
+  },
+  {
+    "id": "F002",
+    "page": 6,
+    "bbox": [
+      158,
+      58,
+      467,
+      189
+    ],
+    "type": "figure",
+    "original": "Figure 2. Circuit diagram for the two qubit code. Encode stag e: the information contained in |ψ⟩1 is entangled with a redundancy qubit |0⟩2 to create a logical state |ψ⟩L. Error stage: during the error window (shown by the circuit e lement E), the two code qubits are potentially subject to bit-flip error s. Syndrome extraction stage: the Z1Z2 operator, controlled by the ancilla qubit A, is applied to the code qubits. The subsequent measurement o f the ancilla gives the code syndrome S.",
+    "translation": "编码阶段：|ψ⟩₁ 与冗余比特 |0⟩₂ 纠缠为 |ψ⟩_L。错误阶段：E 区域可能发生比特翻转。综合征提取：辅助比特 A 控制 Z₁Z₂ 操作；测量 A 得到综合征 S。",
+    "note": "H—受控 Z₁Z₂—H 把稳定子本征值映到辅助比特。",
+    "title": "图 2｜两比特检测电路",
+    "asset": "assets/f002.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C002"
+  },
+  {
+    "id": "F003",
+    "page": 9,
+    "bbox": [
+      148,
+      58,
+      471,
+      220
+    ],
+    "type": "figure",
+    "original": "Figure 3. The circuit diagram of the three-qubit code. Encod e stage: The information contained in a single qubit |ψ⟩ is entangled with two redundancy qubits |0⟩2 and |0⟩3 to create a logical qubit |ψ⟩L. The stabilizers Z1Z2 and Z2Z3 are measured on the logical qubit via two operations controlled on t he ancilla qubits A1 and A2 respectively. The subsequent measurement of the ancilla qubits gives a two-bit syndrome S.",
+    "translation": "将单比特 |ψ⟩ 与两个冗余比特 |0⟩₂、|0⟩₃ 纠缠为逻辑态。辅助比特 A₁、A₂ 分别控制测量 Z₁Z₂、Z₂Z₃，读出后形成两位综合征。",
+    "note": "与图 2 比较：多一次独立校验，便可定位单次 X 错误。",
+    "title": "图 3｜三比特重复码",
+    "asset": "assets/f003.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C003"
+  },
+  {
+    "id": "F004",
+    "page": 10,
+    "bbox": [
+      65,
+      58,
+      496,
+      243
+    ],
+    "type": "figure",
+    "original": "Figure 4. Circuit illustrating the structure of an [[ n, k, d]] stabilizer code. A quantum data register |ψ⟩D = |ψ1ψ2...ψk⟩ is entangled with redundancy qubits |0⟩R = |0102...0n−k⟩ via an encoding operation to create a logical qubit |ψ⟩L. After encoding, a sequence of n − k stabilizer checks Pi are performed on the register, and each result copied to an an cilla qubit Ai. The subsequent measurement of the ancilla qubits provides an m-bit syndrome.",
+    "translation": "k 比特数据寄存器 |ψ⟩_D 与 n−k 个冗余比特 |0⟩_R 经过编码形成逻辑态。之后执行 n−k 个稳定子 P_i 的测量，将各结果传给辅助比特 A_i，读出 m 位综合征。",
+    "note": "图中斜线表示一束线路；数据和冗余共 n 个比特，测量辅助比特额外计数。",
+    "title": "图 4｜一般稳定子码电路",
+    "asset": "assets/f004.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C004"
+  },
+  {
+    "id": "F005",
+    "page": 12,
+    "bbox": [
+      102,
+      58,
+      495,
+      247
+    ],
+    "type": "figure",
+    "original": "Figure 5. Circuit diagram for the four-qubit code. Encode st age: the information contained in two-qubit register |ψ⟩1 |ψ⟩2 is distributed across two redundancy qubits, |0⟩3 and |0⟩4, to create a logical state |ψ1ψ2⟩L that encodes two qubits. Syndrome extraction stage: the code stabilizers, Z1Z2Z3Z4 and X1X2X3X4, are measured on the code qubits and results copied to the ancilla qubits. The subsequent measurement of the ancil la qubits provides a two-bit syndrome S that informs of the occurrence of an error.",
+    "translation": "两比特输入 |ψ⟩₁|ψ⟩₂ 与 |0⟩₃、|0⟩₄ 一起编码，形成存储两个逻辑比特的 |ψ₁ψ₂⟩_L。随后测 Z₁Z₂Z₃Z₄ 和 X₁X₂X₃X₄，将结果读出为两位综合征。",
+    "note": "它识别错误类型，却不能确定发生位置；所以检测能力不等于纠错能力。",
+    "title": "图 5｜[[4,2,2]] 检测码",
+    "asset": "assets/f005.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C005"
+  },
+  {
+    "id": "F006",
+    "page": 15,
+    "bbox": [
+      138,
+      64,
+      460,
+      132
+    ],
+    "type": "figure",
+    "original": "Figure 6. The general procedure for active recovery in a quan tum error correction code. The logical qubit |ψ⟩L of an [[n, k, d]] stabilizer code is subject to an error process E. A generating set of stabilizers S are measured on the logical state to yield an m-bit syndrome S. This syndrome is processed by a decoder to determine the bes t recovery operation R to return the logical state to the codespace. After the recovery has be en applied, the output of the error correction cycle is RE |ψ⟩L. Double lines indicate classical information flow.",
+    "translation": "逻辑态经错误 E 后测量稳定子生成集，得到 m 位综合征 S；经典解码器由 S 决定恢复操作 R，输出 RE|ψ⟩_L。双线表示经典信息流。",
+    "note": "解码是经典推断；恢复可以实际施加门，也可在适合时更新 Pauli frame。",
+    "title": "图 6｜主动恢复的一轮纠错",
+    "asset": "assets/f006.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C006"
+  },
+  {
+    "id": "F007",
+    "page": 17,
+    "bbox": [
+      142,
+      55,
+      452,
+      166
+    ],
+    "type": "figure",
+    "original": "Figure 7. The surface code four-cycle. (a) Pictorial repres entation. The code qubits, D1 and D2, are represented by the circular nodes. The ancilla qubits, A1 and A2, are represented by the square nodes. The red and blue edges d epict controlled- X and controlled- Z operations controlled on the ancilla qubits and acting on th e code qubits. (b) An equivalent surface code four-cycle in circuit notation.",
+    "translation": "(a) 圆为数据比特 D₁、D₂，方为辅助比特 A₁、A₂。红边为受控 X，蓝边为受控 Z，均由辅助比特控制并作用于数据比特。(b) 等价电路。",
+    "note": "XX 与 ZZ 两个独立稳定子把两个数据比特固定为一个 Bell 态，没有逻辑自由度。",
+    "title": "图 7｜表面码四环",
+    "asset": "assets/f007.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C007"
+  },
+  {
+    "id": "F008",
+    "page": 18,
+    "bbox": [
+      168,
+      58,
+      422,
+      191
+    ],
+    "type": "figure",
+    "original": "Figure 8. (a) The [[5 , 1, 2]] surface code formed by tiling together four four-cycles in a square lattice. (b) Examples of error detection in the [[5 , 1, 2]] surface code. The ZD1 error on qubit D1 anti-commutes with the stabilizer measured by ancilla qubit A1. The A1 qubit is coloured red to indicate it will measured as a ‘1’. Li kewise, the XD5 error on qubit D5 is detected by the stabilizer measured by ancilla qubit A3.",
+    "translation": "(a) 四个四环拼成 [[5,1,2]] 表面码。(b) D₁ 上的 Z 错误触发 A₁ 所测稳定子，A₁ 红色表示读出 1；D₅ 上的 X 错误由 A₃ 所测稳定子检测。",
+    "note": "图注的 A₃ 正确；正文跨页写 A₄ 是笔误。",
+    "title": "图 8｜五比特表面码及检测",
+    "asset": "assets/f008.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C008"
+  },
+  {
+    "id": "F009",
+    "page": 18,
+    "bbox": [
+      168,
+      249,
+      422,
+      382
+    ],
+    "type": "figure",
+    "original": "Figure 9. The logical operators of a surface code can be define d as chains of Pauli operations that act along the boundaries of the lattice. (a) The Pauli- X logical operator ̄X = XD1 XD4 acts along the boundary along which Z-type stabilizers are measured. (b) The Pauli- Z logical operator ̄Z = ZD1 ZD2 acts along the boundary along which X-type stabilizers are measured. The two logical operators anti-commute with one anot her.",
+    "translation": "逻辑算符可由边界上的 Pauli 链定义。(a) X̄=X_D₁X_D₄ 沿 Z 校验边界；(b) Z̄=Z_D₁Z_D₂ 沿 X 校验边界。两个逻辑算符相互反对易。",
+    "note": "两条链交叉一次，因此其整体算符反对易。注意它们都与稳定子对易。",
+    "title": "图 9｜表面码逻辑算符",
+    "asset": "assets/f009.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C009"
+  },
+  {
+    "id": "F010",
+    "page": 19,
+    "bbox": [
+      190,
+      58,
+      401,
+      260
+    ],
+    "type": "figure",
+    "original": "Figure 10. A distance-three surface code with parameters [[ 13, 1, 3]]. A possible choice for the logical operators of this code would be ̄X = XD1 XD6 XD11 and ̄Z = ZD1 ZD2 ZD3 .",
+    "translation": "[[13,1,3]] 表面码。可选逻辑算符 X̄=X_D₁X_D₆X_D₁₁，Z̄=Z_D₁Z_D₂Z_D₃。",
+    "note": "13 个数据比特加 12 个图示测量辅助比特，共 25 个。与现代旋转码的 9+8=17 个区分。",
+    "title": "图 10｜距离 3 的表面码",
+    "asset": "assets/f010.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C010"
+  },
+  {
+    "id": "T001",
+    "page": 7,
+    "bbox": [
+      253,
+      139,
+      344,
+      207
+    ],
+    "type": "table",
+    "original": "Table 1. The syndrome table for the two-qubit code. The syndrome S is bit a string where each bit corresponds to the outcome of a stabilizer measurement.",
+    "translation": "每一位综合征对应一个稳定子测量结果。",
+    "note": "I→0；X₁→1；X₂→1；X₁X₂→0。两次翻转会漏检。",
+    "title": "表 1｜两比特码综合征",
+    "asset": "assets/t001.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C011"
+  },
+  {
+    "id": "T002",
+    "page": 9,
+    "bbox": [
+      198,
+      332,
+      400,
+      401
+    ],
+    "type": "table",
+    "original": "Table 2. The syndrome table for all bit-flip erros on the three qubit code. The syndrome S is a two-bit string formed by concatenating the results of the two stabilizer measurements.",
+    "translation": "三比特码所有比特翻转的综合征。两位结果按两个稳定子测量的顺序拼接。",
+    "note": "I→00；X₁→10；X₂→11；X₃→01；X₁X₂→01；X₂X₃→10；X₁X₃→11；X₁X₂X₃→00。",
+    "title": "表 2｜三比特码综合征",
+    "asset": "assets/t002.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C012"
+  },
+  {
+    "id": "T003",
+    "page": 13,
+    "bbox": [
+      162,
+      91,
+      435,
+      160
+    ],
+    "type": "table",
+    "original": "Table 3. The syndrome table for the [[4 , 2, 2]] code for all single-qubit X-, Z- and Y -errors.",
+    "translation": "[[4,2,2]] 码全部单比特 X、Z、Y 错误的综合征。",
+    "note": "i=1,2,3,4 时均有 X_i→10、Z_i→01、Y_i→11；无法仅凭综合征区分位置。",
+    "title": "表 3｜[[4,2,2]] 单错综合征",
+    "asset": "assets/t003.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C013"
+  },
+  {
+    "id": "T004",
+    "page": 16,
+    "bbox": [
+      208,
+      110,
+      390,
+      238
+    ],
+    "type": "table",
+    "original": "Table 4. The syndrome table for single-qubit X- and Z-errors on the nine-qubit code. The nine-qubit code is a degenerate code, as certain Z-errors share the same syndrome.",
+    "translation": "九比特码单比特 X 与 Z 错误综合征。某些 Z 错误共享综合征，因此该码是简并码。",
+    "note": "X₁…X₉：10000000、11000000、01000000、00100000、00110000、00010000、00001000、00001100、00000100。Z₁…Z₃：00000010；Z₄…Z₆：00000011；Z₇…Z₉：00000001。",
+    "title": "表 4｜Shor 码单错综合征",
+    "asset": "assets/t004.png",
+    "confidence": "visually checked PDF crop",
+    "caption_id": "C014"
+  },
+  {
+    "id": "AFC1",
+    "page": 27,
+    "bbox": [
+      229,
+      581,
+      380,
+      617
+    ],
+    "type": "appendix_circuit",
+    "original": "附录 C.1：先 Z 后 X 的单比特电路",
+    "translation": "附录 C.1：先 Z 后 X 的单比特电路",
+    "note": "原始电路裁图；相邻正文已提供中英文对照。",
+    "title": "附录 C.1：先 Z 后 X 的单比特电路",
+    "asset": "assets/afc1.png",
+    "confidence": "PDF crop"
+  },
+  {
+    "id": "AFC2",
+    "page": 28,
+    "bbox": [
+      244,
+      216,
+      365,
+      279
+    ],
+    "type": "appendix_circuit",
+    "original": "附录 C.2：X₁X₂ 作用于 |00⟩",
+    "translation": "附录 C.2：X₁X₂ 作用于 |00⟩",
+    "note": "原始电路裁图；相邻正文已提供中英文对照。",
+    "title": "附录 C.2：X₁X₂ 作用于 |00⟩",
+    "asset": "assets/afc2.png",
+    "confidence": "PDF crop"
+  },
+  {
+    "id": "AFC3",
+    "page": 28,
+    "bbox": [
+      258,
+      350,
+      350,
+      413
+    ],
+    "type": "appendix_circuit",
+    "original": "附录 C.3：受控 G 门",
+    "translation": "附录 C.3：受控 G 门",
+    "note": "原始电路裁图；相邻正文已提供中英文对照。",
+    "title": "附录 C.3：受控 G 门",
+    "asset": "assets/afc3.png",
+    "confidence": "PDF crop"
+  },
+  {
+    "id": "AFC4",
+    "page": 28,
+    "bbox": [
+      215,
+      498,
+      390,
+      551
+    ],
+    "type": "appendix_circuit",
+    "original": "附录 C.3：CNOT 的两种记号",
+    "translation": "附录 C.3：CNOT 的两种记号",
+    "note": "原始电路裁图；相邻正文已提供中英文对照。",
+    "title": "附录 C.3：CNOT 的两种记号",
+    "asset": "assets/afc4.png",
+    "confidence": "PDF crop"
+  },
+  {
+    "id": "AFC5",
+    "page": 28,
+    "bbox": [
+      233,
+      641,
+      376,
+      677
+    ],
+    "type": "appendix_circuit",
+    "original": "附录 C.4：H 后测量的随机数电路",
+    "translation": "附录 C.4：H 后测量的随机数电路",
+    "note": "原始电路裁图；相邻正文已提供中英文对照。",
+    "title": "附录 C.4：H 后测量的随机数电路",
+    "asset": "assets/afc5.png",
+    "confidence": "PDF crop"
+  }
+]

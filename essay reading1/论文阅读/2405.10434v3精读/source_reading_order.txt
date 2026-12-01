@@ -1,0 +1,1445 @@
+=== PAGE 1 ===
+Circuit-based leakage-to-erasure conversion in a neutral atom quantum processor
+Matthew N. H. Chow, 1, 2, 3, ∗ Vikas Buchemmavari,2, 3, † Sivaprasad Omanakuttan, 2, 3
+Bethany J. Little, 1 Saurabh Pandey, 1 Ivan H. Deutsch, 2, 3 and Yuan-Yu Jau 1, 2, 3
+1Sandia National Laboratories, Albuquerque, New Mexico 87123, USA
+2Center for Quantum Information and Control (CQuIC),
+University of New Mexico, Albuquerque, NM 87131, USA
+3Department of Physics and Astronomy, University of New Mexico, Albuquerque, NM 87131, USA
+Atom loss errors are a major limitation of current state-of-the-art neutral-atom quantum com-
+puters and pose a significant challenge for scalable systems. In a quantum processor with cesium
+atoms, we demonstrate proof-of-principle circuit-based conversion of this form of leakage error to
+erasure errors via Leakage Detection Units (LDUs), which nondestructively map information about
+the presence or absence of the qubit onto the state of an ancilla. We benchmark the performance
+of the LDU using a three-outcome low-loss state detection method and find that the LDU detects
+atom-loss errors with ≈ 93.4% accuracy, limited by technical imperfections of our apparatus. We
+further compile and execute a SWAP LDU, wherein the roles of the original data atom and an-
+cilla atom are exchanged under the action of the LDU, providing “free refilling” of atoms in the
+case of atom loss. This circuit-based leakage-to-erasure error conversion is a critical component of
+a neutral-atom quantum processor where the quantum information may significantly outlive the
+lifetime of any individual atom in the quantum register. Finally, we demonstrate that LDUs may
+also be used to handle other forms of leakage errors where population moves to states outside of the
+computational subspace.
+I. INTRODUCTION
+Neutral atoms have seen tremendous progress recently
+as a viable platform for quantum computation [1–13].
+The ease with which the system can be scaled to many
+qubits, combined with parallel gate control and mid-
+circuit reconfigurability result in a flexible platform, with
+strong potential for realizing fault tolerant quantum com-
+putation [14–17]. Leakage out of the computational
+subspace, however, especially by loss of the constituent
+atoms, is currently a substantial limitation in state-of-
+the-art systems [18, 19] and remains a significant obsta-
+cle to the long-term prospects. Some degree of atom
+loss is inevitable in any sufficiently long quantum circuit
+due to the shallow trap depth and finite vacuum lifetime.
+Transport of atoms for logic operations in the course of a
+circuit and trap shutoffs during entangling gates are also
+expected to result in atom heating and atom loss. Ad-
+ditionally, other forms of leakage to states outside of the
+computational subspace are expected from finite Ryd-
+berg state lifetime effects and off-resonant scattering from
+the trapping laser and possibly single-qubit lasers. Leak-
+age errors are difficult to correct in a fault tolerant way
+and generally require significant overhead [20, 21]. Even
+if leakage errors only constitute a modest fraction of total
+errors, they can reduce fault-tolerance thresholds to zero
+unless leakage reduction techniques are employed [21].
+To deal with leakage errors in neutral-atom platforms,
+protocols have been proposed [15–17] using hardware-
+∗ mchow@unm.edu; These authors contributed equally to this
+work
+† bsdvikas@unm.edu; These authors contributed equally to this
+work
+specific methods [16, 22] or circuit methods [15]. In
+alkaline-earth-like atom encodings, some pathways that
+lead to leakage errors have been successfully detected
+by leveraging the particular level structure of these
+atoms [19, 23]. Detecting leakage errors converts them
+into an erasure errors, which are easier to handle than
+generic unknown errors [16, 24]. However, no experiment
+to-date has demonstrated coherence-preserving detection
+of atom-loss type leakage errors.
+In the absence of such hardware-specific techniques,
+circuit-based methods, such as Leakage Detection Units
+(LDUs) and Leakage Reduction Units (LRUs), may be
+used to detect or reduce (without detecting) leakage er-
+rors [25, 26]. LDUs map the bit of information specifying
+whether a data atom is within the qubit subspace or not
+onto the 0/1 states of an ancilla qubit, and do so without
+disturbing the information in the data qubit in the case
+of no leakage. These circuit-based approaches to leakage
+errors have been previously demonstrated in other hard-
+ware such as trapped ions and superconducting qubits
+[27–31]. While thresholds for common codes (e.g., the
+toric code) drop to zero is the presence of uncorrected
+leakage, finite thresholds exist when LDUs or LRUs are
+inserted [20, 21, 32].
+In this work, we study the application of LDUs for
+neutral atoms and perform proof-of-principle demonstra-
+tions of their experimental implementation whereby we
+successfully detect leakage while preserving the coherence
+of the data qubit. The objectives of an LDU are twofold:
+1) detect whether or not some data atom is present and
+in the computational subspace, and 2) do so in a way
+that preserves the information in that data atom. In
+this work, our qubit states are the “clock-state” Zeeman
+sublevels in the hyperfine ground-state manifold of ce-
+sium atoms in optical tweezers. For hyperfine ground
+arXiv:2405.10434v3  [quant-ph]  16 Dec 2024
+=== PAGE 2 ===
+2
+state qubits in alkali atoms, there are three major path-
+ways for the atom to leak out of the computational space
+(see Fig. 1). The first is atom loss from the trap due
+to background gas collisions, heating after many gates or
+movement operations, and failure of recapture after the
+traps are turned off during entangling operations. The
+second is Rydberg-leakage, where the population is unin-
+tentionally left behind in a Rydberg state after entangling
+operations, either due to coherent over-rotations or black-
+body induced transitions to nearby Rydberg states. The
+third leakage mechanism is so-called hyperfine-leakage
+into non-qubit Zeeman sublevels of the hyperfine ground
+manifold due to decay from excited states. Our objective
+is to demonstrate the detection of leakage via these three
+pathways with a circuit that preserves the coherence of
+the data atom.
+In Sec. II we describe the major leakage pathways in
+detail and show how they can be accounted for and de-
+tected using LDUs. This is achieved by turning Rydberg
+leakage into atom loss via the repulsive force of the trap
+for population left behind in a Rydberg state (Rydberg
+anti-trapping) and by using two-qubit gates that are sen-
+sitive to the choice of Zeeman sublevel. We perform a
+proof-of-principle demonstration of the standard LDU,
+showing that the state of an ancilla atom correctly labels
+the presence or absence of a data atom within the qubit
+subspace without disturbing the information in the data
+atom. Then in Sec. III we discuss how this LDU can
+be modified for neutral-atom platforms to provide “free
+refilling” of atoms by performing a SWAP. We further
+implement a teleportation-based version of the SWAP
+LDU, which has only one entangling gate and free refill-
+ing capability.
+These demonstrations are made possible by a three-
+outcome measurement protocol (explained below in
+Sec. I A), which retains the atom in the trap after de-
+tection and can projectively detect atom loss by direct
+measurement, allowing us to benchmark the performance
+of the LDUs [33–35]. We also explore the benefits that
+three-outcome measurements confer upon LDUs. In the
+absence of the three-outcome measurement capability,
+the circuits presented here may still be used to mitigate
+leakage errors, although in some cases they work only as
+Leakage Reduction Units (LRUs), which reduce, but do
+not detect leakage errors.
+In addition to detecting leakage errors, we show that
+the SWAP LDU provides a potential strategy for mid-
+circuit mitigation of atom heating and its resulting dele-
+terious effects on atom loss and gate fidelity. For long
+circuits on this platform, heating of atoms will gener-
+ally result from repeated applications of entangling gates
+(during which the optical tweezer trap is typically turned
+off and then atoms are recaptured) and from transport
+to rearrange the atomic configuration [36, 37]. As the
+SWAP LDU replaces a data atom with a “fresh” cold
+ancilla atom, it is a powerful tool for maintaining a full,
+cold quantum register of data carriers by swapping in
+new atoms at a rate commensurate with atom loss and
+heating.
+A. Methods
+The entangling gate that we use throughout this work
+is a ZZ rotation by angle θ via adiabatic Rydberg dress-
+ing [38]. In all cases, we echo the single-atom light shift
+as in Refs. [39, 40] with a global single-qubit π-pulse be-
+tween two Rydberg laser pulses. However, we use only
+the single-qubit π-pulse that performs the echo from that
+protocol, (dropping the outer π
+2 -pulses) so the three-
+pulse gate effectively performs the unitary Rzz(θ)Ry(π),
+see Fig. 6. The notation Ri(θ) is used throughout this
+work to represent rotations about Bloch-sphere axis i ∈
+{x, y, z} by angle θ according to the unitary, exp
+
+−i θ
+2 ˆσi
+
+,
+where ˆσi is a Pauli operator. Rzz(θ) is the two-qubit ana-
+log representing the unitary, exp
+
+−i θ
+2 (ˆσz ⊗ ˆσz)
+
+. From
+Bell state fidelity measurements [41–44] after 1, 5, and 9
+applications of Rzz( π
+2 )Ry(π), we estimate the two-qubit
+gate fidelity to be 0.967(+5, -7) (see Fig. 7 and Ap-
+pendix A 4) [45]. Globally-addressed single-qubit Rϕ(θ)
+rotations by angle θ about equatorial axis ϕ are driven
+with a Raman beam as in Ref. [46] with short-timescale
+(not accounting for hours-scale experiment drift) fidelity
+≈ 0.998(1) for a π-pulse, estimated from the ratio of the
+Rabi rate and exponential decay rate of the Rabi oscil-
+lations. Globally-addressed single-qubit Rz(θ) gates are
+performed virtually via a phase advance of the local os-
+cillator and are assumed to be error free. Individually-
+addressed single-qubit Rz(θ) operations are performed
+by using the trapping beams to induce a differential light
+shift [47]. These rotations are slow (tens of µs) and the
+fidelity of these operations is poor compared to the global
+single-qubit rotations, so they are used only when neces-
+sary (for individual state preparation and the teleporta-
+tion experiment).
+Independent state detection of each atom is performed
+via a low-loss state detection (LLSD) technique [48]
+where (as in Fig. 2.8 of Ref. [34]) the fluorescence from
+each trap site is coupled into an optical fiber and sent to
+a detector [33–35]. Atoms are retained in the trap with
+high probability after state detection and we perform a
+second, state-insensitive detection stage to read out the
+final presence/absence of the atom in the trap. There-
+fore, LLSD is a three-outcome measurement revealing 0,
+1, or “neither” (no atom), and we typically postselect
+against the neither condition. The neither outcome is
+able to projectively measure atom loss with high accu-
+racy and is used as a benchmark to measure the perfor-
+mance of the LDUs in this work. The combined effects of
+state preparation and measurement (SPAM) errors and
+single-qubit gate errors from a π-pulse result in a mea-
+sured single-atom SPAM fidelity of 0.990(7). Further de-
+tails on the LLSD protocol are given in Appendix A 7.
+This ≈ 1% SPAM uncertainty applies to all following re-
+sults reported in this work (reported numbers for LDU
+performance are not SPAM-corrected). Further details
+=== PAGE 3 ===
+3
+(a)
+Background collisions
+Atom present
+(initial)
+Atom absent
+(final)
+Trap turn off (b)
+ (c)
+FIG. 1: In addition to atom loss (a), we consider two other major leakage pathways (b, c) for Rydberg atoms
+considered in this work. (a) Atom loss from the tweezer may occur due to background gas collisions (as illustrated in
+the top pathway of (a)), heating (not shown), or imperfect recapture efficiency (as illustrated in the bottom pathway
+of (a)) after turning off the trap during Rydberg laser (green shaded region) operation. (b) During entangling gates,
+the population may be unintentionally left behind in the Rydberg state used for the gate ( |r⟩) and may decay to
+other Rydberg states ( |ri⟩). This is called Rydberg leakage. (c) Both Rydberg population decay and off-resonant
+scattering from Raman or trap lasers can cause so-called “hyperfine leakage” (depicted as red curved arrows) into
+non-clock ground hyperfine sublevels, either directly or through intermediate excited states. Decay into the qubit
+subspace denoted by the green rectangle is not leakage, but instead falls under depolarizing or dephasing errors.
+of the apparatus are described in previous work [35].
+Finally, we note that during the theoretical analyses of
+LDUs, we neglect the errors caused by the LDUs them-
+selves. We only consider the effects of ancilla atom loss
+errors that occur before the LDUs.
+II. STANDARD LDU WITH TWO
+ENTANGLING GATES
+We use an LDU adapted from [15, 27, 29] and originally
+proposed in [25, 26], to nondestructively map a variety of
+leakage errors (including atom loss) in a data atom onto
+the state of an ancilla atom (see Fig. 2). This “standard”
+LDU, using the equivalent of two fully-entangling gates,
+is compiled to produce the identity on both the data ( d)
+and ancilla ( a) qubits ( IdIa) in the case that no leakage
+occurred and to produce a bit flip on the ancilla ( Xa)
+if leakage had occurred on the data atom prior to the
+LDU [49]. In the following sections we show that all
+three major leakage pathways for alkali atoms (atom loss,
+Rydberg leakage, and hyperfine leakage) can be detected
+using this standard LDU while preserving the coherence
+of the data atom.
+A. Atom loss
+Since atom loss is the most dominant leakage channel
+in our system and is expected to be a critical challenge
+for neutral-atom experiments at scale, we begin by test-
+ing the LDU performance in detecting the presence of the
+data atom in the trap. We test the performance of the
+LDU against atom-loss errors by alternately preparing
+the data atom as being present or absent (in batches of
+50). We directly verify the accuracy of the LDU against
+the final measurement of atom presence in the data atom
+site via LLSD. In the runs where LLSD reads out the
+data atom as present, the state of the ancilla atom cor-
+rectly identifies atom presence in 765 /814 ≈ 94% shots
+where the ancilla atom is also retained. When the data
+atom is absent, the ancilla atom correctly identifies it
+in 919 /984 ≈ 93.4% shots where the ancilla atom is re-
+tained. Inaccuracy of the LDU result when the data atom
+is present is dominated by gate errors (primarily two-
+qubit gates), whereas atom-absent inaccuracy is a com-
+bination of gate errors and finite probability of losing the
+data atom during or after the LDU. The measured atom-
+absent accuracy of the LDU is slightly better (865/901
+≈ 96% of shots) in the case that the atom is intentionally
+prepared as absent, indicating better performance when a
+given atom-loss event is known to occur prior to the LDU
+(see appendix A 2 for full raw data). As made possible
+by a three-outcome LLSD, these results are post-selected
+for ancilla atom retention. Post-selection resulting in ex-
+clusion of a shot of the experiment due to loss of the
+ancilla occurred in 202 /2000 ≈ 10% of the total runs of
+the experiment.
+We also demonstrate that the coherence of the data
+atom is preserved after the LDU through a Ramsey ex-
+periment with the LDU inserted; see Fig. 2c. Without
+the LDU, contrast as determined by maximum likelihood
+estimation accounting for the underlying binomial distri-
+bution [23] in the Ramsey experiment is 99(-2, +1)%,
+and with the LDU inserted, the contrast is 93(3)% [50].
+The contrast reduction is consistent with our single- and
+two-qubit gate fidelities. As the entangling gate infidelity
+is estimated at 3.3(+7, -5)% (see Fig. 7), the two entan-
+gling gates of the standard LDU constitute the majority
+of the error that leads to loss in contrast.
+=== PAGE 4 ===
+4
+(a)
+|ψ⟩d • X • X |ψ⟩d
+|0⟩a X H • • H
+(b)
+|ψ⟩d Rx( π
+2 )
+Rzz( π
+2 )Ry(π) Rzz( π
+2 )Ry(π)
+Rx( π
+2 ) Z |ψ⟩d
+|0⟩a Rx( π
+2 ) Rx( π
+2 ) Z
+(c)
+/uni00000013/uni00000011/uni00000013/uni00000013/uni00000011/uni00000018/uni00000014/uni00000011/uni00000013/uni00000014/uni00000011/uni00000018/uni00000015/uni00000011/uni00000013
+/
+/uni00000013/uni00000011/uni00000013
+/uni00000013/uni00000011/uni00000015
+/uni00000013/uni00000011/uni00000017
+/uni00000013/uni00000011/uni00000019
+/uni00000013/uni00000011/uni0000001b
+/uni00000014/uni00000011/uni00000013P1
+/uni0000002f/uni00000027/uni00000038/uni00000003/uni0000004c/uni00000051/uni00000056/uni00000048/uni00000055/uni00000057/uni00000048/uni00000047
+/uni00000031/uni00000052/uni00000003/uni0000002f/uni00000027/uni00000038/uni00000003/uni0000004c/uni00000051/uni00000056/uni00000048/uni00000055/uni00000057/uni00000048/uni00000047
+FIG. 2: Standard leakage detection units (LDUs) using
+two entangling gates are composed to produce the
+identity on both the data ( d) and ancilla ( a) qubits
+(IdIa) in the case that no leakage occurred and produce
+a bit flip on the ancilla ( Xa) if leakage had occurred
+prior to the LDU. (a) The standard LDU composed of
+CZ, X, and H gates (typical native gates for neutral
+atoms) performs IdIa in the case of no leakage and Xa
+in the case that the data atom has leaked out the qubit
+subspace (wherein CZ becomes an identity). (b) A
+standard LDU compiled for our native gates, using only
+globally-addressed single-qubit gates. The LDU
+implements IdIa in the ideal case where no leakage has
+occurred and XaZa in the case where leakage has
+occurred. As a pair, the Rx pulses on the data atom
+(enclosed in dashed boxes) are optional, and do not
+change the operation of the circuit. Similarly, as the
+final Z gate on the ancilla is immediately followed by
+measurement, it is also optional. (c) A Ramsey
+coherence measurement on the data atom with (blue
+circles) and without (teal squares) insertion of the LDU
+as written in (b) demonstrates preservation of the
+quantum state of the data atom after the LDU.
+Probability of measuring the atom to be in the |1⟩ state
+(P1) is shown as a function of the phase ( ϕ) of a final
+Rϕ( π
+2 ) pulse. Uncertainty markers on datapoints are
+68% Wilson score intervals.
+|ψ⟩d Atom present accuracy Atom absent accuracy
+-y 0.940(
++7
+−8) 0.934(
++7
+−8)
++y 0.94(1) 0.93(1)
++x 0.95(1) 0.92(1)
+0 0.94(1) 0.95(1)
+1 0.92(1) 0.94(1)
+-x 0.93(1) 0.91(1)
+Average 0.938(4) 0.931(4)
+TABLE I: Standard leakage detection unit performance
+with varied input state shows that the LDU works for
+all data atom input states. The accuracy of the LDU in
+labelling the data atom presence is verified by the
+state-independent detection stage of the LLSD. When
+the data atom is present (absent) as read out by the
+LLSD, the atom present (absent) accuracy displayed in
+column 2 (column 3) is assessed as the ratio of shots
+where the ancilla state after the LDU correctly labels
+the data atom presence over the total number of shots
+where the ancilla is retained. Uncertainties reported are
+68% Wilson score intervals, reported symmetrically in
+cases were upper and lower intervals have the same
+most-significant digit.
+To confirm that the LDU is independent of input state
+of the data atom, we prepare the data atom in six dif-
+ferent input states. As our desired circuit begins with
+Rx( π
+2 ) on the ancilla atom and we wish to prepare vari-
+ous input states of the data atom, |ψ⟩d, we prepare the
+data atom along the x-, y-, or z-axis of the Bloch sphere
+without impacting the state of the ancilla by following
+an initial global Rx( π
+2 ) with a rotation by Rz(ξ) about
+the z-axis on just the data atom and then a rotation
+Ry(θ) about the y-axis globally. Results for all six input
+states are given in Table I and confirm that the protocol
+is agnostic to the input state on the data atom.
+B. Rydberg leakage
+Having demonstrated detection of atom presence with
+the standard LDU, we now turn to Rydberg state popu-
+lation leakage. Data atom population remaining in Ryd-
+berg states can still participate in entangling interactions
+with the ancilla (unlike atom loss) and lead to undesired
+outcomes for the LDUs. For example, if the data atom
+starts off in the Rydberg state used for the entangling
+gate, |r⟩, during a CZ gate [38, 51–53], the ancilla atom
+ends up in |r⟩ with finite probability, propagating the
+leakage error. For the Levine-Pichler gate [51–53] and
+the adiabatic dressing CZ-gate [38], if the two-atom ini-
+tial state is |r1⟩, the end state will be ≈ α |r1⟩ + β |1r⟩ in
+addition to a possible phase error. If the initial state is
+|r′1⟩, where |r′⟩ is a different nearby Rydberg state pop-
+ulated due to blackbody-radiation, then only a coherent
+phase error is added on the second atom [54] (also see
+concurrent work [55]). In our experiment, if we initialize
+one atom in the Rydberg state ( |r⟩), we measure with ≈
+=== PAGE 5 ===
+5
+10% probability that the other atom ends up in the Ryd-
+berg state after subsequent application of our Rzz Ry en-
+tangling gate. This interacting form of leakage [32] does
+not satisfy the “sealed two-qubit gate” requirement [21]
+and can propagate during entangling interactions.
+Since the Rydberg 64 P3/2 state used in this work is
+anti-trapped for our trap wavelength (937 nm), Rydberg
+state population errors may be naturally converted to
+atom-loss errors simply by turning on the trap [15 ? ].
+We thus convert interacting Rydberg leakage into nonin-
+teracting atom-loss leakage, which is detectable with the
+LDU. We measure the speed at which a Rydberg atom
+is ejected from the trap by promoting an atom to the
+Rydberg state with a π-pulse, holding it for a variable
+amount of time, de-exciting it with a second π-pulse, and
+measuring the probability that the atom remains in the
+trap afterwards (see Fig. 5). In our system, the survival
+drops by 1 /e in ≈ 23 µs, which is short compared to the
+Rydberg lifetime of ≈ 170 µs for the 64 P state at room
+temperature [40, 56]. Trap wavelength, strength, geome-
+try, and chosen Rydberg level all make the anti-trapping
+speed system-specific [57]. Other, typically faster, meth-
+ods of converting Rydberg population to atom loss uti-
+lize laser- or field-induced ionization [15, 19, 58]. Once
+converted to atom loss, Rydberg state population errors
+are detectable with the LDU as before. Alternate pro-
+posed methods provide for fast conversion of Rydberg
+leakage to Pauli errors [59] by pumping the population
+to a short-lived intermediate state [15, 60] or gate designs
+that prevent Rydberg leakage errors from spreading [55].
+With LLSD capability we typically postselect against
+atom-loss errors (from Rydberg anti-trapping or other-
+wise). Postselection on atom retention has been used
+to improve effective entangling gate fidelity at the ex-
+pense of postselection rate [61]. The entangling gate per-
+formance reported in this work similarly benefits from
+postselection against atom loss (and therefore Rydberg
+leakage converted to loss by anti-trapping), but we leave
+an in-depth study of this contribution to future work.
+Our techniques are also compatible with recent develop-
+ments from complementary work considering and miti-
+gating non-leakage errors induced by unwanted Rydberg
+population [55]. The degree to which remaining Ryd-
+berg population contributes to the overall infidelity of
+two-qubit gates depends on the particular gate protocol
+used and has been studied previously [13, 18, 62].
+C. Hyperfine leakage
+Finally, we test the performance of this LDU against
+hyperfine-leakage (leakage errors to other Zeeman lev-
+els in the ground state). We operate our experiment
+at 3.89 G bias magnetic field such that neighboring sub-
+levels in the ground (Rydberg) manifold are spectrally
+separated by 1 .36 MHz (7.2 MHz). Therefore, neighbor-
+ing sublevels are not expected to couple strongly to either
+the single- or two-qubit drive lasers and will be detectable
+as leakage errors via the LDU.
+Our qubit computational basis states are the
+|F = 4, mF = 0⟩ ≡ | 1⟩ and |F = 3, mF = 0⟩ ≡ | 0⟩ states
+in the 6 S1/2 electronic ground state manifold in Cs. By
+pulsing on an additional, partially-overlapped tweezer
+(generated with an additional radio-frequency tone ap-
+plied to the acousto-optic modulator) at a frequency sep-
+aration equal to the Zeeman splitting (1.36 MHz), we are
+able to locally induce coupling between neighboring Zee-
+man levels in the ground state manifold via stimulated
+Raman transitions. Although the trapping light is nom-
+inally π-polarized, which should not permit transitions
+to ∆mF ̸= 0 states, the offset in position in the trapping
+plane and polarization vortices on the sides of the tightly-
+focused beams [63] provide sufficient polarization compo-
+nents to generate leakage to mF ̸= 0 levels. Using a 40 µs
+pulse of the additional tweezer, we drive leakage out of
+the qubit level with ≈ 95.5% (95.7%) probability after
+preparing in the |0⟩ (|1⟩) state. As the leakage-inducing
+pulse simply couples all neighboring Zeeman sublevels,
+the few percent remaining population in the clock state
+after the leakage pulse is expected.
+When we use this post-leakage-inducing pulse state (a
+superposition of many mF levels within one F manifold)
+as the data atom input state to the LDU, the ancilla
+reads out that the atom has leaked in 371/415 ≈ 89%
+(355/407 ≈ 87%) shots of the experiment when prepar-
+ing in a mixture of F = 3 ( F = 4) Zeeman sublevels.
+We emphasize that these outcomes are consistent with
+(within shot-noise uncertainty of) the ideal case where
+the LDU would behave the same for non-qubit Zeeman
+sublevels as it would for an absent atom. Given the prob-
+ability of remaining within the qubit subspace after the
+leakage-inducing pulse and atom-present accuracy of the
+LDU for the qubit states, the expected outcomes in the
+ideal case would be 90% (88%) leakage identification for
+the F = 3 (F = 4) experiment. Any small remaining dis-
+crepancies in performance between LDU identification of
+Hyperfine leakage and atom-loss leakage (especially for
+the F = 4 non-qubit states) may be due to weak, off-
+resonant coupling to the Rydberg state. We leave this
+topic as a subject of further study which may be exper-
+imentally probed using shelving schemes [64, 65]. We
+note that operation at stronger bias magnetic fields may
+be required to achieve better Zeeman-state selectivity if
+the Rabi rate of the Rydberg laser is increased (as would
+be desirable for better entangling gate performance).
+III. SWAP LDUS
+For neutral-atom platforms, there may be further ad-
+vantages of LDUs that are compiled to perform a SWAP
+where the original data atom is replaced with a “fresh”
+reservoir atom in which the quantum information is now
+stored, and thus serves as the new data atom. As de-
+picted in Fig. 3, these SWAP LDUs reduce the need for
+an extra refilling step after an LDU is performed, auto-
+=== PAGE 6 ===
+6
+(a)
+|ψ⟩d • X • X |ψ⟩d
+|0⟩a X
+(b)
+|ψ⟩d •
+|0⟩a • |ψ⟩a
+time
+If 1, replace data
+Cold atom
+Hot atom
+(maybe lost)
+FIG. 3: Refilling advantages of SWAP LDUs. The data atom (red, no outline) carrying state |ψ⟩ is hot after going
+through many rounds of gates and rearrangement, and might have been lost or leaked. A fresh, cold ancilla atom
+(blue, dark outline) carrying |0⟩ is brought close to the data atom to apply an LDU. (a) In the standard LDU, the
+ancilla carries the information about the presence/absence of data atom and needs to moved away for measurement.
+If the measurement gives 1, the data atom would need to be replaced with another fresh ancilla. (b) In the SWAP
+LDU, the LDU transfers the data |ψ⟩ onto the cold ancilla atom. The old data atom is borne away for a
+measurement. If the data atom was lost, it has already been replaced by the cold ancilla, removing the need for the
+extra refilling step. In addition, the data is always transferred onto a fresh cold atom. This kind of cooling by
+replacement may reduce potential problems from increasing atom temperature in operations later in the circuit.
+matically supplying a re-initialized qubit in case of an
+atom loss. In addition, this could also allow for effec-
+tive cooling of the data carriers by replacement of atoms.
+Heating incurred by, for example, repeated entangling
+operations or non-adiabatic trap movements may then be
+effectively mitigated mid-circuit without disturbing the
+quantum information. In such a scheme, the fresh atoms
+would need to be swapped in sufficiently frequently to
+allow for high-fidelity operation of the entangling gates
+of the LDU before too much heat accumulates in any one
+atom. These LDUs could also be efficiently incorporated
+into measurement-free quantum error correction proto-
+cols [17]. SWAP LDUs of this nature have the potential
+to be a powerful tool for reaching a paradigm where the
+quantum information for a calculation significantly out-
+lives the physical lifetime of any single atom.
+In the near term, such a regime may be reached by
+loading significantly more reservoir atoms than neces-
+sary for a computation [66] and replacing the data-carrier
+atoms continuously. For longer-term applications, recent
+progress on continuous atom reloading strategies suggests
+a way to continuously replenish atoms in a quantum reg-
+ister for indefinite operation [4, 67–69].
+These prospects assume that the atom-loss probability
+increases as the data atom undergoes logic operations and
+that the ancilla atom presence probability is high after
+the LDU. While the SWAP LDU has the refilling advan-
+tages over the standard LDU, its failure rate increases
+with increasing ancilla atom-loss rate before the LDU.
+Even a single failed round of the SWAP LDU causes
+data information loss, since the original data atom is
+measured. In contrast, the standard LDU does not have
+this problem as the data atom is preserved at the end.
+Furthermore, using a three-outcome measurement with
+the standard LDU, ancilla losses can be efficiently de-
+tected allowing their deleterious effects to be suppressed
+by postselection or subsequent attempts at the LDU. In
+state-of-the-art experiments, the ancilla loading fraction
+is expected to approach unity such that ancilla losses are
+expected to be a minor problem. As long as the an-
+cilla loss rate is small, this minor disadvantage of SWAP
+LDUs is expected to be far outweighed by the advantages
+of free refilling and cooling by replacement (see Appendix
+A 5 for details).
+A. Teleportation-based SWAP LDU
+In the SWAP LDU, we can combine the second entan-
+gling gate and the following measurement into a measure-
+ment feedback gate instead, as in a one-bit teleportation
+circuit [70, 71]. This circuit has previously been used as
+an LRU that re-initializes a qubit in the computational
+subspace in the case of a leakage error, but cannot reveal
+if the leakage error occurred [20, 71]. In a quantum error
+correction setting, LRUs replace a leakage error with a
+Pauli error (in contrast, LDUs replace leakage with era-
+sure), which can then be corrected by further rounds of
+=== PAGE 7 ===
+7
+error correction.
+We consider this same circuit but with a three-outcome
+measurement instead: a 0 outcome results in the conclu-
+sion that no local operation is needed and a 1 outcome re-
+sults in a local Z operation to be applied on the new data
+atom for a successful SWAP. A “neither” measurement
+outcome reveals an atom loss, which has already been
+rectified with the new data atom carrying a |0⟩ state.
+Thus, a three-outcome measurement upgrades this LRU
+into an LDU, detecting the leakage error in addition to re-
+placing it with a Pauli error. The main advantage of this
+“Z-teleportation” version of the LDU over the previously
+discussed circuit is that it requires only one entangling
+gate instead of two at the cost of a measurement feedback
+local gate.
+In a similar vein, our LLSD is not specific to the
+Zeeman-sublevel, so hyperfine leakage errors are not de-
+tected by this version of the LDU in our experiment.
+Given the long measurement times for neutral atoms,
+this teleportation-based SWAP LDU is likely to be use-
+ful instead of the SWAP LDU with two entangling gates
+in cases where the conditional Z operator can be propa-
+gated into post-processing.
+This teleportation-based SWAP LDU requires local
+single-qubit rotations, and as we do not currently have lo-
+cal measurement capabilities, we apply the measurement-
+controlled Z gate in post processing. We test the perfor-
+mance of this circuit and find that state |0⟩ is transferred
+correctly to the ancilla atom in 597/624 = 95.7(8)% of
+experiments and the state |1⟩ is transferred correctly in
+965/1007 = 95.8(7)% of shots in which the data and an-
+cilla atoms are retained. As a baseline, when no LDU
+is performed, the data qubit reads out correctly as |0⟩
+in 98.4(3)% of shots and is read out correctly as |1⟩ in
+98.3(3)% of experiments after state preparation using the
+local z rotations, implying that only 2-3% of the error
+stems from the LDU itself for the computational basis
+states.
+Data atom loss errors are detected via LLSD in
+929/7150 ≈ 13% shots of the experiment (aggregating
+all input states). In the case that the data atom is lost,
+we find that the remaining ancilla atom is measured to
+be in |0⟩ in 396/794 ≈ 50% shots, consistent with initial-
+ization of the ancilla in |−x⟩a after the LDU in the case
+of detected leakage. We initialize in |−x⟩a instead of |0⟩a
+on the ancilla in the case of a leakage error because our
+circuit (Fig. 4b) differs from the teleportation LDU com-
+piled with CZ and H (Fig. 4a) by a local rotation that
+does not impact the logic operation of the LDU.
+More importantly, the original ancilla atom (new data
+atom) is similarly missing at the end of the computa-
+tion in 889/7150 ≈ 12.4% shots. Both atoms are lost
+in 135/7150 ≈ 1.9% shots, consistent with independent
+random loss of the two atoms. While in this experiment,
+loss of the ancilla atom is mitigated by postselection on
+ancilla atom retention, (as made possible by LLSD) this
+loss reveals a fundamental limitation of the SWAP LDU
+atom replacement method. This effect is exaggerated
+here by a technical limitation of high atom loss rate, spe-
+cific to our system. This fundamental limit is set by the
+combined loading accuracy of the ancilla atom and its
+retention probability after the LDU. For state-of-the-art
+experiments, loading accuracy approaches unity [2, 72]
+and loss probability after a single entangling gate can
+be suppressed to a conservative estimate of ≤ 0.005 [18].
+We note that initialization errors of this form have been
+studied in Ref. [32] in the context of embedding SWAP
+LRUs into a surface code, and appropriate scheduling of
+LRUs was shown to still produce a fault-tolerant imple-
+mentation.
+To check the coherence of the quantum information af-
+ter the teleportation-based LDU, we teleport a |+y⟩ and
+a |−x⟩ state and perform a phase scan of an effectively-
+local final Rϕ( π
+2 ) pulse to reveal the phase of the resulting
+superposition state on the ancilla atom; see Fig. 4. As
+the physical local rotations can only perform Rz(θ), we
+split the global Rϕ( π
+2 ) into two Rϕ( π
+4 ) pulses and apply
+a local Rz(π) on the original data qubit in-between to ef-
+fectively cancel its participation in the Rϕ gate [73] [74].
+Compared to the direct data atom measurement in the
+case of no LDU, the contrast of the resulting teleported
+state is reduced from 96(1)% to 90(2)% for the |−x⟩ state
+and from 98(1)% to 92(2)% for the |+y⟩ state.
+IV. SUMMARY AND OUTLOOK
+The experiments in this work have demonstrated
+proof-of-principle nondestructive detection of atom loss
+errors and other major leakage channels in neutral-
+atom quantum computing platforms via LDUs, convert-
+ing leakage errors into erasure errors. Rydberg leakage is
+converted to atom loss via tweezer anti-trapping and we
+choose single- and two-qubit gates that are sensitive to
+Zeeman levels, which effectively makes hyperfine-leaked
+atoms transparent to the control lasers. The LDUs can
+then detect all three major leakage pathways (atom loss,
+Rydberg leakage, and hyperfine leakage) by imprinting
+the information of qubit presence/absence onto an an-
+cilla atom.
+We benchmarked the performance of these LDUs using
+our LLSD capability, which can detect atom loss projec-
+tively. We first explored the implementation of the stan-
+dard LDU, which detects atom-loss errors with ≈ 93.4%
+accuracy. In the event of ancilla loss before the LDU,
+this LDU might give the wrong outcome but it does not
+destroy the encoded information. Furthermore, we note
+that the three-outcome measurement capability makes
+the implementation of this LDU robust against ancilla
+losses.
+Next, we considered the implementation of a SWAP-
+style LDU, which maps the qubit information onto a new
+ancilla atom. This LDU might have compiling advan-
+tages in a reconfigurable atom array, in the form of free
+refilling in case of atom-loss and cooling by replacement
+since hot data atoms may be swapped out for cold ancilla
+=== PAGE 8 ===
+8
+(a)
+|ψ⟩d • H
+|0⟩a H • H Z |ψ⟩a
+(b)
+|ψ⟩d
+Rzz( π
+2 )Rx(π)
+Ry(− π
+2 ) Rz(− π
+2 )
+|0⟩a Rx( π
+2 ) Ry(− π
+2 ) Rz(− π
+2 ) Z |ψ⟩a
+(c)
+/uni00000013/uni00000011/uni00000013/uni00000013/uni00000011/uni00000018/uni00000014/uni00000011/uni00000013/uni00000014/uni00000011/uni00000018/uni00000015/uni00000011/uni00000013
+/
+/uni00000013/uni00000011/uni00000013
+/uni00000013/uni00000011/uni00000015
+/uni00000013/uni00000011/uni00000017
+/uni00000013/uni00000011/uni00000019
+/uni00000013/uni00000011/uni0000001b
+/uni00000014/uni00000011/uni00000013P1
+| + y d
+| + y a
+| x d
+| x a
+FIG. 4: Single-qubit teleportation LDU circuits
+compiled with typical gates (a) and our native gates
+(b). (c) Probability of measuring the |1⟩ state as the
+phase (ϕ) of a final Rϕ( π
+2 ) pulse is scanned on the
+ancilla qubit (a) after teleportation of the |−x⟩ and |+y⟩
+states (circles), with the same scan on the data qubit
+(d) with no LDU for reference (squares). Uncertainty
+markers on datapoints are 68% Wilson score intervals.
+atoms. However, SWAP LDUs can destroy data-qubit
+information when ancilla atoms are lost before the LDU
+(unlike the standard LDU). Fresh ancilla losses are only
+a minor problem in state-of-the-art systems so we expect
+this disadvantage to be a minor problem when compared
+with the advantages of refilling.
+We then considered a teleportation-based version of
+the SWAP LDU which only has one entangling gate fol-
+lowed by a measurement feedback gate. This works as
+an LDU due to our three-outcome measurement but can
+still work as an LRU for a two-outcome measurement. In
+a quantum error correction setting, this LRU would still
+be a sufficient gadget to convert leakage errors to Pauli
+errors but not into erasure errors. We implement this
+LDU with a ≈ 95.7% success rate, consistent with the
+reduced number of two-qubit gates.
+The SWAP LDU is a promising approach to keeping
+a quantum register of atoms cold (and full) for long cir-
+cuits without adding undue experimental burden. Simi-
+lar to sympathetic cooling in trapped ions [75], alternate
+proposed approaches to cooling a quantum register of
+atoms without disrupting the internal state include im-
+mersion in a degenerate gas [76, 77], scattering light in
+a coherence-preserving subspace [17, 22], cavity-assisted
+cooling [78], and Rydberg-mediated phonon exchange
+[79]. These approaches may require additional complex-
+ity such as laser cooling of additional atomic species,
+presence of specific level structure, or trapping forces for
+atoms with Rydberg character. By contrast, the SWAP
+LDU is done by design with a single atomic species and
+only circuit-based control already required for a quantum
+processor. The only experimental overhead incurred is in
+the loading of additional atoms in the system, either by
+loading extra atoms before the circuit or continuously
+loading in a spatially-separated region [4]. This extra
+atom loading requirement is well within reach of current
+neutral-atom quantum processors, as repeated readout
+of a data atom using multiple ancillas (via extra atoms
+loaded before the circuit) has already been demonstrated
+in [66].
+The majority of the errors in this work stem from the
+limited fidelity of entangling gates and local addressing
+operations in our apparatus. State-of-the-art neutral-
+atom systems [18, 66, 80, 81] could realistically already
+implement these LDUs with > 97% success rate, limited
+by the combination of two-qubit gate and SPAM errors.
+With current state-of-the-art minimum SPAM and high-
+fidelity entangling gate protocols [62], LDUs could be
+performed with ≥ 99.6% accuracy. This performance is
+near or beyond previously-calculated thresholds for vari-
+ous LRU embedding schemes in, e.g., the toric code [21].
+More tailored schemes making full use of the erasure con-
+version of an LDU may have even higher thresholds [20].
+The LDUs in this work are readily compiled using typ-
+ical native gates of neutral-atom systems (e.g., CZ, H, X,
+Z) and can be composed using globally-addressed single-
+qubit rotations (as in Fig. 8a), facilitating implementa-
+tion on other experiments. Additionally, the standard
+LDUs used in this work were compiled for IdIa in the
+case of no leakage and Xa in the case of leakage sim-
+ply for the convenience of circuit and result interpreta-
+tion. The number of single-qubit gates may be reduced
+in some cases if we relax the requirements on the LDU to
+simply preserve the state information up to a local uni-
+tary and/or allow for flipped interpretation of the ancilla
+readout results. Similarly, hardware-optimized versions
+of these LDUs may be compiled to combine two entan-
+gling gates into a single gate of larger rotation angle to
+reduce the number of Rydberg laser pulses as in Fig. 8b.
+These proof-of-principle experiments demonstrate the
+potential benefits of LDUs for neutral-atom quantum
+processors. The fact that the LDU circuits presented
+here are essentially the same as LRUs that have been em-
+bedded in error correcting codes [30] shows great promise
+for the future implementation of the circuits studied here
+in such a fault-tolerant setting for neutral atoms. Fu-
+ture work includes analyzing the advantages of standard
+and SWAP LDUs under various strategies for insertion of
+LDUs, and their interplay with three-outcome measure-
+ments under realistic error models.
+=== PAGE 9 ===
+9
+ACKNOWLEDGMENTS
+We thank Anupam Mitra for helpful discussions and
+feedback during the drafting of this manuscript. We
+thank Roger Ding for helpful discussions about sympa-
+thetic cooling. We thank Jacquilyn Weeks for assistance
+in technical writing. We also thank Andrew Landahl for
+helpful discussions on leakage errors in the context of er-
+ror correction.
+This work was supported by the Laboratory Directed
+Research and Development program at Sandia National
+Laboratories, a multimission laboratory managed and
+operated by National Technology and Engineering Solu-
+tions of Sandia LLC, a wholly owned subsidiary of Hon-
+eywell International Inc. for the U.S. Department of En-
+ergy’s National Nuclear Security Administration under
+contract DE-NA0003525. This written work is authored
+by an employee of NTESS. The employee, not NTESS,
+owns the right, title and interest in and to the written
+work and is responsible for its contents. Any subjective
+views or opinions that might be expressed in the writ-
+ten work do not necessarily represent the views of the
+U.S. Government. The publisher acknowledges that the
+U.S. Government retains a non-exclusive, paid-up, irre-
+vocable, world-wide license to publish or reproduce the
+published form of this written work or allow others to
+do so, for U.S. Government purposes. The DOE will
+provide public access to results of federally sponsored re-
+search in accordance with the DOE Public Access Plan.
+SAND2024-05904O
+Appendix A: Supporting Data
+1. Rydberg state anti-trapping measurement
+Rydberg state anti-trapping speed measurement for
+the 64 P3/2 state of Cs in our tweezers is measured by
+promoting a single atom to the Rydberg state, holding it
+in the trap for a variable amount of time, de-exciting it,
+and measuring the probability that the atom is retained
+in the trap. See Fig. 5.
+/uni00000013/uni00000015/uni00000013/uni00000017/uni00000013
+/uni0000002b/uni00000052/uni0000004f/uni00000047/uni00000003/uni00000037/uni0000004c/uni00000050/uni00000048/uni00000003/uni0000000bs/uni0000000c
+/uni00000013/uni00000011/uni00000013
+/uni00000013/uni00000011/uni00000015
+/uni00000013/uni00000011/uni00000017
+/uni00000013/uni00000011/uni00000019
+/uni00000013/uni00000011/uni0000001b
+/uni00000014/uni00000011/uni00000013/uni00000036/uni00000058/uni00000055/uni00000059/uni0000004c/uni00000059/uni00000044/uni0000004f/uni00000003/uni00000033/uni00000055/uni00000052/uni00000045/uni00000044/uni00000045/uni0000004c/uni0000004f/uni0000004c/uni00000057/uni0000005c
+FIG. 5: Conversion of Rydberg state population errors
+to atom loss errors is done naturally by anti-trapping of
+atoms in the Rydberg state. Here we prepare the atom
+in the Rydberg state, hold the atom in the trap for a
+variable amount of time, and then de-excite the atom.
+Rydberg atoms are ejected from the trap after a few
+tens of µs. Uncertainty markers are 68% Wilson score
+intervals.
+2. Full shot-by-shot data for standard LDU
+For completion and clarity, we include a logic table
+with the results of the standard LDU experiment in Ta-
+ble II.
+Additionally, we provide further details on the differ-
+ence between atom loss identification accuracy of the
+standard LDU in the case of intentionally prepared ab-
+sent atoms and accidentally lost atoms. When we analyze
+the atom absent case of the standard LDU in only the in-
+stances where the data atom was intentionally prepared
+as absent, we find that the ancilla correctly reports the
+data atom as absent in 865/901 ≈ 96% of shots, slightly
+better than the aggregate result of 919/984 ≈ 93.4%.
+This indicates that when the data atom is absent prior to
+the LDU, the resulting ancilla state accuracy is slightly
+better. On the other hand, the reduction in accuracy
+overall (from contribution of the accidental losses) is in-
+dicative of atom loss errors during or after the LDU,
+=== PAGE 10 ===
+10
+Rzz( π
+4 )
+Rϕ(π)
+Rzz( π
+4 ) = Rzz( π
+2 )Rϕ(π)
+Rϕ(π)
+FIG. 6: The entangling gate used in this work is
+composed of two UV ramp pulses ( Rzz( θ
+2)) with a
+global single-qubit π pulse between, implementing the
+unitary Rzz(θ)Rϕ(π). Note that during the Rzz( π
+4 )
+pulses, additional uncalibrated single-particle phases are
+accumulated, but their contributions are removed with
+the echo pulse.
+which could allow for unknown propagation of errors af-
+ter the atom loss event. In the 83 cases where the data
+atom was initially loaded, but lost before the final read-
+out, the ancilla result reported the data atom as absent
+in 54 cases and present in 29 cases. These values are an
+indicator of when accidental atom loss is likely to occur
+in our system (before vs during or after the LDU).
+Data atom Ancilla atom Result N
+0 or 1 (present) 0 Correct present 765
+0 or 1 (present) 1 Incorrect absent 49
+0 or 1 (present) Neither (absent) Postselect against 84
+Neither (absent) 0 Incorrect present 65
+Neither (absent) 1 Correct absent 919
+Neither (absent) Neither (absent) Postselect against 118
+TABLE II: Logic table and results for standard LDU
+experiment. In a total of 1000 shots of the experiment
+each, we attempt to prepare the data atom as present
+or absent (ancilla atom always intended to be present).
+For each shot, the LLSD outcome for the data atom
+(first column) and ancilla atom (second column)
+determine the our interpretation of the result (third
+column). Total number of shots for each outcome (N)
+are tabulated in the fourth column.
+3. Entangling gate pulse sequence and unitary
+The entangling gate throughout this work is the inner
+three pulses of Ref. [39, 40]. When possible, we choose
+the phase ( ϕ) of the spin echo pulse (global single-qubit
+π-pulse) such that the circuit is first-order robust to pulse
+area errors in the single-qubit laser [82].
+4. Bell state fidelity measurement for entangling
+gate
+Data used in determining the two-qubit gate fidelity
+reported in this work is included in Fig. 7. We note that
+the fit to the parity oscillation uses Gaussian-distributed
+errors (Wald intervals), and may slightly overestimate
+contrast [66]. As discussed in the main text, these results
+include “natural” postselection against Rydberg leakage
+errors via anti-trapping and postselection against atom
+loss errors with LLSD. Fidelity (F) is assessed using pop-
+ulation measurements and parity contrast according to
+[41–44]
+F = 1
+2 (ρ00 + ρ11) + 1
+2 A, (A1)
+where A is the fitted parity contrast and ρii is the mea-
+sured population in the |ii⟩ state.
+(a)
+/uni00000013/uni00000011/uni00000013/uni00000013/uni00000011/uni00000018/uni00000014/uni00000011/uni00000013/uni00000014/uni00000011/uni00000018/uni00000015/uni00000011/uni00000013
+/
+/uni00000014/uni00000011/uni00000013
+/uni00000013/uni00000011/uni00000018
+/uni00000013/uni00000011/uni00000013
+/uni00000013/uni00000011/uni00000018
+/uni00000014/uni00000011/uni00000013
+/uni00000033/uni00000044/uni00000055/uni0000004c/uni00000057/uni0000005c
+(b)
+/uni00000013/uni00000015/uni00000017/uni00000019/uni0000001b
+/uni00000031/uni00000058/uni00000050/uni00000045/uni00000048/uni00000055/uni00000003/uni00000052/uni00000049/uni00000003/uni0000004a/uni00000044/uni00000057/uni00000048/uni00000056
+/uni00000013/uni00000011/uni0000001a/uni00000018
+/uni00000013/uni00000011/uni0000001b/uni00000013
+/uni00000013/uni00000011/uni0000001b/uni00000018
+/uni00000013/uni00000011/uni0000001c/uni00000013
+/uni00000013/uni00000011/uni0000001c/uni00000018/uni00000025/uni00000048/uni0000004f/uni0000004f/uni00000003/uni00000036/uni00000057/uni00000044/uni00000057/uni00000048/uni00000003/uni00000029/uni0000004c/uni00000047/uni00000048/uni0000004f/uni0000004c/uni00000057/uni0000005c
+FIG. 7: Bell state fidelity measurement via parity scan
+of a final Rϕ( π
+2 ) pulse and population measurements for
+1, 5, and 9 of the Rzz( π
+2 )Ry(π) gate. (a) Parity scan
+example data for 1 entangling gate applied. Displayed
+errorbars are 68% Wilson score confidence intervals.
+(b) Fidelity as a function of the number of loops is fit
+to an exponential with a decay constant of 30(5) loops.
+Errorbars are derived from 68% Wilson score intervals
+on population measurements and fitting uncertainty on
+the parity contrast.
+=== PAGE 11 ===
+11
+(a)
+|ψ⟩d H Z • X • H Z |ψ⟩d
+|0⟩a H Z • X • H Z
+(b)
+|ψ⟩d Rx( π
+2 )
+Rzz(π)Rx(π)
+Rx(− π
+2 ) Z |ψ⟩d
+|0⟩a Rx( π
+2 ) Rx(− π
+2 ) Z
+FIG. 8: Alternate versions of the LDUs. (a)
+Global-addressing only version of the standard LDU,
+using gates native to typical neutral-atom hardware.
+(b) “Hardware optimized” version of the standard LDU
+that combines two fully-entangling Rzz( π
+2 )Rϕ gates into
+a single Rzz(π)Rϕ gate to reduce the number of
+Rydberg laser pulses.
+5. LDU failure due to Ancilla loss
+Here we consider the failure rates of the LDUs due
+to ancilla atom loss before the LDU, ignoring the errors
+caused by the gates in the LDUs and measurements. A
+standard LDU cannot detect data qubit leakage in the
+event of ancilla loss. With a three-outcome measurement,
+ancilla loss can be detected, which means even though
+the LDU fails, the failure itself can be detected. With a
+two outcome measurement, we cannot detect when data
+leakage happens, but this can be circumvented by multi-
+ple rounds of LDUs. In either scenario, while the single
+round of LDU fails, the data qubit is preserved in the
+data atom, making repeated measurements possible.
+For the SWAP LDU, if the ancilla atom is missing, the
+entangling gates do not work. When the data atom is
+measured, it results in irretrievable loss of encoded in-
+formation, in addition to a new leaked data qubit. This
+could be catastrophic if ancilla loss rates are high. Since
+fresh ancilla loss rates are quite low in state-of-the-art
+systems, we expect this to be insignificant. A thorough
+analysis of this trade off in a fault-tolerance setting would
+be necessary before large scale implementations. In ad-
+dition, three outcome measurement can actively measure
+the original data atom loss while it is only inferred in a
+two-outcome measurement. This extra information could
+be useful in designing error correction decoders.
+6. Generic matrix for standard LDU
+Here we provide the process matrix for the standard
+LDU. The data atom may be in states {0, 1, ℓ}, where
+|ℓ⟩ represents leakage out of the qubit subspace. In the
+case that the data atom has not leaked, the LDU per-
+forms the identity, and in the case that the data atom
+has leaked, the LDU performs a bit flip on the ancilla.
+An unimportant phase ( ϕ) may accompany the bit flip
+and has no logical consequence on the interpretation of
+the result. See Fig. 8 for compilations of LDUs using
+global rotations for neutral atom specific gates.
+
+
+⟨00| ⟨ 01| ⟨ 10| ⟨ 11| ⟨ ℓ0| ⟨ ℓ1|
+|00⟩ 1 0 0 0
+|01⟩ 0 1 0 0
+|10⟩ 0 0 1 0
+|11⟩ 0 0 0 1
+|ℓ0⟩ 0 eiϕ
+|ℓ1⟩ e−iϕ 0
+
+
+(A2)
+7. Low-loss state detection (LLSD)
+Low-loss state detection is performed as in the fiber-
+coupled version of Ref. [35]. Fluorescence from each trap
+site is individually fiber coupled (see Fig. 2.8 of Ref. [34])
+and delivered to detectors. In the first stage of detection,
+a probe laser beam resonant with the 6 S1/2, F = 4 to
+6P3/2, F ′ = 5 transition is turned on such that the |1⟩
+qubit state scatters photons in a closed cycling transi-
+tion while the |0⟩ qubit state remains dark. In the sec-
+ond stage, a repump beam (resonant with 6 S1/2, F = 3
+to 6 P3/2, F ′ = 4) and 3D Doppler cooling beams are
+turned on alternating with the probe beam such that
+atoms that were initially in either qubit state are pumped
+into the bright manifold and scatter photons. During
+this stage, the detector is gated to be active only during
+the probe beam illumination times to avoid background
+scatter from the 3D cooling beams. In both stages, the
+bright and dark photon count distributions are separated
+by simple thresholding. If above threshold counts are de-
+tected in the first stage of detection, we infer the atom
+was in the |1⟩ state. If above threshold counts are de-
+tected in only the second stage, we infer the atom was in
+the |0⟩ state. If below threshold counts are detected in
+both stages, we infer the atom was absent.
+=== PAGE 12 ===
+12
+[1] I. H. Deutsch, G. K. Brennen, and P. S. Jessen,
+Fortschritte der Physik 48, 925–943 (2000).
+[2] D. Bluvstein, H. Levine, G. Semeghini, T. T. Wang,
+S. Ebadi, M. Kalinowski, A. Keesling, N. Maskara,
+H. Pichler, M. Greiner, V. Vuleti´ c, and M. D. Lukin,
+Nature 604, 451 (2022).
+[3] H. J. Manetsch, G. Nomura, E. Bataille, K. H. Leung,
+X. Lv, and M. Endres, “A tweezer array with 6100 highly
+coherent atomic qubits,” (2024), arXiv:2403.12021
+[quant-ph].
+[4] M. A. Norcia, H. Kim, W. B. Cairncross, M. Stone,
+A. Ryou, M. Jaffe, M. O. Brown, K. Barnes,
+P. Battaglino, T. C. Bohdanowicz, A. Brown, K. Cas-
+sella, C.-A. Chen, R. Coxe, D. Crow, J. Epstein,
+C. Griger, E. Halperin, F. Hummel, A. M. W.
+Jones, J. M. Kindem, J. King, K. Kotru, J. Lauigan,
+M. Li, M. Lu, E. Megidish, J. Marjanovic, M. Mc-
+Donald, T. Mittiga, J. A. Muniz, S. Narayanaswami,
+C. Nishiguchi, T. Paule, K. A. Pawlak, L. S. Peng,
+K. L. Pudenz, D. Rodr´ ıguez P´ erez, A. Smull, D. Stack,
+M. Urbanek, R. J. M. van de Veerdonk, Z. Vendeiro,
+L. Wadleigh, T. Wilkason, T.-Y. Wu, X. Xie, E. Zalys-
+Geller, X. Zhang, and B. J. Bloom, PRX Quantum 5,
+030316 (2024).
+[5] S. Anand, C. E. Bradley, R. White, V. Ramesh, K. Singh,
+and H. Bernien, Nature Physics (2024), 10.1038/s41567-
+024-02638-2.
+[6] B. Zhang, P. Peng, A. Paul, and J. D. Thompson, Optica
+11, 227 (2024).
+[7] J. W. Lis, A. Senoo, W. F. McGrew, F. R¨ onchen,
+A. Jenkins, and A. M. Kaufman, Phys. Rev. X 13,
+041035 (2023).
+[8] S. Ma, A. P. Burgers, G. Liu, J. Wilson, B. Zhang,
+and J. D. Thompson, Physical Review X 12 (2022),
+10.1103/physrevx.12.021028.
+[9] B. Nikolov, E. Diamond-Hitchcock, J. Bass, N. L. R.
+Spong, and J. D. Pritchard, Phys. Rev. Lett. 131,
+030602 (2023).
+[10] L. Pause, L. Sturm, M. Mittenb¨ uhler, S. Amann,
+T. Preuschoff, D. Sch¨ affner, M. Schlosser, and G. Birkl,
+Optica 11, 222 (2024).
+[11] A. Urech, I. H. A. Knottnerus, R. J. C. Spreeuw, and
+F. Schreck, Phys. Rev. Res. 4, 023245 (2022).
+[12] R. Tao, M. Ammenwerth, F. Gyger, I. Bloch, and J. Zei-
+her, Phys. Rev. Lett. 133, 013401 (2024).
+[13] A. G. Radnaev, W. C. Chung, D. C. Cole, D. Ma-
+son, T. G. Ballance, M. J. Bedalov, D. A. Belknap,
+M. R. Berman, M. Blakely, I. L. Bloomfield, P. D.
+Buttler, C. Campbell, A. Chopinaud, E. Copenhaver,
+M. K. Dawes, S. Y. Eubanks, A. J. Friss, D. M. Gar-
+cia, J. Gilbert, M. Gillette, P. Goiporia, P. Gokhale,
+J. Goldwin, D. Goodwin, T. M. Graham, C. Guttorms-
+son, G. T. Hickman, L. Hurtley, M. Iliev, E. B. Jones,
+R. A. Jones, K. W. Kuper, T. B. Lewis, M. T. Lichtman,
+F. Majdeteimouri, J. J. Mason, J. K. McMaster, J. A.
+Miles, P. T. Mitchell, J. D. Murphree, N. A. Neff-Mallon,
+T. Oh, V. Omole, C. P. Simon, N. Pederson, M. A. Perlin,
+A. Reiter, R. Rines, P. Romlow, A. M. Scott, D. Stief-
+vater, J. R. Tanner, A. K. Tucker, I. V. Vinogradov, M. L.
+Warter, M. Yeo, M. Saffman, and T. W. Noel, “A uni-
+versal neutral-atom quantum computer with individual
+optical addressing and non-destructive readout,” (2024),
+arXiv:2408.08288 [quant-ph].
+[14] D. Bluvstein, S. J. Evered, A. A. Geim, S. H. Li,
+H. Zhou, T. Manovitz, S. Ebadi, M. Cain, M. Kalinowski,
+D. Hangleiter, J. P. Bonilla Ataides, N. Maskara, I. Cong,
+X. Gao, P. Sales Rodriguez, T. Karolyshyn, G. Semegh-
+ini, M. J. Gullans, M. Greiner, V. Vuleti´ c, and M. D.
+Lukin, Nature 626, 58 (2024).
+[15] I. Cong, H. Levine, A. Keesling, D. Bluvstein, S.-T.
+Wang, and M. D. Lukin, Phys. Rev. X12, 021049 (2022).
+[16] Y. Wu, S. Kolkowitz, S. Puri, and J. D. Thompson,
+Nature communications 13, 4657 (2022).
+[17] S. Omanakuttan, V. Buchemmavari, J. A. Gross, I. H.
+Deutsch, and M. Marvian, PRX Quantum 5, 020355
+(2024).
+[18] S. J. Evered, D. Bluvstein, M. Kalinowski, S. Ebadi,
+T. Manovitz, H. Zhou, S. H. Li, A. A. Geim, T. T.
+Wang, N. Maskara, H. Levine, G. Semeghini, M. Greiner,
+V. Vuleti´ c, and M. D. Lukin, Nature622, 268 (2023).
+[19] S. Ma, G. Liu, P. Peng, B. Zhang, S. Jandura, J. Claes,
+A. P. Burgers, G. Pupillo, S. Puri, and J. D. Thompson,
+Nature 622, 279 (2023).
+[20] P. Aliferis and B. M. Terhal, Quantum Info. Comput. 7,
+139–156 (2007).
+[21] M. Suchara, A. W. Cross, and J. M. Gambetta, in 2015
+IEEE International Symposium on Information Theory
+(ISIT) (IEEE, 2015) pp. 1119–1123.
+[22] S. Omanakuttan, V. Buchemmavari, M. J. Martin, and
+I. H. Deutsch, “Coherence preserving leakage detec-
+tion and cooling in alkaline earth atoms,” (2024),
+arXiv:2410.23430 [quant-ph].
+[23] P. Scholl, A. L. Shaw, R. B.-S. Tsai, R. Finkelstein,
+J. Choi, and M. Endres, Nature 622, 273 (2023).
+[24] P. Niroula, J. Dolde, X. Zheng, J. Bringewatt, A. Ehren-
+berg, K. C. Cox, J. Thompson, M. J. Gullans,
+S. Kolkowitz, and A. V. Gorshkov, “Quantum sensing
+with erasure qubits,” (2023), arXiv:2310.01512 [quant-
+ph].
+[25] J. Preskill, in Introduction to quantum computation and
+information (World Scientific, 1998) pp. 213–269.
+[26] D. Gottesman, Stabilizer codes and quantum error cor-
+rection (California Institute of Technology, 1997).
+[27] S. A. Moses, C. H. Baldwin, M. S. Allman, R. An-
+cona, L. Ascarrunz, C. Barnes, J. Bartolotta, B. Bjork,
+P. Blanchard, M. Bohn, J. G. Bohnet, N. C. Brown,
+N. Q. Burdick, W. C. Burton, S. L. Campbell, J. P.
+Campora, C. Carron, J. Chambers, J. W. Chan, Y. H.
+Chen, A. Chernoguzov, E. Chertkov, J. Colina, J. P.
+Curtis, R. Daniel, M. DeCross, D. Deen, C. Delaney,
+J. M. Dreiling, C. T. Ertsgaard, J. Esposito, B. Estey,
+M. Fabrikant, C. Figgatt, C. Foltz, M. Foss-Feig, D. Fran-
+cois, J. P. Gaebler, T. M. Gatterman, C. N. Gilbreth,
+J. Giles, E. Glynn, A. Hall, A. M. Hankin, A. Hansen,
+D. Hayes, B. Higashi, I. M. Hoffman, B. Horning, J. J.
+Hout, R. Jacobs, J. Johansen, L. Jones, J. Karcz,
+T. Klein, P. Lauria, P. Lee, D. Liefer, S. T. Lu, D. Luc-
+chetti, C. Lytle, A. Malm, M. Matheny, B. Mathew-
+son, K. Mayer, D. B. Miller, M. Mills, B. Neyenhuis,
+L. Nugent, S. Olson, J. Parks, G. N. Price, Z. Price,
+M. Pugh, A. Ransford, A. P. Reed, C. Roman, M. Rowe,
+C. Ryan-Anderson, S. Sanders, J. Sedlacek, P. Shevchuk,
+=== PAGE 13 ===
+13
+P. Siegfried, T. Skripka, B. Spaun, R. T. Sprenkle, R. P.
+Stutz, M. Swallows, R. I. Tobey, A. Tran, T. Tran,
+E. Vogt, C. Volin, J. Walker, A. M. Zolot, and J. M.
+Pino, Phys. Rev. X 13, 041052 (2023).
+[28] Z. Chen, J. Kelly, C. Quintana, R. Barends, B. Camp-
+bell, Y. Chen, B. Chiaro, A. Dunsworth, A. G. Fowler,
+E. Lucero, E. Jeffrey, A. Megrant, J. Mutus, M. Nee-
+ley, C. Neill, P. J. J. O’Malley, P. Roushan, D. Sank,
+A. Vainsencher, J. Wenner, T. C. White, A. N. Korotkov,
+and J. M. Martinis, Phys. Rev. Lett. 116, 020501 (2016).
+[29] R. Stricker, D. Vodola, A. Erhard, L. Postler, M. Meth,
+M. Ringbauer, P. Schindler, T. Monz, M. M¨ uller, and
+R. Blatt, Nature 585, 207 (2020).
+[30] M. McEwen, D. Kafri, Z. Chen, J. Atalaya, K. J.
+Satzinger, C. Quintana, P. V. Klimov, D. Sank, C. Gid-
+ney, A. G. Fowler, F. Arute, K. Arya, B. Buckley, B. Bur-
+kett, N. Bushnell, B. Chiaro, R. Collins, S. Demura,
+A. Dunsworth, C. Erickson, B. Foxen, M. Giustina,
+T. Huang, S. Hong, E. Jeffrey, S. Kim, K. Kechedzhi,
+F. Kostritsa, P. Laptev, A. Megrant, X. Mi, J. Mu-
+tus, O. Naaman, M. Neeley, C. Neill, M. Niu, A. Paler,
+N. Redd, P. Roushan, T. C. White, J. Yao, P. Yeh,
+A. Zalcman, Y. Chen, V. N. Smelyanskiy, J. M. Martinis,
+H. Neven, J. Kelly, A. N. Korotkov, A. G. Petukhov, and
+R. Barends, Nature Communications 12, 1761 (2021).
+[31] K. C. Miao, M. McEwen, J. Atalaya, D. Kafri, L. P.
+Pryadko, A. Bengtsson, A. Opremcak, K. J. Satzinger,
+Z. Chen, P. V. Klimov, C. Quintana, R. Acharya, K. An-
+derson, M. Ansmann, F. Arute, K. Arya, A. Asfaw,
+J. C. Bardin, A. Bourassa, J. Bovaird, L. Brill, B. B.
+Buckley, D. A. Buell, T. Burger, B. Burkett, N. Bush-
+nell, J. Campero, B. Chiaro, R. Collins, P. Conner,
+A. L. Crook, B. Curtin, D. M. Debroy, S. Demura,
+A. Dunsworth, C. Erickson, R. Fatemi, V. S. Ferreira,
+L. F. Burgos, E. Forati, A. G. Fowler, B. Foxen, G. Gar-
+cia, W. Giang, C. Gidney, M. Giustina, R. Gosula,
+A. G. Dau, J. A. Gross, M. C. Hamilton, S. D. Har-
+rington, P. Heu, J. Hilton, M. R. Hoffmann, S. Hong,
+T. Huang, A. Huff, J. Iveland, E. Jeffrey, Z. Jiang,
+C. Jones, J. Kelly, S. Kim, F. Kostritsa, J. M. Kreike-
+baum, D. Landhuis, P. Laptev, L. Laws, K. Lee, B. J.
+Lester, A. T. Lill, W. Liu, A. Locharla, E. Lucero,
+S. Martin, A. Megrant, X. Mi, S. Montazeri, A. Mor-
+van, O. Naaman, M. Neeley, C. Neill, A. Nersisyan,
+M. Newman, J. H. Ng, A. Nguyen, M. Nguyen, R. Pot-
+ter, C. Rocque, P. Roushan, K. Sankaragomathi, H. F.
+Schurkus, C. Schuster, M. J. Shearn, A. Shorter,
+N. Shutty, V. Shvarts, J. Skruzny, W. C. Smith, G. Ster-
+ling, M. Szalay, D. Thor, A. Torres, T. White, B. W. K.
+Woo, Z. J. Yao, P. Yeh, J. Yoo, G. Young, A. Zal-
+cman, N. Zhu, N. Zobrist, H. Neven, V. Smelyanskiy,
+A. Petukhov, A. N. Korotkov, D. Sank, and Y. Chen,
+Nature Physics 19, 1780 (2023).
+[32] N. C. Brown, A. Cross, and K. R. Brown, in 2020 IEEE
+International Conference on Quantum Computing and
+Engineering (QCE) (IEEE Computer Society, Los Alami-
+tos, CA, USA, 2020) pp. 286–294.
+[33] A. Fuhrmanek, R. Bourgain, Y. R. P. Sortais, and
+A. Browaeys, Phys. Rev. Lett. 106, 133003 (2011).
+[34] A. Hankin, Rydberg Excitation of Single Atoms for Ap-
+plications in Quantum Information and Metrology, Ph.D.
+thesis, University of New Mexico (2015).
+[35] M. N. H. Chow, B. J. Little, and Y.-Y. Jau, Phys. Rev.
+A 108, 032407 (2023).
+[36] T. A. Savard, K. M. O’Hara, and J. E. Thomas, Phys.
+Rev. A 56, R1095 (1997).
+[37] M. Schulz, Tightly confined atoms in optical dipole traps ,
+Ph.D. thesis, University of Innsbruck (2002).
+[38] T. Keating, R. L. Cook, A. M. Hankin, Y.-Y. Jau, G. W.
+Biedermann, and I. H. Deutsch, Phys. Rev. A 91, 012337
+(2015).
+[39] A. Mitra, M. J. Martin, G. W. Biedermann, A. M.
+Marino, P. M. Poggi, and I. H. Deutsch, Phys. Rev.
+A 101, 030301 (2020).
+[40] M. J. Martin, Y.-Y. Jau, J. Lee, A. Mitra, I. H. Deutsch,
+and G. W. Biedermann, “A Mølmer-Sørensen Gate with
+Rydberg-Dressed Atoms,” (2021), arXiv:2111.14677
+[quant-ph].
+[41] C. A. Sackett, D. Kielpinski, B. E. King, C. Langer,
+V. Meyer, C. J. Myatt, M. Rowe, Q. A. Turchette, W. M.
+Itano, D. J. Wineland, and C. Monroe, Nature 404, 256
+(2000).
+[42] K. Kim, M.-S. Chang, R. Islam, S. Korenblit, L.-M.
+Duan, and C. Monroe, Phys. Rev. Lett. 103, 120502
+(2009).
+[43] T. A. Manning, Quantum Information Processing with
+Trapped Ion Chains , Ph.D. thesis, University of Mary-
+land, College Park (2014).
+[44] C. Figgatt, A. Ostrander, N. M. Linke, K. A. Landsman,
+D. Zhu, D. Maslov, and C. Monroe, Nature 572, 368
+(2019).
+[45] For the spin echo of the entangling gate, we often choose
+to use a π-pulse about the y-axis to provide robustness to
+single-qubit pulse area errors when combined with pre-
+ceding x-axis pulses [82].
+[46] H. Levine, D. Bluvstein, A. Keesling, T. T. Wang,
+S. Ebadi, G. Semeghini, A. Omran, M. Greiner,
+V. Vuleti´ c, and M. D. Lukin, Phys. Rev. A105, 032618
+(2022).
+[47] S. Kuhr, W. Alt, D. Schrader, I. Dotsenko, Y. Mirosh-
+nychenko, A. Rauschenbeutel, and D. Meschede, Phys.
+Rev. A 72, 023406 (2005).
+[48] Sometimes LLSD is referred to as non-destructive read-
+out (NDRO) in literature. We use LLSD to avoid confu-
+sion over the term “non-destructive”, which could acci-
+dentally imply non-projective measurements. LLSD is a
+projective measurement of both the atom state and the
+atom presence in the trap.
+[49] Alternate compilations of LDUs may instead choose to
+perform the opposite logic and flip the interpretation of
+the readout result on the ancilla. We consistently use
+identity for no leakage and bit flip on the ancilla for con-
+venience.
+[50] Uncertainty reported here is where the likelihood drops
+by a factor of 2 relative to the maximum (i.e., half width
+half max) in a one-dimensional cut along the contrast
+parameter, holding the other fitting parameters fixed at
+the optimum.
+[51] H. Levine, A. Keesling, G. Semeghini, A. Omran, T. T.
+Wang, S. Ebadi, H. Bernien, M. Greiner, V. Vuleti´ c,
+H. Pichler, and M. D. Lukin, Phys. Rev. Lett. 123,
+170503 (2019).
+[52] S. Jandura and G. Pupillo, Quantum 6, 712 (2022).
+[53] A. Pagano, S. Weber, D. Jaschke, T. Pfau, F. Meinert,
+S. Montangero, and H. P. B¨ uchler, Phys. Rev. Res. 4,
+033019 (2022).
+[54] Here we assume that the state |r′⟩ is transparent to the
+Rydberg laser being used but still fully blockades the
+=== PAGE 14 ===
+14
+state |r⟩. In this case, the second atom does not undergo
+evolution during the entangling gate pulse due to the
+blockade, but the following one qubit phase cancellation
+introduces a phase error. If instead |r′⟩ does not interact
+at all with |r⟩, it falls in the category of less harmful
+leakage errors, like atom loss. In the intermediate case
+of imperfect blockade, the second atom can end in the
+Rydberg state, propagating the leakage error.
+[55] S. Jandura and G. Pupillo, “Surface code stabilizer mea-
+surements for rydberg atoms,” (2024), arXiv:2405.16621
+[quant-ph].
+[56] S. de L´ es´ eleuc, D. Barredo, V. Lienhard, A. Browaeys,
+and T. Lahaye, Phys. Rev. A 97, 053803 (2018).
+[57] R. J. P. T. de Keijzer, O. Tse, and S. J. J. M. F. Kokkel-
+mans, Physical Review A 108 (2023), 10.1103/phys-
+reva.108.023122.
+[58] I. S. Madjarov, J. P. Covey, A. L. Shaw, J. Choi, A. Kale,
+A. Cooper, H. Pichler, V. Schkolnik, J. R. Williams, and
+M. Endres, Nature Physics 16, 857 (2020).
+[59] Any non-leakage error can be written as a linear combi-
+nation of Paulis, which means all non-leakage errors are
+effectively Pauli errors for error correction purposes.
+[60] D. Hayes, D. Stack, B. Bjork, A. C. Potter, C. H. Bald-
+win, and R. P. Stutz, Phys. Rev. Lett. 124, 170501
+(2020).
+[61] T. Noel, VP for Quantum Computing, Infleqtion (private
+communication) (2024).
+[62] K. McInroy, N. Pearson, and J. D. Pritchard, “Bench-
+marking the algorithmic performance of near-term neu-
+tral atom processors,” (2024), arXiv:2402.02127 [quant-
+ph].
+[63] J. D. Thompson, T. G. Tiecke, A. S. Zibrov, V. Vuleti´ c,
+and M. D. Lukin, Phys. Rev. Lett. 110, 133001 (2013).
+[64] T. M. Graham, L. Phuttitarn, R. Chinnarasu, Y. Song,
+C. Poole, K. Jooya, J. Scott, A. Scott, P. Eichler, and
+M. Saffman, Phys. Rev. X 13, 041051 (2023).
+[65] V. Buchemmavari, S. Omanakuttan, Y.-Y. Jau, and
+I. Deutsch, Phys. Rev. A 109, 012615 (2024).
+[66] R. Finkelstein, R. B.-S. Tsai, X. Sun, P. Scholl, S. Di-
+rekci, T. Gefen, J. Choi, A. L. Shaw, and M. Endres,
+Nature 634, 321 (2024).
+[67] K. Singh, S. Anand, A. Pocklington, J. T. Kemp, and
+H. Bernien, Phys. Rev. X 12, 011040 (2022).
+[68] C.-C. Chen, S. Bennetts, and F. Schreck, in Advances
+in Atomic, Molecular, and Optical Physics , Advances In
+Atomic, Molecular, and Optical Physics, Vol. 72, edited
+by L. F. DiMauro, H. Perrin, and S. F. Yelin (Academic
+Press, 2023) pp. 361–430.
+[69] F. Gyger, M. Ammenwerth, R. Tao, H. Timme, S. Sni-
+girev, I. Bloch, and J. Zeiher, Phys. Rev. Res. 6, 033104
+(2024).
+[70] X. Zhou, D. W. Leung, and I. L. Chuang, Phys. Rev. A
+62, 052316 (2000).
+[71] A. G. Fowler, Phys. Rev. A 88, 042308 (2013).
+[72] A. L. Shaw, Z. Chen, J. Choi, D. K. Mark, P. Scholl,
+R. Finkelstein, A. Elben, S. Choi, and M. Endres, Nature
+628, 71 (2024).
+[73] A. L. Shaw, R. Finkelstein, R. B.-S. Tsai, P. Scholl, T. H.
+Yoon, J. Choi, and M. Endres, Nature Physics 20, 195
+(2024).
+[74] Note that a final, local Rz(π) pulse is generally needed,
+but omitted here as it is followed by a measurement.
+[75] M. D. Barrett, B. DeMarco, T. Schaetz, V. Meyer,
+D. Leibfried, J. Britton, J. Chiaverini, W. M. Itano,
+B. Jelenkovi´ c, J. D. Jost, C. Langer, T. Rosenband, and
+D. J. Wineland, Phys. Rev. A 68, 042302 (2003).
+[76] N. Spethmann, F. Kindermann, S. John, C. Weber,
+D. Meschede, and A. Widera, Phys. Rev. Lett. 109,
+235301 (2012).
+[77] A. J. Daley, P. O. Fedichev, and P. Zoller, Phys. Rev. A
+69, 022306 (2004).
+[78] A. Griessner, D. Jaksch, and P. Zoller, Journal of
+Physics B: Atomic, Molecular and Optical Physics 37,
+1419 (2004).
+[79] R. Belyansky, J. T. Young, P. Bienias, Z. Eldredge, A. M.
+Kaufman, P. Zoller, and A. V. Gorshkov, Phys. Rev.
+Lett. 123, 213603 (2019).
+[80] A. Cao, W. J. Eckner, T. Lukin Yelin, A. W. Young,
+S. Jandura, L. Yan, K. Kim, G. Pupillo, J. Ye, N. Dark-
+wah Oppong, and A. M. Kaufman, Nature 634, 315
+(2024).
+[81] M. Peper, Y. Li, D. Y. Knapp, M. Bileska, S. Ma, G. Liu,
+P. Peng, B. Zhang, S. P. Horvath, A. P. Burgers, and
+J. D. Thompson, “Spectroscopy and modeling of 171yb
+rydberg states for high-fidelity two-qubit gates,” (2024),
+arXiv:2406.01482 [physics.atom-ph].
+[82] S. Meiboom and D. Gill, Review of Scientific Instruments
+29, 688 (1958), https://pubs.aip.org/aip/rsi/article-
+pdf/29/8/688/19287064/688 1 online.pdf.

@@ -1,0 +1,41 @@
+const {chromium}=require('C:/Users/31329/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const path=require('path');
+const fs=require('fs');
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ const page=await browser.newPage({viewport:{width:1600,height:1050},deviceScaleFactor:1});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('file:///'+path.join(__dirname,'reader.html').replaceAll('\\','/'));
+ await page.screenshot({path:path.join(__dirname,'assets','reader-preview.png')});
+ const desktop=await page.evaluate(()=>({articles:document.querySelectorAll('article.parallel').length,pages:document.querySelectorAll('.page').length,overflow:document.documentElement.scrollWidth>innerWidth,fonts:document.fonts.status}));
+ await page.locator('#jump').selectOption('page17');
+ await page.waitForTimeout(300);
+ const jump=await page.locator('#page17').evaluate(e=>({top:e.getBoundingClientRect().top,height:e.getBoundingClientRect().height}));
+ if(jump.top<0||jump.top>600)throw Error('Page jump did not show target: '+JSON.stringify(jump));
+ await page.screenshot({path:path.join(__dirname,'assets','surface-preview.png')});
+ await page.locator('#search').fill('简并');
+ await page.waitForTimeout(300);
+ const search=await page.locator('#result').innerText();
+ const visible=await page.locator('.parallel:not(.filtered-out)').count();
+ if(!visible||visible>=195)throw Error('Search did not filter');
+ await page.locator('#search').fill('');await page.waitForTimeout(300);
+ await page.locator('#toggle-en').click();
+ const hidden=await page.evaluate(()=>document.body.classList.contains('no-en'));
+ await page.locator('#toggle-en').click();
+ await page.locator('#font-up').click();
+ const size=await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--size'));
+ await page.locator('#font-down').click();
+ // Visit every lazy-loaded image, including all original pages, to verify references.
+ const imagePaths=await page.locator('img').evaluateAll(imgs=>[...new Set(imgs.map(i=>i.src))]);
+ const missing=[];
+ for(const src of imagePaths){const ok=await page.evaluate(src=>new Promise(resolve=>{const im=new Image;im.onload=()=>resolve(im.naturalWidth>0);im.onerror=()=>resolve(false);im.src=src}),src);if(!ok)missing.push(src)}
+ await page.setViewportSize({width:430,height:900});await page.goto('file:///'+path.join(__dirname,'reader.html').replaceAll('\\','/'));
+ await page.screenshot({path:path.join(__dirname,'assets','reader-mobile.png')});
+ const mobile=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,articleColumns:getComputedStyle(document.querySelector('.parallel')).gridTemplateColumns}));
+ const report={desktop,jump,search,visible,hidden,size,images:imagePaths.length,missing,mobile,errors};
+ fs.writeFileSync(path.join(__dirname,'browser_qa.json'),JSON.stringify(report,null,2));
+ console.log(JSON.stringify(report));
+ if(errors.length||missing.length||desktop.overflow||mobile.overflow||!hidden)throw Error('Reader QA failed');
+ await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});

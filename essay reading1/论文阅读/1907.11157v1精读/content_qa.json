@@ -1,0 +1,18 @@
+{
+  "body_pages_verified": 29,
+  "body_blocks": 113,
+  "reference_blocks": 82,
+  "numbered_figures": 10,
+  "tables": 4,
+  "equation_crops": 56,
+  "appendix_circuits": 5,
+  "all_asset_links_exist": true,
+  "source_pdf_hash_matches": true,
+  "four_qubit_logical_algebra": "verified",
+  "equation35_normalization": "verified",
+  "hadamard_normalization": "verified",
+  "coherent_cross_term_counterexample": {
+    "exact_acceptance": 0.8483533546735827,
+    "expression_without_cross_term": 0.9241766773367913
+  }
+}

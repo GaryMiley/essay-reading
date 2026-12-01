@@ -1,0 +1,19 @@
+{
+  "desktop": {
+    "width": 1600,
+    "scrollWidth": 1600,
+    "blocks": 146,
+    "originals": 146,
+    "translations": 146,
+    "figures": 12,
+    "brokenImages": [],
+    "columns": "462.141px 462.141px 369.719px"
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "columns": "block"
+  },
+  "links": [],
+  "errors": []
+}

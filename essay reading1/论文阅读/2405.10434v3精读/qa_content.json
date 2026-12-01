@@ -1,0 +1,14 @@
+{
+  "source_blocks": 147,
+  "bilingual_pairs": 147,
+  "body_paragraphs": 51,
+  "pages_covered": 14,
+  "figure_crops": 8,
+  "table_crops": 2,
+  "equation_crops": 2,
+  "references": 82,
+  "all_assets_exist": true,
+  "all_translations_present": true,
+  "source_hash_verified": true,
+  "zip_integrity": "OK"
+}

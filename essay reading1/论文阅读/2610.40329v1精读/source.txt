@@ -1,0 +1,1121 @@
+=== PAGE 1 ===
+High-Fidelity Universal Quantum Gates in a Cryogenic Atom Array
+Junlan Jin 1,2,∗, Donghyuk Seo 1,∗, Yue Shi 1, Yukai Lu 1, Jeff D. Thompson 2, Waseem S. Bakr 1,†
+1Department of Physics, Princeton University, Princeton, New Jersey 08544, USA
+2Department of Electrical and Computer Engineering,
+Princeton University, Princeton, New Jersey 08544, USA
+(Dated: October 30, 2026)
+Neutral atoms in optical tweezer arrays have emerged as a leading platform for quantum infor-
+mation processing. The fidelity of entangling gates mediated by Rydberg interactions has improved
+rapidly and is increasingly constrained by blackbody-radiation-induced transitions, which shorten
+Rydberg lifetimes and create contaminant states that can cause correlated errors. Cryogenic environ-
+ments can suppress these transition rates by more than an order of magnitude. However, realizing a
+universal gate set in such an environment has remained an outstanding challenge. Here, we demon-
+strate a universal quantum gate set in a cryogenic 133Cs atom array, with a single-qubit gate fidelity
+of 99.970(2)% and a raw two-qubit entangling-gate fidelity of 99.76(8)%, within the range of leading
+room-temperature implementations. The entangling gate uses direct single-photon coupling between
+the electronic ground state and a RydbergPstate, avoiding scattering and light shifts associated
+with two-photon coupling. The gate operates at a modest Rabi frequency of 2π×4.3 MHz. The
+measured fidelity agrees with our error model dominated by atomic motion, indicating a straight-
+forward route to higher fidelity through improved cooling, while the fundamental error contribution
+from Rydberg decay is below 3×10 −4. These results establish a path to entangling-gate fidelities
+substantially beyond the current state of the art through cryogenic suppression of Rydberg decay,
+reducing the overhead for fault-tolerant computation.
+I. INTRODUCTION
+Neutral atoms in optical tweezer arrays have emerged
+as a promising platform for scalable quantum computa-
+tion, combining large qubit registers, reconfigurable non-
+local connectivity, and high-fidelity quantum control [1–
+3]. Recent experiments have demonstrated logical-qubit
+operations [4–8] and repeated syndrome extraction [9–
+11], marking significant progress toward fault-tolerant
+quantum computation. Entangling gates are a key build-
+ing block, and improving their fidelity can substantially
+reduce logical error rates and the resource overhead of
+fault-tolerant quantum computation [12, 13]. Recent ad-
+vances have pushed entangling-gate fidelities above 99%
+across multiple neutral-atom platforms [14–20], with the
+highest reported raw fidelity reaching 99.85% [21].
+Entangling gates in neutral-atom arrays rely on tran-
+sient excitation to strongly interacting Rydberg states.
+Their finite lifetimes impose a fundamental limit on gate
+fidelity through decay during the gate [22]. Sustained
+technical advances have suppressed other sources of error,
+such that leading gate implementations are increasingly
+approaching this lifetime limit [14, 15, 21]. At room tem-
+perature, Rydberg lifetimes are limited by both sponta-
+neous emission and blackbody-radiation (BBR)-induced
+transitions to neighboring Rydberg states, with the lat-
+ter making the larger contribution [23]. Suppressing
+BBR-induced transitions would therefore substantially
+improve two-qubit gate fidelities. It would also mitigate a
+second problem: these transitions populate contaminant
+* These authors contributed equally to this work
+† Email: wbakr@princeton.edu
+Rydberg states whose strong, long-range dipolar interac-
+tions perturb subsequent operations, introducing errors
+correlated across space and time [10, 24, 25]. Such errors
+can be reduced by increasing the spatial and temporal
+separation between gates [10, 21], but at the cost of re-
+duced gate parallelism and a lower effective clock rate.
+Cryogenic operation provides a direct approach to sup-
+pressing BBR-induced transitions by reducing the ther-
+mal photon occupation at the relevant Rydberg tran-
+sition frequencies [26–29]. It complements techniques
+that engineer the electromagnetic density of states,
+which have extended the lifetimes of circular Rydberg
+states [30–35]. Recent experiments with cryogenic atom
+arrays have demonstrated trapping lifetimes of thousands
+of seconds [36, 37], defect-free arrays of more than a thou-
+sand atoms [38], and a more than threefold enhancement
+of Rydberg lifetimes with an effective BBR temperature
+of approximately 10 K [39]. Despite these advances, high-
+fidelity universal quantum gates have yet to be demon-
+strated in cryogenic atom arrays. Achieving these oper-
+ations requires precise coherent control of ground-state
+qubits and Rydberg interactions despite restricted opti-
+cal access and the challenges of electric- and magnetic-
+field control inside the cryostat.
+Here, we demonstrate high-fidelity universal quantum
+gates in a cryogenic atom array for the first time, achiev-
+ing a single-qubit gate fidelity of 99.970(2)% and a raw
+two-qubit controlled-Z(CZ) gate fidelity of 99.76(8)%.
+The CZ gate fidelity is comparable to leading room-
+temperature implementations [14, 15, 19, 21] despite op-
+erating at a modest excitation Rabi frequency of Ω =
+2π×4.3 MHz. The entangling gate employs direct single-
+photon excitation from the electronic ground state to a
+RydbergPstate [40–42], avoiding the short-lived inter-
+mediate state involved in conventional two-photon ex-
+arXiv:2610.40329v1  [physics.atom-ph]  29 Oct 2026
+
+=== PAGE 2 ===
+2
+0 10 20 30 40
+Optical-pumping cycles
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0P|0⟩
+(c)
+6S1/2
+6P3/2,F ′ =4
+F =4
+|1⟩
+|0⟩
+i)
+ii)
+F =3
+iii)
+iv)
+6S1/2
+F0 = 46P3/2
+55P3/2
+|1⟩
+|0⟩
+|r⟩
+|r0⟩
+852 nm
+319 nm
+σ +Δ = 2π × 725 GHz
+851 nm
+σ +
+(b)
+(a)
+319 nm σ+
+851 nm σ+
+852 nm
+936 nm
+SC Coil
+ElectrodesAspheric lens
+35K shield4K shield
+Vacuum vessel
+Blackbody
+photons
+x y
+z
+12 µm
+3.2 µm
+y
+z
+Bz
+FIG. 1. Experimental setup and state preparation. (a) Simplified schematic of the experimental setup, showing the 4 K and
+35 K radiation shields enclosed within a vacuum chamber, superconducting coils, electrodes, aspheric lenses, and laser beam
+paths. Inset: a 7×2 atom array, with interpair and intrapair spacings of 12µm and 3.2µm, respectively, is located at the focus
+of the lenses. The tweezer trapping light is at the cesium magic wavelength of 936 nm, where the 6S 1/2 and 6P3/2 states have
+similar dynamic polarizabilities. (b) Energy-level diagram of 133Cs showing the relevant transitions. The qubit is encoded in
+the hyperfine clock states|0⟩=|3,0⟩and|1⟩=|4,0⟩. The Raman transition is driven by far-detuned light (851 nm), while
+optical pumping and repumping use near-resonant light on the cesium D2 line (852 nm). Single-photon Rydberg excitation
+withσ +-polarized light at 319 nm couples|1⟩to|r⟩= 55P3/2, mJ = 3/2 and off-resonantly to|r ′⟩= 55P3/2, mJ = 1/2. (c)
+Cyclic clock-state preparation. Inset: Sequence for a single preparation cycle, consisting of Raman transfers in steps i) and iii),
+optical pumping in step ii), and repumping in step iv).
+citation schemes for alkali atoms. Compared with the
+RydbergSstates commonly used for entangling gates,P
+states present additional challenges owing to their larger
+static electric polarizabilities and strongly anisotropic in-
+teractions. We address these challenges through stray-
+field compensation and the choice of an atom-pair geom-
+etry. The gate performance is consistent with our the-
+oretical error model, which identifies finite-temperature
+atomic motion, rather than Rydberg decay, as the domi-
+nant source of infidelity. By suppressing the fundamental
+error from Rydberg decay, cryogenic operation opens a
+route to entangling-gate fidelities substantially beyond
+the current state of the art.
+II. EXPERIMENT AL SETUP AND ST A TE
+PREP ARA TION
+Our cryogenic apparatus, described in Ref. [39], con-
+sists of a room-temperature vacuum chamber enclos-
+ing two radiation shields maintained at 35 K and 4 K
+[Fig. 1(a)]. The central assembly within the 4 K shield
+contains aspheric lenses with a numerical aperture of 0.5,
+superconducting coils for generating magnetic fields, and
+electrodes for controlling the local electric field.
+We encode the qubit in the hyperfine clock states
+|0⟩=|F= 3, m F = 0⟩and|1⟩=|F= 4, m F = 0⟩
+[Fig. 1(b)], reducing sensitivity to magnetic-field fluctua-
+tions. A magnetic field of 13.8 G along the verticalzdi-
+rection, generated by the superconducting coils, defines
+the quantization axis and produces a Zeeman splitting
+of 25.8 MHz between adjacent magnetic sublevels of the
+55P3/2 Rydberg state. The field remains on throughout
+state preparation and gate operations and is turned off
+before readout.
+After loading, we prepare the atoms in state|1⟩. Con-
+ventional optical pumping exploits the forbidden transi-
+tion|F, mF = 0⟩ → |F′ =F, m′F = 0⟩to make the tar-
+get state dark toπ-polarized light [3, 43]. Maintaining
+the required high-purity linear polarization at the atoms,
+however, is challenging because of the multiple optical
+windows inside the cryostat. Furthermore, the forbid-
+den transition becomes weakly allowed in a finite mag-
+netic field due to mixing between excited-state hyper-
+fine levels. Instead, we employ a cyclic optical-pumping
+scheme using the Cs D2 line (6S 1/2 →6P 3/2), similar
+to Ref. [44]. Co-propagating,π-polarized optical pump-
+ing and repumping beams drive theF= 4→F ′ = 4
+andF= 3→F ′ = 4 transitions, respectively, and are
+applied alternately [Fig. 1(c)]. Between optical pulses,
+Ramanπpulses transfer population between|4,0⟩and
+|3,0⟩, shelving the prepared population in the hyperfine
+manifold not addressed by the next pulse. The shelved
+population is thus kept dark by the 9.2 GHz hyperfine
+
+=== PAGE 3 ===
+3
+splitting rather than by a forbidden optical transition,
+making the scheme less sensitive to polarization impu-
+rity and excited-state mixing.
+For state-selective readout, we apply light resonant
+with theF= 4→F ′ = 5 transition to remove atoms
+in|1⟩, followed by imaging that distinguishes the qubit
+states by atom presence (|0⟩) or absence (|1⟩). To charac-
+terize the preparation fidelity, we apply a Raman pulse to
+transfer the population from|1⟩to|0⟩, leaving any pop-
+ulation in otherF= 4 sublevels to be removed by the
+state-selective pushout. WithN= 25 cycles, the mea-
+sured population of 98.4% corresponds to a preparation
+fidelity of about 99.2% after accounting for about 0.8%
+readout loss [Fig. 1(c)]. Raman pulse errors contribute
+approximately 0.1% to the preparation infidelity, while
+the remainder may arise from residual spectral contam-
+ination in the optical beams, which can drive unwanted
+scattering from shelved atoms.
+III. SINGLE-QUBIT CONTROL
+Having prepared the atoms in a hyperfine clock state,
+we next turn to single-qubit control. We drive global ro-
+tations between the clock states using a two-photon Ra-
+man transition. The Raman frequency components are
+generated from a single laser blue-detuned by 725 GHz
+from the 6S 1/2 →6P 3/2 transition, using an electro-
+optic modulator (EOM) and a chirped Bragg grating [45].
+An in-phase and quadrature (IQ)-modulated microwave
+drive to the EOM provides independent control of ampli-
+tude and phase, enabling arbitrary single-qubit rotations.
+The Raman drive induces coherent Rabi oscillations
+between the clock states at a Rabi frequency of Ω R =
+2π×350 kHz [Fig. 2(a)]. Ramsey interferometry yields a
+coherence time ofT ∗2 = 3.14(2) ms, obtained by averag-
+ing the coherence times extracted from fits to individual-
+site Ramsey signals [Fig. 2(b)]. The observed dephas-
+ing arises mainly from variations in the tweezer-induced
+differential light shift caused by atomic thermal mo-
+tion [46, 47], yielding a simulated coherence time of
+T ∗2 = 4.1 ms at our measured temperature. Averaging
+the populations across the array before fitting results in a
+lower value of 1.92(4) ms due to tweezer intensity inhomo-
+geneity. Applying repeated XY16 dynamical decoupling
+sequences [48], with 1 ms between successiveπpulses, ex-
+tends the array-averaged coherence time to 413(24) ms.
+To suppress rotation errors arising from temporal drifts
+and spatial inhomogeneity in the Raman Rabi frequency,
+we employ BB1 composite pulses [49, 50]. Together with
+virtualZrotations [51], implemented by updating the
+phase of subsequent Raman pulses, we realize arbitrary
+single-qubit rotations. The relative phase accumulated
+between pulses due to Raman-induced light shift is also
+compensated (Appendix B).
+We characterize the single-qubit gate fidelity using ran-
+domized benchmarking (RB) [52, 53], with each Clifford
+gate decomposed into physicalXrotations and virtualZ
+0.0 0.5 1.0 1.5 2.0 2.5 3.0
+Ramsey time (ms)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+P|0⟩
+(b)
+0 2 4 6 8 10
+Raman pulse duration (μs)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0P|0⟩
+(a)
+FC = 99.970(2)%
+0 100 200 300 400 500
+Number of Clifford gates
+0.7
+0.8
+0.9
+1.0Return probability
+(c)
+× n
+|0⟩ Cr Cφ
+FIG. 2. Coherent control of the clock-state qubit. (a) Raman-
+driven clock-state Rabi oscillations with a Rabi frequency of
+2π×349.8(7) kHz. (b) Ramsey measurement. Orange points
+and the solid line show the array-averaged data and a Gaus-
+sian fit with a 1/edecay time of 1.92(4) ms. The shaded decay
+envelope corresponds toT ∗2 = 3.14(2) ms, the average coher-
+ence time extracted from individual-site fits. (c) Randomized
+benchmarking of single-qubit gates. An exponential fit with
+a baseline of 1/2 yields an average Clifford gate fidelity of
+99.970(2)%. Inset: Randomized benchmarking circuit.C r,
+Cf , andndenote a random Clifford gate, the final recovery
+gate, and the number of Clifford gates, respectively.
+rotations. Fitting the decay of the averaged return prob-
+ability yields an average Clifford fidelity of 99.970(2)%
+[Fig. 2(c)]. We estimate that spontaneous photon scat-
+tering contributes approximately 8×10 −5 to the gate
+infidelity, while the remaining infidelity may arise from
+imperfect compensation of the differential light shift from
+Raman light and imperfections in the IQ modulation.
+IV. TWO-QUBIT ENT ANGLING GA TE
+Our CZ gate departs from previous implementations in
+two respects: it uses direct single-photon excitation from
+the ground state, and it is mediated by RydbergPstate
+interactions.
+
+=== PAGE 4 ===
+4
+0.0 0.2 0.4 0.6 0.8 1.0
+UV pulse duration (μs)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0P|0⟩
+(a)
+0 1 2 3 4 5
+Ramsey time (μs)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0P|0⟩
+(b)
+0.0 2.5 5.0 7.5 10.0 12.5 15.0 17.5
+(Ω/2π)2 (MHz2)
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5Light shift (MHz)
+α = 0.025(3) MHz−1
+(c)
+FIG. 3. Coherent control of the ground-Rydberg transition.
+(a) Rydberg Rabi oscillations with a Rabi frequency of 2π×
+4.629(8) MHz. (b) Ramsey measurement. Purple points and
+the solid line show the array-averaged data and a Gaussian
+fit with a 1/edecay time of 3.4(1)µs. The shaded decay
+envelope corresponds toT ∗2 = 3.7(1)µs, the average coherence
+time extracted from individual-site fits. (c) Light shift of the
+ground-Rydberg transition.
+A. Single-photon Rydberg excitation
+We employ direct single-photon excitation from|1⟩to
+the Rydberg state|r⟩=
+55P3/2, mJ = 3/2 usingσ +-
+polarized 319 nm light. Unlike conventional two-photon
+excitation schemes for alkali atoms, this approach avoids
+scattering and light shifts associated with two-photon ex-
+citation.
+Our ultraviolet (UV) laser system [39] produces ap-
+proximately 1 W of light at 319 nm, of which about
+270 mW is available at the fiber output for delivery to
+atoms, after losses from the acousto-optic modulator
+(AOM) and fiber coupling. The UV beam propagates
+along the quantization axis. We optimize its polariza-
+tion purity by minimizing the Rabi frequency of the
+|1⟩ →
+55P3/2, mJ =−3/2  transition driven by residual
+σ− polarization, reducing the polarization impurity to
+below 0.8% in power. With a beam waist of 25µm (1/e 2
+intensity radius), we observe coherent Rydberg Rabi os-
+cillations at a frequency of Ω = 2π×4.63 MHz [Fig. 3(a)].
+We operate at Ω = 2π×4.3 MHz for the entangling gates.
+We next characterize the coherence of the ground-
+Rydberg transition using Ramsey interferometry. Fit-
+ting the Ramsey signals at individual array sites yields
+an average Gaussian 1/ecoherence time ofT ∗2 = 3.7(1)µs
+[Fig. 3(b)]. Assuming Doppler-dominated dephasing,
+this corresponds to a temperature of 6.0(3)µK along the
+excitation beam.
+We also measure the intensity-dependent light shift
+of the ground-Rydberg transition by tracking its res-
+onance frequency at different Rabi frequencies. The
+measured shift is fitted to ∆ν=α(Ω/2π) 2, yielding
+α= 0.025(3) MHz −1 [Fig. 3(c)]. This corresponds to
+a light shift of 0.46 MHz at our gate operating Rabi fre-
+quency, about 40 times smaller than that for two-photon
+excitation at a similar Rabi frequency [2]. Therefore, the
+gate-error contribution from intensity-induced light-shift
+fluctuations is negligible (Appendix C 2).
+B. Controlling RydbergPstate interactions
+Having characterized coherent single-atom Rydberg
+excitation, we next consider the interactions that me-
+diate the entangling gate. While early Rydberg-blockade
+experiments employed RydbergDstates [55–58], re-
+cent high-fidelity Rydberg gates have predominantly re-
+lied on RydbergSstates [2, 14–19, 21], which offer
+isotropic interactions and relatively low electric polariz-
+ability. RydbergPstates have previously been used for
+Rydberg dressing to realize quantum gates [40, 59] and
+for quantum simulation [41, 60]. Their use in high-fidelity
+resonant Rydberg gates poses challenges due to their
+anisotropic interactions and large sensitivity to stray elec-
+tric fields.
+The interactions between RydbergPstates depend
+strongly on the angleθbetween the interatomic and
+quantization axes [Fig. 4(a)]. At an interatomic separa-
+tion of 3.2µm, the relevant pair-state potential closest to
+resonance has an interaction shift ofV /h≈ −45.9 MHz
+forθ= 90 ◦, compared with only−4.4 MHz forθ= 0 ◦. To
+obtain strong intrapair interactions, we therefore orient
+each gate pair perpendicular to the quantization axis, ar-
+ranging the atoms into seven pairs with an intrapair sepa-
+ration of 3.2µm and an interpair spacing of 12µm along
+the quantization axis [Fig. 1(a)]. At this spacing, the
+interaction shift between atoms in neighboring pairs is
+approximately−1.6 kHz, making interpair crosstalk neg-
+ligible.
+In addition to their anisotropic interactions, Rydberg
+Pstates exhibit substantially larger static electric polar-
+izabilities than RydbergSstates, making their energies
+particularly sensitive to residual electric fields. For ex-
+ample, the polarizability of the
+55P3/2, mJ = 3/2 state
+is approximately 2710 MHz cm2/V2, about 22 times that
+of the
+55S1/2, mJ = 1/2 state. The surfaces of the as-
+pheric lenses facing the atoms are coated with indium
+
+=== PAGE 5 ===
+5
+FCZ = 99.76(8)%
+0 4 8 12 16
+Number of CZ gates
+0.65
+0.75
+0.85
+0.95Return probability
+× n/2 × (8 − n/2)
+|0⟩ Cr X Cr X Cφ
+|0⟩ Cr X Cr X Cφ
+(c)
+FCZ = 99.78(10)%
+0 2 6 10 14 18
+Number of CZ gates
+0.65
+0.75
+0.85
+0.95Return probability
+× (n − 2) × (18 − n)
+|0⟩
+Uinit
+Rc Zφ Rc
+Urec
+|0⟩ Rc Zφ Rc
+(d)
+(b)
+0.0 0.1 0.2 0.3
+Time (μs)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0Ω/Ωmax
+−0.6
+−0.3
+0.0
+0.3
+0.6
+ϕ (rad)
+(a)
+2 3 4 5
+R (μm)
+−200
+−100
+0
+100
+200
+V/h (MHz)
+0 2 4
+|Ω|/2π (MHz)
+0 45 90 135 180
+θ (deg)
+−50
+−25
+0
+25
+50
+z
+R
+90◦
+z
+3.2 µm
+θ
+FIG. 4. High-fidelity time-optimal CZ gate using RydbergPstate interactions. (a) Interaction energies of relevant Rydberg
+pair states versus interatomic separationRatθ= 90 ◦ (left) and versusθat the experimental separation ofR= 3.2µm (right),
+calculated using ARC [54]. The colors of the solid lines indicate the coupling strength between|1r⟩and the pair states. (b)
+Amplitude (purple) and phase (light blue) profiles of the time-optimal CZ gate. (c) Echo randomized benchmarking and (d)
+symmetric stabilizer benchmarking of the CZ gate. Exponential fits with zero offset yield fidelities of 99.76(8)% and 99.78(10)%,
+respectively. Insets: Circuit diagrams.ndenotes the number of CZ gates.R c is a single-qubit rotation randomly drawn from
+{X±π/2, Y±π/2}.U init andU rec are the initialization and recovery unitaries, withU init preparing one of twelve symmetric
+stabilizer states [14].
+tin oxide (ITO) to reduce stray charge buildup. We also
+compensate the residual electric field using electrodes in-
+side the 4 K radiation shield, suppressing its magnitude
+to below 7 mV/cm.
+C. Benchmarking the time-optimal CZ gate
+Building on the characterized Rydberg excitation and
+interactions, we implement the time-optimal CZ gate
+protocol [61]. We numerically optimize the laser phase
+profile for a fixed amplitude envelope [Fig. 4(b)]. The op-
+timization accounts for finite Rydberg interactions, off-
+resonant coupling to|r ′⟩= 55P3/2, mJ = 1/2, and fluc-
+tuations in the interactions due to thermal motion (Ap-
+pendix C 1). The resulting pulse implements a CZ gate
+up to single-qubit phases, with a duration of 316 ns and
+a plateau Rabi frequency of Ω max = 2π×4.3 MHz.
+To characterize the entangling-gate fidelity, we imple-
+ment the echo randomized benchmarking sequence [2].
+The tweezers are switched off during each CZ gate to
+eliminate their light shift of the Rydberg transition. We
+modulate the tweezer depth periodically throughout the
+benchmarking sequence and gradually vary the duty cy-
+cle to ramp the modulation in and out, which reduces
+motional heating [6]. The modulation alternates 20µs
+tweezer-on and 1µs tweezer-off intervals, with each CZ
+gate placed in a tweezer-off interval. The single-qubit
+gates are performed entirely within the tweezer-on inter-
+vals, where the tweezer-induced differential light shift be-
+tween the qubit states is constant, avoiding uncontrolled
+Zrotations.
+Starting from|00⟩, we vary the number of CZ gates
+while keeping both the number of single-qubit operations
+and the number of tweezer-off intervals fixed. The se-
+quence ideally returns the atoms to|00⟩. Fitting the re-
+turn probability to an exponential decay with zero offset
+yields a raw CZ gate fidelity of 99.76(8)% [Fig. 4(c)].
+We also perform symmetric stabilizer benchmarking
+following Ref. [14], which is designed to reduce sensitivity
+to single-qubit gate errors. Given our high single-qubit
+gate fidelity, we expect the effect of single-qubit errors on
+the inferred CZ gate error to be small. This measurement
+yields a consistent fidelity of 99.78(10)% [Fig. 4(d)].
+D. Error budget and projected improvements
+Our measured CZ gate fidelity is comparable to the
+state of the art [14, 15, 19, 21] and agrees with the fidelity
+of 99.80% predicted by our error model (Fig. 5). The
+model accounts for Doppler shifts and finite-interaction
+fluctuations arising from thermal atomic motion, Ryd-
+berg decay, and frequency and intensity noise of the ex-
+citation laser.
+Beyond the achieved fidelity, the cryogenic platform
+offers a distinct route to further improvement. In state-
+of-the-art room-temperature implementations, the finite
+
+=== PAGE 6 ===
+6
+T otal
+Doppler
+Rydberg decayFinite interaction
+Frequency
+0
+0.1
+0.2
+0.3Gate error (%)
+Experiment
+Current configuration
+With RSC
+RSC + 3x intensity + cavity filtering
+FIG. 5. Simulated error budget for the time-optimal CZ gate
+and projected improvements. Error contributions are shown
+for current experimental conditions, Raman sideband cooling
+to mean motional occupations of ¯nr = 0.1 and ¯na = 1, and the
+same cooling combined with tripled excitation intensity and
+cavity filtering of laser frequency noise (Appendix C 3). The
+simulated total infidelities for the three cases are 1.96×10 −3,
+0.71×10 −3 and 0.31×10 −3, respectively. The open circle
+indicates the measured CZ gate error of 0.24(8)%.
+Rydberg lifetime is a dominant source of gate error. By
+contrast, the extended Rydberg lifetime of approximately
+406µs in our cryogenic system [39] suppresses the calcu-
+lated contribution from Rydberg decay to only 2.7×10−4.
+The remaining infidelity is dominated by atomic motion,
+primarily through Doppler shifts (1.26×10 −3), with a
+smaller contribution from fluctuations in the Rydberg in-
+teraction strength. Whereas increasing excitation power
+has been an important strategy for reducing errors in
+room-temperature implementations [14, 21], the distinct
+error budget of our cryogenic platform makes improved
+atomic cooling a particularly promising route to higher
+gate fidelities.
+In our current experiment, polarization gradient cool-
+ing yields a temperature of 6.0(3)µK along the UV exci-
+tation beam, corresponding to a mean radial motional
+occupation of ¯nr = 2.75(17) at a trapping frequency
+of 38.9 kHz. Raman sideband cooling (RSC) provides
+an established technique for reaching substantially lower
+temperatures, with previous experiments achieving mean
+motional occupations of ¯nr <0.1 and ¯na <1 in the radial
+and axial directions, respectively [47, 62–64]. Following
+RSC, atoms cooled in a stretched state can be transferred
+to the clock state using coherent Raman pulses, minimiz-
+ing additional heating.
+To quantify the potential improvement, we first con-
+sider mean motional occupations of ¯nr = 0.1 and ¯na = 1,
+while keeping all other parameters unchanged. Under
+these conditions, our model predicts a raw CZ gate fi-
+delity of 99.93%. Higher excitation power offers further
+improvement. UV laser output of up to 3 W has been
+demonstrated at the nearby wavelength of 317 nm [65],
+three times our current power. Laser frequency noise can
+also be reduced by cavity filtering [14]. With these im-
+provements and a reoptimized pulse, our model predicts a
+raw CZ gate fidelity of 99.97% (Fig. 5 and Appendix C 3).
+Additional gains may be achieved by reducing the intra-
+pair separation, increasing the magnetic field, and choos-
+ing a higher-lying Rydberg state with a longer lifetime.
+V. CONCLUSIONS AND OUTLOOK
+In this work, we have demonstrated the first universal
+quantum gate set in a cryogenic atom array, with single-
+and two-qubit gate fidelities on par with those of leading
+room-temperature implementations. These results show
+that high-fidelity universal quantum logic can be real-
+ized in a cryogenic environment that strongly suppresses
+BBR-induced Rydberg transitions and extends Rydberg
+lifetimes. To our knowledge, our CZ gate is also the first
+high-fidelity entangling gate based on single-photon Ryd-
+berg excitation in alkali atoms and the first high-fidelity
+entangling gate mediated by RydbergPstate interac-
+tions. This implementation combines precise control of
+residual electric fields with an atom-array geometry that
+accounts for the strongly anisotropicPstate interactions.
+By suppressing errors from finite Rydberg lifetimes,
+cryogenic operation leaves atomic motion as the domi-
+nant source of infidelity. Our model projects a raw CZ
+fidelity of 99.97% with improved cooling, higher excita-
+tion intensity, and cavity filtering of laser frequency noise.
+The extended Rydberg lifetime also provides greater flex-
+ibility for implementing robust gates by reducing the de-
+cay penalty associated with longer gate durations [66–
+68]. More broadly, suppressing BBR-induced contami-
+nant Rydberg states may reduce correlated errors and
+relax constraints on parallel and repeated gate opera-
+tions.
+Looking forward, the cryogenic atom array could be
+scaled to substantially larger sizes. We currently use an
+array within an 80µm-diameter region, limited by the
+field of view of the aspheric lenses. This could accommo-
+date a few hundred tweezers at 4µm spacing. Larger ar-
+rays could be realized through aberration correction [69]
+or in-vacuum microscope objectives [37, 38], which have
+enabled approximately two thousand tweezers in a cryo-
+genic array [38]. Another constraint is the cryostat’s
+cooling power. At 3 mW per tweezer and an estimated
+1% absorption of the tweezer light, the available cooling
+power of about 0.4 W at the 4 K stage can support more
+than ten thousand tweezers.
+Acknowledgments— We would like to thank Chenyuan
+Li and Yicheng Bao for helpful discussions. We thank
+Jingxin Deng for assistance in building the single-qubit
+gate setup. This work was supported by the U.S. De-
+partment of Energy, Office of Science, National Quan-
+tum Information Science Research Centers, Co-design
+Center for Quantum Advantage (C2QA) under contract
+number DE-SC0012704, the National Science Foundation
+(QLCI grant OMA-2120757), the Brown Science Founda-
+tion and the David and Lucile Packard Foundation (grant
+no. 2016-65128). D.S. was supported by the Daishin
+
+=== PAGE 7 ===
+7
+Songchon Foundation Graduate Research Fellowship.
+Competing interests— J.D.T. is a shareholder in
+Logiqal, Inc.
+Appendix A: Experimental sequence
+Atoms are first loaded into a 3D magneto-optical
+trap (MOT) for 200 ms, followed by a 40 ms optical-
+molasses stage for tweezer loading. The tweezers remain
+on throughout both stages. The total loading time of
+240 ms yields a typical array filling fraction of approxi-
+mately 55%. Both tweezers in a pair are occupied with a
+probability of about 30%. The tweezers have a waist of
+1.12µm and a trap depth of 1.1 mK. The tweezer light is
+at 936 nm, a magic wavelength for the cesium D2 line.
+Following loading, we apply a first stage of polarization
+gradient cooling (PGC). The tweezer trap depth is then
+ramped down to 300µK and the atoms are imaged with a
+30 ms exposure time at a detuning of ∆ =−15 Γ, where
+Γ = 2π×5.22 MHz is the natural linewidth of the D2
+transition. Subsequently, we apply the second stage of
+PGC at ∆ =−23 Γ. We then switch to a magnetic bias
+field of 13.8 G along thezdirection for state preparation
+and gate operations. For readout, we turn off the bias
+field, remove atoms inF= 4 using resonant pushout
+light, and image the remaining atoms.
+We control the magnetic field using a pair of su-
+perconducting coils inside the 4 K radiation shield and
+three pairs of coils outside the room-temperature vac-
+uum chamber. The superconducting coils generate the
+magnetic-field gradient for the 3D MOT. A current of
+1.2 A through each coil produces a gradient of 8.4 G/cm.
+An H-bridge switches the coils from an anti-Helmholtz to
+a Helmholtz configuration, providing a bias field of 13.8 G
+during state preparation and gate operations. Changes
+in the magnetic field have a settling time of approxi-
+mately 60 ms, limited by eddy currents in the apparatus.
+The external coils provide small bias fields to improve
+MOT–tweezer overlap during loading and compensate
+for background fields during PGC and imaging. Field
+changes produced by these coils take about 200 ms to
+settle, so they are kept at the background-field compen-
+sation settings after loading.
+Appendix B: Single-qubit gate calibration
+We generate the 9.2 GHz microwave signal by IQ-
+modulating a 4.6 GHz oscillator and subsequently fre-
+quency doubling its output. We first characterize the
+IQ modulator electrically, compensating DC offsets, gain
+imbalances, and quadrature errors. We then refine
+the Raman pulse amplitudes and phases using error-
+amplification measurements on the atoms [70].
+The Raman light induces a differential ac Stark shift
+between the clock states, causing the qubit resonance fre-
+quency to differ between illuminated and dark intervals.
+We determine the resonance frequency under Raman il-
+lumination and use Ramsey interferometry to measure
+the frequency shift and calibrate the phase accumulated
+between pulses. At our operating intensity, the differen-
+tial Stark shift is approximately 11 kHz. We find that
+additional pulse-phase corrections are needed, possibly
+due to switching transients and pulse distortions.
+To suppress errors due to amplitude variation, we im-
+plement BB1 composite rotations. In our Clifford gate
+compiler, there is only one type of physical gate pulse:
+a BB1 compositeπ/2 rotation consisting of the target
+π/2 pulse and a correctiveπ–2π–πsequence. We cali-
+brate the individual pulses while preserving their rela-
+tive timing within the Raman pulse illumination window
+to minimize the effects of switching transients. Residual
+coherent-control errors, including imperfect Stark-shift
+compensation and IQ calibration, may contribute to the
+measured single-qubit gate infidelity.
+Appendix C: CZ gate design and error sources
+1. Pulse design
+We design the time-optimal CZ gate using phase-
+modulated excitation with a fixed amplitude envelope,
+following the protocol of Ref. [61]. We use a Tukey am-
+plitude envelope with smooth rise and fall segments of
+31.4 ns each and a plateau Rabi frequency of Ω max =
+2π×4.3 MHz. We numerically optimize the phase profile
+for a total pulse duration of 316 ns, including finite Ryd-
+berg interactions and off-resonant coupling to the neigh-
+boring Zeeman sublevel.
+The single-atom model includes the two qubit states
+and two Rydberg states,{|0⟩,|1⟩,|r⟩,|r ′⟩}. The excita-
+tion light resonantly couples|1⟩to|r⟩with a Rabi fre-
+quency Ω(t), while coupling|1⟩to|r ′⟩with a Rabi fre-
+quency Ω(t)/
+√
+3 and a detuning of 25.8 MHz. Including
+|r′⟩in the phase-profile optimization suppresses errors
+from coupling to this state. The state|0⟩is treated as
+uncoupled.
+To model the interactions, we numerically diagonalize
+the Rydberg-pair Hamiltonian using ARC [54] and calcu-
+late the optical couplings to the resulting eigenstates. To
+account for thermal fluctuations in the interatomic sep-
+aration, we optimize candidate pulses at several design
+separations and select the pulse with the highest fidelity
+averaged over the thermal position distribution. For the
+nominal experimental separation of 3.2µm, the selected
+pulse is optimized at a design separation of 3.4µm.
+We evaluate the gate fidelity averaged over pure input
+states drawn from the Haar measure on the full two-qubit
+computational space, counting population outside this
+space as error. The target operation is a CZ gate up to
+an identical single-qubit phase on each qubit.
+With the designed CZ pulse waveform, we experimen-
+tally optimize the overall amplitude and center frequency
+by maximizing the return probability in an echo random-
+
+=== PAGE 8 ===
+8
+TABLE I. Simulated CZ gate error budget under current and
+projected conditions. All infidelities are in units of 10 −4. The
+RSC projection uses ¯nr = 0.1 and ¯na = 1. The final column
+additionally includes tripled excitation intensity and cavity
+filtering.
+Error source Current RSC RSC + 3×intensity
++ cavity filtering
+Doppler shifts 12.6 2.26 0.76
+Finite interaction 2.3 0.10 0.16
+Rydberg decay 2.7 2.68 1.59
+Laser frequency noise 1.9 1.96 0.45
+Laser intensity noise 0.1 0.10 0.10
+Total 19.6 7.10 3.06
+ized benchmarking sequence containing 16 CZ gates. For
+symmetric stabilizer benchmarking (SSB), we addition-
+ally calibrate the single-qubit phase using an SSB se-
+quence containing 18 CZ gates.
+2. Error sources
+Our model predicts a total gate infidelity of approxi-
+mately 1.96×10 −3, dominated by Doppler shifts, with
+individual contributions summarized in Table I. We use
+a temperature of 6µK along the excitation-beam direc-
+tion, extracted from the Rydberg Ramsey measurement.
+Our optical pumping and repumping beams propagate
+along theydirection [Fig. 1(a)]. Numerical simulations
+suggest that this beam geometry produces approximately
+3µK more heating alongythan along the other directions
+during optical pumping. We therefore use temperatures
+of (Tx, Ty, Tz) = (6,9,6)µK in the gate-error simulations.
+The tweezer axis lies alongx, and the measured radial
+and axial trapping frequencies are 38.9 and 5.1 kHz, re-
+spectively.
+The finite-interaction contribution includes errors from
+coupling to both singly and doubly excited Rydberg
+states, including|r ′⟩.
+We estimate the errors from laser frequency and inten-
+sity noise using the linear-response approach [14] and the
+measured noise spectra of the 638 nm light before second-
+harmonic generation (SHG). The calculation accounts for
+frequency doubling and filtering by the SHG cavity, with
+a linewidth of approximately 1 MHz. The estimated con-
+tribution from laser intensity noise, including intensity-
+induced light-shift fluctuations, is about 1×10 −5.
+We also evaluate fluctuations in the interaction angle
+aboutθ= 90 ◦ due to atomic motion along thezdirec-
+tion. The radial confinement of the tweezers limits these
+angular fluctuations, resulting in an additional infidelity
+below 1×10 −6.
+3. Projected improvements
+We first consider the improvement from Raman side-
+band cooling alone, using mean motional occupations of
+¯nr = 0.1 and ¯na = 1. We reoptimize the pulse at the
+experimental interatomic separation of 3.2µm. With all
+other physical parameters unchanged, the total projected
+infidelity decreases to 7.1×10 −4, including a Doppler
+contribution of 2.26×10 −4. The projected infidelity can
+be further reduced to 6.0×10 −4 by adiabatically lower-
+ing the tweezer depth, balancing reduced Doppler shifts
+against increased fluctuations in the interatomic separa-
+tion.
+We then consider a threefold increase in excitation
+intensity, corresponding to a Rabi frequency of 2π×
+7.45 MHz. We also include filtering of the external-cavity
+diode laser (ECDL) light through an ultralow-expansion
+(ULE) cavity with a linewidth of approximately 50 kHz
+to suppress laser frequency noise. Reoptimizing the pulse
+under these conditions reduces the total projected infi-
+delity to approximately 3.1×10 −4. Individual error con-
+tributions for both projections are listed in Table I.
+[1] D. Bluvstein, H. Levine, G. Semeghini, T. T. Wang,
+S. Ebadi, M. Kalinowski, A. Keesling, N. Maskara,
+H. Pichler, M. Greiner, V. Vuleti´ c, and M. D. Lukin,
+Nature604, 451 (2022).
+[2] S. J. Evered, D. Bluvstein, M. Kalinowski, S. Ebadi,
+T. Manovitz, H. Zhou, S. H. Li, A. A. Geim, T. T.
+Wang, N. Maskara, H. Levine, G. Semeghini, M. Greiner,
+V. Vuleti´ c, and M. D. Lukin, Nature622, 268 (2023).
+[3] H. J. Manetsch, G. Nomura, E. Bataille, X. Lv, K. H.
+Leung, and M. Endres, Nature647, 60 (2025).
+[4] D. Bluvstein, S. J. Evered, A. A. Geim, S. H. Li,
+H. Zhou, T. Manovitz, S. Ebadi, M. Cain, M. Kalinowski,
+D. Hangleiter, J. P. Bonilla Ataides, N. Maskara, I. Cong,
+X. Gao, P. Sales Rodriguez, T. Karolyshyn, G. Semegh-
+ini, M. J. Gullans, M. Greiner, V. Vuleti´ c, and M. D.
+Lukin, Nature626, 58 (2024).
+[5] B. W. Reichardt, A. Paetznick, D. Aasen, I. Basov,
+J. M. Bello-Rivas, P. Bonderson, R. Chao, W. van Dam,
+M. B. Hastings, R. V. Mishmash, A. Paz, M. P. da Silva,
+A. Sundaram, K. M. Svore, A. Vaschillo, Z. Wang,
+M. Zanner, W. B. Cairncross, C.-A. Chen, D. Crow,
+H. Kim, J. M. Kindem, J. King, M. McDonald, M. A.
+Norcia, A. Ryou, M. Stone, L. Wadleigh, K. Barnes,
+P. Battaglino, T. C. Bohdanowicz, G. Booth, A. Brown,
+M. O. Brown, K. Cassella, R. Coxe, J. M. Epstein,
+M. Feldkamp, C. Griger, E. Halperin, A. Heinz, F. Hum-
+mel, M. Jaffe, A. M. W. Jones, E. Kapit, K. Kotru,
+J. Lauigan, M. Li, J. Marjanovic, E. Megidish, M. Mered-
+ith, R. Morshead, J. A. Muniz, S. Narayanaswami,
+C. Nishiguchi, T. Paule, K. A. Pawlak, K. L. Pudenz,
+D. R. P´ erez, J. Simon, A. Smull, D. Stack, M. Urbanek,
+R. J. M. van de Veerdonk, Z. Vendeiro, R. T. Wev-
+erka, T. Wilkason, T.-Y. Wu, X. Xie, E. Zalys-Geller,
+X. Zhang, and B. J. Bloom, arXiv:2411.11822 (2025).
+
+=== PAGE 9 ===
+9
+[6] B. Zhang, G. Liu, G. Bornet, S. P. Horvath, P. Peng,
+S. Ma, S. Huang, S. Puri, and J. D. Thompson, Nat.
+Phys.22, 910 (2026).
+[7] R. Rines, B. Hall, M. H. Teo, J. Viszlai, D. C. Cole,
+D. Mason, C. Barker, M. J. Bedalov, M. Blakely,
+T. Bothwell, C. Carnahan, F. T. Chong, S. Y. Eubanks,
+B. Fields, M. Gillette, P. Goiporia, P. Gokhale, G. T.
+Hickman, M. Iliev, E. B. Jones, R. A. Jones, K. W. Ku-
+per, S. Lee, M. T. Lichtman, K. Loeffler, N. Mackintosh,
+F. Majdeteimouri, P. T. Mitchell, T. W. Noel, E. No-
+vakoski, V. Omole, D. Owusu-Antwi, A. G. Radnaev,
+A. Reiter, M. Saffman, B. Thotakura, T. Tomesh, and
+I. Vinogradov, arXiv:2509.13247 (2025).
+[8] P. Sales Rodriguez, J. M. Robinson, P. N. Jepsen,
+Z. He, C. Duckering, C. Zhao, K.-H. Wu, J. Campo,
+K. Bagnall, M. Kwon, T. Karolyshyn, P. Weinberg,
+M. Cain, S. J. Evered, A. A. Geim, M. Kalinowski,
+S. H. Li, T. Manovitz, J. Amato-Grill, J. I. Basham,
+L. Bernstein, B. Braverman, A. Bylinskii, A. Choukri,
+R. J. DeAngelo, F. Fang, C. Fieweger, P. Frederick,
+D. Haines, M. Hamdan, J. Hammett, N. Hsu, M.-G.
+Hu, F. Huber, N. Jia, D. Kedar, M. Kornjaˇ ca, F. Liu,
+J. Long, J. Lopatin, P. L. S. Lopes, X.-Z. Luo, T. Macr ` ı,
+O. Markovi´ c, L. A. Mart ´ ınez-Mart ´ ınez, X. Meng, S. Os-
+termann, E. Ostroumov, D. Paquette, Z. Qiang, V. Shof-
+man, A. Singh, M. Singh, N. Sinha, H. Thoreen, N. Wan,
+Y. Wang, D. Waxman-Lenz, T. Wong, J. Wurtz, A. Zh-
+danov, L. Zheng, M. Greiner, A. Keesling, N. Gemelke,
+V. Vuleti´ c, T. Kitagawa, S.-T. Wang, D. Bluvstein, M. D.
+Lukin, A. Lukin, H. Zhou, and S. H. Cant´ u, Nature645,
+620 (2025).
+[9] J. A. Muniz, D. Crow, H. Kim, J. M. Kindem, W. B.
+Cairncross, A. Ryou, T. C. Bohdanowicz, C.-A. Chen,
+Y. Ji, A. M. W. Jones, E. Megidish, C. Nishiguchi, M. Ur-
+banek, L. Wadleigh, T. Wilkason, D. Aasen, K. Barnes,
+J. M. Bello-Rivas, I. Bloomfield, G. Booth, A. Brown,
+M. O. Brown, K. Cassella, G. Cowan, J. Epstein, M. Feld-
+kamp, C. Griger, Y. Hassan, A. Heinz, E. Halperin,
+T. Hofler, F. Hummel, M. Jaffe, E. Kapit, K. Kotru,
+J. Lauigan, J. Marjanovic, M. Meredith, M. McDonald,
+R. Morshead, S. Narayanaswami, K. A. Pawlak, K. L.
+Pudenz, D. R. P´ erez, P. Sabharwal, J. Simon, A. Smull,
+M. Sorensen, D. T. Stack, M. Stone, L. Taneja, R. J. M.
+van de Veerdonk, Z. Vendeiro, R. T. Weverka, K. White,
+T.-Y. Wu, X. Xie, E. Zalys-Geller, X. Zhang, J. King,
+B. J. Bloom, and M. A. Norcia, Phys. Rev. X15, 041040
+(2025).
+[10] D. Bluvstein, A. A. Geim, S. H. Li, S. J. Evered, J. P.
+Bonilla Ataides, G. Baranes, A. Gu, T. Manovitz, M. Xu,
+M. Kalinowski, S. Majidy, C. Kokail, N. Maskara, E. C.
+Trapp, L. M. Stewart, S. Hollerith, H. Zhou, M. J. Gul-
+lans, S. F. Yelin, M. Greiner, V. Vuleti´ c, M. Cain, and
+M. D. Lukin, Nature649, 39 (2026).
+[11] Atom Computing and Collaborators, arXiv:2606.04079
+(2026).
+[12] A. G. Fowler, M. Mariantoni, J. M. Martinis, and A. N.
+Cleland, Phys. Rev. A86, 032324 (2012).
+[13] I. Cong, H. Levine, A. Keesling, D. Bluvstein, S.-T.
+Wang, and M. D. Lukin, Phys. Rev. X12, 021049 (2022).
+[14] R. B.-S. Tsai, X. Sun, A. L. Shaw, R. Finkelstein, and
+M. Endres, PRX Quantum6, 010331 (2025).
+[15] G. Liu, G. Bornet, D. Kurdak, M. Xiao, C. Li, B. Zhang,
+and J. D. Thompson, arXiv:2606.05060 (2026).
+[16] A. Senoo, A. Baumg¨ artner, J. W. Lis, G. M. Vaidya,
+Z. Zeng, G. Giudici, H. Pichler, and A. M. Kaufman,
+Nat. Phys.22, 903 (2026).
+[17] A. Radnaev, W. Chung, D. Cole, D. Mason, T. Bal-
+lance, M. Bedalov, D. Belknap, M. Berman, M. Blakely,
+I. Bloomfield, P. Buttler, C. Campbell, A. Chopinaud,
+E. Copenhaver, M. Dawes, S. Eubanks, A. Friss, D. Gar-
+cia, J. Gilbert, M. Gillette, P. Goiporia, P. Gokhale,
+J. Goldwin, D. Goodwin, T. Graham, C. Guttormsson,
+G. Hickman, L. Hurtley, M. Iliev, E. Jones, R. Jones,
+K. Kuper, T. Lewis, M. Lichtman, F. Majdeteimouri,
+J. Mason, J. McMaster, J. Miles, P. Mitchell, J. Mur-
+phree, N. Neff-Mallon, T. Oh, V. Omole, C. Parlo Simon,
+N. Pederson, M. Perlin, A. Reiter, R. Rines, P. Romlow,
+A. Scott, D. Stiefvater, J. Tanner, A. Tucker, I. Vino-
+gradov, M. Warter, M. Yeo, M. Saffman, and T. Noel,
+PRX Quantum6, 030334 (2025).
+[18] J. A. Muniz, M. Stone, D. T. Stack, M. Jaffe, J. M.
+Kindem, L. Wadleigh, E. Zalys-Geller, X. Zhang, C.-A.
+Chen, M. A. Norcia, J. Epstein, E. Halperin, F. Hum-
+mel, T. Wilkason, M. Li, K. Barnes, P. Battaglino,
+T. C. Bohdanowicz, G. Booth, A. Brown, M. O. Brown,
+W. B. Cairncross, K. Cassella, R. Coxe, D. Crow,
+M. Feldkamp, C. Griger, A. Heinz, A. M. W. Jones,
+H. Kim, J. King, K. Kotru, J. Lauigan, J. Marjanovic,
+E. Megidish, M. Meredith, M. McDonald, R. Mor-
+shead, S. Narayanaswami, C. Nishiguchi, T. Paule, K. A.
+Pawlak, K. L. Pudenz, D. R. P´ erez, A. Ryou, J. Si-
+mon, A. Smull, M. Urbanek, R. J. M. van de Veerdonk,
+Z. Vendeiro, T.-Y. Wu, X. Xie, and B. J. Bloom, PRX
+Quantum6, 020334 (2025).
+[19] R. Lin, Y. Li, L.-T. Zheng, T.-R. Hu, S.-Y. Chen,
+H.-M. Wu, Y.-C. Zhang, H.-W. Cheng, Y.-H. Deng,
+Z. Wu, M.-C. Chen, J. Rui, C.-Y. Lu, and J.-W. Pan,
+arXiv:2603.01612 (2026).
+[20] O. Lib, H. Timme, M. Ammenwerth, F. Gyger, R. Tao,
+S. Sun, I. Bloch, and J. Zeiher, arXiv:2603.15561 (2026).
+[21] S. J. Evered, M. Xu, S. H. Li, A. A. Geim,
+J. P. Bonilla Ataides, M. Kalinowski, D. Bluvstein,
+N. Maskara, C. Kokail, M. Greiner, V. Vuleti´ c, and M. D.
+Lukin, Science394, 197 (2026).
+[22] M. Saffman, J. Phys. B: At. Mol. Opt. Phys.49, 202001
+(2016).
+[23] I. I. Beterov, I. I. Ryabtsev, D. B. Tretyakov, and V. M.
+Entin, Phys. Rev. A79, 052504 (2009).
+[24] E. A. Goldschmidt, T. Boulier, R. C. Brown, S. B. Koller,
+J. T. Young, A. V. Gorshkov, S. L. Rolston, and J. V.
+Porto, Phys. Rev. Lett.116, 113001 (2016).
+[25] L. Festa, N. Lorenz, L.-M. Steinert, Z. Chen, P. Oster-
+holz, R. Eberhard, and C. Gross, Phys. Rev. A105,
+013109 (2022).
+[26] T. F. Gallagher and W. E. Cooke, Phys. Rev. Lett.42,
+835 (1979).
+[27] W. P. Spencer, A. G. Vaidyanathan, D. Kleppner, and
+T. W. Ducas, Phys. Rev. A24, 2513 (1981).
+[28] W. P. Spencer, A. G. Vaidyanathan, D. Kleppner, and
+T. W. Ducas, Phys. Rev. A25, 380 (1982).
+[29] T. Cantat-Moltrecht, R. Corti˜ nas, B. Ravon,
+P. M´ ehaignerie, S. Haroche, J. M. Raimond, M. Favier,
+M. Brune, and C. Sayrin, Phys. Rev. Res.2, 022032
+(2020).
+[30] R. G. Hulet, E. S. Hilfer, and D. Kleppner, Phys. Rev.
+Lett.55, 2137 (1985).
+[31] T. L. Nguyen, J. M. Raimond, C. Sayrin, R. Corti˜ nas,
+T. Cantat-Moltrecht, F. Assemat, I. Dotsenko,
+
+=== PAGE 10 ===
+10
+S. Gleyzes, S. Haroche, G. Roux, T. Jolicoeur, and
+M. Brune, Phys. Rev. X8, 011032 (2018).
+[32] S. R. Cohen and J. D. Thompson, PRX Quantum2,
+030322 (2021).
+[33] H. Wu, R. Richaud, J.-M. Raimond, M. Brune, and
+S. Gleyzes, Phys. Rev. Lett.130, 023202 (2023).
+[34] C. H¨ olzl, A. G¨ otzelmann, E. Pultinevicius, M. Wirth,
+and F. Meinert, Phys. Rev. X14, 021024 (2024).
+[35] E. Pultinevicius, A. G¨ otzelmann, F. Thielemann,
+C. H¨ olzl, and F. Meinert, Nat. Commun.17, 9834 (2026).
+[36] K.-N. Schymik, S. Pancaldi, F. Nogrette, D. Barredo,
+J. Paris, A. Browaeys, and T. Lahaye, Phys. Rev. Appl.
+16, 034013 (2021).
+[37] Z. Zhang, T.-W. Hsu, T. Y. Tan, D. H. Slichter, A. M.
+Kaufman, M. Marinelli, and C. A. Regal, PRX Quantum
+6, 020337 (2025).
+[38] D. Lim, H. Mamann, G. Pichard, L. Bourachot, A. Lind-
+berg, C. Hamot, H. Le Bars, F. Fasola, S. Tan,
+G. Cournez, S. Dutartre, T. Cartry, S. Lemettre,
+R. Hostein, J. Paris, F. Ferreyrol, A. Collardey, A. Sig-
+noles, T. Lahaye, C. Monmeyran, and B. Ximenez, PRX
+Quantum7, 033032 (2026).
+[39] J. Jin, Y. Shi, Y. A. Alaoui, J. Deng, Y. Lu, J. D. Thomp-
+son, and W. S. Bakr, PRX Quantum7, 033009 (2026).
+[40] Y.-Y. Jau, A. M. Hankin, T. Keating, I. H. Deutsch, and
+G. W. Biedermann, Nat. Phys.12, 71 (2016).
+[41] J. Zeiher, R. van Bijnen, P. Schauß, S. Hild, J.-y. Choi,
+T. Pohl, I. Bloch, and C. Gross, Nat. Phys.12, 1095
+(2016).
+[42] J. A. Hines, S. V. Rajagopal, G. L. Moreau, M. D.
+Wahrman, N. A. Lewis, O. Markovi´ c, and M. Schleier-
+Smith, Phys. Rev. Lett.131, 063401 (2023).
+[43] G. Avila, V. Giordano, V. Candelier, E. de Clercq,
+G. Theobald, and P. Cerez, Phys. Rev. A36, 3719 (1987).
+[44] J. M. McGuirk, G. T. Foster, J. B. Fixler, M. J. Snadden,
+and M. A. Kasevich, Phys. Rev. A65, 033608 (2002).
+[45] H. Levine, D. Bluvstein, A. Keesling, T. T. Wang,
+S. Ebadi, G. Semeghini, A. Omran, M. Greiner,
+V. Vuleti´ c, and M. D. Lukin, Phys. Rev. A105, 032618
+(2022).
+[46] S. Kuhr, W. Alt, D. Schrader, I. Dotsenko, Y. Mirosh-
+nychenko, A. Rauschenbeutel, and D. Meschede, Phys.
+Rev. A72, 023406 (2005).
+[47] J. D. Thompson, T. G. Tiecke, A. S. Zibrov, V. Vuleti´ c,
+and M. D. Lukin, Phys. Rev. Lett.110, 133001 (2013).
+[48] T. Gullion, D. B. Baker, and M. S. Conradi, J. Magn.
+Reson.89, 479 (1990).
+[49] S. Wimperis, J. Magn. Reson., Ser. A109, 221 (1994).
+[50] L. M. K. Vandersypen and I. L. Chuang, Rev. Mod. Phys.
+76, 1037 (2005).
+[51] D. C. McKay, C. J. Wood, S. Sheldon, J. M. Chow, and
+J. M. Gambetta, Phys. Rev. A96, 022330 (2017).
+[52] E. Knill, D. Leibfried, R. Reichle, J. Britton, R. B.
+Blakestad, J. D. Jost, C. Langer, R. Ozeri, S. Seidelin,
+and D. J. Wineland, Phys. Rev. A77, 012307 (2008).
+[53] E. Magesan, J. M. Gambetta, and J. Emerson, Phys.
+Rev. Lett.106, 180504 (2011).
+[54] N. ˇSibali´ c, J. D. Pritchard, C. S. Adams, and K. J.
+Weatherill, Comput. Phys. Commun.220, 319 (2017).
+[55] A. Ga¨ etan, Y. Miroshnychenko, T. Wilk, A. Chotia,
+M. Viteau, D. Comparat, P. Pillet, A. Browaeys, and
+P. Grangier, Nat. Phys.5, 115 (2009).
+[56] E. Urban, T. A. Johnson, T. Henage, L. Isenhower, D. D.
+Yavuz, T. G. Walker, and M. Saffman, Nat. Phys.5, 110
+(2009).
+[57] L. Isenhower, E. Urban, X. L. Zhang, A. T. Gill,
+T. Henage, T. A. Johnson, T. G. Walker, and
+M. Saffman, Phys. Rev. Lett.104, 010503 (2010).
+[58] T. Wilk, A. Ga¨ etan, C. Evellin, J. Wolters, Y. Miroshny-
+chenko, P. Grangier, and A. Browaeys, Phys. Rev. Lett.
+104, 010502 (2010).
+[59] M. J. Martin, Y.-Y. Jau, J. Lee, A. Mitra, I. H. Deutsch,
+and G. W. Biedermann, arXiv:2111.14677 (2021).
+[60] V. Borish, O. Markovi´ c, J. Hines, S. Rajagopal, and
+M. Schleier-Smith, Phys. Rev. Lett.124, 063601 (2020).
+[61] S. Jandura and G. Pupillo, Quantum6, 712 (2022).
+[62] L. R. Liu, J. D. Hood, Y. Yu, J. T. Zhang, K. Wang,
+Y.-W. Lin, T. Rosenband, and K.-K. Ni, Phys. Rev. X
+9, 021039 (2019).
+[63] S. Spence, R. V. Brooks, D. K. Ruttley, A. Guttridge,
+and S. L. Cornish, New J. Phys.24, 103022 (2022).
+[64] A. M. Kaufman, B. J. Lester, and C. A. Regal, Phys.
+Rev. X2, 041014 (2012).
+[65] A. L. Shaw,Learning, verifying, and erasing errors on a
+chaotic and highly entangled programmable quantum sim-
+ulator, Ph.D. thesis, California Institute of Technology,
+Pasadena, California (2024).
+[66] Z. Jia, Y. Yu, X. Hu, L. Li, J. Zheng, C. Monroe, and
+J. P. Covey, arXiv:2608.26446 (2026).
+[67] E. Bataille, G. Nomura, and M. Endres,
+arXiv:2608.27426 (2026).
+[68] S. Jandura, J. D. Thompson, and G. Pupillo, PRX Quan-
+tum4, 020336 (2023).
+[69] Y. Machu, G. Creutzer, C. Sayrin, and M. Brune,
+arXiv:2512.15967 (2025).
+[70] S. Sheldon, L. S. Bishop, E. Magesan, S. Filipp, J. M.
+Chow, and J. M. Gambetta, Phys. Rev. A93, 012301
+(2016).

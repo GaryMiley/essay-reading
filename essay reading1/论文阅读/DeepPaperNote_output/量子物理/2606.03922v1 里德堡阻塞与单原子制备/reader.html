@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>利用里德堡阻塞快速制备光镊单原子 · 论文精读</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #20272d;
+  --muted: #535f6a;
+  --blue: #123b66;
+  --rule: #dce3ea;
+  --paper: #fff;
+  --light: #f5f8fb;
+  --sans: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  --serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 20px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.8 var(--sans); }
+a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+.masthead { border-top: 4px solid var(--blue); border-bottom: 1px solid var(--rule); }
+.masthead-inner { max-width: 1328px; padding: 12px 28px; margin: auto; display: flex; gap: 14px; align-items: baseline; }
+.masthead strong { color: var(--blue); letter-spacing: .12em; font-size: 14px; }
+.masthead span { font-size: 12px; color: var(--muted); letter-spacing: .12em; }
+.layout { max-width: 1328px; margin: auto; padding: 37px 28px 96px; display: grid; grid-template-columns: minmax(126px, 154px) minmax(0, 720px); gap: 34px; justify-content: center; }
+article { min-width: 0; }
+.toc { position: sticky; top: 22px; align-self: start; max-height: calc(100dvh - 44px); overflow-y: auto; font-size: 13px; line-height: 1.55; }
+.toc-title, summary { margin: 0 0 10px; padding: 0 0 9px; color: var(--blue); border-bottom: 1px solid var(--rule); font-weight: 700; letter-spacing: .12em; }
+.toc ol { list-style: none; margin: 0; padding: 0; counter-reset: section; }
+.toc li { counter-increment: section; }
+.toc a { display: grid; grid-template-columns: 23px minmax(0, 1fr); gap: 4px; padding: 6px 1px; text-decoration: none; }
+.toc a::before { content: counter(section, decimal-leading-zero); color: var(--muted); font-variant-numeric: tabular-nums; font-size: 11px; }
+.toc a:hover { text-decoration: underline; }
+.toc summary { display: none; }
+.paper-header { padding-bottom: 22px; border-bottom: 1px solid var(--rule); }
+h1, h2, h3 { line-height: 1.35; font-family: var(--serif); }
+h1 { font-size: clamp(29px, 3.4vw, 46px); font-weight: 700; letter-spacing: .02em; margin: 0 0 10px; text-wrap: balance; }
+.title-phrase { display: inline-block; }
+.original-title { margin: 0 0 18px; color: var(--muted); font: 19px/1.42 Georgia, serif; }
+.authors { margin: 0 0 4px; font-size: 14px; line-height: 1.6; }
+.paper-source { font-size: 13px; margin: 0; color: var(--muted); }
+.core-question { margin: 24px 0 8px; }
+.core-question strong { color: var(--blue); font-size: .9em; }
+.lede { margin: 0 0 28px; }
+h2 { margin: 48px 0 17px; padding-top: 17px; border-top: 1px solid var(--rule); font-size: 27px; }
+h3 { margin: 30px 0 12px; font-size: 22px; }
+p { margin: 0 0 17px; }
+article ul, article ol { margin: 0 0 20px; padding-left: 1.5em; }
+article li + li { margin-top: 5px; }
+#核心信息 + ul { list-style: none; padding: 0; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+.annotated { min-width: 0; }
+.margin-note { color: var(--muted); margin: 0 0 19px; padding: 0 0 0 12px; border-left: 2px solid var(--rule); font-size: 13px; line-height: 1.65; min-width: 0; align-self: start; }
+.margin-note p { margin: 0; }
+.margin-note strong { color: var(--blue); }
+figure { margin: 24px 0 27px; min-width: 0; }
+.source-figure { padding: 12px 0 0; border-top: 1px solid var(--rule); }
+.source-figure p { margin: 0; }
+.plate-link { display: block; width: fit-content; max-width: 100%; margin: auto; }
+.source-figure img { display: block; max-width: 100%; max-height: 575px; height: auto; object-fit: contain; }
+figcaption { color: var(--muted); font-size: 14px; line-height: 1.65; margin-top: 9px; }
+.equation { margin: 18px 0 24px; }
+.equation figcaption { margin-top: 3px; }
+.math-scroll, .table-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; }
+.math-scroll { margin: 12px 0; }
+.math-row { min-width: max-content; display: flex; align-items: center; justify-content: center; padding: 12px 3px; gap: 14px; position: relative; }
+.math-row:has(.eq-number) { justify-content: space-between; }
+.math-row:has(.eq-number)::before { content: ""; width: 34px; }
+math[display="block"] { margin: 0; font-size: 1.12em; }
+.eq-number { color: var(--muted); font: 15px Georgia, serif; }
+.table-scroll { margin: 21px 0; }
+table { width: 100%; min-width: 570px; border-collapse: collapse; font-size: 14px; line-height: 1.55; }
+th, td { border-bottom: 1px solid var(--rule); padding: 10px 11px; text-align: left; vertical-align: top; }
+th { background: var(--light); color: var(--blue); border-top: 1px solid var(--rule); font-weight: 700; }
+:target { scroll-margin-top: 14px; }
+figure:target { outline: 2px solid #d9e5f0; outline-offset: 5px; }
+@media (min-width: 1190px) {
+  .layout { --rail: 218px; --gutter: 34px; grid-template-columns: minmax(126px,154px) minmax(0,720px) var(--rail); gap: var(--gutter); }
+  .annotated { display: grid; grid-template-columns: minmax(0,1fr) var(--rail); gap: var(--gutter); margin-right: calc(-1 * (var(--rail) + var(--gutter))); }
+  .margin-note { margin: 3px 0 16px; }
+}
+@media (max-width: 899px) {
+  .layout { display: block; max-width: 768px; padding: 15px 20px 68px; }
+  .masthead-inner { padding-inline: 20px; }
+  .toc { position: static; max-height: none; margin-bottom: 20px; overflow: visible; }
+  .toc summary { display: list-item; cursor: pointer; }
+  .toc-title { display: none; }
+  .toc ol { padding: 2px 8px 6px; }
+  .paper-header { padding-bottom: 16px; }
+  .math-row:has(.eq-number)::before { display: none; }
+  .math-row:has(.eq-number) { gap: 10px; }
+  .original-title { font-size: 17px; margin-bottom: 12px; }
+  .core-question { margin-top: 17px; }
+  .margin-note { background: var(--light); padding: 9px 12px; }
+  h2 { font-size: 24px; margin-top: 37px; }
+  h3 { font-size: 21px; }
+}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="masthead-inner"><strong>论文精读</strong><span>原子物理 · 实验方法</span></div></header>
+<div class="layout">
+  <details class="toc" open>
+    <summary>章节目录</summary>
+    <nav aria-label="章节目录"><p class="toc-title">章节目录</p><ol><li><a href="#核心信息">核心信息</a></li><li><a href="#原文摘要翻译">原文摘要翻译</a></li><li><a href="#创新点">创新点</a></li><li><a href="#一句话总结">一句话总结</a></li><li><a href="#研究问题">研究问题</a></li><li><a href="#数据与任务定义">数据与任务定义</a></li><li><a href="#方法主线">方法主线</a></li><li><a href="#关键结果">关键结果</a></li><li><a href="#深度分析">深度分析</a></li><li><a href="#局限">局限</a></li><li><a href="#我的笔记">我的笔记</a></li><li><a href="#引用">引用</a></li></ol></nav>
+  </details>
+  <article aria-label="论文精读正文"><header class="paper-header"><h1 id="利用里德堡阻塞快速制备光镊单原子"><span class="title-phrase">利用里德堡阻塞</span><span class="title-phrase">快速制备光镊单原子</span></h1><p class="original-title" lang="en">Fast single-atom preparation in optical tweezers via Rydberg blockade</p><p class="authors" lang="en">Yiyi Li · Vernon M. Hughes · Michael Peper · Yicheng Bao · Chenyuan Li · Sanzhar Bissenali · Jeff D. Thompson</p><p class="paper-source"><a href="https://arxiv.org/pdf/2606.03922v1">arXiv:2606.03922v1</a> · 2026 年 6 月 · <a href="https://doi.org/10.1103/8t3p-x6s7">PRX Quantum 期刊版</a></p></header>
+<p class="core-question"><strong>核心问题</strong>　怎样快速清除同一光镊里的多余原子，同时尽量保住已经单占据的阱？</p>
+<p class="lede">Li 等人利用阱内里德堡阻塞，让同一个脉冲对单原子近似做恒等操作，却能在多原子阱里激发至多一个原子，随后用自电离把它移走。在相同初始装载、阱深和 1% 残余多占据标准下，基态方案把清除阶段从 10 毫秒缩到 64.8 微秒，保住 58.2(2)% 的单阱填充。这个比较依赖强阱内阻塞、弱阱间相互作用和低单原子误损失。改用亚稳态可进一步提高填充，但要计入态制备开销，两体损失也仍然存在。〔PDF 第 2–6 页，<a href="#fig-1">图 1</a>、<a href="#fig-3">图 3</a>、<a href="#fig-4">图 4</a>〕</p>
+<h2 id="核心信息">核心信息</h2>
+<ul>
+<li>标题：Fast single-atom preparation in optical tweezers via Rydberg blockade</li>
+<li>标题翻译：利用里德堡阻塞快速制备光镊单原子</li>
+<li>作者：Yiyi Li、Vernon M. Hughes、Michael Peper、Yicheng Bao、Chenyuan Li、Sanzhar Bissenali、Jeff D. Thompson</li>
+<li>机构：普林斯顿大学、加州理工学院</li>
+<li>发表时间：预印本 v1 于 2026 年 6 月 2 日提交</li>
+<li>发表渠道：arXiv 预印本。另刊于 PRX Quantum</li>
+<li>DOI：<a href="https://doi.org/10.1103/8t3p-x6s7">10.1103/8t3p-x6s7</a></li>
+<li>arXiv：2606.03922v1</li>
+<li>论文链接：<a href="https://arxiv.org/pdf/2606.03922v1">arXiv v1 原始 PDF</a></li>
+<li>论文类型：原子物理实验、制备协议及数值分析</li>
+</ul>
+<h2 id="原文摘要翻译">原文摘要翻译</h2>
+<p>能够连续补充原子的光镊阵列将使中性原子量子比特能够执行不受深度限制的量子线路。这类系统的循环时间受到一个关键瓶颈制约，即如何从初始装入多个原子的光镊中移走多余原子。常规光辅助碰撞的动力学较慢，清除多余原子需要数毫秒。作者提出并验证了一个利用阱内里德堡阻塞和自电离，在微秒尺度逐个选择性移除多原子阱中原子的方案，并在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi></mi><mn>171</mn></msup><mrow><mi mathvariant="normal">Y</mi><mi mathvariant="normal">b</mi></mrow></mrow><annotation encoding="application/x-tex">^{171}\mathrm{Yb}</annotation></semantics></math> 上演示了两种互补实现。从基态进行双光子里德堡激发，64.8 微秒内将多原子概率降至 1%，同时使 58.2(2)% 的光镊保留单原子。该填充率与同样实验条件下的光辅助碰撞相当，速度快两个数量级以上。从亚稳态 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi></mi><mn>3</mn></msup><msub><mi>P</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">^3P_0</annotation></semantics></math> 进行单光子激发，较低的单原子损失使填充率达到 74.8(3)%，代价是准备 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi></mi><mn>3</mn></msup><msub><mi>P</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">^3P_0</annotation></semantics></math> 态所需的额外时间。最终填充率受一种原因尚未查明的两体损失机制限制。若能解决这一问题，就有望实现快速、近确定性的装载。〔PDF 第 1 页〕</p>
+<h2 id="创新点">创新点</h2>
+<ol type="1">
+<li><strong>用原子数决定谁被移除。</strong> 沿用里德堡阻塞与自电离，但把早期「保护一个，再赶走其余原子」的选择逻辑反转。本文对单原子设定完整的拉比回转，对多原子依次尝试移除一个。〔PDF 第 1–2 页，<a href="#fig-1">图 1</a>，<a href="#ref-46">原文文献 46</a>〕</li>
+<li><strong>在同一装置给出时间对照。</strong> 在相同初始平均占据、阱深和多原子残留标准下，对比里德堡清除与光辅助碰撞。亚稳态实现进一步降低单原子损失，从而能把两体损失与单原子损失的影响分开观察。〔PDF 第 4–5 页，<a href="#fig-3">图 3</a>、<a href="#fig-4">图 4</a>〕</li>
+</ol>
+<h2 id="一句话总结">一句话总结</h2>
+<p>把阻塞下的集体拉比频率当作原子数选择器，再把选中的里德堡激发转化为可控的单原子损失。</p>
+<h2 id="研究问题">研究问题</h2>
+<p>连续运行的中性原子阵列要经历储库装载、清除多余原子、成像和重排。储库能快速补原子后，清除步骤开始占用显著时间。常规光辅助碰撞要等两原子运动到短程相互作用区，经常把一对一起清空。改变碰撞通道可以偏向只丢一个，但许多方案需要几十至几百毫秒。早期的里德堡「保留一个」方案借强阻塞把最多一个原子转移到受保护超精细态，再推出其余原子，已演示约 62% 的单原子制备。本文改动的是被标记的一方和清除节奏。受激原子每轮至多一个，原子数越多就越需要多轮，但每轮由光脉冲驱动，无须等基态原子相撞。〔PDF 第 1–2 页，<a href="#ref-40">原文文献 40</a>、<a href="#ref-46">46</a>、<a href="#ref-50">50</a>〕</p>
+<h2 id="数据与任务定义">数据与任务定义</h2>
+<div class="annotated"><p>输入是每阱的初始占据分布 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>0</mn></msub><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P_0(N)</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>N</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar N</annotation></semantics></math> 是初始平均原子数。输出是经过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 轮后，随机抽取一个阱得到的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>m</mi></msub><mo form="prefix" stretchy="false">(</mo><mn>0</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P_m(0)</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>m</mi></msub><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P_m(1)</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>m</mi></msub><mo form="prefix" stretchy="false">(</mo><mo>&gt;</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P_m(&gt;1)</annotation></semantics></math>。先定可接受的多占据阈值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">h</mi></mrow></msub><annotation encoding="application/x-tex">P_{\mathrm{th}}</annotation></semantics></math>，再比较达到阈值时的单占据率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>P</mi><mo>*</mo></msup><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P^*(1)</annotation></semantics></math> 和所需轮数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>m</mi><mo>*</mo></msup><annotation encoding="application/x-tex">m^*</annotation></semantics></math>。空阱进入统计分母。基态实验通过改变装载时间调节 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>N</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar N</annotation></semantics></math>，并用 399 nm 光做约 10 微秒的数目分辨成像。光子直方图以高斯混合估计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(N)</annotation></semantics></math>，低残留多占据的性能评估改用阈值判别。亚稳态版本先把目标自旋态退泵回基态再成像。〔PDF 第 3–5、7–8 页，<a href="#fig-2">图 2</a>、<a href="#fig-3">图 3</a>、<a href="#fig-4">图 4</a>，附录 B、C〕</p><aside class="margin-note">
+<p><strong>符号</strong>　<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>P</mi><mo>*</mo></msup><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P^*(1)</annotation></semantics></math> 指达到多占据阈值时的单占据率。若只在非空阱中统计，还要除以非空阱比例。</p>
+</aside></div>
+
+<h2 id="方法主线">方法主线</h2>
+<h3 id="机制流程">机制流程</h3>
+<ol type="1">
+<li><strong>准备可驱动态。</strong> 输入是冷原子储库装入的零至多原子光镊。基态实现用 556 nm 光把留在阱里的原子泵到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">|</mo><mi>g</mi><mo form="postfix" stretchy="false">⟩</mo><mo>=</mo><mo form="prefix" stretchy="false">|</mo><msup><mrow></mrow><mn>1</mn></msup><msub><mi>S</mi><mn>0</mn></msub><mo>,</mo><msub><mi>m</mi><mi>F</mi></msub><mo>=</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo form="postfix" stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">|g\rangle=|{}^1S_0,m_F=-1/2\rangle</annotation></semantics></math>，供后续脉冲统一驱动。</li>
+<li><strong>按原子数标记一个激发。</strong> 在关阱窗口用 399 nm 和 395 nm 反向光束经 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi></mi><mn>1</mn></msup><msub><mi>P</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">^1P_1</annotation></semantics></math> 激发里德堡态。以单原子的完整回转时间截断脉冲。单占据阱回到起点，多占据阱按集体拉比动力学留下部分单激发布居。</li>
+<li><strong>把激发变成损失。</strong> 随后用 369 nm 光激发离子芯，进入可自电离的双激发态，释放电子并移除离子。里德堡脉冲负责选择，自电离脉冲负责清除。基态实现再次光抽运，把掉进另一基态自旋分量的布居送回 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">|</mo><mi>g</mi><mo form="postfix" stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">|g\rangle</annotation></semantics></math>。</li>
+<li><strong>重复后读出。</strong> 基态装置的光镊开关周期为 1.8 微秒。每隔一个关阱窗口施加里德堡脉冲，给光抽运留时间，一轮共 3.6 微秒。重复预定轮数后做成像，从光子计数提取并输出占据分布。〔PDF 第 2–3 页，<a href="#fig-1">图 1</a>、<a href="#fig-2">图 2</a>〕</li>
+</ol>
+<figure class="source-figure" id="fig-1">
+<p><a aria-label="打开图 1原图" class="plate-link" href="images/page_002_fig_fig_1_review_repair1.png" rel="noopener" target="_blank"><img alt="图 1：阻塞下的逐个移除协议" decoding="async" loading="lazy" src="images/page_002_fig_fig_1_review_repair1.png"/></a> </p>
+<figcaption>图 1｜阻塞下的逐个移除协议。a 对比共振与失谐时各占据数的集体振荡，虚线是单原子完整回转的时刻。b 给出里德堡脉冲和自电离如何构成一轮。PDF 第 2 页。</figcaption></figure>
+<h3 id="补充推导一-为什么同一个脉冲能区分-1-个和-2-个原子">补充推导一　为什么同一个脉冲能区分 1 个和 2 个原子</h3>
+<p>在阱内阻塞足够强、各原子的驱动幅度相同且激光相位可吸收到态定义中的近似下，只需考虑全基态 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">|</mo><mi>G</mi><mo form="postfix" stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">|G\rangle</annotation></semantics></math> 与归一化的单激发亮态。亮态 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">|</mo><mi>W</mi><mo form="postfix" stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">|W\rangle</annotation></semantics></math> 是以下叠加。</p>
+<div aria-label="独立公式" class="math-scroll" role="region" tabindex="0"><div class="math-row"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">|</mo><mi>G</mi><mo form="postfix" stretchy="false">⟩</mo><mo>=</mo><mo form="prefix" stretchy="false">|</mo><msub><mi>g</mi><mn>1</mn></msub><mi>⋯</mi><msub><mi>g</mi><mi>N</mi></msub><mo form="postfix" stretchy="false">⟩</mo><mo>,</mo><mspace width="2.0em"></mspace><mo form="prefix" stretchy="false">|</mo><mi>W</mi><mo form="postfix" stretchy="false">⟩</mo><mo>=</mo><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><munder><mo>∑</mo><mi>i</mi></munder><mo form="prefix" stretchy="false">|</mo><msub><mi>g</mi><mn>1</mn></msub><mi>⋯</mi><msub><mi>r</mi><mi>i</mi></msub><mi>⋯</mi><msub><mi>g</mi><mi>N</mi></msub><mo form="postfix" stretchy="false">⟩</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+|G\rangle=|g_1\cdots g_N\rangle,\qquad
+|W\rangle=N^{-1/2}\sum_i|g_1\cdots r_i\cdots g_N\rangle.
+</annotation></semantics></math></div></div>
+<p>单原子角拉比频率记为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Ω</mi><annotation encoding="application/x-tex">\Omega</annotation></semantics></math>，角失谐记为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math>。驱动全基态时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 个单激发态各得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℏ</mi><mi mathvariant="normal">Ω</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\hbar\Omega/2</annotation></semantics></math> 的振幅。与亮态求内积时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 项同相相加，再除以归一化因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>N</mi></msqrt><annotation encoding="application/x-tex">\sqrt N</annotation></semantics></math>。因此非对角耦合为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℏ</mi><msqrt><mi>N</mi></msqrt><mi mathvariant="normal">Ω</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\hbar\sqrt{N}\Omega/2</annotation></semantics></math>，亮态的对角项是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>ℏ</mi><mi mathvariant="normal">Δ</mi></mrow><annotation encoding="application/x-tex">-\hbar\Delta</annotation></semantics></math>。去掉共同能量后，二态系统绕倾斜轴旋转，角频率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>N</mi><msup><mi mathvariant="normal">Ω</mi><mn>2</mn></msup><mo>+</mo><msup><mi mathvariant="normal">Δ</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{N\Omega^2+\Delta^2}</annotation></semantics></math>。横向驱动占总有效场的比例平方给出振荡振幅。将脉宽设为单原子完整回转的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math>，末态激发概率为</p>
+<figure class="equation" id="eq-q">
+<div aria-label="独立公式" class="math-scroll" role="region" tabindex="0"><div class="math-row"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><msqrt><mrow><msup><mi mathvariant="normal">Ω</mi><mn>2</mn></msup><mo>+</mo><msup><mi mathvariant="normal">Δ</mi><mn>2</mn></msup></mrow></msqrt></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>q</mi><mi>N</mi></msub><mo form="prefix" stretchy="false">(</mo><mi mathvariant="normal">Δ</mi><mo form="postfix" stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>N</mi><msup><mi mathvariant="normal">Ω</mi><mn>2</mn></msup></mrow><mrow><mi>N</mi><msup><mi mathvariant="normal">Ω</mi><mn>2</mn></msup><mo>+</mo><msup><mi mathvariant="normal">Δ</mi><mn>2</mn></msup></mrow></mfrac><msup><mrow><mi mathvariant="normal">sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mspace width="-0.167em"></mspace><mrow><mo form="prefix" stretchy="true">(</mo><mi>π</mi><msqrt><mfrac><mrow><mi>N</mi><msup><mi mathvariant="normal">Ω</mi><mn>2</mn></msup><mo>+</mo><msup><mi mathvariant="normal">Δ</mi><mn>2</mn></msup></mrow><mrow><msup><mi mathvariant="normal">Ω</mi><mn>2</mn></msup><mo>+</mo><msup><mi mathvariant="normal">Δ</mi><mn>2</mn></msup></mrow></mfrac></msqrt><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+T_1=\frac{2\pi}{\sqrt{\Omega^2+\Delta^2}},
+\qquad q_N(\Delta)=
+\frac{N\Omega^2}{N\Omega^2+\Delta^2}
+\sin^2\!\left(\pi\sqrt{\frac{N\Omega^2+\Delta^2}{\Omega^2+\Delta^2}}\right).
+</annotation></semantics></math></div></div>
+<figcaption>单原子回转脉冲的激发概率。原文在第 II 节用行内式给出共振关系，本文把失谐时的概率写全。PDF 第 2 页、第 8 页图 6a。</figcaption></figure>
+<div class="annotated"><p>把两个原子各看成两能级系统。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">|</mo><mi>g</mi><mi>g</mi><mo form="postfix" stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">|gg\rangle</annotation></semantics></math> 只耦合到对称的单激发叠加，反对称组合是暗态，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">|</mo><mi>r</mi><mi>r</mi><mo form="postfix" stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">|rr\rangle</annotation></semantics></math> 被阻塞移出共振。共振时单原子转 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">2\pi</annotation></semantics></math>，双原子亮态转 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">2\pi\sqrt2</annotation></semantics></math>。后者有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mi mathvariant="normal">sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mo form="prefix" stretchy="false">(</mo><mi>π</mi><msqrt><mn>2</mn></msqrt><mo form="postfix" stretchy="false">)</mo><mo>≈</mo><mn>92.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sin^2(\pi\sqrt2)\approx92.9\%</annotation></semantics></math> 的概率在脉冲末端留下一个激发。如果随后理想离化，就变成单占据阱。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">N=4</annotation></semantics></math> 却转了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">4\pi</annotation></semantics></math>，同样回到初态。非零失谐可以解除这一个回转零点。由于不同占据数的曲线有不同的峰和零点，调失谐就是在调各个占据数的清除概率。〔PDF 第 2 页 <a href="#fig-1">图 1</a>、第 8 页 <a href="#fig-6">图 6a</a>〕</p><aside class="margin-note">
+<p><strong>近似条件</strong>　这里把双激发完全投影掉，并忽略散射和有限寿命。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>q</mi><mi>N</mi></msub><annotation encoding="application/x-tex">q_N</annotation></semantics></math> 是脉冲结束时的激发概率。若激发后的有效移除率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>，理想化的单轮移除概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>η</mi><msub><mi>q</mi><mi>N</mi></msub></mrow><annotation encoding="application/x-tex">\eta q_N</annotation></semantics></math>。</p>
+</aside></div>
+
+<figure class="source-figure" id="fig-2">
+<p><a aria-label="打开图 2原图" class="plate-link" href="images/page_003_fig_fig_2_review_repair1.png" rel="noopener" target="_blank"><img alt="图 2：基态双光子实验" decoding="async" loading="lazy" src="images/page_003_fig_fig_2_review_repair1.png"/></a> </p>
+<figcaption>图 2｜基态双光子实验。左侧为能级、时序、阵列像和数目分辨读出。右侧给出单原子和多原子的脉冲扫描。PDF 第 3 页。</figcaption></figure>
+<p><a href="#fig-2">图 2f</a> 从混合占据分布出发。某个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(N)</annotation></semantics></math> 既因本扇区移除一个而减少，也因 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N+1</annotation></semantics></math> 扇区移除一个而增加。因此在同一条曲线上可以看到相邻占据数的集体振荡频率。忽略额外损失时，这一进一出给出单轮转移关系。</p>
+<div aria-label="独立公式" class="math-scroll" role="region" tabindex="0"><div class="math-row"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>P</mi><mo>′</mo></msup><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo form="postfix" stretchy="false">)</mo><mo>=</mo><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>η</mi><msub><mi>q</mi><mi>N</mi></msub><mo form="postfix" stretchy="false">)</mo><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo form="postfix" stretchy="false">)</mo><mo>+</mo><mi>η</mi><msub><mi>q</mi><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow></msub><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>q</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+P'(N)=(1-\eta q_N)P(N)+\eta q_{N+1}P(N+1),\qquad q_0=0.
+</annotation></semantics></math></div></div>
+<p>图 2f 的拟合还用到额外的多体退相位。〔PDF 第 3–4、7 页，<a href="#fig-2">图 2f</a>，附录 B〕</p>
+<h2 id="关键结果">关键结果</h2>
+<h3 id="基态版本的时间对照">基态版本的时间对照</h3>
+<figure class="source-figure" id="fig-3">
+<p><a aria-label="打开图 3原图" class="plate-link" href="images/page_004_fig_fig_3_review_repair1.png" rel="noopener" target="_blank"><img alt="图 3：基态方案与光辅助碰撞" decoding="async" loading="lazy" src="images/page_004_fig_fig_3_review_repair1.png"/></a> </p>
+<figcaption>图 3｜基态方案与光辅助碰撞。左侧两栏追踪空阱、单占据和多占据概率。插图用对数轴放大多占据尾部。右侧给出初始装载对终点填充率和轮数的影响。PDF 第 4 页。</figcaption></figure>
+<div class="annotated"><p><a href="#fig-3">图 3a、b</a> 的直接比较使用相同初始 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>N</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>2.3</mn></mrow><annotation encoding="application/x-tex">\bar N=2.3</annotation></semantics></math> 和阱深。两个面板的横轴都是毫秒，但量程不同。在残余多占据约 1% 时，双光子方案用时 64.8 微秒，光辅助碰撞用时 10 毫秒，相差约 154 倍。单占据率同时从 53.9(2)% 提到 58.2(2)%，差 4.3 个百分点。继续压低残余多占据，蓝色单占据点随轮数下降，反映已有单原子也在丢失。 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.0</mn><mo form="prefix" stretchy="false">(</mo><mn>2</mn><mo form="postfix" stretchy="false">)</mo><mi>%</mi></mrow><annotation encoding="application/x-tex">2.0(2)\%</annotation></semantics></math> 的单轮单原子损失经几十轮累积，足以造成可见下降。〔PDF 第 4 页，<a href="#fig-3">图 3a、b</a>〕</p><aside class="margin-note">
+<p><strong>比较口径</strong>　64.8 微秒从清除开始计时，等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mo>×</mo><mn>3.6</mn></mrow><annotation encoding="application/x-tex">18\times3.6</annotation></semantics></math> 微秒。储库装载、搬运、成像和重排另计。括号表示末位的不确定度。</p>
+</aside></div>
+
+<h3 id="亚稳态版本的填充与准备开销">亚稳态版本的填充与准备开销</h3>
+<p>作者先冷却约 4 毫秒，再用约 1 毫秒把原子准备到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">|</mo><msup><mrow></mrow><mn>3</mn></msup><msub><mi>P</mi><mn>0</mn></msub><mo>,</mo><msub><mi>m</mi><mi>F</mi></msub><mo>=</mo><mi>+</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo form="postfix" stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">|{}^3P_0,m_F=+1/2\rangle</annotation></semantics></math>，用 302 nm 光直接驱动里德堡跃迁。避开短寿命中间态散射，并使用寿命更长的较高有效主量子数里德堡态后，单原子损失由双光子实验在工作失谐下的 2.0(2)% 每轮，降到单光子实验的 0.26(2)% 每个单原子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">2\pi</annotation></semantics></math> 脉冲。两条路线还改变了温度、选态和阱间距，因此这个差值应按各自实验条件理解。〔PDF 第 4–5、7–8 页，<a href="#fig-4">图 4a、c</a>，附录 B、C〕</p>
+<figure class="source-figure" id="fig-4">
+<p><a aria-label="打开图 4原图" class="plate-link" href="images/page_005_fig_fig_4_review_repair1.png" rel="noopener" target="_blank"><img alt="图 4：亚稳态单光子方案" decoding="async" loading="lazy" src="images/page_005_fig_fig_4_review_repair1.png"/></a> </p>
+<figcaption>图 4｜亚稳态单光子方案。b 的虚框为相同均值的泊松分布，彩柱为清除前实测分布。e 的插图标出两个多占据阈值，f、g 展示不同初始装载的终点和轮数。PDF 第 5 页。</figcaption></figure>
+<div aria-label="论文比较表，可横向滚动" class="table-scroll" role="region" tabindex="0"><table>
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">硬件实测</th>
+<th style="text-align: left;">初始条件</th>
+<th style="text-align: right;">多占据阈值</th>
+<th style="text-align: left;">清除用时或轮数</th>
+<th style="text-align: right;">单阱填充率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>P</mi><mo>*</mo></msup><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P^*(1)</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">基态双光子</td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>N</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>2.3</mn></mrow><annotation encoding="application/x-tex">\bar N=2.3</annotation></semantics></math></td>
+<td style="text-align: right;">1%</td>
+<td style="text-align: left;">64.8 微秒，18 轮</td>
+<td style="text-align: right;">58.2(2)%</td>
+</tr>
+<tr>
+<td style="text-align: left;">光辅助碰撞对照</td>
+<td style="text-align: left;">同初态、同阱深</td>
+<td style="text-align: right;">1%</td>
+<td style="text-align: left;">10 毫秒</td>
+<td style="text-align: right;">53.9(2)%</td>
+</tr>
+<tr>
+<td style="text-align: left;">基态双光子</td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>N</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>2.3</mn></mrow><annotation encoding="application/x-tex">\bar N=2.3</annotation></semantics></math></td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: left;">165.6 微秒，46 轮</td>
+<td style="text-align: right;">35.6(4)%</td>
+</tr>
+<tr>
+<td style="text-align: left;">亚稳态单光子</td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>N</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>2.0</mn></mrow><annotation encoding="application/x-tex">\bar N=2.0</annotation></semantics></math>，亚泊松</td>
+<td style="text-align: right;">1%</td>
+<td style="text-align: left;">11 轮，另有约 5 毫秒准备</td>
+<td style="text-align: right;">74.8(3)%</td>
+</tr>
+<tr>
+<td style="text-align: left;">亚稳态单光子</td>
+<td style="text-align: left;">同上</td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: left;">24 轮，另有约 5 毫秒准备</td>
+<td style="text-align: right;">72.4(3)%</td>
+</tr>
+</tbody>
+</table></div>
+<p>表中基态里德堡动力学选取 50 个阱分析，装置阵列图为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">4\times25</annotation></semantics></math>。亚稳态实验使用 7 个位置的一维阵列。亚稳态两行按论文的轮数报告，不套用基态的每轮 3.6 微秒。两种阈值之间，亚稳态单占据只下降 2.4 个百分点。注意图 4e 的红点在最初几轮已经明显上升，当时还有很多多占据阱。这与相当一部分双占据阱直接清空相符，给出了低单体损失之后的主要瓶颈。〔PDF 第 3–5、7–8 页，<a href="#fig-2">图 2c</a>、<a href="#fig-3">图 3</a>、<a href="#fig-4">图 4e</a>〕</p>
+<h2 id="深度分析">深度分析</h2>
+<h3 id="阻塞强度有分布损失模型只能解释部分数据">阻塞强度有分布，损失模型只能解释部分数据</h3>
+<figure class="source-figure" id="fig-5">
+<p><a aria-label="打开图 5原图" class="plate-link" href="images/page_007_fig_fig_5_review_repair1.png" rel="noopener" target="_blank"><img alt="图 5：有效阻塞强度的计算分布" decoding="async" loading="lazy" src="images/page_007_fig_fig_5_review_repair1.png"/></a> </p>
+<figcaption>图 5｜有效阻塞强度的计算分布。黑线为阱内原子对，红线为相邻阱的原子对。上为基态双光子方案，下为亚稳态单光子方案。PDF 第 7 页，定义见第 6 页。</figcaption></figure>
+<p><a href="#fig-5">图 5</a> 是按原子热运动与角度分布计算出的累积分布。基态选 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>=</mo><mn>36.28</mn></mrow><annotation encoding="application/x-tex">\nu=36.28</annotation></semantics></math> 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> 态时，文中给出的典型相互作用在阱内约 1 微米处为 275 MHz，在 6.25 微米阱间距处小于 7 kHz。亚稳态换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>=</mo><mn>52.31</mn></mrow><annotation encoding="application/x-tex">\nu=52.31</annotation></semantics></math> 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> 态后相互作用更强，作者把阱间距增至 10 微米。<a href="#eq-a1">式 (A1)</a> 用目标双激发态与各相互作用本征态的重叠和能量缺陷定义有效阻塞强度，因此某个近共振的双激发通道即使权重不大，也可能削弱阻塞。图 5 的阱内低强度尾部比单一的典型值更能提示潜在失效位置。〔PDF 第 2、6–8 页，<a href="#eq-a1">式 (A1)</a>、<a href="#fig-5">图 5</a>〕</p>
+<figure class="equation" id="eq-a1">
+<div aria-label="独立公式" class="math-scroll" role="region" tabindex="0"><div class="math-row"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi><mi mathvariant="normal">f</mi></mrow></msub><mo form="prefix" stretchy="false">(</mo><mi>R</mi><mo>,</mo><mi>θ</mi><mo form="postfix" stretchy="false">)</mo><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><munder><mo>∑</mo><mi>k</mi></munder><msup><mrow><mo form="prefix" stretchy="true">|</mo><mfrac><mrow><msub><mi>c</mi><mi>k</mi></msub><mo form="prefix" stretchy="false">(</mo><mi>R</mi><mo>,</mo><mi>θ</mi><mo form="postfix" stretchy="false">)</mo></mrow><mrow><msub><mi mathvariant="normal">Δ</mi><mi>k</mi></msub><mo form="prefix" stretchy="false">(</mo><mi>R</mi><mo>,</mo><mi>θ</mi><mo form="postfix" stretchy="false">)</mo></mrow></mfrac><mo form="postfix" stretchy="true">|</mo></mrow><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+V_{\mathrm{eff}}(R,\theta)=
+\left(\sum_k\left|\frac{c_k(R,\theta)}{\Delta_k(R,\theta)}\right|^2\right)^{-1/2}.
+\tag{A1}
+</annotation></semantics></math><span class="eq-number">(A1)</span></div></div>
+<figcaption>式 (A1)｜原子连线与量子化轴的夹角为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>。PDF 第 6 页。</figcaption></figure>
+<div class="annotated"><p>基态主方程模拟把脉冲内的相干激发、有限阻塞、中间态散射和里德堡衰变一起演化，脉冲结束再把一部分里德堡布居变成移除。图 2f 的多原子脉宽扫描还用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Γ</mi><mi>N</mi></msub><annotation encoding="application/x-tex">\Gamma_N</annotation></semantics></math> 表示额外退相位。基态图 3a 的虚线包含这类已校准的主要误差，仍低估空阱上升速度。实线另加约 8% 的每轮 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2\rightarrow0</annotation></semantics></math> 通道，能更好地跟随空阱数据，却仍未解释末段多占据清除为何变慢。亚稳态图 4 的额外损失也按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>→</mo><mi>N</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N\rightarrow N-2</annotation></semantics></math> 做现象学拟合，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N=2</annotation></semantics></math> 的每轮拟合值约 18%。现有占据曲线不能区分阻塞破坏、里德堡分子或碰撞等微观起因。〔PDF 第 4–5、7–8 页，<a href="#fig-3">图 3a</a>、<a href="#fig-4">图 4e</a>，附录 B、C〕</p><aside class="margin-note">
+<p><strong>模型口径</strong>　基态模拟把对相互作用固定为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>/</mi><mn>2</mn><mi>π</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">V/2\pi=100</annotation></semantics></math> MHz。它是计算设定，275 MHz 是论文给出的典型距离处估计。附录 B 用约 93% 的有效离化概率描述图 3，用约 90% 更贴合图 2f。</p>
+</aside></div>
+
+<h3 id="补充推导二-附录-d-如何选择下一轮失谐">补充推导二　附录 D 如何选择下一轮失谐</h3>
+<p>在实验的相干性和损失水平下，作者没有看到理想模型预期的明显整数占据堆积。附录 D 研究的是另一种情形。假如单体、两体损失都大幅降低，某些 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 恰好很难被固定脉冲移除，逐轮选择 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Δ</mi><mi>j</mi></msub><annotation encoding="application/x-tex">\Delta_j</annotation></semantics></math> 就有价值。给定初始分布与损失模型，候选序列 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mo form="prefix" stretchy="false">(</mo><msub><mi mathvariant="normal">Δ</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi mathvariant="normal">Δ</mi><mi>m</mi></msub><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">S=(\Delta_1,\ldots,\Delta_m)</annotation></semantics></math> 逐轮推进占据分布，然后用下式评分。</p>
+<figure class="equation" id="eq-d1">
+<div aria-label="独立公式" class="math-scroll" role="region" tabindex="0"><div class="math-row"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo form="prefix" stretchy="false">(</mo><mi>S</mi><mo form="postfix" stretchy="false">)</mo><mo>=</mo><mi>−</mi><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mn>1</mn><msub><mo form="postfix" stretchy="false">)</mo><mi>S</mi></msub><mo>+</mo><msub><mi>k</mi><mn>1</mn></msub><mi>m</mi><mo>+</mo><msub><mi>k</mi><mn>2</mn></msub><mi>θ</mi><mspace width="-0.167em"></mspace><mo form="prefix" maxsize="120%" minsize="120%" stretchy="true">(</mo><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mo>&gt;</mo><mn>1</mn><msub><mo form="postfix" stretchy="false">)</mo><mi>S</mi></msub><mo>−</mo><msub><mi>P</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">h</mi></mrow></msub><mo form="postfix" maxsize="120%" minsize="120%" stretchy="true">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+C(S)=-P(1)_S+k_1m+k_2\theta\!\bigl(P(&gt;1)_S-P_{\mathrm{th}}\bigr).
+\tag{D1}
+</annotation></semantics></math><span class="eq-number">(D1)</span></div></div>
+<figcaption>式 (D1)｜失谐序列的代价函数。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 是阶跃函数，PDF 第 8 页，附录 D。</figcaption></figure>
+<div class="annotated"><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mn>1</mn><msub><mo form="postfix" stretchy="false">)</mo><mi>S</mi></msub></mrow><annotation encoding="application/x-tex">P(1)_S</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mo>&gt;</mo><mn>1</mn><msub><mo form="postfix" stretchy="false">)</mo><mi>S</mi></msub></mrow><annotation encoding="application/x-tex">P(&gt;1)_S</annotation></semantics></math> 是跑完序列的终点概率。 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mn>2</mn></msub><mo>=</mo><msup><mn>10</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">k_2=10^3</annotation></semantics></math> 强烈惩罚超阈值解。对两条都满足阈值的序列，若后一条多一轮，代价之差就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi mathvariant="normal">Δ</mi><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo><mo>+</mo><msub><mi>k</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">-\Delta P(1)+k_1</annotation></semantics></math>。于是用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mn>1</mn></msub><mo>=</mo><mn>0.001</mn></mrow><annotation encoding="application/x-tex">k_1=0.001</annotation></semantics></math> 时，多一轮必须提高超过 0.1 个百分点才值得。<a href="#fig-6">图 6a</a> 提供了优化可用的选择性。等到大量布居从较高占据流向较低占据，后续可以改用对剩余占据数更有效的失谐。这个解释来自逐轮传播与目标函数，附录给出一条可行序列及其数值结果，未给出全局最优性证明。〔PDF 第 8–9 页，<a href="#eq-d1">式 (D1)</a>、<a href="#fig-6">图 6</a>〕</p><aside class="margin-note">
+<p><strong>损失假设</strong>　<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mn>1</mn></msub><mo>,</mo><msub><mi>L</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">L_1,L_2</annotation></semantics></math> 以共振脉冲为基准。模型中的单体损失由里德堡寿命设定，两体损失假定随脉冲时长成正比。</p>
+</aside></div>
+
+<figure class="source-figure" id="fig-6">
+<p><a aria-label="打开图 6原图" class="plate-link" href="images/page_008_fig_fig_6_review_repair1.png" rel="noopener" target="_blank"><img alt="图 6：低损失数值模型" decoding="async" loading="lazy" src="images/page_008_fig_fig_6_review_repair1.png"/></a> </p>
+<figcaption>图 6｜低损失数值模型。上方显示不同占据数的失谐响应。下方左侧是 0.1% 阈值的终点填充率和轮数，右侧是 99% 案例的占据轨迹与失谐。PDF 第 8 页。</figcaption></figure>
+<div aria-label="论文比较表，可横向滚动" class="table-scroll" role="region" tabindex="0"><table>
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">附录 D 数值预测</th>
+<th style="text-align: right;">初始均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>N</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar N</annotation></semantics></math></th>
+<th style="text-align: right;">单体损失 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>L</mi><mn>1</mn></msub><annotation encoding="application/x-tex">L_1</annotation></semantics></math></th>
+<th style="text-align: right;">两体损失 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>L</mi><mn>2</mn></msub><annotation encoding="application/x-tex">L_2</annotation></semantics></math></th>
+<th style="text-align: right;">轮数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">单阱填充 99%</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">0.05%</td>
+<td style="text-align: right;">26</td>
+</tr>
+<tr>
+<td style="text-align: left;">单阱填充 99.9%</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0.008%</td>
+<td style="text-align: right;">0.005%</td>
+<td style="text-align: right;">39</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="#fig-6">图 6d</a> 中虚线对应各多占据扇区，深色实线是总多占据概率。虚线依次起落，说明概率先流经中间原子数，随后才汇入蓝色单占据曲线。图 6e 是同一计算的控制输入。即使每个非空阱都能无损清到 1 个，泊松装载时也受 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mover><mi>N</mi><mo accent="true">‾</mo></mover></mrow></msup></mrow><annotation encoding="application/x-tex">1-e^{-\bar N}</annotation></semantics></math> 限制。 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>N</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\bar N=6</annotation></semantics></math> 时约有 0.25% 的阱一开始就空着。提高初始占据能降低这部分空阱，同时也增加必须经过的清除轮次。文中对「保留一个」达到 99% 约需 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>N</mi><mo accent="true">‾</mo></mover><mo>≈</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">\bar N\approx60</annotation></semantics></math> 的说法同样是估算，不能与这里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>N</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\bar N=6</annotation></semantics></math> 当作两组同条件硬件对照。〔PDF 第 6、8–9 页，<a href="#fig-6">图 6</a>〕</p>
+<h2 id="局限">局限</h2>
+<ul>
+<li><strong>高填充预测依赖低损失假设。</strong> 实验数据支持微秒级逐轮清除和 74.8(3)% 的亚稳态单阱填充。要验证 99% 级预测，还需实测相应的单体、两体损失以及高占据时的转移。初始装载、热分布和选态改变时，应重新测量。〔PDF 第 4–8 页，<a href="#fig-3">图 3</a>、<a href="#fig-4">图 4</a>、<a href="#fig-6">图 6</a>〕</li>
+<li><strong>单阱指标与阵列产率要分别统计。</strong> 假设各位置独立且每阱单占据率相同，100 阱全部单占据的概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo form="prefix" stretchy="false">(</mo><mn>1</mn><msup><mo form="postfix" stretchy="false">)</mo><mn>100</mn></msup></mrow><annotation encoding="application/x-tex">P(1)^{100}</annotation></semantics></math>。即使每阱为 99%，也只有约 36.6%。实际阵列还需要测位置依赖与阱间相关性。〔PDF 第 6 页讨论、第 8 页图 6，阵列概率为补充估算〕</li>
+<li><strong>全流程时间和跨平台对照需要额外数据。</strong> 论文未给出可统一相加的磁光阱装载、储库搬运、清除、成像与重排时间。灰摩擦冷却或碰撞工程可以改变清除前的初态和最终装载率。与这类工作比较时，需要对齐原子种类、阱数、统计分母、多占据阈值和计时起点。〔PDF 第 1、4–6 页，<a href="#ref-23">原文文献 23</a>、<a href="#ref-40">40</a>、<a href="#ref-41">41</a>〕</li>
+</ul>
+<h2 id="我的笔记">我的笔记</h2>
+<h3 id="复现时优先核对的参数">复现时优先核对的参数</h3>
+<div aria-label="论文比较表，可横向滚动" class="table-scroll" role="region" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">核对项</th>
+<th style="text-align: left;">基态双光子</th>
+<th style="text-align: left;">亚稳态单光子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">激发与工作点</td>
+<td style="text-align: left;">399/395 纳米，单原子拉比角频率除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">2\pi</annotation></semantics></math> 约为 4.6 兆赫。中间态失谐 −1020 兆赫，清除脉冲失谐为拉比频率的 0.75 倍</td>
+<td style="text-align: left;">302 纳米，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mo>−</mo></msup><annotation encoding="application/x-tex">\sigma^-</annotation></semantics></math> 偏振，73 毫瓦，束腰 20 微米，对应频率为 6 兆赫</td>
+</tr>
+<tr>
+<td style="text-align: left;">里德堡态</td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>=</mo><mn>36.28</mn></mrow><annotation encoding="application/x-tex">\nu=36.28</annotation></semantics></math> 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> 态，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>5</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">F=5/2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>F</mi></msub><mo>=</mo><mi>−</mi><mn>5</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">m_F=-5/2</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>=</mo><mn>52.31</mn></mrow><annotation encoding="application/x-tex">\nu=52.31</annotation></semantics></math> 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> 态，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">F=1/2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>F</mi></msub><mo>=</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">m_F=-1/2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">光镊参数</td>
+<td style="text-align: left;">488 纳米，阱深除以玻尔兹曼常数为 380 微开尔文，原子温度 80 微开尔文，间距 6.25 微米</td>
+<td style="text-align: left;">488 纳米，阱深除以玻尔兹曼常数为 220 微开尔文，原子温度 9 微开尔文，间距 10 微米</td>
+</tr>
+<tr>
+<td style="text-align: left;">自电离与寿命</td>
+<td style="text-align: left;">369 nm，移除特征时间 170 纳秒，脉冲约 3 微秒，里德堡寿命约 7 微秒</td>
+<td style="text-align: left;">移除特征时间 44(5) 纳秒，里德堡寿命 43(2) 微秒，离化概率估计 99.9%</td>
+</tr>
+<tr>
+<td style="text-align: left;">初始分布与读出</td>
+<td style="text-align: left;">改变装载时间，按实测 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>0</mn></msub><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P_0(N)</annotation></semantics></math> 初始化。低残留尾部用阈值判别</td>
+<td style="text-align: left;">冷却和态制备改变分布，需测 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>0</mn></msub><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P_0(N)</annotation></semantics></math>，对目标自旋态退泵后做成像</td>
+</tr>
+</tbody>
+</table></div>
+<p>表中数据来自 PDF 第 2–3、6–8 页，附录 A–C。附录 C 用曼德尔参数描述亚泊松程度，并随平均占据数插值。复现图 4f、g 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>N</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar N</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> 只确定前两阶矩，仍需明确完整的初态分布。对于 0.1% 的残留尾部，最好同时核对阈值读出的误判矩阵与统计样本量。正文和附录没有给出可逐项重跑附录 D 的完整优化搜索设置。〔PDF 第 7–9 页，附录 B–D〕</p>
+<p>若要检验方案的主要瓶颈，可以先单独制备 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N=1</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N=2</annotation></semantics></math>，固定失谐分别扫描脉宽与自电离功率，分别提取单原子清空、双原子变单原子和双原子直接清空的概率。再改变温度或阱深，看哪一条通道随同阱原子接近而增强。这样可检验两体损失是否服从附录 D 假定的脉宽比例关系，也能避免只用整条填充曲线同时拟合几个互相补偿的误差。〔补充复现思路，依据 PDF 第 4–5、7–9 页〕</p>
+<h2 id="引用">引用</h2>
+<ul>
+<li>本文。Li 等，Fast single-atom preparation in optical tweezers via Rydberg blockade。本文笔记的定位统一使用 <a href="https://arxiv.org/pdf/2606.03922v1">arXiv:2606.03922v1 PDF</a>，期刊版见 <a href="https://doi.org/10.1103/8t3p-x6s7">DOI 10.1103/8t3p-x6s7</a>。</li>
+<li><span id="ref-23">[23]</span> Li 等，连续储库与快速原子补充。<a href="https://arxiv.org/abs/2506.15633">arXiv:2506.15633</a>。</li>
+<li><span id="ref-40">[40]</span> Brown 等，利用灰摩擦冷却与碰撞控制装载光镊。<a href="https://doi.org/10.1103/PhysRevX.9.011057">Phys. Rev. X 9, 011057 (2019)</a>。</li>
+<li><span id="ref-41">[41]</span> Jenkins 等，镱原子光镊阵列的装载与核自旋量子比特。<a href="https://doi.org/10.1103/PhysRevX.12.021027">Phys. Rev. X 12, 021027 (2022)</a>。</li>
+<li><span id="ref-46">[46]</span> Ebert 等，利用里德堡阻塞保留一个原子。<a href="https://doi.org/10.1103/PhysRevLett.112.043602">Phys. Rev. Lett. 112, 043602 (2014)</a>。</li>
+<li><span id="ref-50">[50]</span> Lukin 等，介观原子系综中的偶极阻塞与集体耦合。<a href="https://doi.org/10.1103/PhysRevLett.87.037901">Phys. Rev. Lett. 87, 037901 (2001)</a>。</li>
+</ul>
+</article>
+</div>
+<script>
+const toc = document.querySelector(".toc");
+const narrow = matchMedia("(max-width: 899px)");
+function adaptDirectory() { toc.open = !narrow.matches; }
+adaptDirectory();
+narrow.addEventListener("change", adaptDirectory);
+toc.addEventListener("click", event => {
+  if (narrow.matches && event.target.closest("a")) toc.open = false;
+});
+</script>
+</body>
+</html>
+

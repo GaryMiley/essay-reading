@@ -1,0 +1,3676 @@
+[
+  {
+    "id": "S001",
+    "page": 1,
+    "bbox": [
+      73.50199890136719,
+      52.69361877441406,
+      542.7676391601562,
+      64.64881896972656
+    ],
+    "original": "Generation and manipulation of Schr¨odinger cat states in Rydberg atom arrays"
+  },
+  {
+    "id": "S002",
+    "page": 1,
+    "bbox": [
+      107.9930419921875,
+      75.04386901855469,
+      508.1078186035156,
+      114.5255126953125
+    ],
+    "original": "A. Omran,1, ∗H. Levine,1, ∗A. Keesling,1 G. Semeghini,1 T. T. Wang,1, 2 S. Ebadi,1 H.\nBernien,3 A. S. Zibrov,1 H. Pichler,1, 4 S. Choi,5 J. Cui,6 M. Rossignolo,7 P. Rembold,6 S.\nMontangero,8 T. Calarco,6, 9 M. Endres,10 M. Greiner,1 V. Vuleti´c,11 and M. D. Lukin1, †"
+  },
+  {
+    "id": "S003",
+    "page": 1,
+    "bbox": [
+      74.48699951171875,
+      117.81531524658203,
+      541.7115478515625,
+      243.3239288330078
+    ],
+    "original": "1Department of Physics, Harvard University, Cambridge, MA 02138, USA\n2Department of Physics, Gordon College, Wenham, MA 01984, USA\n3Institute for Molecular Engineering, University of Chicago, Chicago, IL 60637, USA\n4ITAMP, Harvard-Smithsonian Center for Astrophysics, Cambridge, MA 02138, USA\n5Department of Physics, University of California Berkeley, Berkeley, CA 94720, USA\n6Forschungszentrum J¨ulich, Institute of Quantum Control (PGI-8), D-52425 J¨ulich, Germany\n7Institute for Quantum Optics and IQST Center, Universit¨at Ulm, D-89081 Ulm, Germany\n8Dipartimento di Fisica e Astronomia ”G. Galilei”, Universit`a degli Studi di Padova & INFN, I-35131 Italy\n9Institute for Theoretical Physics, University of Cologne, D-50937 Cologne, Germany\n10Division of Physics, Mathematics and Astronomy, California Institute of Technology, Pasadena, CA 91125, USA\n11Department of Physics and Research Laboratory of Electronics,\nMassachusetts Institute of Technology, Cambridge, MA 02139, USA"
+  },
+  {
+    "id": "S004",
+    "page": 1,
+    "bbox": [
+      108.79399108886719,
+      251.7915496826172,
+      507.3684997558594,
+      344.4449157714844
+    ],
+    "original": "Quantum entanglement involving coherent superpositions of macroscopically distinct states is\namong the most striking features of quantum theory, but its realization is challenging because such\nstates are extremely fragile.\nUsing a programmable quantum simulator based on neutral atom\narrays with interactions mediated by Rydberg states, we demonstrate the creation of “Schr¨odinger\ncat” states of the Greenberger-Horne-Zeilinger (GHZ) type with up to 20 qubits. Our approach is\nbased on engineering the energy spectrum and using optimal control of the many-body system. We\nfurther demonstrate entanglement manipulation by using GHZ states to distribute entanglement to\ndistant sites in the array, establishing important ingredients for quantum information processing\nand quantum metrology."
+  },
+  {
+    "id": "S005",
+    "page": 1,
+    "bbox": [
+      53.999969482421875,
+      366.33099365234375,
+      299.1396789550781,
+      675.1724243164062
+    ],
+    "original": "Greenberger-Horne-Zeilinger (GHZ) states constitute\nan important class of entangled many-body states [1].\nSuch states provide an important resource for applica-\ntions ranging from quantum metrology [2] to quantum\nerror correction [3]. However, these are among the most\nfragile many-body states because a single error on any\none of the N qubits collapses the superposition, result-\ning in a statistical mixture. Remarkably, despite their\nhighly entangled nature, GHZ states can be character-\nized by just two diagonal and two oﬀ-diagonal terms in\nthe N-particle density matrix. In contrast to quantifying\nthe degree of entanglement in general many-body states,\nwhich is extremely challenging [4–6], the GHZ state ﬁ-\ndelity (F > 0.5) constitutes an accessible witness for N-\npartite entanglement [7]. For these reasons, GHZ state\ncreation can serve as an important benchmark for charac-\nterizing the quality of any given quantum hardware. Such\nstates have been previously generated and characterized\nby using systems of nuclear spins [8, 9], individually con-\ntrolled optical photons [10–12], trapped ions [7, 13–15],\nand superconducting quantum circuits [16, 17]. Large-\nscale superposition states have also been generated in\nsystems of microwave photons [18] and atomic ensembles\nwithout individual particle addressing [2].\nHere, we demonstrate the preparation of N-particle\nGHZ states"
+  },
+  {
+    "id": "S006",
+    "page": 1,
+    "bbox": [
+      92.79997253417969,
+      682.2388305664062,
+      151.98727416992188,
+      699.782470703125
+    ],
+    "original": "|GHZN⟩=\n1\n√"
+  },
+  {
+    "id": "S007",
+    "page": 1,
+    "bbox": [
+      151.15699768066406,
+      688.8497924804688,
+      299.0830383300781,
+      706.883544921875
+    ],
+    "original": "2 (|0101 · · · ⟩+ |1010 · · · ⟩)\n(1)"
+  },
+  {
+    "id": "S008",
+    "page": 1,
+    "bbox": [
+      53.99998474121094,
+      715.7709350585938,
+      299.149658203125,
+      725.7335205078125
+    ],
+    "original": "in a one dimensional array of individually trapped neu-"
+  },
+  {
+    "id": "S009",
+    "page": 1,
+    "bbox": [
+      317.01397705078125,
+      365.0517578125,
+      562.1637573242188,
+      543.6663818359375
+    ],
+    "original": "tral 87Rb atoms, in which the qubits are encoded in an\natomic ground state |0⟩and a Rydberg state |1⟩(phase\nconvention is provided in [27]). Our entangling operation\nrelies on the strong van-der-Waals interaction between\natoms in states |1⟩and on engineering the energy spec-\ntrum of the quantum many-body system to allow for a ro-\nbust quantum evolution from an initial product state to a\nGHZ state. For both generating and characterizing GHZ\nstates (Fig. 1), all the atoms were homogeneously cou-\npled to the Rydberg state |1⟩by means of a two-photon\ntransition with an eﬀective coupling strength Ω(t) and\ndetuning ∆(t) [19, 20]. In addition, we used addressing\nbeams to introduce local energy shifts δi on speciﬁc sites\ni along the array (Fig. 1A). The resulting many-body\nHamiltonian is"
+  },
+  {
+    "id": "S010",
+    "page": 1,
+    "bbox": [
+      370.61199951171875,
+      551.6947631835938,
+      385.0079650878906,
+      569.4739990234375
+    ],
+    "original": "N\nX"
+  },
+  {
+    "id": "S011",
+    "page": 1,
+    "bbox": [
+      414.4329833984375,
+      551.6947631835938,
+      428.8289489746094,
+      569.4739990234375
+    ],
+    "original": "N\nX"
+  },
+  {
+    "id": "S012",
+    "page": 1,
+    "bbox": [
+      324.44903564453125,
+      555.07275390625,
+      332.72796630859375,
+      565.0353393554688
+    ],
+    "original": "H"
+  },
+  {
+    "id": "S013",
+    "page": 1,
+    "bbox": [
+      326.3030090332031,
+      555.0729370117188,
+      367.7564697265625,
+      576.4320068359375
+    ],
+    "original": "ℏ= Ω(t)"
+  },
+  {
+    "id": "S014",
+    "page": 1,
+    "bbox": [
+      503.2989501953125,
+      555.0729370117188,
+      509.1071472167969,
+      565.0355224609375
+    ],
+    "original": "V"
+  },
+  {
+    "id": "S015",
+    "page": 1,
+    "bbox": [
+      415.17498779296875,
+      559.5113525390625,
+      489.3189392089844,
+      582.8765869140625
+    ],
+    "original": "i=1\n∆i(t)ni +\nX"
+  },
+  {
+    "id": "S016",
+    "page": 1,
+    "bbox": [
+      371.35400390625,
+      560.0347290039062,
+      412.22088623046875,
+      582.8765869140625
+    ],
+    "original": "i=1\nσ(i)\nx −"
+  },
+  {
+    "id": "S017",
+    "page": 1,
+    "bbox": [
+      492.16900634765625,
+      561.8129272460938,
+      562.09716796875,
+      580.1824951171875
+    ],
+    "original": "|i −j|6 ninj (2)"
+  },
+  {
+    "id": "S018",
+    "page": 1,
+    "bbox": [
+      475.7449645996094,
+      575.9027709960938,
+      488.0885925292969,
+      582.8765869140625
+    ],
+    "original": "i<j"
+  },
+  {
+    "id": "S019",
+    "page": 1,
+    "bbox": [
+      317.013916015625,
+      593.3797607421875,
+      562.1416625976562,
+      725.7335205078125
+    ],
+    "original": "where σ(i)\nx\n= |0⟩⟨1|i + |1⟩⟨0|i is the qubit ﬂip operator,\n∆i(t) = ∆(t)+δi is the local eﬀective detuning set by the\nRydberg laser and the local light shift, ni = |1⟩⟨1|i is the\nnumber of Rydberg excitations on site i, and V is the in-\nteraction strength of two Rydberg atoms on neighboring\nsites. The separation between adjacent sites was chosen\nso that the nearest-neighbor interaction V = 2π ·24 MHz\n≫Ωresults in the Rydberg blockade [21–23], forbidding\nthe simultaneous excitation of adjacent atoms into the\nstate |1⟩.\nTo prepare GHZ states, we uesd arrays with an even"
+  },
+  {
+    "id": "S020",
+    "page": 2,
+    "bbox": [
+      80.15225219726562,
+      67.3434829711914,
+      86.8072509765625,
+      78.92414093017578
+    ],
+    "original": "A"
+  },
+  {
+    "id": "S021",
+    "page": 2,
+    "bbox": [
+      143.86083984375,
+      71.25426483154297,
+      165.5907745361328,
+      78.79983520507812
+    ],
+    "original": "840 nm"
+  },
+  {
+    "id": "S022",
+    "page": 2,
+    "bbox": [
+      193.49574279785156,
+      78.78486633300781,
+      216.47166442871094,
+      86.46283721923828
+    ],
+    "original": "5.74¹m"
+  },
+  {
+    "id": "S023",
+    "page": 2,
+    "bbox": [
+      101.89804077148438,
+      86.19066619873047,
+      126.60733795166016,
+      93.73623657226562
+    ],
+    "original": "Rydberg"
+  },
+  {
+    "id": "S024",
+    "page": 2,
+    "bbox": [
+      105.74369049072266,
+      93.08586883544922,
+      122.77141571044922,
+      100.63143920898438
+    ],
+    "original": "lasers"
+  },
+  {
+    "id": "S025",
+    "page": 2,
+    "bbox": [
+      153.00006103515625,
+      100.32876586914062,
+      158.84490966796875,
+      107.34538269042969
+    ],
+    "original": "¢"
+  },
+  {
+    "id": "S026",
+    "page": 2,
+    "bbox": [
+      158.5067138671875,
+      102.7873306274414,
+      176.7276611328125,
+      108.72447204589844
+    ],
+    "original": "®\n®"
+  },
+  {
+    "id": "S027",
+    "page": 2,
+    "bbox": [
+      153.00006103515625,
+      107.30689239501953,
+      174.07553100585938,
+      119.48582458496094
+    ],
+    "original": "j1 = j²"
+  },
+  {
+    "id": "S028",
+    "page": 2,
+    "bbox": [
+      148.70217895507812,
+      115.17311096191406,
+      153.76817321777344,
+      122.18972778320312
+    ],
+    "original": "­"
+  },
+  {
+    "id": "S029",
+    "page": 2,
+    "bbox": [
+      158.5067138671875,
+      120.12384796142578,
+      176.7276611328125,
+      126.06098937988281
+    ],
+    "original": "®\n®"
+  },
+  {
+    "id": "S030",
+    "page": 2,
+    "bbox": [
+      124.79525756835938,
+      124.38458251953125,
+      174.07553100585938,
+      136.82235717773438
+    ],
+    "original": "±e\nj0 = j±"
+  },
+  {
+    "id": "S031",
+    "page": 2,
+    "bbox": [
+      80.15225219726562,
+      135.12533569335938,
+      86.99183654785156,
+      146.7060089111328
+    ],
+    "original": "B"
+  },
+  {
+    "id": "S032",
+    "page": 2,
+    "bbox": [
+      81.28300476074219,
+      161.5850830078125,
+      90.08616638183594,
+      221.74884033203125
+    ],
+    "original": "Energy gap (MHz)"
+  },
+  {
+    "id": "S033",
+    "page": 2,
+    "bbox": [
+      222.45230102539062,
+      184.148193359375,
+      252.67774963378906,
+      204.80657958984375
+    ],
+    "original": "²±±²±²±²\n²±²±±²±²\n²±²±²±±²"
+  },
+  {
+    "id": "S034",
+    "page": 2,
+    "bbox": [
+      266.45135498046875,
+      195.32447814941406,
+      272.26483154296875,
+      203.63670349121094
+    ],
+    "original": "±e"
+  },
+  {
+    "id": "S035",
+    "page": 2,
+    "bbox": [
+      104.34662628173828,
+      222.183349609375,
+      252.67774963378906,
+      238.84854125976562
+    ],
+    "original": "±±±±±±±±\n±²±²±²±²\n²±²±²±²±\nSweep"
+  },
+  {
+    "id": "S036",
+    "page": 2,
+    "bbox": [
+      104.778076171875,
+      242.2198944091797,
+      245.67543029785156,
+      257.3324890136719
+    ],
+    "original": "-10\n-5\n0\n5\n10\n15\nDetuning (MHz)"
+  },
+  {
+    "id": "S037",
+    "page": 2,
+    "bbox": [
+      146.18148803710938,
+      261.2200927734375,
+      206.4458770751953,
+      279.7501525878906
+    ],
+    "original": "® +eiN±pt=2 j0101⋯"
+  },
+  {
+    "id": "S038",
+    "page": 2,
+    "bbox": [
+      209.290771484375,
+      261.8246765136719,
+      212.3478546142578,
+      268.30157470703125
+    ],
+    "original": "®"
+  },
+  {
+    "id": "S039",
+    "page": 2,
+    "bbox": [
+      80.15225219726562,
+      263.5541076660156,
+      87.35130310058594,
+      275.134765625
+    ],
+    "original": "C"
+  },
+  {
+    "id": "S040",
+    "page": 2,
+    "bbox": [
+      119.13465118408203,
+      264.4485168457031,
+      143.33657836914062,
+      279.7501525878906
+    ],
+    "original": "j1010⋯"
+  },
+  {
+    "id": "S041",
+    "page": 2,
+    "bbox": [
+      93.44015502929688,
+      310.789794921875,
+      115.17008972167969,
+      318.3353576660156
+    ],
+    "original": "420 nm"
+  },
+  {
+    "id": "S042",
+    "page": 2,
+    "bbox": [
+      178.52410888671875,
+      326.9471435546875,
+      181.58119201660156,
+      333.4240417480469
+    ],
+    "original": "®"
+  },
+  {
+    "id": "S043",
+    "page": 2,
+    "bbox": [
+      137.57534790039062,
+      330.4682312011719,
+      178.32781982421875,
+      344.87261962890625
+    ],
+    "original": "±p\nj0"
+  },
+  {
+    "id": "S044",
+    "page": 2,
+    "bbox": [
+      53.99995422363281,
+      371.2474670410156,
+      299.1324157714844,
+      580.2638549804688
+    ],
+    "original": "FIG. 1.\nExperimental scheme and entanglement proce-\ndure.\nA,\n87Rb atoms initially in a ground state |0⟩=\n\f\f5S1/2, F = 2, mF = −2\n\u000b\nare coupled to a Rydberg state |1⟩=\n\f\f70S1/2, mJ = −1/2\n\u000b\nby a light ﬁeld with a coupling strength\nΩ/(2π) ≤5 MHz and a variable detuning ∆. Local addressing\nbeams at 840 nm target the edge atoms, reducing the energy\nof |0⟩at those sites by a light shift δe. B, Many-body energy\ngap spectrum of N = 8 atoms, including energy shifts on the\nedge atoms. For positive detuning, the states with one ground\nstate atom on the edges are favored over states with a Ryd-\nberg atom on both edges. An adiabatic pathway connects the\nstate |GN⟩= |000 · · · ⟩with the two GHZ components. Gray\nlines in the spectrum are energies associated with antisym-\nmetric states, which are not coupled to the initial state by\nHamiltonian (2). C, Method to control the phase φ of GHZ\nstates. Every other site of the array is illuminated with a local\naddressing beam at 420 nm, which imposes a negative diﬀer-\nential light shift δp on the |0⟩-to-|1⟩transition.\nThe oﬀset\nin state |0101 · · · ⟩relative to |1010 · · · ⟩leads to an evolving\ndynamical phase."
+  },
+  {
+    "id": "S045",
+    "page": 2,
+    "bbox": [
+      53.99992370605469,
+      606.181884765625,
+      299.11968994140625,
+      723.7405395507812
+    ],
+    "original": "number N of atoms. For large negative detuning ∆of\nthe Rydberg laser, the many-body ground state of the\nHamiltonian (2) is |GN⟩= |0000 · · · ⟩. For large uniform\npositive detuning ∆i = ∆, the ground-state manifold\nconsists of N/2 + 1 nearly degenerate classical conﬁg-\nurations with N/2 Rydberg excitations. These include\nin particular the two target antiferromagnetic conﬁgura-\ntions |AN⟩= |0101 · · · 01⟩and\n\f\fAN\n\u000b\n= |1010 · · · 10⟩[24],\nas well as other states with nearly identical energy (up to\na weak second-nearest neighbor interaction), with both"
+  },
+  {
+    "id": "S046",
+    "page": 2,
+    "bbox": [
+      317.013916015625,
+      54.121849060058594,
+      562.143798828125,
+      653.967529296875
+    ],
+    "original": "edges excited, such as |10010 · · · 01⟩.\nTo isolate a co-\nherent superposition of states |AN⟩and\n\f\fAN\n\u000b\n, we in-\ntroduced local light shifts δe using oﬀ-resonant laser\nbeams at 840 nm, generated with an acousto-optic de-\nﬂector (AOD), which energetically penalize the excita-\ntion of edge atoms (Fig. 1A), and eﬀectively eliminate\nthe contribution of undesired components. In this case,\nthe ground state for positive detuning is given by the\nGHZ state (1) and there exists in principle an adiabatic\npathway that transforms the state |GN⟩into |GHZN⟩by\nadiabatically increasing ∆(t) from negative to positive\nvalues (Fig. 1B).\nIn practice, the time necessary to adiabatically prepare\nsuch a GHZ state grows with system size and becomes\nprohibitively long for large N, owing to small energy gaps\nin the many-body spectrum. To address this limitation,\nwe used optimal control methods to ﬁnd laser pulses that\nmaximize the GHZ state preparation ﬁdelity while min-\nimizing the amount of time necessary. Our speciﬁc im-\nplementation, the remote dressed chopped-random basis\nalgorithm (RedCRAB) [25, 26], yields optimal shapes of\nthe laser intensity and detuning for the given experimen-\ntal conditions [27].\nFor N ≤8 atoms, we performed\nthis optimization using δe/(2π) ≈−4.5 MHz light shifts\non the edge atoms. For larger systems of N > 8, the\npreparation was found to be more robust by increasing\nthe edge light shifts to δe/(2π) ≈−6 MHz and adding\nδ4,N−3/(2π) ≈−1.5 MHz light shifts on the third site\nfrom both edges.\nOur experiments are based on the optical tweezer\nplatform and experimental procedure described previ-\nously [20].\nAfter the initialization of a defect-free N-\natom array, the traps were switched oﬀwhile the atoms\nwere illuminated with the Rydberg and local light shift\nbeams. The internal state of the atoms is subsequently\nmeasured by imaging state |0⟩atoms recaptured in the\ntraps, while Rydberg atoms are repelled by the trapping\nlight [28]. The results of such experiments for a 20-atom\narray are demonstrated in Fig. 2. After applying the op-\ntimized pulse shown in Fig. 2B, we measured the proba-\nbility of observing diﬀerent patterns pn = ⟨n| ρ |n⟩in the\ncomputational basis, where ρ is the density operator of\nthe prepared state. The measured probability to observe\neach one of the 220 possible patterns in a 20-atom array\nis shown in Fig. 2A. The states |A20⟩and\n\f\fA20\n\u000b\nclearly\nstand out (Fig. 2A, blue bars) with a combined probabil-\nity of 0.585(14) and almost equal probability of observing\neach one.\nTo characterize the experimentally prepared state ρ,\nwe evaluated the GHZ state ﬁdelity"
+  },
+  {
+    "id": "S047",
+    "page": 2,
+    "bbox": [
+      325.2669677734375,
+      665.9549560546875,
+      445.78424072265625,
+      683.49853515625
+    ],
+    "original": "F = ⟨GHZN| ρ |GHZN⟩= 1"
+  },
+  {
+    "id": "S048",
+    "page": 2,
+    "bbox": [
+      440.8030090332031,
+      670.8273315429688,
+      553.837890625,
+      689.4915161132812
+    ],
+    "original": "2\n\u0000\npAN + pAN + cN + c∗\nN\n\u0001"
+  },
+  {
+    "id": "S049",
+    "page": 2,
+    "bbox": [
+      317.0140075683594,
+      687.9969482421875,
+      562.123779296875,
+      725.2355346679688
+    ],
+    "original": "(3)\nwhere pAN and pAN are the populations in the target\ncomponents and cN ="
+  },
+  {
+    "id": "S050",
+    "page": 2,
+    "bbox": [
+      428.3689880371094,
+      711.2869262695312,
+      562.1036376953125,
+      728.4129638671875
+    ],
+    "original": "AN\n\f\f ρ |AN⟩is the oﬀ-diagonal"
+  },
+  {
+    "id": "S051",
+    "page": 3,
+    "bbox": [
+      173.65719604492188,
+      60.48914337158203,
+      188.54949951171875,
+      74.52479553222656
+    ],
+    "original": "State\nprep."
+  },
+  {
+    "id": "S052",
+    "page": 3,
+    "bbox": [
+      144.77984619140625,
+      60.518043518066406,
+      151.87718200683594,
+      72.86843872070312
+    ],
+    "original": "A"
+  },
+  {
+    "id": "S053",
+    "page": 3,
+    "bbox": [
+      144.4104461669922,
+      82.50310516357422,
+      153.79872131347656,
+      120.85403442382812
+    ],
+    "original": "Probability"
+  },
+  {
+    "id": "S054",
+    "page": 3,
+    "bbox": [
+      154.88836669921875,
+      82.88983917236328,
+      164.4896240234375,
+      90.93694305419922
+    ],
+    "original": "0.4"
+  },
+  {
+    "id": "S055",
+    "page": 3,
+    "bbox": [
+      154.88836669921875,
+      102.4359130859375,
+      164.4896240234375,
+      110.48301696777344
+    ],
+    "original": "0.2"
+  },
+  {
+    "id": "S056",
+    "page": 3,
+    "bbox": [
+      160.66250610351562,
+      121.98200225830078,
+      363.4107360839844,
+      139.50572204589844
+    ],
+    "original": "Computational basis state\n0"
+  },
+  {
+    "id": "S057",
+    "page": 3,
+    "bbox": [
+      167.15834045410156,
+      123.94709777832031,
+      464.8861999511719,
+      140.26577758789062
+    ],
+    "original": "±±±±±⋯!\nÃ²²²²²⋯"
+  },
+  {
+    "id": "S058",
+    "page": 3,
+    "bbox": [
+      144.77984619140625,
+      142.57769775390625,
+      251.302001953125,
+      154.9281005859375
+    ],
+    "original": "B\nC"
+  },
+  {
+    "id": "S059",
+    "page": 3,
+    "bbox": [
+      271.6424865722656,
+      143.76329040527344,
+      307.026123046875,
+      160.04351806640625
+    ],
+    "original": "State\nprep. Á Ux"
+  },
+  {
+    "id": "S060",
+    "page": 3,
+    "bbox": [
+      229.45645141601562,
+      150.7056427001953,
+      239.01617431640625,
+      192.2960205078125
+    ],
+    "original": "­=2¼ (MHz)"
+  },
+  {
+    "id": "S061",
+    "page": 3,
+    "bbox": [
+      144.7917938232422,
+      160.32333374023438,
+      154.3515167236328,
+      202.8069305419922
+    ],
+    "original": "¢=2¼ (MHz)"
+  },
+  {
+    "id": "S062",
+    "page": 3,
+    "bbox": [
+      253.75643920898438,
+      163.1457977294922,
+      263.3576965332031,
+      171.19288635253906
+    ],
+    "original": "0.5"
+  },
+  {
+    "id": "S063",
+    "page": 3,
+    "bbox": [
+      243.47637939453125,
+      173.85279846191406,
+      252.86465454101562,
+      194.4425506591797
+    ],
+    "original": "Parity"
+  },
+  {
+    "id": "S064",
+    "page": 3,
+    "bbox": [
+      251.07623291015625,
+      196.9201202392578,
+      263.3644714355469,
+      204.9672088623047
+    ],
+    "original": "-0.5"
+  },
+  {
+    "id": "S065",
+    "page": 3,
+    "bbox": [
+      154.47824096679688,
+      199.7333984375,
+      164.84622192382812,
+      207.78048706054688
+    ],
+    "original": "-15"
+  },
+  {
+    "id": "S066",
+    "page": 3,
+    "bbox": [
+      165.23504638671875,
+      208.44180297851562,
+      220.50315856933594,
+      224.72360229492188
+    ],
+    "original": "0\n0.5\n1\nTime (¹s)"
+  },
+  {
+    "id": "S067",
+    "page": 3,
+    "bbox": [
+      257.0482177734375,
+      208.44180297851562,
+      470.64581298828125,
+      225.78489685058594
+    ],
+    "original": "¡¼=2\n¡¼=4\n0\n¼=4\n¼=2\nPhase per atom Á"
+  },
+  {
+    "id": "S068",
+    "page": 3,
+    "bbox": [
+      53.999969482421875,
+      247.91148376464844,
+      562.1759033203125,
+      330.1028747558594
+    ],
+    "original": "FIG. 2. Characterization of a 20-atom GHZ state. A, Probability of observing diﬀerent patterns, showing a large population\nof the two target patterns out of 220 = 1, 048, 576 possible states. Shown here are the raw measured values (blue bars) and\nthe populations inferred by using maximum likelihood estimation (orange bars) for the two target states. (Insets) ﬂuorescence\nimages of the two target patterns, where red circles mark empty sites corresponding to atoms in state |1⟩. B, Optimal control\npulse used for state preparation. C, Parity oscillations produced by acquiring a relative phase between the GHZ components.\nWe apply a staggered ﬁeld with a shift of δp/(2π) = ±3.8 MHz on all sites, followed by an operation Ux so that subsequent\nparity measurements are sensitive to φ [27]. From the population measurement and the oscillation amplitude, we infer a lower\nbound on the 20-atom GHZ ﬁdelity of F ≥0.542(18). Error bars denote 68% conﬁdence intervals."
+  },
+  {
+    "id": "S069",
+    "page": 3,
+    "bbox": [
+      53.999908447265625,
+      354.4799499511719,
+      299.1098327636719,
+      543.6118774414062
+    ],
+    "original": "matrix element, which can be measured by using the\nmaximal sensitivity of the GHZ state to a staggered mag-\nnetic ﬁeld.\nSpeciﬁcally, evolving the system with the\nHamiltonian Hp = ℏδp/2 PN\ni=1(−1)iσ(i)\nz , the amplitude\ncN acquires a phase φ at a rate of ˙φ = Nδp. Measuring\nan observable that oscillates at this frequency provides a\nlower bound on the coherence |cN| through the oscilla-\ntion contrast [27, 29]. In our experiments, the staggered\nﬁeld was implemented by applying oﬀ-resonant focused\nbeams of equal intensity at 420 nm, generated by another\nAOD, to every other site of the array (Fig. 1C), resulting\nin a local energy shift δp [27]. Subsequently, we drove\nthe atoms resonantly, applying a unitary operation Ux\nin order to change the measurement basis [27], so that\na measurement of the parity P = Q"
+  },
+  {
+    "id": "S070",
+    "page": 3,
+    "bbox": [
+      53.99993133544922,
+      523.6466674804688,
+      299.09979248046875,
+      572.314453125
+    ],
+    "original": "i σ(i)\nz\nbecomes sensi-\ntive to the phase of cN. The measured parity is shown in\nFig. 2C as a function of the phase accumulated on each\natom, demonstrating the coherence of the created state."
+  },
+  {
+    "id": "S071",
+    "page": 3,
+    "bbox": [
+      53.99992370605469,
+      582.2708129882812,
+      299.1297607421875,
+      723.7405395507812
+    ],
+    "original": "To extract the entanglement ﬁdelity for large atomic\nstates, we carefully characterized our detection process\nused to identify atoms in |0⟩and |1⟩because it has a small\nbut ﬁnite error. We have independently determined the\nprobability to misidentify the state of a particle to be\np(1|0) = 0.0063(1), and p(0|1) = 0.0227(42) [27]. Subse-\nquently, we use a maximum-likelihood estimation proce-\ndure to infer the properties of created states on the basis\nof the raw measurement results. Using this procedure, we\ninfer a probability of preparing states |A20⟩and\n\f\fA20\n\u000b\nto\nbe 0.782(32) (Fig. 2A, orange bars) and an amplitude of\noscillation of 0.301(18) (Fig. 2C, orange points). From"
+  },
+  {
+    "id": "S072",
+    "page": 3,
+    "bbox": [
+      441.6705627441406,
+      79.87896728515625,
+      461.4947509765625,
+      94.69746398925781
+    ],
+    "original": "Raw\nInferred"
+  },
+  {
+    "id": "S073",
+    "page": 3,
+    "bbox": [
+      345.671875,
+      199.44651794433594,
+      388.41265869140625,
+      206.15243530273438
+    ],
+    "original": "Raw\nInferred"
+  },
+  {
+    "id": "S074",
+    "page": 3,
+    "bbox": [
+      317.0139465332031,
+      354.47991943359375,
+      562.1438598632812,
+      723.7403564453125
+    ],
+    "original": "these measurements, we extracted a lower bound for the\n20-atom GHZ state ﬁdelity of F ≥0.542(18).\nThis protocol was applied for multiple system sizes of\n4 ≤N ≤20, using 1.1 µs control pulses optimized for\neach N individually. Consistent with expected GHZ dy-\nnamics (Fig. 1C) [13], the frequency of the measured par-\nity oscillations grows linearly with N (Fig. 3A). Extract-\ning the GHZ ﬁdelity from these measurements shows that\nwe surpass the threshold of F = 0.5 for all system sizes\nstudied (Fig. 3B and table S1). We further characterized\nthe lifetime of the created GHZ state by measuring the\nparity signal after a variable delay (Fig. 3C). These obser-\nvations are most consistent with Gaussian decay, while\ncharacteristic lifetimes are reduced relatively slowly for\nincreasing system sizes, indicating the presence of a non-\nMarkovian environment [3, 14].\nAs an application of our entanglement manipulation\ntechnique, we demonstrate its use for entanglement dis-\ntribution between distant atoms.\nSpeciﬁcally, we con-\nsider the preparation of Bell states between atoms at\nthe two opposite edges of the array. Our approach was\nbased on ﬁrst creating the GHZ state by using the above\nprocedure, followed by an operation that disentangles all\nbut two target atoms. The latter is realized by shifting\nthe transition frequencies of the two target edge atoms\nby using two strong, blue-detuned addressing beams at\n420 nm.\nSubsequently, we performed a reverse detun-\ning sweep of the Rydberg laser that eﬀectively disentan-\ngles all atoms except those at the edges.\nThe result-\ning state corresponds to a coherent superposition of two\npinned excitations that can be converted into a Bell state"
+  },
+  {
+    "id": "S075",
+    "page": 4,
+    "bbox": [
+      168.1462860107422,
+      57.4595947265625,
+      319.16864013671875,
+      68.10906982421875
+    ],
+    "original": "A\nB"
+  },
+  {
+    "id": "S076",
+    "page": 4,
+    "bbox": [
+      195.80247497558594,
+      61.47067642211914,
+      226.31851196289062,
+      75.50614166259766
+    ],
+    "original": "State\nprep. Á Ux"
+  },
+  {
+    "id": "S077",
+    "page": 4,
+    "bbox": [
+      185.3556365966797,
+      74.75231170654297,
+      270.9693298339844,
+      83.13665008544922
+    ],
+    "original": "1\nN = 4"
+  },
+  {
+    "id": "S078",
+    "page": 4,
+    "bbox": [
+      183.0445556640625,
+      102.84403228759766,
+      188.6730499267578,
+      109.78286743164062
+    ],
+    "original": "-1"
+  },
+  {
+    "id": "S079",
+    "page": 4,
+    "bbox": [
+      185.3556365966797,
+      108.96764373779297,
+      270.9693298339844,
+      117.35198211669922
+    ],
+    "original": "1\nN = 8"
+  },
+  {
+    "id": "S080",
+    "page": 4,
+    "bbox": [
+      183.0445556640625,
+      137.05935668945312,
+      188.6730499267578,
+      143.99818420410156
+    ],
+    "original": "-1"
+  },
+  {
+    "id": "S081",
+    "page": 4,
+    "bbox": [
+      256.4886169433594,
+      145.60626220703125,
+      273.9473571777344,
+      151.5673065185547
+    ],
+    "original": "N = 12"
+  },
+  {
+    "id": "S082",
+    "page": 4,
+    "bbox": [
+      174.00967407226562,
+      151.89979553222656,
+      182.10498046875,
+      169.6538848876953
+    ],
+    "original": "Parity"
+  },
+  {
+    "id": "S083",
+    "page": 4,
+    "bbox": [
+      183.0445556640625,
+      171.2747039794922,
+      188.6730499267578,
+      178.21353149414062
+    ],
+    "original": "-1"
+  },
+  {
+    "id": "S084",
+    "page": 4,
+    "bbox": [
+      185.3556365966797,
+      177.39830017089844,
+      273.9473571777344,
+      185.7826385498047
+    ],
+    "original": "1\nN = 16"
+  },
+  {
+    "id": "S085",
+    "page": 4,
+    "bbox": [
+      183.0445556640625,
+      205.49002075195312,
+      188.6730499267578,
+      212.42884826660156
+    ],
+    "original": "-1"
+  },
+  {
+    "id": "S086",
+    "page": 4,
+    "bbox": [
+      185.3556365966797,
+      211.61363220214844,
+      273.9473571777344,
+      219.9979705810547
+    ],
+    "original": "1\nN = 20"
+  },
+  {
+    "id": "S087",
+    "page": 4,
+    "bbox": [
+      183.0445556640625,
+      239.70535278320312,
+      188.6730499267578,
+      246.64418029785156
+    ],
+    "original": "-1"
+  },
+  {
+    "id": "S088",
+    "page": 4,
+    "bbox": [
+      183.2151641845703,
+      245.9406280517578,
+      308.62677001953125,
+      261.8878479003906
+    ],
+    "original": "¡¼=2\n¡¼=4\n0\n¼=4\n¼=2\nPhase per atom Á"
+  },
+  {
+    "id": "S089",
+    "page": 4,
+    "bbox": [
+      53.999969482421875,
+      282.8804626464844,
+      562.2155151367188,
+      396.454833984375
+    ],
+    "original": "FIG. 3. Quantifying entanglement for diﬀerent system sizes. A, Parity oscillations measured on diﬀerent system sizes. We\napply a staggered ﬁeld with a shift of δp/(2π) = ±3.8 MHz on all sites and observe a scaling of the phase accumulation rate\nproportional to the system size N. B, Inferred GHZ ﬁdelity for diﬀerent system sizes (orange circles) [27]. Blue diamonds show\nthe result of simulations that account for dephasing during state preparation, decay from oﬀ-resonant photon scattering, and\nimperfect detection of coherence through parity oscillations [27]. Pale blue triangles show identical simulations for the initial\nguess pulses for the RedCRAB optimization, consisting of a T = 1.1 µs linear detuning sweep and Ω(t) = Ωmax[1−cos12(πt/T)].\nThe gray shaded area marks a region not measurable with our parity observable [27]. C, Lifetime of the GHZ state coherence.\nFor all system sizes N, we measure the state parity after a variable delay following the GHZ state preparation, which (inset)\ndecays to zero. We ﬁt the individual parity data to the tail of a Gaussian decay curve because we assume that the dephasing\nstarted during state preparation - before τ = 0. The gray line shows a theoretical prediction with no free parameters, accounting\nfor known dephasing mechanisms in our system."
+  },
+  {
+    "id": "S090",
+    "page": 4,
+    "bbox": [
+      54.00001525878906,
+      411.9627685546875,
+      150.98182678222656,
+      430.2964782714844
+    ],
+    "original": "|Φ+⟩= (|00⟩+|11⟩)/\n√"
+  },
+  {
+    "id": "S091",
+    "page": 4,
+    "bbox": [
+      54.0,
+      420.33392333984375,
+      299.08447265625,
+      442.2514953613281
+    ],
+    "original": "2 by applying a resonant π/2 pulse\non the edge atoms (Fig. 4A)."
+  },
+  {
+    "id": "S092",
+    "page": 4,
+    "bbox": [
+      54.0,
+      447.50390625,
+      299.11981201171875,
+      600.9284057617188
+    ],
+    "original": "To demonstrate this protocol experimentally, we pre-\npare a GHZ-state of 8 atoms, and turn on the detuned\n420 nm addressing beams on the edge atoms, resulting in\na shift of δ1,8/(2π) = 6 MHz. We then used an optimized\nRydberg laser pulse to distribute the entanglement and\nobserved the patterns |00000000⟩and |10000001⟩with a\ntotal probability of 0.729(9) after accounting for detec-\ntion errors (Fig. 4B). We veriﬁed the coherence of the re-\nmote Bell pair by applying an additional π/2 pulse with a\nvariable laser phase, and observed parity oscillations with\nan amplitude of 0.481(24) (Fig. 4C). Combining these\nresults, we obtained the edge atom Bell state ﬁdelity of\n0.605(13)."
+  },
+  {
+    "id": "S093",
+    "page": 4,
+    "bbox": [
+      54.00000762939453,
+      606.1818237304688,
+      299.1297607421875,
+      723.7404174804688
+    ],
+    "original": "Regarding our experimental observations, the optimal\ncontrol provides a substantial improvement over na¨ıve\nanalytic pulses (Fig. 3B), while bringing our protocol\nclose to the speed set by a more conventional protocol of\nbuilding up entanglement through a series of two-qubit\noperations [27].\nBy contrast, a simple linear detuning\nsweep only allows for the creation of GHZ states for\nN ≤16 within a ﬁxed 1.1 µs window (Fig. 3B), even un-\nder ideal conditions. Our analysis reveals that the reason\nfor this improvement stems from diabatic excitations and"
+  },
+  {
+    "id": "S094",
+    "page": 4,
+    "bbox": [
+      308.15771484375,
+      77.92253875732422,
+      321.51324462890625,
+      123.44374084472656
+    ],
+    "original": "GHZ Fidelity F"
+  },
+  {
+    "id": "S095",
+    "page": 4,
+    "bbox": [
+      318.1387634277344,
+      85.84796905517578,
+      329.72930908203125,
+      92.78680419921875
+    ],
+    "original": "0.75"
+  },
+  {
+    "id": "S096",
+    "page": 4,
+    "bbox": [
+      345.17144775390625,
+      109.62751007080078,
+      393.0464172363281,
+      133.59701538085938
+    ],
+    "original": "Exp. (inferred)\nSim. (optimal)\nSim. (initial guess)"
+  },
+  {
+    "id": "S097",
+    "page": 4,
+    "bbox": [
+      321.4580383300781,
+      113.89522552490234,
+      329.73699951171875,
+      120.83406066894531
+    ],
+    "original": "0.5"
+  },
+  {
+    "id": "S098",
+    "page": 4,
+    "bbox": [
+      337.0074462890625,
+      140.939697265625,
+      444.837646484375,
+      154.728515625
+    ],
+    "original": "4\n8\n12\n16\n20\nCluster size"
+  },
+  {
+    "id": "S099",
+    "page": 4,
+    "bbox": [
+      337.6370849609375,
+      156.13307189941406,
+      370.7228088378906,
+      170.1065216064453
+    ],
+    "original": "State\nprep.\n¿\nUx"
+  },
+  {
+    "id": "S100",
+    "page": 4,
+    "bbox": [
+      312.8790283203125,
+      156.3603057861328,
+      319.49920654296875,
+      167.00978088378906
+    ],
+    "original": "C"
+  },
+  {
+    "id": "S101",
+    "page": 4,
+    "bbox": [
+      382.715576171875,
+      175.6813201904297,
+      390.30462646484375,
+      182.0419158935547
+    ],
+    "original": "0.6"
+  },
+  {
+    "id": "S102",
+    "page": 4,
+    "bbox": [
+      428.50640869140625,
+      177.86578369140625,
+      438.7597961425781,
+      184.22637939453125
+    ],
+    "original": "N=8"
+  },
+  {
+    "id": "S103",
+    "page": 4,
+    "bbox": [
+      373.3538513183594,
+      180.33377075195312,
+      384.80145263671875,
+      201.34683227539062
+    ],
+    "original": "Parity P"
+  },
+  {
+    "id": "S104",
+    "page": 4,
+    "bbox": [
+      382.715576171875,
+      187.37107849121094,
+      390.30462646484375,
+      193.73167419433594
+    ],
+    "original": "0.3"
+  },
+  {
+    "id": "S105",
+    "page": 4,
+    "bbox": [
+      315.9595947265625,
+      190.544189453125,
+      324.19696044921875,
+      228.31790161132812
+    ],
+    "original": "Lifetime (¹s)"
+  },
+  {
+    "id": "S106",
+    "page": 4,
+    "bbox": [
+      392.7569580078125,
+      207.2790069580078,
+      438.4106750488281,
+      219.29579162597656
+    ],
+    "original": "0\n1\n2\nHold time ¿ (¹s)"
+  },
+  {
+    "id": "S107",
+    "page": 4,
+    "bbox": [
+      337.0074462890625,
+      248.14772033691406,
+      444.837646484375,
+      262.432861328125
+    ],
+    "original": "4\n8\n12\n16\n20\nCluster size"
+  },
+  {
+    "id": "S108",
+    "page": 4,
+    "bbox": [
+      317.0140380859375,
+      420.3338623046875,
+      562.1139526367188,
+      454.2064208984375
+    ],
+    "original": "de-excitations in the many-body spectrum, related to the\nrecently proposed mechanisms for quantum optimization\nspeedup [27, 30, 31]."
+  },
+  {
+    "id": "S109",
+    "page": 4,
+    "bbox": [
+      317.0140380859375,
+      459.4598388671875,
+      562.134033203125,
+      648.7493896484375
+    ],
+    "original": "The measured entanglement ﬁdelity is partially lim-\nited by imperfect qubit rotations used for parity mea-\nsurements. Speciﬁcally, the qubit rotation operation Ux\nin our experiment is induced by an interacting Hamil-\ntonian, which complicates this step [27]. The resulting\nevolution can be understood in terms of quantum many-\nbody scars [20, 32], which gives rise to coherent qubit ro-\ntations, even in the presence of strong interactions. The\ndeviations from an ideal parity measurement arise from\nthe Rydberg blockade constraint and long-range interac-\ntions [27].\nThese grow with the system size, resulting\nin ﬁnite ﬁdelities even for a perfect initial GHZ state\n(Fig. 3B, gray shaded area). Our quoted ﬁdelity values\ndo not include the correction for this imperfection and\nrepresent the lower bound on the actual GHZ state ﬁ-\ndelities."
+  },
+  {
+    "id": "S110",
+    "page": 4,
+    "bbox": [
+      317.0140380859375,
+      654.0027465820312,
+      562.1432495117188,
+      723.7403564453125
+    ],
+    "original": "Entanglement generation, manipulation and lifetime\nare further limited by several sources of decoherence. The\nﬁnite temperature of the atoms leads to random Doppler\nshifts on every site as well as position ﬂuctuations that\ninﬂuence interaction energies. These thermal dephasing\nmechanisms lead to a Gaussian decay of the GHZ state"
+  },
+  {
+    "id": "S111",
+    "page": 5,
+    "bbox": [
+      66.58049774169922,
+      57.80982208251953,
+      191.99020385742188,
+      72.8070068359375
+    ],
+    "original": "A\nB"
+  },
+  {
+    "id": "S112",
+    "page": 5,
+    "bbox": [
+      216.18023681640625,
+      68.35248565673828,
+      256.31475830078125,
+      81.59017944335938
+    ],
+    "original": "State\nprep. Distr. ¼\n2"
+  },
+  {
+    "id": "S113",
+    "page": 5,
+    "bbox": [
+      187.7364959716797,
+      74.85902404785156,
+      197.3878631591797,
+      148.05197143554688
+    ],
+    "original": "Rydberg population"
+  },
+  {
+    "id": "S114",
+    "page": 5,
+    "bbox": [
+      234.79026794433594,
+      86.04773712158203,
+      243.8380584716797,
+      93.63095092773438
+    ],
+    "original": "0.4"
+  },
+  {
+    "id": "S115",
+    "page": 5,
+    "bbox": [
+      199.1367645263672,
+      90.65532684326172,
+      209.00706481933594,
+      98.92791748046875
+    ],
+    "original": "0.4"
+  },
+  {
+    "id": "S116",
+    "page": 5,
+    "bbox": [
+      228.50106811523438,
+      92.01280212402344,
+      236.0842742919922,
+      107.80409240722656
+    ],
+    "original": "Prob."
+  },
+  {
+    "id": "S117",
+    "page": 5,
+    "bbox": [
+      240.2269287109375,
+      107.06720733642578,
+      271.7640075683594,
+      123.44337463378906
+    ],
+    "original": "Pattern\n0"
+  },
+  {
+    "id": "S118",
+    "page": 5,
+    "bbox": [
+      246.07986450195312,
+      111.76632690429688,
+      276.3549499511719,
+      123.67459869384766
+    ],
+    "original": "±±±²²±²²"
+  },
+  {
+    "id": "S119",
+    "page": 5,
+    "bbox": [
+      199.1367645263672,
+      112.7173080444336,
+      209.00706481933594,
+      120.98989868164062
+    ],
+    "original": "0.2"
+  },
+  {
+    "id": "S120",
+    "page": 5,
+    "bbox": [
+      111.20394897460938,
+      117.59473419189453,
+      139.12071228027344,
+      126.55670928955078
+    ],
+    "original": "Reverse"
+  },
+  {
+    "id": "S121",
+    "page": 5,
+    "bbox": [
+      113.91304016113281,
+      125.70165252685547,
+      136.41415405273438,
+      134.6636199951172
+    ],
+    "original": "sweep"
+  },
+  {
+    "id": "S122",
+    "page": 5,
+    "bbox": [
+      217.00326538085938,
+      139.6796875,
+      288.1596374511719,
+      147.95228576660156
+    ],
+    "original": "1 2 3 4 5 6 7 8"
+  },
+  {
+    "id": "S123",
+    "page": 5,
+    "bbox": [
+      237.62599182128906,
+      147.05935668945312,
+      267.54107666015625,
+      156.71072387695312
+    ],
+    "original": "Position"
+  },
+  {
+    "id": "S124",
+    "page": 5,
+    "bbox": [
+      184.49160766601562,
+      154.43939208984375,
+      192.38430786132812,
+      167.13587951660156
+    ],
+    "original": "C"
+  },
+  {
+    "id": "S125",
+    "page": 5,
+    "bbox": [
+      216.03076171875,
+      159.92581176757812,
+      274.8707580566406,
+      173.04405212402344
+    ],
+    "original": "State\nprep. Distr. ¼\n2 (0) ¼\n2 (Á)"
+  },
+  {
+    "id": "S126",
+    "page": 5,
+    "bbox": [
+      186.7564239501953,
+      171.33975219726562,
+      196.4077911376953,
+      234.71563720703125
+    ],
+    "original": "Edge atom parity"
+  },
+  {
+    "id": "S127",
+    "page": 5,
+    "bbox": [
+      270.992919921875,
+      176.3740692138672,
+      291.37255859375,
+      183.2678985595703
+    ],
+    "original": "Inferred"
+  },
+  {
+    "id": "S128",
+    "page": 5,
+    "bbox": [
+      77.30470275878906,
+      179.2993927001953,
+      81.08240509033203,
+      193.3828887939453
+    ],
+    "original": "¼\n2"
+  },
+  {
+    "id": "S129",
+    "page": 5,
+    "bbox": [
+      169.29808044433594,
+      179.2993927001953,
+      173.07577514648438,
+      193.3828887939453
+    ],
+    "original": "¼\n2"
+  },
+  {
+    "id": "S130",
+    "page": 5,
+    "bbox": [
+      199.1367645263672,
+      184.98635864257812,
+      209.00706481933594,
+      193.2589569091797
+    ],
+    "original": "0.5"
+  },
+  {
+    "id": "S131",
+    "page": 5,
+    "bbox": [
+      196.38145446777344,
+      212.56385803222656,
+      209.01402282714844,
+      220.83645629882812
+    ],
+    "original": "-0.5"
+  },
+  {
+    "id": "S132",
+    "page": 5,
+    "bbox": [
+      202.31739807128906,
+      226.35260009765625,
+      209.02777099609375,
+      234.6251983642578
+    ],
+    "original": "-1"
+  },
+  {
+    "id": "S133",
+    "page": 5,
+    "bbox": [
+      213.1538543701172,
+      231.25299072265625,
+      297.23089599609375,
+      251.16009521484375
+    ],
+    "original": "0\n¼=2\n¼\n3¼=2\n2¼\n¼=2-pulse phase Á"
+  },
+  {
+    "id": "S134",
+    "page": 5,
+    "bbox": [
+      53.99999237060547,
+      274.41046142578125,
+      299.1324157714844,
+      461.2109375
+    ],
+    "original": "FIG. 4. Demonstration of entanglement distribution. A, Ex-\nperimental protocol for N = 8. Edge atoms are addressed by\nlight shift beams, and a reverse sweep of the Rydberg laser\ndetuning is performed to disentangle the bulk of the array,\nleaving a Bell state\n\f\fΨ+\u000b\n∝|1 · · · 0⟩+ |0 · · · 1⟩on the edge.\nA π/2 pulse resonant only with the edge atoms is applied\nto convert the state\n\f\fΨ+\u000b\nto\n\f\fΦ+\u000b\n∝|0 · · · 0⟩+ |1 · · · 1⟩. B,\nMeasured Rydberg populations on each site after entangle-\nment distribution. (Inset) Probabilities for diﬀerent patterns\non the edge atoms, which are consistent with the Bell state\n\f\fΦ+\u000b\n. Blue bars show the raw data, while orange bars are the\nstatistically inferred probabilities given our detection errors.\nC, Measurement of the Bell state coherence. GHZ entangle-\nment is distributed to the edges, and a π/2 pulse is applied\nat laser phase φ = 0, followed by a second π/2 pulse at vary-\ning phase φ. The amplitude of the parity oscillation provides\na lower bound on the coherence of the Bell state, yielding a\nﬁdelity of F ≥0.605(13)."
+  },
+  {
+    "id": "S135",
+    "page": 5,
+    "bbox": [
+      54.00001525878906,
+      486.6300048828125,
+      299.03021240234375,
+      508.5475769042969
+    ],
+    "original": "coherence, whose time scale decreases with the system\nsize as 1/\n√"
+  },
+  {
+    "id": "S136",
+    "page": 5,
+    "bbox": [
+      53.999996185302734,
+      498.5849304199219,
+      299.1297607421875,
+      723.740478515625
+    ],
+    "original": "N, which is in good agreement with our ob-\nservations (Fig. 3C). Additionally, oﬀ-resonant laser scat-\ntering introduces a small rate of decoherence on each\nsite in the array.\nWe ﬁnd that numerical simulations\nof the state preparation accounting for these imperfec-\ntions predict higher GHZ ﬁdelities than those obtained\nexperimentally (Fig. 3B) [27]. We can attribute this dis-\ncrepancy to several additional sources of errors. Laser\nphase noise likely contributes to the ﬁnite ﬁdelity of the\nstate preparation.\nDrifts in the beam positions of the\nRydberg lasers can lead to changing light shifts, giving\nrise to uncontrolled detunings, and drifts in the address-\ning beam positions can lead to an imbalance in the local\nenergy shifts and thereby in the populations of the two\nGHZ components, limiting the maximum possible coher-\nence. This analysis highlights the utility of GHZ states\nfor uncovering sources of errors. We emphasize that all\nof these known error sources can be mitigated through\ntechnical improvements [27]."
+  },
+  {
+    "id": "S137",
+    "page": 5,
+    "bbox": [
+      317.0140075683594,
+      54.25090026855469,
+      562.1537475585938,
+      327.36566162109375
+    ],
+    "original": "Our experiments demonstrate a new promising ap-\nproach for the deterministic creation and manipulation\nof large-scale entangled states, enabling the realization\nof GHZ-type entanglement in system sizes of up to\nN = 20 atoms.\nThese results show the utility of this\napproach for benchmarking quantum hardware, demon-\nstrating that Rydberg atom arrays constitute a competi-\ntive platform for quantum information science and engi-\nneering.\nSpeciﬁcally, the entanglement generation and\ndistribution could potentially be used for applications\nthat range from quantum metrology and quantum net-\nworking to quantum error correction and quantum com-\nputation. Our method can be extended by mapping the\nRydberg qubit states used here to ground-state hyper-\nﬁne sublevels, so that the entangled atoms can remain\ntrapped and maintain their quantum coherence over very\nlong times [22, 23, 27, 33]. This could enable the sophis-\nticated manipulation of entanglement and realization of\ndeep quantum circuits for applications such as quantum\noptimization [30, 31].\nDuring the completion of this work, we became aware\nof related results demonstrating large GHZ state prepa-\nration using superconducting quantum circuits [34, 35]."
+  },
+  {
+    "id": "S138",
+    "page": 5,
+    "bbox": [
+      380.0660095214844,
+      352.0516052246094,
+      499.0590515136719,
+      361.01800537109375
+    ],
+    "original": "ACKNOWLEDGMENTS"
+  },
+  {
+    "id": "S139",
+    "page": 5,
+    "bbox": [
+      317.0140075683594,
+      377.5390625,
+      562.143798828125,
+      542.9194946289062
+    ],
+    "original": "We thank Dries Sels and Christian Reimer for helpful\ndiscussions. The authors acknowledge ﬁnancial support\nfrom the Center for Ultracold Atoms, the National Sci-\nence Foundation, Vannevar Bush Faculty Fellowship, the\nUS Department of Energy and the Oﬃce of Naval Re-\nsearch.\nH.L. acknowledges support from the National\nDefense Science and Engineering Graduate (NDSEG)\nfellowship.\nG.S. acknowledges support from a fellow-\nship from the Max Planck/Harvard Research Center for\nQuantum Optics.\nJ.C., S.M., and T.C. acknowledge\nfunding from the EC H2020 grants 765267 (QuSCo),\n817482 (PASQuANS), and QuantERA QTFLAG; the\nDFG SPP 1929 (GiRyd) and TWITTER; the IQST Al-\nliance; and the Italian PRIN 2017."
+  },
+  {
+    "id": "S140",
+    "page": 5,
+    "bbox": [
+      321.6209716796875,
+      587.4768676757812,
+      562.1627807617188,
+      723.5228271484375
+    ],
+    "original": "∗These authors contributed equally to this work\n† To whom correspondence should be addressed; E-mail:\nlukin@physics.harvard.edu\n[1] D. M. Greenberger, M. A. Horne, A. Zeilinger, Bell’s\nTheorem, Quantum Theory and Conceptions of the Uni-\nverse, M. Kafatos, ed., Fundamental Theories of Physics\n(Springer Netherlands, Dordrecht, 1989), pp. 69–72.\n[2] L. Pezz`e, A. Smerzi, M. K. Oberthaler, R. Schmied,\nP. Treutlein, Rev. Mod. Phys. 90, 035005 (2018).\n[3] M. A. Nielsen, I. L. Chuang, Quantum Computation and\nQuantum Information: 10th Anniversary Edition (Cam-\nbridge University Press, New York, NY, USA, 2011),\n10th edn."
+  },
+  {
+    "id": "S141",
+    "page": 7,
+    "bbox": [
+      94.52297973632812,
+      55.02946472167969,
+      258.5811767578125,
+      63.99586486816406
+    ],
+    "original": "SUPPLEMENTARY MATERIALS"
+  },
+  {
+    "id": "S142",
+    "page": 7,
+    "bbox": [
+      131.04498291015625,
+      79.66343688964844,
+      222.02708435058594,
+      88.62983703613281
+    ],
+    "original": "Experimental setup"
+  },
+  {
+    "id": "S143",
+    "page": 7,
+    "bbox": [
+      53.999969482421875,
+      105.01390075683594,
+      299.1496887207031,
+      605.138427734375
+    ],
+    "original": "The Rydberg excitations are enabled by a two-color\nlaser system at 420 nm and 1013 nm wavelength.\nThe\n420 nm light is derived from a frequency-doubled tita-\nnium sapphire laser (M Squared SolsTiS 4000 PSX F)\nlocked to an ultrastable reference cavity (by Stable Laser\nSystems). The 1013 nm light is obtained from a high-\npower ﬁber ampliﬁer (ALS-IR-1015-10-A-SP by Azur\nLight Systems). The seed light is derived from a Fabry-\nP´erot laser diode injection locked to an external cav-\nity diode laser (CEL002 by MOGLabs) stabilized to the\nsame reference cavity and ﬁltered by the cavity trans-\nmission [36]. The detuning of both Rydberg lasers to the\nintermediate state\n\f\f6P3/2, F = 3, mF = −3\n\u000b\nis approxi-\nmately 2π × 2 GHz. The individual Rabi frequencies of\nthe two Rydberg lasers are Ω420/(2π) ≈174 MHz and\nΩ1013/(2π) ≈115 MHz. This gives a two-photon Rabi\nfrequency of Ω= Ω420Ω1013/(2∆) ≈2π × 5 MHz. We\ndeﬁne the local phases of each atom’s states |0⟩and |1⟩\nin the reference frame associated with the local phases of\nRydberg excitation lasers, such that the two GHZ compo-\nnents have a relative phase φ = 0 after state preparation.\nTo drive the optimal control pulses, we modulate the\n420 nm Rydberg laser with an acousto-optic modula-\ntor (AOM) driven by an arbitrary waveform generator\n(AWG, M4i.6631-x8 by Spectrum). We correct the non-\nlinear response of the AOM to the drive amplitude by a\nfeed-forward approach to obtain the target output inten-\nsity pattern. Furthermore, the AOM eﬃciency changes\nwith changing frequency, which we compensate by feed-\ning forward onto the waveform amplitude to suppress the\nintensity variations with frequency. In addition, the light\nshift on the Rydberg transition from the 420 nm laser\ncan be as large as 2π × 4 MHz. While the pulse intensity\nchanges, this light shift changes, modifying the detuning\nproﬁle. We therefore correct the frequency proﬁle as a\nfunction of the pulse intensity to compensate this shift.\nThese steps ensure that the experimentally applied pulse\nis a faithful representation of the desired proﬁle.\nThe local addressing beam patterns are generated by\ntwo AODs (DTSX400-800 by AA Opto-electronic), each\ndriven by multiple frequencies obtained from an arbitrary\nwaveform generator (M4i.6631-x8 by Spectrum)."
+  },
+  {
+    "id": "S144",
+    "page": 7,
+    "bbox": [
+      139.6419677734375,
+      628.6524047851562,
+      213.43545532226562,
+      637.6187744140625
+    ],
+    "original": "Optimal control"
+  },
+  {
+    "id": "S145",
+    "page": 7,
+    "bbox": [
+      53.99996566772461,
+      654.0028076171875,
+      299.12969970703125,
+      723.7404174804688
+    ],
+    "original": "Optimal control was originally developed as a tool to\nharness chemical reactions to obtain the largest amount\nof desired products with given resources, and then intro-\nduced in quantum information processing as a standard\nway of designing quantum protocols and quantum de-\nvices [37–40] as well as in manipulating quantum many-"
+  },
+  {
+    "id": "S146",
+    "page": 7,
+    "bbox": [
+      317.0140075683594,
+      282.9484558105469,
+      562.1823120117188,
+      386.06182861328125
+    ],
+    "original": "FIG. S1. RedCRAB optimization loop. The remote dCRAB\nserver generates and transmits a trial set of controls to the\nuser, who evaluates the corresponding performance in terms\nof a FoM and sends the feedback information to the server,\nconcluding one iteration loop. In the next loop, the server\ntends to generate an improved set of controls based on previ-\nous feedback information. The optimization continues until it\nconverges. The FoM evaluation can be achieved either by nu-\nmerical calculation (open-loop optimization) or experimental\nmeasurement (closed-loop optimization)."
+  },
+  {
+    "id": "S147",
+    "page": 7,
+    "bbox": [
+      317.013916015625,
+      413.4118957519531,
+      562.153564453125,
+      725.2354125976562
+    ],
+    "original": "body systems to exploit complex phenomena [26, 41–49].\nQuantum optimal control theory identiﬁes the optimal\nshape of a time-dependent control pulse to drive a quan-\ntum many-body system to accomplish given task, e.g.\nstate preparation or quantum gate implementation. The\nquality of the transformation is certiﬁed by a Figure of\nMerit (FoM) that can be calculated or measured, e.g. the\nﬁdelity of the ﬁnal state with respect to the target one,\nthe ﬁnal occupation, or the energy.\nIn this work, the optimization is achieved through\nRedCRAB, the remote version of the dressed Chopped\nRAndom Basis (dCRAB) optimal control via a cloud\nserver [26, 41, 48].\nWithin the optimization, control\nﬁelds such as the Rabi coupling Ω(t) are adjusted as\nΩ(t) = Ω0(t) + f(t), where Ω0(t) is an initial guess func-\ntion obtained from physical intuition or existing sub-\noptimal solutions.\nThe correcting function f(t) is ex-\npanded by randomized basis functions.\nIn this work,\nwe chose a truncated Fourier basis.\nThus, f(t) =\nΓ(t) Pnc\nk=1[Ak sin(ωkt)+Bk cos(ωkt)], where ωk = 2π(k+\nrk)/τ are randomized Fourier frequencies with rk ∈\n[−0.5, 0.5], τ is the ﬁnal time, and Γ(t) is a ﬁxed scal-\ning function to keep the values at initial and ﬁnal times\nunchanged, i.e., Γ(0) = Γ(τ) = 0. The optimization task\nis then translated into a search for the optimal combina-\ntion of {Ak, Bk} with a given rk to maximize the ﬁdelity"
+  },
+  {
+    "id": "S148",
+    "page": 8,
+    "bbox": [
+      120.67679595947266,
+      68.54226684570312,
+      134.62246704101562,
+      102.92755889892578
+    ],
+    "original": "­\n2¼ (MHz)"
+  },
+  {
+    "id": "S149",
+    "page": 8,
+    "bbox": [
+      120.74857330322266,
+      109.58704376220703,
+      134.69424438476562,
+      143.9723358154297
+    ],
+    "original": "¢\n2¼ (MHz)"
+  },
+  {
+    "id": "S150",
+    "page": 8,
+    "bbox": [
+      185.16744995117188,
+      132.79078674316406,
+      204.31222534179688,
+      140.67178344726562
+    ],
+    "original": "N = 4"
+  },
+  {
+    "id": "S151",
+    "page": 8,
+    "bbox": [
+      253.23809814453125,
+      132.79078674316406,
+      272.38287353515625,
+      140.67178344726562
+    ],
+    "original": "N = 8"
+  },
+  {
+    "id": "S152",
+    "page": 8,
+    "bbox": [
+      133.67726135253906,
+      136.27835083007812,
+      212.04025268554688,
+      156.58074951171875
+    ],
+    "original": "0\n0.5\n1\n-15"
+  },
+  {
+    "id": "S153",
+    "page": 8,
+    "bbox": [
+      214.01072692871094,
+      147.40699768066406,
+      280.11090087890625,
+      156.58074951171875
+    ],
+    "original": "0\n0.5\n1"
+  },
+  {
+    "id": "S154",
+    "page": 8,
+    "bbox": [
+      282.08135986328125,
+      147.40699768066406,
+      348.1815185546875,
+      166.6245880126953
+    ],
+    "original": "0\n0.5\n1\nTime (¹s)"
+  },
+  {
+    "id": "S155",
+    "page": 8,
+    "bbox": [
+      54.0,
+      191.1384735107422,
+      562.188720703125,
+      210.5658721923828
+    ],
+    "original": "FIG. S2. Optimal control pulse diagrams. Shown are the Rabi frequency (top) and detuning proﬁles (bottom) for the diﬀerent\nsystem sizes investigated here."
+  },
+  {
+    "id": "S156",
+    "page": 8,
+    "bbox": [
+      54.0,
+      234.44493103027344,
+      299.1297607421875,
+      723.7403564453125
+    ],
+    "original": "between the target state and the time evolved state at\nτ. It can be solved by iteratively updating {Ak, Bk} us-\ning a standard Nelder-Mead algorithm [50]. In the basic\nversion of the CRAB algorithm, all rk are ﬁxed and the\nlocal control landscape is explored for all nc frequencies\nsimultaneously. This leads to a restriction in the number\nof frequencies that can be eﬃciently optimised. Using the\ndressed CRAB (dCRAB) algorithm, only one Fourier fre-\nquency ωk is optimised at a time. We then move on to\nωk+1 after a certain number of iterations of the CRAB\nroutine. This enables the method to include an arbitrar-\nily large number of Fourier components and deriving the\nsolutions without – whenever no other constraints are\npresent – being trapped by local optima [25].\nIn the RedCRAB optimization, the server generates\nand transmits a trial set of controls to the client user, who\nwill then evaluate the corresponding FoM and communi-\ncates the feedback information to the server ﬁnishing one\niteration loop (Fig. S1). The optimization continues it-\neratively and the optimal set of controls, as well as the\ncorresponding FoM are derived. In the RedCRAB opti-\nmization, the user can either evaluate the FoM by numer-\nical calculation, namely open-loop optimization, or by\nexperimental measurement, which is called closed-loop\noptimization. In this work, open-loop optimization was\ncarried out only. The resulting controls could later serve\nas the initial guess for a future closed-loop optimization.\nThis last step would ensure that the resulting controls are\nrobust, since all unknown or not modelled experimental\ndefects and perturbations would automatically be cor-\nrected for.\nFor the open-loop optimization of the pulse, we con-\nstrained the preparation time to 1.1 µs and allowed the\ndetuning ∆/(2π) to vary between −20 MHz and 20 MHz,\nwhile Ω/(2π) could vary between 0 −5 MHz. The result-\ning pulses are shown in Fig. S2.\nWhile shorter pulses\ncan work suﬃciently well for smaller system sizes, we\nuse an equal pulse duration for all N for better com-\nparability. We ﬁnd that the optimized pulses for larger\nsystems appear smoother than for smaller system sizes,\nwhere the pulses bear less resemblance to an adiabatic"
+  },
+  {
+    "id": "S157",
+    "page": 8,
+    "bbox": [
+      321.3087158203125,
+      132.79078674316406,
+      344.3907165527344,
+      140.67178344726562
+    ],
+    "original": "N = 12"
+  },
+  {
+    "id": "S158",
+    "page": 8,
+    "bbox": [
+      389.37933349609375,
+      132.79078674316406,
+      412.4613342285156,
+      140.67178344726562
+    ],
+    "original": "N = 16"
+  },
+  {
+    "id": "S159",
+    "page": 8,
+    "bbox": [
+      457.4499816894531,
+      132.79078674316406,
+      480.531982421875,
+      140.67178344726562
+    ],
+    "original": "N = 20"
+  },
+  {
+    "id": "S160",
+    "page": 8,
+    "bbox": [
+      350.1520080566406,
+      147.40699768066406,
+      416.25213623046875,
+      156.58074951171875
+    ],
+    "original": "0\n0.5\n1"
+  },
+  {
+    "id": "S161",
+    "page": 8,
+    "bbox": [
+      418.22259521484375,
+      147.40699768066406,
+      484.3227844238281,
+      156.58074951171875
+    ],
+    "original": "0\n0.5\n1"
+  },
+  {
+    "id": "S162",
+    "page": 8,
+    "bbox": [
+      317.0140380859375,
+      234.4447479248047,
+      562.1239013671875,
+      256.36236572265625
+    ],
+    "original": "protocol. However, the adiabaticity does not improve for\nlarger system sizes, owing to the shrinking energy gaps."
+  },
+  {
+    "id": "S163",
+    "page": 8,
+    "bbox": [
+      379.2700500488281,
+      280.3083190917969,
+      499.84130859375,
+      289.27471923828125
+    ],
+    "original": "Optimal control dynamics"
+  },
+  {
+    "id": "S164",
+    "page": 8,
+    "bbox": [
+      317.0140380859375,
+      305.65777587890625,
+      562.143798828125,
+      399.3072814941406
+    ],
+    "original": "To gain insight into the timescales required to prepare\na GHZ state in our setup, we can compare our optimal\ncontrol protocol with a minimal quantum circuit consist-\ning of a series of two-qubit gates that would achieve the\nsame task. In this circuit, a Bell pair is created in the\nﬁrst layer p = 1 in the middle of the array using the Ryd-\nberg blockade, which for our maximal coupling strength\nof Ω/(2π) = 5 MHz takes 100 ns/\n√"
+  },
+  {
+    "id": "S165",
+    "page": 8,
+    "bbox": [
+      317.01397705078125,
+      389.34393310546875,
+      562.1536865234375,
+      662.3203735351562
+    ],
+    "original": "2. The entanglement\ncan be spread to the two atoms adjacent to this Bell pair\nby simultaneously applying a pair of local π pulses of\n100 ns to those sites, corresponding to controlled rota-\ntions. A sequence of such gate layers p = 2, ..., 10, in-\ncluding operations on qubit pairs and the free evolution\nof other qubits, leads to the same GHZ state we prepare.\nThis gate sequence requires approximately 1 µs, which is\nwithin 10% of the total evolution time required in our\noptimal control sequence, which builds up the entangle-\nment in parallel. Furthermore, the ﬁdelity of each layer\nof such a circuit eﬀectively acting on all N = 20 qubits\nneeds to be higher than 0.94 to achieve the 20-qubit GHZ\nﬁdelity demonstrated in this work.\nIt is interesting to compare this required evolution\ntime with a parameter ramp that tries to adiabatically\nconnect the initial state to the GHZ state.\nTo this\nend, we parametrize the detuning and Rabi frequency as\n∆(s) = (1 −s)∆0 + s∆1 and Ω(s) = Ωmax[1 −cos12(πs)]\nrespectively. A na¨ıve (unoptimized) linear ramp of the\ndetuning corresponds to choosing s = t/T. Alternatively,\none can adjust the local ramp speed to minimize diabatic\ntransitions, for example by choosing s(t) minimizing"
+  },
+  {
+    "id": "S166",
+    "page": 8,
+    "bbox": [
+      392.03802490234375,
+      672.5897827148438,
+      420.26300048828125,
+      689.89794921875
+    ],
+    "original": "\u00132 X"
+  },
+  {
+    "id": "S167",
+    "page": 8,
+    "bbox": [
+      423.48004150390625,
+      674.2177734375,
+      526.7691650390625,
+      686.300537109375
+    ],
+    "original": "|⟨En(s)|∂sH(s)|E0(s)⟩|2"
+  },
+  {
+    "id": "S168",
+    "page": 8,
+    "bbox": [
+      350.6499938964844,
+      675.3532104492188,
+      390.8499450683594,
+      692.1994018554688
+    ],
+    "original": "D =\n\u0012ds"
+  },
+  {
+    "id": "S169",
+    "page": 8,
+    "bbox": [
+      438.4549865722656,
+      688.5287475585938,
+      511.7940979003906,
+      699.8745727539062
+    ],
+    "original": "(En(s) −E0(s))2"
+  },
+  {
+    "id": "S170",
+    "page": 8,
+    "bbox": [
+      381.52301025390625,
+      689.0709228515625,
+      390.3100280761719,
+      699.0335083007812
+    ],
+    "original": "dt"
+  },
+  {
+    "id": "S171",
+    "page": 8,
+    "bbox": [
+      405.50103759765625,
+      696.2067260742188,
+      420.62811279296875,
+      703.1805419921875
+    ],
+    "original": "n>0"
+  },
+  {
+    "id": "S172",
+    "page": 8,
+    "bbox": [
+      317.0140380859375,
+      713.6488037109375,
+      562.0973510742188,
+      724.5825805664062
+    ],
+    "original": "during a ramp of duration T. Here |En(s)⟩are the instan-"
+  },
+  {
+    "id": "S173",
+    "page": 9,
+    "bbox": [
+      79.75733947753906,
+      100.79246520996094,
+      94.1624526977539,
+      110.83049011230469
+    ],
+    "original": "10-1"
+  },
+  {
+    "id": "S174",
+    "page": 9,
+    "bbox": [
+      67.54106903076172,
+      116.30757141113281,
+      85.66159057617188,
+      137.22817993164062
+    ],
+    "original": "1 - F"
+  },
+  {
+    "id": "S175",
+    "page": 9,
+    "bbox": [
+      79.75733947753906,
+      139.97012329101562,
+      94.1624526977539,
+      150.0081329345703
+    ],
+    "original": "10-2"
+  },
+  {
+    "id": "S176",
+    "page": 9,
+    "bbox": [
+      112.62047576904297,
+      151.46324157714844,
+      184.9140167236328,
+      183.98460388183594
+    ],
+    "original": "Linear\nOptimized adiabatic\nOptimal control"
+  },
+  {
+    "id": "S177",
+    "page": 9,
+    "bbox": [
+      79.75733947753906,
+      179.14776611328125,
+      94.1624526977539,
+      189.18577575683594
+    ],
+    "original": "10-3"
+  },
+  {
+    "id": "S178",
+    "page": 9,
+    "bbox": [
+      100.09182739257812,
+      191.83506774902344,
+      245.28594970703125,
+      211.62429809570312
+    ],
+    "original": "0.1\n1\n0.2\n0.5\n2\nTotal time T (¹s)"
+  },
+  {
+    "id": "S179",
+    "page": 9,
+    "bbox": [
+      53.99998474121094,
+      236.4304656982422,
+      299.1413879394531,
+      297.70086669921875
+    ],
+    "original": "FIG. S3. Comparison of ramping proﬁle ﬁdelities. Compari-\nson of linear ramps (blue) to optimized adiabatic ramps (or-\nange) for N = 12 as a function of the total ramp time T. The\noptimal control pulse used in the experiment takes T = 1.1 µs\nand achieves a higher ﬁdelity than either the linear ramp or\nthe optimized adiabatic ramp."
+  },
+  {
+    "id": "S180",
+    "page": 9,
+    "bbox": [
+      53.99994659423828,
+      328.0019226074219,
+      299.1097717285156,
+      421.6504211425781
+    ],
+    "original": "taneous eigenstates of the Hamiltonian H(s) speciﬁed by\nthe parameters Ω(s) and ∆(s), with |E0(s)⟩denoting the\ninstantaneous ground state. In Fig. S3, we show the re-\nsults of numerical simulations using both the linear sweep\nand a sweep that minimizes the strength of diabatic pro-\ncesses quantiﬁed by D. Both sweep proﬁles require larger\ntotal evolution time T than the optimal control pulse to\nreach similar ﬁdelities."
+  },
+  {
+    "id": "S181",
+    "page": 9,
+    "bbox": [
+      53.999961853027344,
+      426.85382080078125,
+      299.1396179199219,
+      723.7403564453125
+    ],
+    "original": "To understand the origin of the speedup through op-\ntimal control, we numerically simulate the correspond-\ning evolution and analyze the population of the instanta-\nneous energy eigenstates (Fig. S4). The optimal control\ndynamics can be divided into three diﬀerent regions: (I)\nA fast initial quench, (II) a slow quench, and (III) a fast\nﬁnal quench. Even though the change in the Hamilto-\nnian parameters in region (I) is rather rapid, the system\nremains mostly in the instantaneous ground state, with\nnegligible populations of the exited states, since the en-\nergy gap is large. In contrast, in region (II) the parame-\nters change slows down, reﬂecting the fact that the energy\ngap becomes minimal. Unlike the adiabatic case however,\none can observe nontrivial population dynamics, with a\ntemporary population of excited states. Importantly, the\noptimal control ﬁnds a path in the parameter space such\nthat the population is mostly recaptured in the ground\nstate at the end of region (II). Finally, in region (III) the\ngap is large again and the system parameters are quickly\nchanged to correct also for higher order contributions.\nThis suggests that it actively uses diabatic transitions\nthat go beyond the adiabatic principle. This mechanism\nis related to the recently discussed speedup in the con-\ntext of the quantum approximate optimization algorithm\n(QAOA) [30, 31]."
+  },
+  {
+    "id": "S182",
+    "page": 9,
+    "bbox": [
+      365.86895751953125,
+      55.03031921386719,
+      513.2496337890625,
+      63.99671936035156
+    ],
+    "original": "QUANTIFYING DETECTION"
+  },
+  {
+    "id": "S183",
+    "page": 9,
+    "bbox": [
+      317.0139465332031,
+      83.31175231933594,
+      562.146240234375,
+      723.7413330078125
+    ],
+    "original": "The many-body dynamics involving coherent excita-\ntion to Rydberg states occurs during a few-microsecond\ntime window in which the optical tweezers are turned\noﬀ. After the coherent dynamics, the tweezers are turned\nback on, and atoms in the ground state |0⟩are recap-\ntured. However, there is a small but ﬁnite chance of los-\ning these atoms. To quantify this error, we perform the\nGHZ state preparation experiment while disabling the\n420 nm Rydberg pulse. This keeps all atoms in state |0⟩,\nand we measure the loss probability to ﬁnd a 0.9937(1)\ndetection ﬁdelity.\nAtoms in state |1⟩on the other hand have a small\nchance of being misidentiﬁed as being in state |0⟩, as\nthese atoms can decay prematurely from the Rydberg\nstate to the ground state and get recaptured by the tweez-\ners. This error probability can be measured by prepar-\ning atoms at suﬃciently large distances as to be non-\ninteracting and applying a calibrated π pulse to transfer\nall atoms to |1⟩and measure the probability of recaptur-\ning them. However, part of this signal is given by the π\npulse inﬁdelity, i.e. a small fraction of atoms which did\nnot get excited to |1⟩in the ﬁrst place.\nTo quantify the π pulse ﬁdelity, we note that a Ryd-\nberg atom that decays and is recaptured can decay either\ninto the F = 2 or F = 1 ground states with branching\nratios α and β, respectively (α + β = 1). Our initial op-\ntical pumping of atoms into |0⟩has high ﬁdelity > 0.998,\nmeasured using microwave spectroscopy on diﬀerent sub-\nlevels of the F = 2 manifold. Thus, the ﬁnal population\nof F = 1 atoms should be given only by Rydberg atom\ndecay/recapture events. Following a π pulse to excite all\natoms to the Rydberg state, the ﬁnal measured popula-\ntion in F = 1 is p1 = p×β, where p is the total decay and\nrecapture probability of a Rydberg atom. Meanwhile, the\nﬁnal measured population in F = 2 is p2 = p × α + ϵ,\nwhich includes both decay events from Rydberg atoms\nas well as residual population ϵ left from an imperfect π\npulse. Experimentally, we separately measure the total\nrecaptured ground state population (p1 + p2), as well as\nthe F = 1 population p1 only (by a resonant push-out\nof F = 2 atoms).\nWe additionally can vary the over-\nall recapture probability p by changing the depth of the\ntweezers that we recapture atoms in, which changes the\nrepulsive force exerted by the optical tweezers on Ryd-\nberg atoms [28]. We measure p1 and (p1 + p2) at four\ndiﬀerent total recapture probabilities to extract the π\npulse inﬁdelity as ϵ = 0.006(3) (Fig. S5).\nFrom these\nmeasurements, we conclude a Rydberg detection ﬁdelity\nof 0.9773(42).\nDetection errors of |0⟩can be mitigated by implement-\ning ground-state cooling in the tweezers [51, 52], which\nreduces the probability of loss after releasing the atoms.\nThe detection ﬁdelity of |1⟩can be improved by using"
+  },
+  {
+    "id": "S184",
+    "page": 10,
+    "bbox": [
+      63.44316101074219,
+      58.4315185546875,
+      71.52886962890625,
+      72.50182342529297
+    ],
+    "original": "A"
+  },
+  {
+    "id": "S185",
+    "page": 10,
+    "bbox": [
+      76.3326416015625,
+      72.3804702758789,
+      87.2236328125,
+      120.78033447265625
+    ],
+    "original": "¢=2¼ (MHz)"
+  },
+  {
+    "id": "S186",
+    "page": 10,
+    "bbox": [
+      270.7583923339844,
+      73.3980712890625,
+      281.6493835449219,
+      120.78033447265625
+    ],
+    "original": "­=2¼ (MHz)"
+  },
+  {
+    "id": "S187",
+    "page": 10,
+    "bbox": [
+      87.24041748046875,
+      110.46536254882812,
+      99.05223846435547,
+      119.63310241699219
+    ],
+    "original": "-10"
+  },
+  {
+    "id": "S188",
+    "page": 10,
+    "bbox": [
+      63.44316101074219,
+      124.72250366210938,
+      71.75314331054688,
+      138.79281616210938
+    ],
+    "original": "B"
+  },
+  {
+    "id": "S189",
+    "page": 10,
+    "bbox": [
+      74.76097106933594,
+      125.49192810058594,
+      85.45665740966797,
+      198.58985900878906
+    ],
+    "original": "Energy gap (MHz)"
+  },
+  {
+    "id": "S190",
+    "page": 10,
+    "bbox": [
+      63.44316101074219,
+      193.56314086914062,
+      72.18988800048828,
+      207.63345336914062
+    ],
+    "original": "C"
+  },
+  {
+    "id": "S191",
+    "page": 10,
+    "bbox": [
+      74.78903198242188,
+      205.69796752929688,
+      85.4847183227539,
+      249.38963317871094
+    ],
+    "original": "Probability"
+  },
+  {
+    "id": "S192",
+    "page": 10,
+    "bbox": [
+      130.78805541992188,
+      220.20672607421875,
+      256.5408630371094,
+      229.38758850097656
+    ],
+    "original": "I\nII\nIII"
+  },
+  {
+    "id": "S193",
+    "page": 10,
+    "bbox": [
+      88.10111999511719,
+      222.839599609375,
+      99.0394515991211,
+      232.00733947753906
+    ],
+    "original": "0.5"
+  },
+  {
+    "id": "S194",
+    "page": 10,
+    "bbox": [
+      274.2879638671875,
+      222.839599609375,
+      285.2262878417969,
+      232.00733947753906
+    ],
+    "original": "0.1"
+  },
+  {
+    "id": "S195",
+    "page": 10,
+    "bbox": [
+      274.2879638671875,
+      254.51519775390625,
+      289.6015930175781,
+      263.68292236328125
+    ],
+    "original": "0.01"
+  },
+  {
+    "id": "S196",
+    "page": 10,
+    "bbox": [
+      99.49520874023438,
+      259.94586181640625,
+      251.81060791015625,
+      279.1508483886719
+    ],
+    "original": "0\n0.25\n0.5\n0.75\n1\nTime (¹s)"
+  },
+  {
+    "id": "S197",
+    "page": 10,
+    "bbox": [
+      54.0,
+      303.658447265625,
+      299.141357421875,
+      469.5357971191406
+    ],
+    "original": "FIG. S4.\nDynamics of an optimized 20-atom GHZ state\npreparation. A, Optimized control parameters Ω(t) and ∆(t)\nfor N = 20 atoms. B, Energy eigenvalues of instantaneous\neigenstates of the Hamiltonian relative to the ground state\nenergy.\nThe population in each energy eigenstate is color\ncoded on a logarithmic scale. Light gray points correspond to\npopulations smaller than 0.01. C, Probability in each instan-\ntaneous eigenstate as the initial state evolves under the time-\ndependent Hamiltonian. The probability is dominated by the\nground state and a few excited states. The time evolution\nis computed by exact numerical integration of Schr¨odinger’s\nequation, and 100 lowest energy eigenstates are obtained by\nusing Krylov subspace method algorithms.\nFor computa-\ntional eﬃciency, we only consider the even parity sector of\nthe Hamiltonian with no more than three nearest neighbor-\ning Rydberg excitations owing to the Rydberg blockade."
+  },
+  {
+    "id": "S198",
+    "page": 10,
+    "bbox": [
+      54.00001525878906,
+      495.1428527832031,
+      299.1396789550781,
+      540.9703979492188
+    ],
+    "original": "Rydberg states with a longer radiative lifetime, actively\nionizing the Rydberg atoms by electric or optical ﬁelds,\nor by pulling them away from the trapping region with\nelectric ﬁeld gradients."
+  },
+  {
+    "id": "S199",
+    "page": 10,
+    "bbox": [
+      91.76201629638672,
+      569.5073852539062,
+      261.3345947265625,
+      588.9347534179688
+    ],
+    "original": "ACCOUNTING FOR DETECTION\nIMPERFECTIONS"
+  },
+  {
+    "id": "S200",
+    "page": 10,
+    "bbox": [
+      54.00001907348633,
+      606.1818237304688,
+      299.1297607421875,
+      723.7404174804688
+    ],
+    "original": "The small imperfections in state detection of single\nqubits leads to a prominent eﬀect on the analysis of large\nsystems. The probability for a single detection error is\nsuﬃciently low that multiple errors per chain are very\nunlikely, and we observe that the reduction in probabil-\nity of observing the correct GHZ pattern is dominated\nby these errors, as opposed to excitations of the system\n(Fig. S6A). This conclusion is further conﬁrmed by not-\ning that near-ideal correlations extend across the entire\nsystem (Fig. S7)."
+  },
+  {
+    "id": "S201",
+    "page": 10,
+    "bbox": [
+      324.5394592285156,
+      57.139564514160156,
+      437.8349304199219,
+      68.35247039794922
+    ],
+    "original": "A\nB"
+  },
+  {
+    "id": "S202",
+    "page": 10,
+    "bbox": [
+      439.3632507324219,
+      64.83037567138672,
+      448.0425109863281,
+      131.3150634765625
+    ],
+    "original": "F = 1 population (%)"
+  },
+  {
+    "id": "S203",
+    "page": 10,
+    "bbox": [
+      369.8360900878906,
+      67.44458770751953,
+      421.05609130859375,
+      82.10298919677734
+    ],
+    "original": "Ground state atoms\nF = 1 atoms"
+  },
+  {
+    "id": "S204",
+    "page": 10,
+    "bbox": [
+      324.2230224609375,
+      73.76104736328125,
+      332.7466125488281,
+      121.99807739257812
+    ],
+    "original": "Population (%)"
+  },
+  {
+    "id": "S205",
+    "page": 10,
+    "bbox": [
+      335.40985107421875,
+      133.2105255126953,
+      417.9420166015625,
+      148.25148010253906
+    ],
+    "original": "0.0\n2.5\n5.0\n7.5\nRecapture trap depth"
+  },
+  {
+    "id": "S206",
+    "page": 10,
+    "bbox": [
+      444.8855895996094,
+      133.2105255126953,
+      554.5145874023438,
+      148.3657989501953
+    ],
+    "original": "0\n2\n4\n6\n8\nTotal ground state population (%)"
+  },
+  {
+    "id": "S207",
+    "page": 10,
+    "bbox": [
+      317.01397705078125,
+      169.2844696044922,
+      562.13134765625,
+      251.4759063720703
+    ],
+    "original": "FIG. S5.\nQuantifying detection errors.\nA, Measurement\nof the recaptured Rydberg atoms in the ground state (blue\npoints) and in the F = 1 ground-state manifold (orange\npoints) as a function of the tweezer depth upon recapture.\nB, Recaptured populations in all ground state levels.\nThe\nintersection with the horizontal axis gives an estimate of the\natoms that were not excited to the Rydberg state, bounding\nthe π pulse ﬁdelity."
+  },
+  {
+    "id": "S208",
+    "page": 10,
+    "bbox": [
+      317.01373291015625,
+      278.68194580078125,
+      562.153564453125,
+      723.7403564453125
+    ],
+    "original": "To properly infer the obtained ﬁdelities, we account for\nthese imperfections using the following procedure:\nCoherences: The coherences are extracted from the\namplitude of parity oscillations. Each point in the par-\nity oscillation is analyzed from the measured distribution\nof the number of excitations in the system. We encode\nthis measured probability distribution in the vector W,\nwhere Wn is the probability to observe exactly n excita-\ntions in the system (0 ≤n ≤N). The true probability\ndistribution of excitation numbers, prior to the eﬀect of\ndetection errors, is denoted V. Detection errors trans-\nform this distribution according to a matrix M, where\nMmn encodes the probability that a state with n excita-\ntions will be detected as having m excitations. Each ma-\ntrix element is calculated using combinatoric arguments\nfrom the measured detection ﬁdelities. We determine the\ntrue distribution V as the one that minimizes the cost\nfunction |MV −W|2. (Fig. S6B). This procedure is sim-\nilar to applying the inverse matrix M −1 to the measured\ndistribution W, but is more robust in the presence of sta-\ntistical noise on the measured distribution. Error bars on\nthe inferred values are evaluated by random sampling of\ndetection ﬁdelities, given our measured values and uncer-\ntainties.\nPopulations: We carry out a similar procedure for\nthe population data; however, we are interested in as-\nsessing the probability of two particular target states,\nwhich are deﬁned not only by their number of excita-\ntions but also by their staggered magnetizations Mn =\nPN\ni=1(−1)i⟨σ(i)\nz ⟩. Our procedure therefore operates by\ngrouping all possible microstates according to their com-\nmon staggered magnetization and number of excita-\ntions (Fig. S6C). For N particles, there are in general\n(N/2 + 1)2 such groups. As before, we denote the raw\nmeasured distribution with respect to these groups as\nW. We construct a detection error matrix M that re-\ndistributes populations between groups according to the"
+  },
+  {
+    "id": "S209",
+    "page": 11,
+    "bbox": [
+      71.51348114013672,
+      57.828365325927734,
+      385.2167053222656,
+      70.5641098022461
+    ],
+    "original": "A\nB\nC"
+  },
+  {
+    "id": "S210",
+    "page": 11,
+    "bbox": [
+      230.9016876220703,
+      61.12106704711914,
+      240.80250549316406,
+      69.41925048828125
+    ],
+    "original": "0.4"
+  },
+  {
+    "id": "S211",
+    "page": 11,
+    "bbox": [
+      297.6266174316406,
+      70.07292175292969,
+      364.1616516113281,
+      98.47845458984375
+    ],
+    "original": "Inferred\nInferred + sim. errors\nRaw"
+  },
+  {
+    "id": "S212",
+    "page": 11,
+    "bbox": [
+      230.9016876220703,
+      74.99081420898438,
+      240.80250549316406,
+      83.28899383544922
+    ],
+    "original": "0.3"
+  },
+  {
+    "id": "S213",
+    "page": 11,
+    "bbox": [
+      230.9016876220703,
+      88.86054992675781,
+      240.80250549316406,
+      97.15872955322266
+    ],
+    "original": "0.2"
+  },
+  {
+    "id": "S214",
+    "page": 11,
+    "bbox": [
+      220.84104919433594,
+      101.08428192138672,
+      230.52224731445312,
+      140.63182067871094
+    ],
+    "original": "Probability"
+  },
+  {
+    "id": "S215",
+    "page": 11,
+    "bbox": [
+      230.9016876220703,
+      102.73029327392578,
+      240.80250549316406,
+      111.02847290039062
+    ],
+    "original": "0.1"
+  },
+  {
+    "id": "S216",
+    "page": 11,
+    "bbox": [
+      69.94762420654297,
+      107.42658996582031,
+      79.62883758544922,
+      134.35946655273438
+    ],
+    "original": "Pattern"
+  },
+  {
+    "id": "S217",
+    "page": 11,
+    "bbox": [
+      230.9016876220703,
+      130.57565307617188,
+      240.80250549316406,
+      138.87384033203125
+    ],
+    "original": "0.3"
+  },
+  {
+    "id": "S218",
+    "page": 11,
+    "bbox": [
+      230.9016876220703,
+      144.44540405273438,
+      240.80250549316406,
+      152.74359130859375
+    ],
+    "original": "0.2"
+  },
+  {
+    "id": "S219",
+    "page": 11,
+    "bbox": [
+      230.9016876220703,
+      158.3151397705078,
+      240.80250549316406,
+      166.6133270263672
+    ],
+    "original": "0.1"
+  },
+  {
+    "id": "S220",
+    "page": 11,
+    "bbox": [
+      244.24862670898438,
+      177.1004180908203,
+      371.5279541015625,
+      194.18411254882812
+    ],
+    "original": "0\n5\n10\n15\n20\nNumber of excitations"
+  },
+  {
+    "id": "S221",
+    "page": 11,
+    "bbox": [
+      81.06781005859375,
+      177.1004180908203,
+      215.51846313476562,
+      194.31394958496094
+    ],
+    "original": "0\n1\n2\n3\nProbability (%)"
+  },
+  {
+    "id": "S222",
+    "page": 11,
+    "bbox": [
+      54.0,
+      216.25047302246094,
+      562.1617431640625,
+      319.3638610839844
+    ],
+    "original": "FIG. S6. Inference of parity and populations. A, Histogram of observed patterns after preparing a 20-atom GHZ state. Open\ncircles denote atoms in |0⟩and ﬁlled circles denote atoms in state |1⟩. Blue domains mark regions where a single detection error\nhas likely occurred, since such patterns are energetically costly at large positive detuning of the Rydberg laser. Red domains\nmark true domain walls, where the antiferromagnetic order is broken. Following the correct GHZ patterns, the 14 most observed\npatterns are consistent with a single detection error. B, Distribution of number of excitations measured for two diﬀerent times\nof the parity oscillation for a 20-atom array, with the upper (lower) plot at φ = 0 (φ = π/20) of phase accumulation per atom,\nshowing a net positive (negative) parity. Blue bars show directly measured values, orange bars show the statistically inferred\nparent distribution, and red bars denote the parent distribution after adding simulated errors to compare to the raw data. C,\nStaggered magnetization Mn extracted from the measurement of GHZ populations for 20 atoms. The vertically split bars with\ndiﬀerent shading denote diﬀerent occurrences of number of excitations."
+  },
+  {
+    "id": "S223",
+    "page": 11,
+    "bbox": [
+      54.0,
+      343.242919921875,
+      299.1496887207031,
+      424.9364318847656
+    ],
+    "original": "measured detection error rates. We optimize over all pos-\nsible true distributions to ﬁnd the inferred distribution\nV that minimizes the cost function |MV −W|2. Follow-\ning this procedure, we sum the populations in the two\ngroups that uniquely deﬁne the two target GHZ compo-\nnents with a staggered magnetization of ±N, and N/2\nexcitations."
+  },
+  {
+    "id": "S224",
+    "page": 11,
+    "bbox": [
+      94.14500427246094,
+      448.6203918457031,
+      258.9115905761719,
+      457.5867919921875
+    ],
+    "original": "Bounding the GHZ state coherence"
+  },
+  {
+    "id": "S225",
+    "page": 11,
+    "bbox": [
+      54.000003814697266,
+      473.9708557128906,
+      299.11029052734375,
+      495.888427734375
+    ],
+    "original": "We expand an experimental GHZ-like density matrix\nin the following form"
+  },
+  {
+    "id": "S226",
+    "page": 11,
+    "bbox": [
+      87.89800262451172,
+      504.7492370605469,
+      211.84170532226562,
+      520.6898193359375
+    ],
+    "original": "ρ =α1 |AN⟩⟨AN| + α2\n\f\fAN"
+  },
+  {
+    "id": "S227",
+    "page": 11,
+    "bbox": [
+      211.8459930419922,
+      504.74932861328125,
+      230.19154357910156,
+      520.68994140625
+    ],
+    "original": "AN"
+  },
+  {
+    "id": "S228",
+    "page": 11,
+    "bbox": [
+      154.50399780273438,
+      514.1249389648438,
+      299.0832214355469,
+      537.0619506835938
+    ],
+    "original": "AN\n\f\f + β∗\f\fAN\n\u000b\n⟨AN|\n\u0001\n+ ρ′\n(1)"
+  },
+  {
+    "id": "S229",
+    "page": 11,
+    "bbox": [
+      105.77899169921875,
+      521.520263671875,
+      154.5013427734375,
+      533.2305297851562
+    ],
+    "original": "+\n\u0000\nβ |AN⟩"
+  },
+  {
+    "id": "S230",
+    "page": 11,
+    "bbox": [
+      54.0,
+      542.9003295898438,
+      299.09808349609375,
+      613.9434814453125
+    ],
+    "original": "where |AN⟩= |0101 · · · ⟩and\n\f\fAN\n\u000b\n= |1010 · · · ⟩are the\ntarget GHZ components, αi characterizes the diagonal\npopulations in these states (0 ≤αi ≤1), β charac-\nterizes the oﬀ-diagonal coherence between these states\n(0 ≤|β| ≤1/2), and ρ′ contains all other parts of the\ndensity matrix. The GHZ ﬁdelity of state ρ is given by:"
+  },
+  {
+    "id": "S231",
+    "page": 11,
+    "bbox": [
+      82.32002258300781,
+      621.1209106445312,
+      231.22410583496094,
+      638.66455078125
+    ],
+    "original": "F = ⟨GHZN| ρ |GHZN⟩= α1 + α2"
+  },
+  {
+    "id": "S232",
+    "page": 11,
+    "bbox": [
+      212.2969970703125,
+      627.8609008789062,
+      299.0861511230469,
+      644.6575317382812
+    ],
+    "original": "2\n+ Re(β)\n(2)"
+  },
+  {
+    "id": "S233",
+    "page": 11,
+    "bbox": [
+      54.000030517578125,
+      651.4287719726562,
+      299.0799865722656,
+      685.4315185546875
+    ],
+    "original": "To measure the coherence |β|, we implement a stag-\ngered magnetic ﬁeld to which the target GHZ state is\nmaximally sensitive:"
+  },
+  {
+    "id": "S234",
+    "page": 11,
+    "bbox": [
+      170.93600463867188,
+      694.8947143554688,
+      185.3319549560547,
+      712.6739501953125
+    ],
+    "original": "N\nX"
+  },
+  {
+    "id": "S235",
+    "page": 11,
+    "bbox": [
+      128.36502075195312,
+      696.096435546875,
+      167.6984405517578,
+      716.4695434570312
+    ],
+    "original": "Hst = ℏδ"
+  },
+  {
+    "id": "S236",
+    "page": 11,
+    "bbox": [
+      171.6790008544922,
+      703.2347412109375,
+      299.08319091796875,
+      726.0765380859375
+    ],
+    "original": "i=1\n(−1)iσ(i)\nz\n(3)"
+  },
+  {
+    "id": "S237",
+    "page": 11,
+    "bbox": [
+      386.42926025390625,
+      64.93170928955078,
+      396.3301086425781,
+      73.22988891601562
+    ],
+    "original": "0.4"
+  },
+  {
+    "id": "S238",
+    "page": 11,
+    "bbox": [
+      386.42926025390625,
+      91.74501037597656,
+      396.3301086425781,
+      100.0431900024414
+    ],
+    "original": "0.3"
+  },
+  {
+    "id": "S239",
+    "page": 11,
+    "bbox": [
+      376.218017578125,
+      101.13721466064453,
+      385.89923095703125,
+      140.68475341796875
+    ],
+    "original": "Probability"
+  },
+  {
+    "id": "S240",
+    "page": 11,
+    "bbox": [
+      386.42926025390625,
+      118.55830383300781,
+      396.3301086425781,
+      126.85648345947266
+    ],
+    "original": "0.2"
+  },
+  {
+    "id": "S241",
+    "page": 11,
+    "bbox": [
+      386.42926025390625,
+      145.37158203125,
+      396.3301086425781,
+      153.66976928710938
+    ],
+    "original": "0.1"
+  },
+  {
+    "id": "S242",
+    "page": 11,
+    "bbox": [
+      397.1607971191406,
+      177.1004180908203,
+      544.0946044921875,
+      194.31394958496094
+    ],
+    "original": "-20\n-10\n0\n10\n20\nStaggered magnetization"
+  },
+  {
+    "id": "S243",
+    "page": 11,
+    "bbox": [
+      317.0137939453125,
+      343.242919921875,
+      562.1237182617188,
+      535.29833984375
+    ],
+    "original": "Applying Hst to the system for time T results in uni-\ntary phase accumulation U(T) = exp (−iHstT/ℏ). We\nthen apply a unitary U to the system and measure in the\ncomputational basis. From repeated measurements, we\ncalculate the expectation value of the global parity oper-\nator P = Q\ni σ(i)\nz\nas a function of the phase accumulation\ntime T.\nDenote the time-dependent expectation value\nE(T), where −1 ≤E(T) ≤1.\nWe show that if E(T) has a frequency component that\noscillates at a frequency of Nδ, then the amplitude of\nthis frequency component sets a lower bound for |β|. Im-\nportantly, this holds for any unitary U used to detect the\nphase accumulation.\nProof: The expectation value E(T) can be written\nexplicitly as the expectation value of the time-evolved\nobservable P →U †(T)U†PUU(T). In particular,"
+  },
+  {
+    "id": "S244",
+    "page": 11,
+    "bbox": [
+      359.3258056640625,
+      547.254150390625,
+      492.6328125,
+      559.0853271484375
+    ],
+    "original": "E(T) = Tr[ρU †(T)U†PUU(T)]"
+  },
+  {
+    "id": "S245",
+    "page": 11,
+    "bbox": [
+      400.2247619628906,
+      562.3777465820312,
+      562.096923828125,
+      587.92138671875
+    ],
+    "original": "n\n⟨n| ρU †(T)U†PUU(T) |n⟩\n(4)"
+  },
+  {
+    "id": "S246",
+    "page": 11,
+    "bbox": [
+      384.97576904296875,
+      564.8541259765625,
+      409.8877258300781,
+      577.1173095703125
+    ],
+    "original": "=\nX"
+  },
+  {
+    "id": "S247",
+    "page": 11,
+    "bbox": [
+      317.01373291015625,
+      599.2915649414062,
+      562.1124877929688,
+      657.2033081054688
+    ],
+    "original": "where |n⟩labels all computational basis states. Since the\nphase accumulation Hamiltonian Hst is diagonal in the\ncomputational basis, the basis states |n⟩are eigenvectors\nof U(T) with eigenvalues denoting the phase accumula-\ntion. Speciﬁcally,"
+  },
+  {
+    "id": "S248",
+    "page": 11,
+    "bbox": [
+      328.62774658203125,
+      666.26025390625,
+      382.2441711425781,
+      686.5042114257812
+    ],
+    "original": "Hst |n⟩= ℏδ"
+  },
+  {
+    "id": "S249",
+    "page": 11,
+    "bbox": [
+      375.0419921875,
+      670.9347534179688,
+      562.09716796875,
+      691.9735107421875
+    ],
+    "original": "2 Mn |n⟩⇒U(T) |n⟩= e−iδT Mn/2 |n⟩\n(5)"
+  },
+  {
+    "id": "S250",
+    "page": 11,
+    "bbox": [
+      317.01397705078125,
+      701.6937866210938,
+      562.1039428710938,
+      723.740478515625
+    ],
+    "original": "where Mn is the staggered magnetization of state |n⟩de-\nﬁned earlier. The staggered magnetization of the state"
+  },
+  {
+    "id": "S251",
+    "page": 12,
+    "bbox": [
+      54.00001525878906,
+      54.121788024902344,
+      299.10986328125,
+      112.03460693359375
+    ],
+    "original": "|AN⟩is maximal: MAN = N, and the staggered mag-\nnetization of\n\f\fAN\n\u000b\nis minimal: MAN = −N. Note that\nall other computational basis states have strictly smaller\nstaggered magnetizations. Inserting an identity operator\nin Eq. (4):"
+  },
+  {
+    "id": "S252",
+    "page": 12,
+    "bbox": [
+      62.02101516723633,
+      120.12837219238281,
+      111.4759750366211,
+      132.392578125
+    ],
+    "original": "E(T) =\nX"
+  },
+  {
+    "id": "S253",
+    "page": 12,
+    "bbox": [
+      97.09501647949219,
+      120.5614242553711,
+      257.13140869140625,
+      143.19659423828125
+    ],
+    "original": "n,m\n⟨n| ρ |m⟩⟨m| U(T)†U†PUU(T) |n⟩"
+  },
+  {
+    "id": "S254",
+    "page": 12,
+    "bbox": [
+      97.09495544433594,
+      140.7219696044922,
+      299.0831604003906,
+      171.45159912109375
+    ],
+    "original": "n,m\ne−iδT (Mn−Mm)/2 ⟨n| ρ |m⟩⟨m| U†PU |n⟩\n(6)"
+  },
+  {
+    "id": "S255",
+    "page": 12,
+    "bbox": [
+      87.67095947265625,
+      148.3833770751953,
+      111.47591400146484,
+      160.6475830078125
+    ],
+    "original": "=\nX"
+  },
+  {
+    "id": "S256",
+    "page": 12,
+    "bbox": [
+      53.99995040893555,
+      178.81895446777344,
+      299.1071472167969,
+      224.64654541015625
+    ],
+    "original": "The highest frequency component comes from the\nstates with maximally separated staggered magnetiza-\ntion, |n⟩= |An⟩and |m⟩=\n\f\fAn\n\u000b\n. Separating out this\nfrequency component as F(T), we obtain:"
+  },
+  {
+    "id": "S257",
+    "page": 12,
+    "bbox": [
+      60.95198059082031,
+      229.2948760986328,
+      207.2156982421875,
+      248.17196655273438
+    ],
+    "original": "F(T) =2Re\n\u0002\ne−iNδT ⟨AN| ρ\n\f\fAN"
+  },
+  {
+    "id": "S258",
+    "page": 12,
+    "bbox": [
+      207.22000122070312,
+      230.9168243408203,
+      281.0633850097656,
+      248.17196655273438
+    ],
+    "original": "AN\n\f\f U†PU |AN⟩\n\u0003"
+  },
+  {
+    "id": "S259",
+    "page": 12,
+    "bbox": [
+      160.18499755859375,
+      241.60691833496094,
+      299.0832214355469,
+      264.7009582519531
+    ],
+    "original": "AN\n\f\f U†PU |AN⟩\n\u0003\n(7)"
+  },
+  {
+    "id": "S260",
+    "page": 12,
+    "bbox": [
+      86.46395874023438,
+      248.19747924804688,
+      160.18331909179688,
+      263.0780334472656
+    ],
+    "original": "=2Re\n\u0002\nβe−iNδT"
+  },
+  {
+    "id": "S261",
+    "page": 12,
+    "bbox": [
+      53.99998474121094,
+      267.9759521484375,
+      299.1185607910156,
+      349.6694641113281
+    ],
+    "original": "We note that the parity matrix element is bounded\nas 0 ≤\n\f\f⟨AN|U†PU|AN⟩\n\f\f ≤1.\nFurthermore, the ma-\ntrix element is real-valued and positive for the unitary U\nconsidered in the experiment. Fitting F(T) to an oscil-\nlation with amplitude C ≥0 and phase φ according to\nF(T) = C cos(NδT −φ), we produce our lower bound for\nthe oﬀ-diagonal coherence β:"
+  },
+  {
+    "id": "S262",
+    "page": 12,
+    "bbox": [
+      125.36000061035156,
+      357.9427490234375,
+      299.0832214355469,
+      368.0344543457031
+    ],
+    "original": "|β| ≥C/2;\narg(β) = φ\n(8)"
+  },
+  {
+    "id": "S263",
+    "page": 12,
+    "bbox": [
+      138.968017578125,
+      391.37640380859375,
+      214.11544799804688,
+      400.3428039550781
+    ],
+    "original": "Parity detection"
+  },
+  {
+    "id": "S264",
+    "page": 12,
+    "bbox": [
+      54.00001907348633,
+      416.72686767578125,
+      299.08038330078125,
+      447.1908874511719
+    ],
+    "original": "The ideal observable to measure GHZ phase is the par-\nity Px = Q"
+  },
+  {
+    "id": "S265",
+    "page": 12,
+    "bbox": [
+      54.0,
+      427.2257080078125,
+      299.10986328125,
+      497.4468688964844
+    ],
+    "original": "i σ(i)\nx . However, the presence of Rydberg in-\nteractions and the Rydberg blockade prevents us from\nrotating all qubits such that we can measure in this ba-\nsis. Instead, in this work we generate a unitary Ux =\nexp\n\u0010\n−iΩt/2 P"
+  },
+  {
+    "id": "S266",
+    "page": 12,
+    "bbox": [
+      53.99998092651367,
+      476.42626953125,
+      299.116455078125,
+      537.6848754882812
+    ],
+    "original": "i σ(i)\nx −iHintt/ℏ\n\u0011\nby resonantly driving\nall atoms in the presence of these interactions given by\nHint for a ﬁxed, optimized time (Fig. S8), and subse-\nquently measure the parity P = Q"
+  },
+  {
+    "id": "S267",
+    "page": 12,
+    "bbox": [
+      53.999969482421875,
+      517.7196655273438,
+      299.13970947265625,
+      697.8944091796875
+    ],
+    "original": "i σ(i)\nz\nin the computa-\ntional basis. The ﬁnite duration of the unitary Ux incurs\na small amount of additional inﬁdelity, owing both to de-\nphasing and an additional laser scattering. However, we\nestimate that this eﬀect should only lead to small losses\nin ﬁdelity on the percent level.\nWhile it is not obvious that the parity observable used\nhere is suitable, we can understand the parity oscillations\nin the picture of weakly interacting spin-1 particles de-\nﬁned on dimers of neighboring pairs of sites.\nFor two\nadjacent sites, we can deﬁne eigenstates of a spin-1 Sz\noperator as |◦•⟩= |−⟩, |◦◦⟩= |0⟩, and |•◦⟩= |+⟩. In\nthis notation, the antiferromagnetic GHZ state we pre-\npare is given by a ferromagnetic GHZ state in the spin-1\nbasis:"
+  },
+  {
+    "id": "S268",
+    "page": 12,
+    "bbox": [
+      85.05097198486328,
+      701.7578735351562,
+      144.2392578125,
+      719.301513671875
+    ],
+    "original": "|GHZN⟩=\n1\n√"
+  },
+  {
+    "id": "S269",
+    "page": 12,
+    "bbox": [
+      143.40899658203125,
+      708.3687744140625,
+      299.0811462402344,
+      726.4025268554688
+    ],
+    "original": "2 (|+ + + · · · ⟩+ |−−−· · · ⟩)\n(9)"
+  },
+  {
+    "id": "S270",
+    "page": 12,
+    "bbox": [
+      322.96783447265625,
+      56.08256149291992,
+      438.05523681640625,
+      64.9537582397461
+    ],
+    "original": "A\nB"
+  },
+  {
+    "id": "S271",
+    "page": 12,
+    "bbox": [
+      441.7106018066406,
+      61.184349060058594,
+      451.36572265625,
+      66.96451568603516
+    ],
+    "original": "0.25"
+  },
+  {
+    "id": "S272",
+    "page": 12,
+    "bbox": [
+      412.4327392578125,
+      61.358375549316406,
+      422.0878601074219,
+      67.13854217529297
+    ],
+    "original": "0.25"
+  },
+  {
+    "id": "S273",
+    "page": 12,
+    "bbox": [
+      417.35638427734375,
+      87.75086212158203,
+      424.030029296875,
+      107.90232849121094
+    ],
+    "original": "g(2)(i; j)"
+  },
+  {
+    "id": "S274",
+    "page": 12,
+    "bbox": [
+      434.76019287109375,
+      89.66480255126953,
+      441.433837890625,
+      105.83502197265625
+    ],
+    "original": "g(2)(d)"
+  },
+  {
+    "id": "S275",
+    "page": 12,
+    "bbox": [
+      322.7179870605469,
+      90.63874816894531,
+      329.579833984375,
+      104.59464263916016
+    ],
+    "original": "Site j"
+  },
+  {
+    "id": "S276",
+    "page": 12,
+    "bbox": [
+      412.4327392578125,
+      127.8667984008789,
+      424.01788330078125,
+      133.64697265625
+    ],
+    "original": "-0.25"
+  },
+  {
+    "id": "S277",
+    "page": 12,
+    "bbox": [
+      439.7854309082031,
+      128.0408172607422,
+      451.3705749511719,
+      133.8209991455078
+    ],
+    "original": "-0.25"
+  },
+  {
+    "id": "S278",
+    "page": 12,
+    "bbox": [
+      339.3233642578125,
+      131.70420837402344,
+      406.64105224609375,
+      143.50267028808594
+    ],
+    "original": "1\n5\n8\n11\n14\n17\n20\nSite i"
+  },
+  {
+    "id": "S279",
+    "page": 12,
+    "bbox": [
+      454.5101318359375,
+      134.55250549316406,
+      556.1329956054688,
+      145.83413696289062
+    ],
+    "original": "0\n4\n8\n12\n16\n20\nDistance d (sites)"
+  },
+  {
+    "id": "S280",
+    "page": 12,
+    "bbox": [
+      317.0140075683594,
+      166.2424774169922,
+      562.1464233398438,
+      217.05189514160156
+    ],
+    "original": "FIG. S7.\nDensity-density correlations for a 20-atom GHZ\nstate.\nA, We evaluate the correlation function g(2)(i, j) =\n⟨ninj⟩−⟨ni⟩⟨nj⟩and observe strong correlations of Rydberg\nexcitations across the entire system. B, The density-density\ncorrelations over distance, given by g(2)(d) ∝P"
+  },
+  {
+    "id": "S281",
+    "page": 12,
+    "bbox": [
+      317.01416015625,
+      206.61231994628906,
+      562.0977172851562,
+      227.5128936767578
+    ],
+    "original": "i g(2)(i, i + d)\ndecay only very slowly throughout the array."
+  },
+  {
+    "id": "S282",
+    "page": 12,
+    "bbox": [
+      317.01416015625,
+      251.41392517089844,
+      562.134033203125,
+      293.8339538574219
+    ],
+    "original": "We must express all operations on the GHZ state in this\nnew notation. In particular, the transverse ﬁeld of the\nform ℏΩ/2 P"
+  },
+  {
+    "id": "S283",
+    "page": 12,
+    "bbox": [
+      317.01409912109375,
+      273.8687744140625,
+      562.11767578125,
+      301.0615234375
+    ],
+    "original": "i σ(i)\nx applied to individual atoms gets trans-\nformed to an operation ℏΩ/\n√"
+  },
+  {
+    "id": "S284",
+    "page": 12,
+    "bbox": [
+      471.2049865722656,
+      288.259765625,
+      562.1021118164062,
+      304.050537109375
+    ],
+    "original": "j S(j)\nx\non all dimers."
+  },
+  {
+    "id": "S285",
+    "page": 12,
+    "bbox": [
+      454.0469970703125,
+      290.7903747558594,
+      471.2095031738281,
+      308.2249450683594
+    ],
+    "original": "2 P"
+  },
+  {
+    "id": "S286",
+    "page": 12,
+    "bbox": [
+      317.01397705078125,
+      304.0057373046875,
+      562.1338500976562,
+      349.264892578125
+    ],
+    "original": "i(−1)iσ(i)\nz\nwe ap-\nply to individual atoms to rotate the GHZ phase is equiv-\nalent to an operation of the form ℏδ P"
+  },
+  {
+    "id": "S287",
+    "page": 12,
+    "bbox": [
+      317.0140380859375,
+      304.6684265136719,
+      489.4415588378906,
+      323.970947265625
+    ],
+    "original": "Furthermore, the staggered ﬁeld ℏδ/2 P"
+  },
+  {
+    "id": "S288",
+    "page": 12,
+    "bbox": [
+      317.01397705078125,
+      329.2996826171875,
+      562.1036376953125,
+      382.3504333496094
+    ],
+    "original": "j S(j)\nz\nacting on\nindividual dimers.\nThe parity operator in the single-qubit basis P =\nQ\ni σ(i)\nz\ncan be transformed into the dimer basis as"
+  },
+  {
+    "id": "S289",
+    "page": 12,
+    "bbox": [
+      378.8780212402344,
+      390.9312744140625,
+      562.0964965820312,
+      407.7774353027344
+    ],
+    "original": "\u0010\n−|+⟩⟨+|j −|−⟩⟨−|j + |0⟩⟨0|j\n\u0011\n(10)"
+  },
+  {
+    "id": "S290",
+    "page": 12,
+    "bbox": [
+      343.45501708984375,
+      392.5252685546875,
+      377.22021484375,
+      404.7894287109375
+    ],
+    "original": "P =\nY"
+  },
+  {
+    "id": "S291",
+    "page": 12,
+    "bbox": [
+      369.0030212402344,
+      408.9166564941406,
+      372.3016357421875,
+      415.8904724121094
+    ],
+    "original": "j"
+  },
+  {
+    "id": "S292",
+    "page": 12,
+    "bbox": [
+      317.013916015625,
+      426.8328552246094,
+      562.11328125,
+      472.67242431640625
+    ],
+    "original": "by noting that the three dimer states are eigenstates of\nP, i.e. P |±⟩= −|±⟩and P |0⟩= |0⟩.\nAssuming we begin from a GHZ state, applying a rota-\ntion on all dimers for a duration given by Ωt = π/\n√"
+  },
+  {
+    "id": "S293",
+    "page": 12,
+    "bbox": [
+      317.01397705078125,
+      462.7099304199219,
+      562.1153564453125,
+      592.2244873046875
+    ],
+    "original": "2 sat-\nurates the diﬀerence in P between GHZ states of opposite\nphase. This shows that such a protocol would be optimal\nif the dimer approximation were exact. However, interac-\ntions between dimers cannot be neglected. In particular,\nthe Rydberg blockade suppresses conﬁgurations of the\nform |· · · −+ · · · ⟩owing to the strong nearest-neighbor\ninteraction V , and neighboring dimers of the same type\nsuch as |· · · ± ± · · · ⟩have a weak interaction given by the\nnext-to-nearest neighbor interaction strength V2 = V/26.\nWe can thus express the interactions in the system as"
+  },
+  {
+    "id": "S294",
+    "page": 12,
+    "bbox": [
+      351.57598876953125,
+      603.663330078125,
+      376.24505615234375,
+      622.3899536132812
+    ],
+    "original": "N/2−1\nX"
+  },
+  {
+    "id": "S295",
+    "page": 12,
+    "bbox": [
+      319.8700256347656,
+      607.9888916015625,
+      337.69818115234375,
+      618.79248046875
+    ],
+    "original": "Hint"
+  },
+  {
+    "id": "S296",
+    "page": 12,
+    "bbox": [
+      357.0149841308594,
+      614.5997924804688,
+      568.8770751953125,
+      635.7925415039062
+    ],
+    "original": "j=1\nV2 |+⟩⟨+|j |+⟩⟨+|j+1 + V2 |−⟩⟨−|j |−⟩⟨−|j+1"
+  },
+  {
+    "id": "S297",
+    "page": 12,
+    "bbox": [
+      326.3450012207031,
+      614.7289428710938,
+      349.91790771484375,
+      629.3489990234375
+    ],
+    "original": "ℏ\n="
+  },
+  {
+    "id": "S298",
+    "page": 12,
+    "bbox": [
+      317.0140380859375,
+      641.0597534179688,
+      562.1337890625,
+      723.740478515625
+    ],
+    "original": "+ V |−⟩⟨−|j |+⟩⟨+|j+1\n(11)\nAn exact simulation of the dimer rotation under the in-\nteraction Hamiltonian (11) shows that both these interac-\ntion eﬀects reduce the parity contrast by a small amount.\nIn the recently discussed context of quantum many-body\nscars [20, 32, 53, 54], these eﬀects of residual interactions"
+  },
+  {
+    "id": "S299",
+    "page": 13,
+    "bbox": [
+      106.69505310058594,
+      60.4034423828125,
+      133.992431640625,
+      80.11614990234375
+    ],
+    "original": "State\nprep. Ux"
+  },
+  {
+    "id": "S300",
+    "page": 13,
+    "bbox": [
+      88.5809326171875,
+      72.25980377197266,
+      97.81172180175781,
+      79.99640655517578
+    ],
+    "original": "0.8"
+  },
+  {
+    "id": "S301",
+    "page": 13,
+    "bbox": [
+      88.5809326171875,
+      95.13997650146484,
+      97.81172180175781,
+      102.87657928466797
+    ],
+    "original": "0.6"
+  },
+  {
+    "id": "S302",
+    "page": 13,
+    "bbox": [
+      78.5073013305664,
+      112.07845306396484,
+      87.53333282470703,
+      131.87374877929688
+    ],
+    "original": "Parity"
+  },
+  {
+    "id": "S303",
+    "page": 13,
+    "bbox": [
+      88.5809326171875,
+      118.02014923095703,
+      97.81172180175781,
+      125.75675201416016
+    ],
+    "original": "0.4"
+  },
+  {
+    "id": "S304",
+    "page": 13,
+    "bbox": [
+      88.5809326171875,
+      140.9003143310547,
+      97.81172180175781,
+      148.6369171142578
+    ],
+    "original": "0.2"
+  },
+  {
+    "id": "S305",
+    "page": 13,
+    "bbox": [
+      105.36476135253906,
+      168.91677856445312,
+      255.68231201171875,
+      184.96539306640625
+    ],
+    "original": "70\n80\n90\n100\n110\n120\nPulse time (ns)"
+  },
+  {
+    "id": "S306",
+    "page": 13,
+    "bbox": [
+      53.999996185302734,
+      206.2214813232422,
+      299.1234436035156,
+      236.10987854003906
+    ],
+    "original": "FIG. S8. Parity signal measured as a function of the time the\noperation Ux is applied. The total time includes delays in the\nAOM response and the ﬁnite laser pulse rise time."
+  },
+  {
+    "id": "S307",
+    "page": 13,
+    "bbox": [
+      53.999996185302734,
+      267.69793701171875,
+      299.1097717285156,
+      289.6155090332031
+    ],
+    "original": "lead of small deviations from a stable periodic trajectory\nthrough phase space."
+  },
+  {
+    "id": "S308",
+    "page": 13,
+    "bbox": [
+      115.56900024414062,
+      334.01947021484375,
+      237.50314331054688,
+      342.9858703613281
+    ],
+    "original": "Staggered ﬁeld calibration"
+  },
+  {
+    "id": "S309",
+    "page": 13,
+    "bbox": [
+      54.0,
+      363.22393798828125,
+      299.1297302246094,
+      516.6483764648438
+    ],
+    "original": "To apply the staggered ﬁeld (3), we address each of the\neven sites in the array with a focused oﬀ-resonant laser\nbeam at 420 nm. However, the unitary in question re-\nquires a staggered ﬁeld with opposite sign on every site.\nWe compensate for the missing acquired phase on the\nsites in between the addressed ones by shifting the phase\nof the Rydberg laser, through a change in phase of the\nradio-frequency drive of the AOM. The intensity of each\naddressing beam is measured by applying a spin-echo se-\nquence with an addressing pulse of variable duration to\ndetermine the light shift on the Rydberg transition. We\ncorrect for inhomogeneous intensities so that all atoms\nare subject to the same light shift."
+  },
+  {
+    "id": "S310",
+    "page": 13,
+    "bbox": [
+      53.999996185302734,
+      522.4957885742188,
+      299.1297607421875,
+      723.7403564453125
+    ],
+    "original": "We measure and calibrate the staggered ﬁeld by mea-\nsuring the eﬀect of the ﬁeld on each atom individually.\nTo do so, we alternately rearrange the atoms to form dif-\nferent subsets of the 20-atom system that are suﬃciently\nfar apart to avoid interactions between them. In this con-\nﬁguration, every atom is then subject to a π/2 rotation\nabout the x-axis, followed by the staggered ﬁeld for vari-\nable duration, then a π/2 rotation about the y-axis, to\ndistinguish positive from negative phase evolution. With\nan additional π rotation about the y-axis, we perform a\nspin echo to mitigate eﬀects of dephasing. The outcome\nof this protocol is shown in Fig. S9 and demonstrates\nthe implementation of the staggered magnetic ﬁeld. By\nswitching the local addressing beams to the opposite set\nof alternating sites, we switch the sign of the staggered\nﬁeld, enabling the measurement of both positive and neg-\native phase accumulation."
+  },
+  {
+    "id": "S311",
+    "page": 13,
+    "bbox": [
+      359.9291076660156,
+      60.02090072631836,
+      455.4085693359375,
+      73.16875457763672
+    ],
+    "original": "(¼\n2 )x\nÁ\n¼y\n(¼\n2 )y"
+  },
+  {
+    "id": "S312",
+    "page": 13,
+    "bbox": [
+      531.5885620117188,
+      97.55208587646484,
+      541.2996215820312,
+      170.8809814453125
+    ],
+    "original": "Rydberg probability"
+  },
+  {
+    "id": "S313",
+    "page": 13,
+    "bbox": [
+      514.87060546875,
+      99.84925842285156,
+      528.7745361328125,
+      108.17301940917969
+    ],
+    "original": "0.75"
+  },
+  {
+    "id": "S314",
+    "page": 13,
+    "bbox": [
+      335.8603515625,
+      108.24526977539062,
+      345.5714111328125,
+      160.12648010253906
+    ],
+    "original": "Atom position"
+  },
+  {
+    "id": "S315",
+    "page": 13,
+    "bbox": [
+      514.87060546875,
+      129.92703247070312,
+      524.802001953125,
+      138.25079345703125
+    ],
+    "original": "0.5"
+  },
+  {
+    "id": "S316",
+    "page": 13,
+    "bbox": [
+      514.87060546875,
+      160.00479125976562,
+      528.7745361328125,
+      168.32855224609375
+    ],
+    "original": "0.25"
+  },
+  {
+    "id": "S317",
+    "page": 13,
+    "bbox": [
+      350.6058349609375,
+      187.082275390625,
+      494.69732666015625,
+      214.26644897460938
+    ],
+    "original": "0\n¼=4\n¼=2\nPhase Á\n¡¼=2\n¡¼=4\n0\n1"
+  },
+  {
+    "id": "S318",
+    "page": 13,
+    "bbox": [
+      317.0140075683594,
+      236.69248962402344,
+      562.12841796875,
+      308.4228820800781
+    ],
+    "original": "FIG. S9.\nPhase accumulation measured on an array of 20\nsites. The left panel demonstrates application of a negative\nstaggered ﬁeld by applying local addressing beams on the odd\nsites in the array. The right panel shows a positive staggered\nﬁeld by instead applying local addressing beams on the even\nsites in the array. Phase is accumulated on each site at a rate\nof 2π × 3.8 MHz."
+  },
+  {
+    "id": "S319",
+    "page": 13,
+    "bbox": [
+      382.4720153808594,
+      334.45147705078125,
+      496.6322021484375,
+      343.4178771972656
+    ],
+    "original": "Measured GHZ ﬁdelities"
+  },
+  {
+    "id": "S320",
+    "page": 13,
+    "bbox": [
+      317.0140380859375,
+      360.9439392089844,
+      562.1439208984375,
+      502.41339111328125
+    ],
+    "original": "For each system size N, we measure the GHZ pop-\nulations and the GHZ coherence by parity oscilla-\ntions (Figs. 2, 3 of the main text). From the raw measure-\nments, we infer the true GHZ ﬁdelity using the maximum\nlikelihood procedure discussed in Section “Accounting for\ndetection imperfections”. All measured values are shown\nin table S1. Error bars on raw populations represent a\n68% conﬁdence interval for the measured value. Error\nbars on the raw coherences are ﬁt uncertainties from the\nparity oscillations. Error bars on the inferred values in-\nclude propagation of the uncertainty in the estimation of\nthe detection ﬁdelities."
+  },
+  {
+    "id": "S321",
+    "page": 13,
+    "bbox": [
+      374.7630310058594,
+      532.4273681640625,
+      504.34552001953125,
+      541.3937377929688
+    ],
+    "original": "Experimental Imperfections"
+  },
+  {
+    "id": "S322",
+    "page": 13,
+    "bbox": [
+      317.0140380859375,
+      558.9197998046875,
+      562.1240234375,
+      592.7923583984375
+    ],
+    "original": "We identify a number of experimental imperfections\nthat to varying degrees can limit the coherent control of\nour atomic system."
+  },
+  {
+    "id": "S323",
+    "page": 13,
+    "bbox": [
+      330.1870422363281,
+      606.1818237304688,
+      562.13330078125,
+      723.7404174804688
+    ],
+    "original": "1. Atomic temperature: The atom temperature of\n∼10 µK leads to ﬂuctuating Doppler shifts in the\naddressing lasers of order ∼2π ×43 kHz, as well as\nﬂuctuations in atomic position that leads to varia-\ntion in Rydberg interactions strengths. These ﬂuc-\ntuations are included in the simulations shown in\nthe main text Fig. 3. These eﬀects can be dramati-\ncally reduced by improved atomic cooling, most no-\ntably by sideband cooling within the optical tweez-\ners to the motional ground state [51, 52]."
+  },
+  {
+    "id": "S324",
+    "page": 14,
+    "bbox": [
+      180.6810302734375,
+      52.38945007324219,
+      431.2454833984375,
+      61.35585021972656
+    ],
+    "original": "System size N\n4\n8\n12\n16\n20"
+  },
+  {
+    "id": "S325",
+    "page": 14,
+    "bbox": [
+      170.77200317382812,
+      67.57249450683594,
+      445.3388977050781,
+      141.2958526611328
+    ],
+    "original": "Raw populations 0.893(6)\n0.797(8)\n0.695(9) 0.629(12) 0.585(14)\nInferred 0.946(10) 0.892(17) 0.824(21) 0.791(29) 0.782(32)\nRaw coherence 0.710(12) 0.516(11) 0.371(10) 0.282(11) 0.211(11)\nInferred 0.759(11) 0.598(16) 0.462(19) 0.373(19) 0.301(18)\nRaw ﬁdelity 0.801(7)\n0.657(7)\n0.533(7)\n0.455(8)\n0.398(9)\nInferred 0.852(7) 0.745(12) 0.643(14) 0.582(17) 0.542(18)"
+  },
+  {
+    "id": "S326",
+    "page": 14,
+    "bbox": [
+      119.23101806640625,
+      163.1144256591797,
+      496.8868408203125,
+      172.08082580566406
+    ],
+    "original": "TABLE S1. Measured GHZ data for all system sizes. Errors denote 68% conﬁdence intervals."
+  },
+  {
+    "id": "S327",
+    "page": 14,
+    "bbox": [
+      67.17301940917969,
+      195.9598846435547,
+      299.1302795410156,
+      277.653564453125
+    ],
+    "original": "2. Laser scattering:\nThe two-photon excitation\nscheme to our chosen Rydberg state leads to oﬀ-\nresonant scattering from the intermediate state,\n6P3/2.\nThis scattering rate has a timescale of\n50 −100µs for the two laser ﬁelds, and can be re-\nduced by higher laser powers and further detuning\nfrom the intermediate state."
+  },
+  {
+    "id": "S328",
+    "page": 14,
+    "bbox": [
+      67.17301177978516,
+      287.2959899902344,
+      299.13031005859375,
+      368.989501953125
+    ],
+    "original": "3. Rydberg state lifetime: The 70S Rydberg state\nhas an estimated lifetime of 150 µs [55], limited\nboth by radiative decay and blackbody-stimulated\ntransitions. This eﬀect could be mitigated by se-\nlecting a higher Rydberg state with a longer life-\ntime or by cryogenic cooling of the blackbody en-\nvironment."
+  },
+  {
+    "id": "S329",
+    "page": 14,
+    "bbox": [
+      54.0000114440918,
+      378.31292724609375,
+      299.11981201171875,
+      519.7823486328125
+    ],
+    "original": "Additional error sources that may limit our coherence\nproperties include laser phase noise, which can be miti-\ngated by better laser sources and stabilization schemes,\nand ﬂuctuations in local addressing beam intensities and\npositions, which can be addressed by active feedback on\nthe beam positions and improved thermal and mechan-\nical stability of the setup. Simulations predict that we\ncould go beyond the system sizes studied here. While\nGHZ states of N = 24 could be within reach with cur-\nrent parameters, generation of even larger GHZ states\nshould be feasible with the additional technical improve-\nments discussed above."
+  },
+  {
+    "id": "S330",
+    "page": 14,
+    "bbox": [
+      82.70301818847656,
+      543.5983276367188,
+      270.3876647949219,
+      552.564697265625
+    ],
+    "original": "GROUND-STATE QUBIT ENCODING"
+  },
+  {
+    "id": "S331",
+    "page": 14,
+    "bbox": [
+      54.0,
+      568.9478149414062,
+      299.1198425292969,
+      723.7404174804688
+    ],
+    "original": "The GHZ state parity could be more easily de-\ntected and manipulated if the qubits were encoded in\na basis of hyperﬁne sublevels of the electronic ground\nstate.\nIn particular, one can consider two alterna-\ntive qubit states |˜0⟩=\n\f\f5S1/2, F = 1, mF = −1\n\u000b\nand\n|˜1⟩=\n\f\f5S1/2, F = 2, mF = −2\n\u000b\n. Rotations between these\nstates are possible through stimulated Raman transitions\nor microwave driving, and the interactions are introduced\nby coupling |˜1⟩to a Rydberg level |r⟩. This type of hyper-\nﬁne encoding has been employed in multiple experiments\nwith cold Rydberg atoms [22, 23, 33]. To prepare GHZ\nstates in this basis, all atoms can be initialized in |˜1⟩and\nthe system transferred to the state |˜1r˜1r · · · ⟩+|r˜1r˜1 · · · ⟩"
+  },
+  {
+    "id": "S332",
+    "page": 14,
+    "bbox": [
+      317.01397705078125,
+      195.95982360839844,
+      562.16357421875,
+      337.429443359375
+    ],
+    "original": "using the method described in this work. A ground-state\nqubit π pulse followed by a π pulse on the Rydberg tran-\nsition transforms the state into |˜0˜1˜0˜1 · · · ⟩+ |˜1˜0˜1˜0 · · · ⟩,\nenabling the long-lived storage of entanglement. Addi-\ntionally, local qubit rotations can ﬂip the state of every\nother site to prepare the canonical form of the GHZ state,\n|˜0˜0˜0 · · · ⟩+ |˜1˜1˜1 · · · ⟩, which can achieve entanglement-\nenhanced metrological sensitivity to homogeneous exter-\nnal ﬁelds [2]. Incorporating this type of hyperﬁne qubit\nencoding with Rydberg qubit control will be important\nfor realizing quantum gates and deeper quantum circuits\nin future experiments."
+  },
+  {
+    "id": "S333",
+    "page": 14,
+    "bbox": [
+      317.0138244628906,
+      381.9868469238281,
+      562.1732177734375,
+      706.3278198242188
+    ],
+    "original": "∗These authors contributed equally to this work\n† To whom correspondence should be addressed; E-mail:\nlukin@physics.harvard.edu\n[36] H. Levine, et al., Phys. Rev. Lett. 121, 123603 (2018).\n[37] S. Montangero, T. Calarco, R. Fazio, Phys. Rev. Lett.\n99, 170501 (2007).\n[38] C. Brif, R. Chakrabarti, H. Rabitz, New J. Phys. 12,\n075008 (2010).\n[39] J. Cui, F. Mintert, New J. Phys. 17, 093014 (2015).\n[40] C. P. Koch, J. Phys.:\nCondens. Matter 28, 213001\n(2016).\n[41] P. Doria, T. Calarco, S. Montangero, Phys. Rev. Lett.\n106, 190501 (2011).\n[42] S. J. Glaser, et al., Eur. Phys. J. D 69, 279 (2015).\n[43] I. Brouzos, et al., Phys. Rev. A 92, 062110 (2015).\n[44] S. Lloyd, S. Montangero, Phys. Rev. Lett. 113, 010502\n(2014).\n[45] S. van Frank, et al., Scientiﬁc Reports 6, 34187 (2016).\n[46] M. M. M¨uller, et al., Phys. Rev. A 87, 053412 (2013).\n[47] T. Caneva, et al., Phys. Rev. Lett. 103, 240501 (2009).\n[48] T. Caneva, T. Calarco, R. Fazio, G. E. Santoro, S. Mon-\ntangero, Phys. Rev. A 84, 012312 (2011).\n[49] J.\nCui,\nR.\nvan\nBijnen,\nT.\nPohl,\nS.\nMontangero,\nT. Calarco, Quantum Sci. Technol. 2, 035006 (2017).\n[50] J. A. Nelder, R. Mead, Comput J 7, 308 (1965).\n[51] A. M. Kaufman, B. J. Lester, C. A. Regal, Phys. Rev. X\n2, 041014 (2012).\n[52] J. D. Thompson, T. G. Tiecke, A. S. Zibrov, V. Vuletic,\nM. D. Lukin, Phys. Rev. Lett. 110, 133001 (2013).\n[53] V. Khemani, C. R. Laumann, A. Chandran, Phys. Rev.\nB 99, 161101 (2019)."
+  },
+  {
+    "id": "S334",
+    "page": 15,
+    "bbox": [
+      54.000030517578125,
+      55.02946472167969,
+      299.1235656738281,
+      95.37886047363281
+    ],
+    "original": "[54] W. W. Ho, S. Choi, H. Pichler, M. D. Lukin, Phys. Rev.\nLett. 122, 040603 (2019).\n[55] I. I. Beterov, I. I. Ryabtsev, D. B. Tretyakov, V. M.\nEntin, Phys. Rev. A 79, 052504 (2009)."
+  }
+]

@@ -1,0 +1,530 @@
+[
+  {
+    "page": 1,
+    "text": "Scalable, local control over gate operations is an outstanding challenge in the ﬁeld of quantum computing and programmable quantum simulation with Rydberg atom arrays. One approach is to use a global ﬁeld to excite atoms to the Rydberg state, and tune individual atoms in and out of resonance via local light shifts. In this work, we point out that photon scattering errors from light shifts can be signiﬁcantly reduced if the light shift is applied to the Rydberg state instead of the ground state, which can be realized in Rydberg states of alkaline earth atoms using optical transitions in the ion core. As a proof-of-concept, we experimentally demonstrate global control of Rydberg excitations in a Yb optical tweezer array via light shifts induced by a laser tuned near the Yb+ 6s →6p1/2 transition. We also perform detailed spectroscopy of the induced light shift and scattering rates of the 6sns 3S1 Rydberg states and reveal the existence of satellite lines where losses from autoionization are strongly suppressed. This work can be readily extended to implement local gate operations in Rydberg atom arrays.",
+    "bbox": [
+      106.65319061279297,
+      171.20452880859375,
+      505.4240417480469,
+      296.8819580078125
+    ],
+    "id": "S001"
+  },
+  {
+    "page": 1,
+    "text": "Neutral atoms trapped in reconﬁgurable optical tweezer arrays are a leading platform for quantum computation and quantum simulation. Key features of this approach are bottom-up control aﬀorded by optical tweezer technology [1–3] and strong, controllable interactions via Rydberg excitations [4, 5]. In recent years, this platform has been used to microscopically probe the properties and dynamics of quantum phase transitions [6–9], to generate and probe large-scale entangled states [10, 11], and implement high-ﬁdelity gate operations in multi-qubit arrays [12–14].",
+    "bbox": [
+      53.88139724731445,
+      318.8106994628906,
+      297.0830993652344,
+      448.3860778808594
+    ],
+    "id": "S002"
+  },
+  {
+    "page": 1,
+    "text": "An outstanding challenge in the ﬁeld of Rydberg atom arrays is scalable, local addressing of gate operations, especially for multi-qubit gates involving excitation to the Rydberg state. Generating rapidly switchable, reconﬁgurable and focused Rydberg excitation beams across an atomic array is demanding for optical modulators, as the intensity, pointing and frequency of these beams must be tightly regulated [15]. This challenge is exacerbated for the wavelengths needed for single-photon Rydberg excitation (near or below 300 nm [14, 16, 17]), for which very few optical materials are transparent.",
+    "bbox": [
+      53.88139724731445,
+      453.9800720214844,
+      297.073486328125,
+      583.5554809570312
+    ],
+    "id": "S003"
+  },
+  {
+    "page": 1,
+    "text": "An alternative approach is to apply local light shifts using non-resonant control beams, to tune the ground to Rydberg (|g⟩→|r⟩) transition on individual sites out of resonance with a global Rydberg excitation beam (Fig. 1a). In addition to relaxing the stability requirements for the addressing beam, this approach also readily scales to parallel gate implementation [12], an important consideration for fault-tolerant quantum computing [18]. Local control with light shifts has been demonstrated with Rydberg tweezer arrays [10, 19, 20], and with microwave transitions in optical lattices [21, 22]. In the particular case of implementing Rydberg blockade gates on qubits encoded in hyperﬁne atomic levels, the local light",
+    "bbox": [
+      53.88139724731445,
+      589.1495361328125,
+      297.0831298828125,
+      742.646240234375
+    ],
+    "id": "S004"
+  },
+  {
+    "page": 1,
+    "text": "shift determines which atoms participate in the gate, and which are spectators [19]. To avoid spurious interactions with spectator atoms, the magnitude of the light shift must be much larger than the global Rydberg Rabi frequency. At the same time, photon scattering from local addressing beams must be suppressed to avoid gate errors. Consequently, to achieve high-ﬁdelity operation these conditions must be balanced, requiring both a large detuning and large intensity of the control beam.",
+    "bbox": [
+      314.97003173828125,
+      318.81048583984375,
+      558.15185546875,
+      424.4636535644531
+    ],
+    "id": "S005"
+  },
+  {
+    "page": 1,
+    "text": "In this Letter, we point out that the scattering error can be signiﬁcantly reduced if the control beam only couples to the Rydberg state, |r⟩(Fig. 1b). In this case, the scattering errors occur primarily from |r⟩, but the population of this state is suppressed for atoms illuminated by the control beam, which remain in the ground state. As a consequence, the control beam can be operated at much smaller detunings and lower powers.",
+    "bbox": [
+      314.97003173828125,
+      428.8581237792969,
+      558.1517944335938,
+      522.5506591796875
+    ],
+    "id": "S006"
+  },
+  {
+    "page": 1,
+    "text": "Unfortunately, in alkali atoms such as Rb and Cs, there are no strong optical transitions connected to |r⟩. In alkaline earth atoms (AEAs) with two valence electrons, the situation is diﬀerent: the Rydberg electron orbits an optically active ion core, which has strong, allowed transitions. The far oﬀ-resonance polarizability of these transitions has been used for trapping Yb [23] and Sr [24] Rydberg atoms, while the short lifetime (via autoionization decay) of core excited states has been used for eﬃcient state detection in Sr atomic gases [25] and tweezer arrays [14].",
+    "bbox": [
+      314.97003173828125,
+      526.9451293945312,
+      558.161865234375,
+      656.5195922851562
+    ],
+    "id": "S007"
+  },
+  {
+    "page": 1,
+    "text": "In this work, we explore the use of these ion core transitions to control Rydberg excitations in Yb (Fig. 1). We ﬁrst quantify the control ﬁeld intensity Ic needed to realize locally addressed operations with an error rate ϵ by shifting the ground states or the Rydberg states, and ﬁnd that scaling is improved from Ic ∝1/ϵ3 to Ic ∝1/ϵ2 in the latter case. We then experimentally demonstrate",
+    "bbox": [
+      314.97003173828125,
+      660.9140625,
+      558.1519165039062,
+      742.6460571289062
+    ],
+    "id": "S008"
+  },
+  {
+    "page": 2,
+    "text": "control of Rydberg excitations in an optical tweezer array of 174Yb atoms [23, 26] using a light shift induced on the Rydberg state by a control beam tuned near the 369 nm 6s →6p1/2 transition in the Yb+ ion core. We investigate the inﬂuence of the control beam on the 6sns 3S1 Rydberg states in detail, and ﬁnd that, near resonance, the light shift and autoionization scattering rate can be described by a two-level system model, consistent with the isolated core electron (ICE) approximation for doubly excited Rydberg states [27]. We then use the global control beam to switch on and oﬀthe excitation of both single atoms and high-ﬁdelity Bell states (F > 0.948(12)) in a dimerized array, using a control beam intensity equivalent to only 1.3 µW in a diﬀractionlimited spot. Lastly, we observe that for larger control beam detunings (comparable to the spacing between Rydberg levels), satellite features called “shake-up” lines [28] appear, giving rise to an additional suppression of the scattering rate without altering the light shift. We demonstrate an additional reduction in scattering errors from the control beam at these special detunings. These proof-of-concept experiments demonstrate global control over Rydberg excitations from |g⟩→|r⟩ and can be readily extended to locally controlled quantum gate operations. This extension requires two additional steps: focusing the 369 nm light down to single sites, and introducing a second stable level |g′⟩to deﬁne a qubit. This could be the 3P0 clock state in 174Yb, or an additional hyperﬁne state in an odd isotope such as 171Yb. The latter approach has the advantage that the diﬀerential light shift on the qubit levels is extremely small, further relaxing the intensity stability requirements for the control beam.",
+    "bbox": [
+      53.881473541259766,
+      325.2967834472656,
+      297.0830993652344,
+      723.3502807617188
+    ],
+    "id": "S009"
+  },
+  {
+    "page": 2,
+    "text": "We ﬁrst establish the theoretical scaling of the ad-",
+    "bbox": [
+      63.849178314208984,
+      730.6851196289062,
+      297.04376220703125,
+      740.6524047851562
+    ],
+    "id": "S010"
+  },
+  {
+    "page": 2,
+    "text": "dressing ﬁdelity with the intensity of the control light. We consider the following scenario: given a regular array of atoms with qubits encoded in hyperﬁne ground states (Fig. 1a), we wish to apply an entangling Rydberg blockade gate using a global Rydberg beam [12, 29] (with Rabi frequency Ωr) to a sparse subset of nearest-neighbor qubit pairs, while realizing no operation (up to singlequbit phases) on the remaining, spectator qubits. Given a control beam that shifts the state |g⟩in the spectator atoms relative to |r⟩by an amount ∆LS = Ω2 c/(4∆), and induces a scattering rate ΓLS = ΓΩ2 c/(4∆2) [30] (see Fig. 1a for variable deﬁnitions), there are two dominant errors. The ﬁrst is the probability for a spectator atom to be excited oﬀ-resonantly to |r⟩, Pr ∝(Ωr/∆LS)2, and thereby blockade the intended gate, which results in an error probability ϵrot ∝Pr. The second is a photon scattering error in the spectator atom, with a probability ϵsc ∝ΓLStg (tg ∝2π/Ωr is the gate duration). We note that the former error is improved with larger control ﬁeld intensity, while the latter gets worse, resulting in a minimum total error that can only be reduced by increasing ∆.",
+    "bbox": [
+      314.9700622558594,
+      325.2976379394531,
+      558.1619873046875,
+      586.440673828125
+    ],
+    "id": "S011"
+  },
+  {
+    "page": 2,
+    "text": "There is also an intrinsic gate error on the qubits participating in the gate, resulting from the ﬁnite lifetime of the Rydberg state, ϵ ∝tgΓr = 2πΓr/Ωr, where Γr is the decay rate of |r⟩. A natural condition is that the addressing errors should be comparable to the intrinsic error, ϵrot + ϵsc = ϵ, and the minimum detuning and control intensity needed to realize this are ˜∆∝Γ/ϵ3/2, and ˜Ic ∝|˜Ωc|2 ∝ΓΓr/ϵ3.",
+    "bbox": [
+      314.969970703125,
+      593.7755126953125,
+      558.1565551757812,
+      696.0406494140625
+    ],
+    "id": "S012"
+  },
+  {
+    "page": 2,
+    "text": "If the light shift is applied on the state |r⟩by coupling to another state |r′⟩(Fig. 1b), the spectator qubit error probability ϵrot is the same, but now the scattering error is strongly suppressed, since only the |r⟩state experi-",
+    "bbox": [
+      314.9700012207031,
+      694.5537719726562,
+      558.1472778320312,
+      747.7289428710938
+    ],
+    "id": "S013"
+  },
+  {
+    "page": 3,
+    "text": "ences loss. In this case, ϵsc ∝ΓLStgPr, with Pr ∝ϵrot as before. Since ϵrot ∝Ω−4 c and ΓLS ∝Ω−2 c , both errors now decrease monotonically with increasing control power. The condition ϵrot +ϵsc = ϵ can be satisﬁed with ˜∆∝Γ/√ϵ, and ˜Ic ∝|˜Ωc|2 ∝ΓΓr/ϵ2.",
+    "bbox": [
+      53.881351470947266,
+      56.08211898803711,
+      297.0431823730469,
+      122.71354675292969
+    ],
+    "id": "S014"
+  },
+  {
+    "page": 3,
+    "text": "We now turn to an experimental demonstration of controlling Rydberg excitations by shifting |r⟩using an ion core transition. Our experiment begins by creating a 1D, defect-free array [2, 3] of 10 174Yb atoms in the 1S0 ground state |g⟩. This state is coupled to the 6s75s 3S1 (mJ = +1) Rydberg state |r⟩in a two-photon process via the 3P1 state (Fig. 1c), with an intermediate state detuning of ∆T P = 40 MHz and two-photon Rabi frequency Ωr = 2π × 0.7 MHz. The 369 nm control beam with intensity Ic is co-propagating with the Rydberg lasers, and is stabilized near the |r⟩→|r′⟩transition using a wavemeter with 60 MHz accuracy. At the end of the experiment, any population in |r⟩is removed using a second pulse of the 369 nm beam, at full power, before detecting the remaining atoms in |g⟩[14]. Without this pulse, approximately 20% of atoms in |r⟩return to |g⟩ before detection as they are trapped [23].",
+    "bbox": [
+      53.88140869140625,
+      117.27191162109375,
+      297.0631408691406,
+      318.6122131347656
+    ],
+    "id": "S015"
+  },
+  {
+    "page": 3,
+    "text": "The essential result is illustrated in Fig. 1e. With the control beam turned oﬀ, we observe Rabi oscillations between |g⟩and |r⟩with a high visibility. Applying the control beam with successively higher intensities, these oscillations become damped and eventually cease, with the atoms remaining in the initial state |g⟩. The control light is detuned by ∆= −5 GHz from the |r⟩→|r′⟩ transition. They decay from |r′⟩is predominantly via autoionization, which leads to atom loss. Therefore, the high survival probability in |g⟩directly illustrates that the rate of these scattering events is small. We note that only modest control beam power is required: the highest Ic, 600 W/cm2, is equivalent to only 1.3 µW in a diﬀraction-limited spot with w0 = λ.",
+    "bbox": [
+      53.88138198852539,
+      321.74310302734375,
+      297.0821838378906,
+      488.6959533691406
+    ],
+    "id": "S016"
+  },
+  {
+    "page": 3,
+    "text": "To better understand and quantitatively model the properties of the |r⟩→|r′⟩transition, we measure the light shift and scattering rate of |r⟩in the presence of the 369 nm control beam with variable detuning from the Yb+ resonance at f+ = 811.29150(40) THz (Fig. 2a) [31]. The light shift, ∆LS, is extracted from the resonance shift of the |g⟩→|r⟩transition, while the scattering rate, ΓLS, is measured from the lifetime of |r⟩[23], assuming that most scattering events result in autoionization of the atom. These measurements have been performed over a range of powers, with linear scaling observed in all cases.",
+    "bbox": [
+      53.8813591003418,
+      490.3321533203125,
+      297.0735168457031,
+      631.8682250976562
+    ],
+    "id": "S017"
+  },
+  {
+    "page": 3,
+    "text": "The data is well-described by a two-level system model, ∆LS = Ω2 c∆/(4∆2 +Γ2) and ΓLS = ΓΩ2 c/(4∆2 + Γ2) [32]. From a ﬁt to the scattering rate, ΓLS, we extract the parameters ∆= f−(f++∆+), Γ = 2π×0.92(3) GHz and a dipole moment d = ℏΩc/Ec = 1.46(2)ea0 (where Ec is the electric ﬁeld strength of the control beam). The transition is centered at a frequency ∆+ = −0.73(7) GHz below the Yb+ transition frequency. The dipole moment is also consistent with that of the bare",
+    "bbox": [
+      53.88132095336914,
+      634.9990844726562,
+      297.0440368652344,
+      740.65234375
+    ],
+    "id": "S018"
+  },
+  {
+    "page": 3,
+    "text": "Yb+ 6p1/2 transition [33], taking into account a ClebschGordan coeﬃcient for the σ+/−polarization of the laser. The same model describes the light shift ∆LS, although the magnitude of the light shift is approximately 30% smaller than would be predicted from the parameters above. We have repeated these measurements at n = 50 and 65 to understand the scaling properties of these parameters. Both |∆+| and Γ scale as 1/n∗3 as expected (Fig. 2b and c) [28].",
+    "bbox": [
+      314.969970703125,
+      420.3112487792969,
+      558.15185546875,
+      532.0082397460938
+    ],
+    "id": "S019"
+  },
+  {
+    "page": 3,
+    "text": "We now study the eﬀectiveness of the control beam at modulating Rydberg excitation induced by Ωr in the case of isolated, non-interacting atoms (Fig. 3a). To do this, we apply Ωr for a time tg = π/Ωr ≈700 ns (π-pulse), while varying the control beam intensity Ic. The control beam detuning is ﬁxed at ∆= −5 GHz. In this experiment, the atoms are spaced by d = 21 µm, such that the van der Waals interaction is negligible compared to Ωr. In the absence of the control beam, around 97% of the ground state population is transferred to |r⟩, limited by residual technical noise, Doppler shifts and photon scattering. However, at the maximum Ic, the Rydberg excitation is suppressed and the atoms remain in |g⟩with 98.7(2)% probability. The data is in excellent agreement with a numerical simulation based on parameters extracted from Fig. 2a [34].",
+    "bbox": [
+      314.9700012207031,
+      536.6567993164062,
+      558.1619262695312,
+      726.036376953125
+    ],
+    "id": "S020"
+  },
+  {
+    "page": 3,
+    "text": "Next, we demonstrate control over coherent excita-",
+    "bbox": [
+      324.9378662109375,
+      730.6849975585938,
+      558.1124267578125,
+      740.6522827148438
+    ],
+    "id": "S021"
+  },
+  {
+    "page": 4,
+    "text": "tions in the Rydberg blockade regime using a dimerized array (Fig. 3b). The intra-dimer spacing is 3.15 µm, for which we estimate a blockade strength V ≫100 MHz [35]. We apply Ωr for a time tg = π/( √ 2Ωr) ≈500 ns, which drives a π pulse on the blockaded transition |gg⟩→ \f\fφ+\u000b = (|gr⟩+ |rg⟩)/ √ 2. When Ic is small, we extract a lower bound of the state ﬁdelity (with respect to the Bell state \f\fφ+\u000b ) of Fφ+ > 0.948(12), based on a lower bound on the state purity after a 2tg pulse [14, 34]. However, at the maximum Ic, the oscillations are highly suppressed and the ﬁdelity with the starting state is Fgg = 0.978(3).",
+    "bbox": [
+      53.88136672973633,
+      466.1838073730469,
+      297.0731506347656,
+      614.7957763671875
+    ],
+    "id": "S022"
+  },
+  {
+    "page": 4,
+    "text": "Lastly, we study the the scattering rate and light shift over a broader range of control beam detunings. Near the transition to other Rydberg states, such as 6s75s →6p1/274s (∆≈−19 GHz below the transition to 6p1/275s), the scattering rate shows sharp, Fano-like features (Fig. 4a) known as “shake-up” resonances [28]. These features can be reproduced with a MQDT model [34], and arise from zeros in the overlap integral of the Rydberg electron wavefunction in the initial and ﬁnal states [36]. Experimentally, we observe a dip in the scattering rate that is a factor of 34 below the value predicted",
+    "bbox": [
+      53.88139724731445,
+      611.0769653320312,
+      297.0831298828125,
+      740.6524658203125
+    ],
+    "id": "S023"
+  },
+  {
+    "page": 4,
+    "text": "by the two-level model for ΓLS.",
+    "bbox": [
+      314.9700927734375,
+      503.373291015625,
+      452.6343994140625,
+      514.0877075195312
+    ],
+    "id": "S024"
+  },
+  {
+    "page": 4,
+    "text": "Importantly, the light shift does not show any irregular behavior near the shake-up resonance. Therefore, operating the control laser at a detuning corresponding to the scattering minimum (∆min) is beneﬁcial, reducing ϵsc or allowing the same total addressing error ϵrot+ϵsc to be realized with less power. We experimentally demonstrate the reduction in ϵsc by simultaneously applying Ωr and the control light for a long duration (t ≈7π/Ωr), at three detunings near ∆min (Fig. 4b). The light shift (∆LS ≈5.8 −4.6 MHz) suppresses coherent oscillations to ∼1% for each detuning. However, there is gradual population loss from ϵsc that is linear in ΓLS, and we ﬁnd that this loss vanishes, within our experimental resolution at ∆min. The behavior agrees with a master equation simulation, where the shake-up resonance is incorporated as a reduction in Γ to match the experimentally measured ΓLS at each of the starred detunings in Fig. 4a.",
+    "bbox": [
+      314.9700927734375,
+      515.3629150390625,
+      558.161865234375,
+      728.6637573242188
+    ],
+    "id": "S025"
+  },
+  {
+    "page": 4,
+    "text": "In conclusion, we have demonstrated that a light shift",
+    "bbox": [
+      324.9378356933594,
+      730.68505859375,
+      558.1423950195312,
+      740.65234375
+    ],
+    "id": "S026"
+  },
+  {
+    "page": 5,
+    "text": "of the Rydberg states using a core electron transition can be used to control Rydberg excitations in an optical tweezer array. In contrast to applying a light shift on the ground state, shifting the Rydberg state has reduced laser power requirements to achieve a given error rate from photon scattering or oﬀ-target excitation. This demonstration was carried out with a global control laser, however, the main application of this result will be with locally addressed control ﬁelds, and using the 171Yb isotope with qubits encoded in the nuclear spin sublevels of the J = 0 1S0 or 3P0 states. The latter approach has the additional beneﬁt that the qubit states experience negligible diﬀerential light shift from the control ﬁeld, signiﬁcantly relaxing the technical demands for local control.",
+    "bbox": [
+      53.881351470947266,
+      56.331298828125,
+      297.0730895996094,
+      233.74945068359375
+    ],
+    "id": "S027"
+  },
+  {
+    "page": 5,
+    "text": "We acknowledge helpful conversations with Dolev Bluvstein. A.P.B., S.M., S.S., J.W. and J.D.T. were supported by ARO PECASE (W911NF-18-10215), ONR (N00014-20-1-2426), DARPA ONISQ (W911NF20-10021) and the Sloan Foundation. S.S. was additionally supported by an ARO QuaGCR fellowship. M.A.A. and C. H. G. are supported in part by the AFOSRMURI, grant number FA9550-20-1-0323.",
+    "bbox": [
+      53.881351470947266,
+      242.55902099609375,
+      297.093017578125,
+      336.2525634765625
+    ],
+    "id": "S028"
+  },
+  {
+    "page": 7,
+    "text": "In order to describe the autoionization process we propose a ﬁve channel model that aims to ﬁt the spectrum by ﬁnding the appropriate multichannel quantum defect theory (MQDT) parameters. The control laser couples to odd parity 6p1/2nl states with both J′ = 0 and J′ = 1. Under the assumption that photoionization occurs via an isolated core excitation (ICE) process, the odd J′ = 2 symmetry is not accessible for ﬁnal Rydberg states attached to the 6p1/2 threshold. Omitting the open f shell channels that are suspected to be irrelevant, there are in total 18 channels, from which 5 correspond to J′ = 0 and 13 correspond to J′ = 1.",
+    "bbox": [
+      53.88140869140625,
+      220.48150634765625,
+      558.196044921875,
+      290.28033447265625
+    ],
+    "id": "S029"
+  },
+  {
+    "page": 7,
+    "text": "The simplest semi-realistic model includes only a single open channel (as proposed for Ba in Ref. [1]), and only the 6p1/2 closed channels, which results in a total of 5 channels: two for J′ = 0 and three for J′ = 1 (Table SI). The latter restriction is justiﬁed by the form of the dipole matrix elements in the ICE, which involves the overlap between the radial wavefunctions in the closed channels.",
+    "bbox": [
+      53.88142395019531,
+      292.5073547363281,
+      558.17626953125,
+      338.3564758300781
+    ],
+    "id": "S030"
+  },
+  {
+    "page": 7,
+    "text": "The matrix K describing the short-range behavior is parameterized by the µ matrix [2], which we ﬁt to the experimental data. This matrix is connected to the K matrix by K = tan(πµ) where the tan is understood to be a matrix function.",
+    "bbox": [
+      53.881351470947266,
+      441.4262390136719,
+      558.1375122070312,
+      475.31573486328125
+    ],
+    "id": "S031"
+  },
+  {
+    "page": 7,
+    "text": "To compare to the data, we compute the photoionization rate, R as a function of the energy of the autoionizing atomic state E = E75 +ω, where E75 = 50421.0303 cm−1 is the energy of the 6s75s 3S1 state [3], and ω is the control laser frequency. Adopting the notation of Ref. [4] for the outgoing wave function of the autoionizing state, and the approximate overlap of the closed channel functions [5], we ﬁnd:",
+    "bbox": [
+      53.881351470947266,
+      477.5702209472656,
+      558.2158813476562,
+      523.4193115234375
+    ],
+    "id": "S032"
+  },
+  {
+    "page": 7,
+    "text": "Here ν0 = 70.561 is the eﬀective quantum number of the 6s75s 3S1 state with respect to the 6s1/2 threshold [3], and ν(E) = q RYb/(I6p1/2 −E) is the eﬀective quantum number of the ﬁnal autoionizing state with respect to the 6p1/2 threshold, I6p1/2, with the Yb Rydberg constant RYb = R × mYb/(mYb + me). Z21(E) is the coeﬃcient of the closed channel function in the incoming wave boundary condition wave function as described in Ref. [4], and D6p1/2,6s1/2 = 2.6829ea0 is the reduced matrix element of the electric dipole operator in the core states [6]. The µ matrix that produces the best agreeemnt with the experimental photoionization spectrum (Fig. 4a) is given in Table SII.",
+    "bbox": [
+      53.88132095336914,
+      577.5908203125,
+      558.2060546875,
+      668.6265869140625
+    ],
+    "id": "S033"
+  },
+  {
+    "page": 7,
+    "text": "The counter-intuitive structure of this spectrum is worth some explanation. Since the electric dipole matrix element for an ICE is proportional to the overlap between closed channel functions, and in this limited MQDT model all the closed channels are attached to the same threshold, the ionization rates vanish exactly when ν0 −ν(E) is an integer diﬀerent from zero. This exact vanishing will not happen if closed channels attached to the 6p3/2 channels are included, which may be the origin of the ﬁnite scattering rate at ∆min observed in the experiment. This can also be modiﬁed by considering an initial wave function that includes amplitude in channels other than one attached to",
+    "bbox": [
+      53.88132095336914,
+      670.8810424804688,
+      558.2060546875,
+      740.6524047851562
+    ],
+    "id": "S034"
+  },
+  {
+    "page": 8,
+    "text": "the 6s1/2 threshold. However, a complete MQDT model for the 3S1 series in 174Yb does not exist as this series was only recently observed for the ﬁrst time [3].",
+    "bbox": [
+      53.88136672973633,
+      194.37779235839844,
+      558.0977172851562,
+      218.17791748046875
+    ],
+    "id": "S035"
+  },
+  {
+    "page": 8,
+    "text": "The ﬁve-channel model has more parameters than can be accurately constrained by the experimental data. In order to ﬁt both the satellite lines and the main feature, it has proved necessary for the J′ = 0 and J′ = 1 ns resonances to be close in energy and overlapping, since the main feature at zero detuning does not suggest a composite peak. However, their relative energy ordering and widths are not strongly constrained by the current experimental data, which does not distinguish these symmetries. Similarly, the small outlying feature in the ﬁt at detuning ∆≈−11 GHz and ∆≈−31 GHz comes from the zero of a Fano resonance [7] in the J′ = 1 states. This feature is not observed in the sparsely sampled data in this detuning range, and could in fact lie elsewhere.",
+    "bbox": [
+      53.88138198852539,
+      221.7850341796875,
+      558.1961669921875,
+      303.5170593261719
+    ],
+    "id": "S036"
+  },
+  {
+    "page": 8,
+    "text": "We can also compute the light shift predited by the MQDT model. Adapting the formula of Ref. [8] to the autoionizing states, we ﬁnd the following energy shift:",
+    "bbox": [
+      53.88144302368164,
+      307.12310791015625,
+      558.1865844726562,
+      329.0520324707031
+    ],
+    "id": "S037"
+  },
+  {
+    "page": 8,
+    "text": "where P indicates the Cauchy principal value of the integral. The real part of ∆E75 gives the light shift, while the imaginary part reproduces the photoionization rate in agreement with Eq. (S1), R = −2Im(∆E75). In Fig. S1, we plot the real part along with the light shift data from Figs. 2a and 4a from the main text. The predicted light shift from the MQDT model is scaled by 0.7 to account for the 30% discrepancy between the predicted light shift from the scattering rate model and the data, as was noted in the main text. The absence of a feature in the light shift near the satellite lines reﬂects the fact that the integral in Eq. S2 derives most of its weight from the main resonance near zero detuning.",
+    "bbox": [
+      53.88144302368164,
+      460.6412048339844,
+      558.2159423828125,
+      542.3731689453125
+    ],
+    "id": "S038"
+  },
+  {
+    "page": 8,
+    "text": "The Bell state ﬁdelity Fφ+ is not directly accessible in the experiment without a local probe or the ability to perform single-qubit rotations on the |g⟩−|r⟩subspace without the inﬂuence of the Rydberg blockade. Therefore, we quantify the ﬁdelity with a lower bound using the method from Ref. [9], which is based on the state purity extracted from the populations at a time 2tg:",
+    "bbox": [
+      53.881412506103516,
+      601.623291015625,
+      558.2059936523438,
+      648.4697875976562
+    ],
+    "id": "S039"
+  },
+  {
+    "page": 8,
+    "text": "We use the two-atom basis populations (shown in Table SIII) averaged over the smallest three values of Ic to calculate the ﬁdelity quoted in the text, Fφ+ > 0.948(12). We note that these populations correspond to raw measurement outcomes, and are not corrected for any state preparation or measurement errors.",
+    "bbox": [
+      53.88138198852539,
+      706.763916015625,
+      558.1309814453125,
+      740.6524047851562
+    ],
+    "id": "S040"
+  },
+  {
+    "page": 9,
+    "text": "Here we provide details of the single and two-atom simulations used to model the Rydberg excitation dynamics in the presence of the control ﬁeld, as presented in Fig. 3 of the main text.",
+    "bbox": [
+      53.88132095336914,
+      446.4295959472656,
+      558.1466674804688,
+      468.35748291015625
+    ],
+    "id": "S041"
+  },
+  {
+    "page": 9,
+    "text": "For isolated, non-interacting atoms, we solve the master equation for the following Hamiltonian:",
+    "bbox": [
+      63.8489875793457,
+      517.4039306640625,
+      483.8204040527344,
+      527.3712158203125
+    ],
+    "id": "S042"
+  },
+  {
+    "page": 9,
+    "text": "We include an additional state, |d⟩, in the Hilbert space to capture decay from the autoionizing state |r′⟩, governed by the collapse operator c1 = √ Γσ− r′,d. We also include an additional collapse operator, c2 = √γrσz g,r to incorporate the observed dephasing of the Rabi oscillations at a phenomenological level. The dephasing rate, γr, is chosen to match the simulated ground state population after a π-pulse, Pg(π/Ωr), to the experimental value when Ic = 0. We then compute Pg(π/Ωr) as a function of Ic to generate the curve in Fig. 3a.",
+    "bbox": [
+      53.88135528564453,
+      564.2994384765625,
+      558.1295166015625,
+      626.9520263671875
+    ],
+    "id": "S043"
+  },
+  {
+    "page": 9,
+    "text": "To facilitate the comparison with the experiment, the simulated Pg is multiplied by the ground state detection ﬁdelity Fg = 0.994, extracted from an independent measurement with no Rydberg excitation.",
+    "bbox": [
+      53.88141632080078,
+      627.4506225585938,
+      558.1494750976562,
+      650.8732299804688
+    ],
+    "id": "S044"
+  },
+  {
+    "page": 9,
+    "text": "To model the Rydberg excitation dynamics in the presence of interactions, we extend our previous model into the following two-atom Hamiltonian:",
+    "bbox": [
+      53.88142776489258,
+      698.4249267578125,
+      558.1565551757812,
+      720.3528442382812
+    ],
+    "id": "S045"
+  },
+  {
+    "page": 10,
+    "text": "We now include four collapse operators: c1 = √ Γσ− r′,d ⊗1, c2 = √ Γ1 ⊗σ− r′,d, c3 = √γrσz g,r ⊗1, c4 = √γr1 ⊗σz g,r. In order to account for imperfect ground state detection we transform the simulated populations using the following matrix:",
+    "bbox": [
+      53.881351470947266,
+      47.15597152709961,
+      558.18603515625,
+      90.2198486328125
+    ],
+    "id": "S046"
+  },
+  {
+    "page": 10,
+    "text": "We directly simulate the ground state probability Pgg(tg) and the ﬁdelity of the Bell state Fφ+ = Tr [ρ(tg) |φ+⟩⟨φ+|] after a pulse of duration tg = π/ √ 2Ωr, for various Ic (here, ρ(t) is the two-atom density matrix at time t). We also compute the ﬁdelity lower bound from Eq. (S3) and plot this in Fig. 3a. The good agreement with the measurement suggests that the observed inﬁdelity is signiﬁcantly limited by the lack of a direct entanglement probe.",
+    "bbox": [
+      53.881351470947266,
+      178.37454223632812,
+      558.18603515625,
+      226.36077880859375
+    ],
+    "id": "S047"
+  },
+  {
+    "page": 10,
+    "text": "Lastly, we note that these simulations treat the |r⟩→|r′⟩transition as a two-level system. However, as discussed above, the observed light shift and scattering rate on this transition are not self-consistently described by a single linewidth and dipole moment, with the apparent strength of the light shift being smaller by a factor of 0.7. To incorporate this into the simulation, we increase the linewidth by a factor of 1/0.7, and scale the control intensity by 0.7. For values of ∆≫Γ, this accurately reproduces the experimentally measured ∆LS and ΓLS. Without this modiﬁcation, the agreement between the simulation and experiment in Fig. 3b is considerably worse.",
+    "bbox": [
+      53.88138198852539,
+      226.25865173339844,
+      558.2060546875,
+      298.12554931640625
+    ],
+    "id": "S048"
+  }
+]

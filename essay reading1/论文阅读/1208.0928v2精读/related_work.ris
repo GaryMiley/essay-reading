@@ -1,0 +1,161 @@
+TY  - JOUR
+ID  - Fowler2012
+TI  - Surface codes: Towards practical large-scale quantum computation
+AU  - Austin G. Fowler
+AU  - Matteo Mariantoni
+AU  - John M. Martinis
+AU  - Andrew N. Cleland
+PY  - 2012
+JO  - Physical Review A 86, 032324
+UR  - https://arxiv.org/abs/1208.0928v2
+DO  - 10.1103/PhysRevA.86.032324
+ER  - 
+
+TY  - JOUR
+ID  - W01
+TI  - Topological quantum memory
+AU  - Eric Dennis
+AU  - Alexei Kitaev
+AU  - Andrew Landahl
+AU  - John Preskill
+PY  - 2002
+JO  - Journal of Mathematical Physics 43, 4452–4505
+UR  - https://arxiv.org/abs/quant-ph/0110143
+DO  - 10.1063/1.1499754
+ER  - 
+
+TY  - JOUR
+ID  - W02
+TI  - Fault-tolerant quantum computation with high threshold in two dimensions
+AU  - Robert Raussendorf
+AU  - Jim Harrington
+PY  - 2007
+JO  - Physical Review Letters 98, 190504
+UR  - https://arxiv.org/abs/quant-ph/0610082
+DO  - 10.1103/PhysRevLett.98.190504
+ER  - 
+
+TY  - JOUR
+ID  - W03
+TI  - Universal Quantum Computation with ideal Clifford gates and noisy ancillas
+AU  - Sergei Bravyi
+AU  - Alexei Kitaev
+PY  - 2005
+JO  - Physical Review A 71, 022316
+UR  - https://arxiv.org/abs/quant-ph/0403025
+DO  - 10.1103/PhysRevA.71.022316
+ER  - 
+
+TY  - JOUR
+ID  - W04
+TI  - Surface code quantum computing by lattice surgery
+AU  - Dominic Horsman
+AU  - Austin G. Fowler
+AU  - Simon Devitt
+AU  - Rodney Van Meter
+PY  - 2012
+JO  - New Journal of Physics 14, 123011
+UR  - https://arxiv.org/abs/1111.4022
+DO  - 10.1088/1367-2630/14/12/123011
+ER  - 
+
+TY  - JOUR
+ID  - W05
+TI  - A Game of Surface Codes: Large-Scale Quantum Computing with Lattice Surgery
+AU  - Daniel Litinski
+PY  - 2019
+JO  - Quantum 3, 128
+UR  - https://arxiv.org/abs/1808.02892
+DO  - 10.22331/q-2019-03-05-128
+ER  - 
+
+TY  - JOUR
+ID  - W06
+TI  - The XZZX Surface Code
+AU  - J. Pablo Bonilla Ataides
+AU  - David K. Tuckett
+AU  - Stephen D. Bartlett
+AU  - Steven T. Flammia
+AU  - Benjamin J. Brown
+PY  - 2021
+JO  - Nature Communications 12, 2172
+UR  - https://arxiv.org/abs/2009.07851
+DO  - 10.1038/s41467-021-22274-1
+ER  - 
+
+TY  - JOUR
+ID  - W07
+TI  - Suppressing quantum errors by scaling a surface code logical qubit
+AU  - Google Quantum AI
+PY  - 2023
+JO  - Nature 614, 676–681
+UR  - https://www.nature.com/articles/s41586-022-05434-1
+DO  - 10.1038/s41586-022-05434-1
+ER  - 
+
+TY  - JOUR
+ID  - W08
+TI  - Quantum error correction below the surface code threshold
+AU  - Google Quantum AI and Collaborators
+PY  - 2025
+JO  - Nature 638, 920–926; online 9 December 2024
+UR  - https://www.nature.com/articles/s41586-024-08449-y
+DO  - 10.1038/s41586-024-08449-y
+ER  - 
+
+TY  - JOUR
+ID  - W09
+TI  - Sparse Blossom: correcting a million errors per core second with minimum-weight matching
+AU  - Oscar Higgott
+AU  - Craig Gidney
+PY  - 2025
+JO  - Quantum 9, 1600
+UR  - https://arxiv.org/abs/2303.15933
+DO  - 10.22331/q-2025-01-20-1600
+ER  - 
+
+TY  - JOUR
+ID  - W10
+TI  - High-threshold and low-overhead fault-tolerant quantum memory
+AU  - Sergey Bravyi
+AU  - Andrew W. Cross
+AU  - Jay M. Gambetta
+AU  - Dmitri Maslov
+AU  - Patrick Rall
+AU  - Theodore J. Yoder
+PY  - 2024
+JO  - Nature 627, 778–782
+UR  - https://arxiv.org/abs/2308.07915
+DO  - 10.1038/s41586-024-07107-7
+ER  - 
+
+TY  - JOUR
+ID  - W11
+TI  - How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits
+AU  - Craig Gidney
+AU  - Martin Ekerå
+PY  - 2021
+JO  - Quantum 5, 433
+UR  - https://arxiv.org/abs/1905.09749
+DO  - 10.22331/q-2021-04-15-433
+ER  - 
+
+TY  - JOUR
+ID  - W12
+TI  - Magic state cultivation: growing T states as cheap as CNOT gates
+AU  - Craig Gidney
+AU  - Noah Shutty
+AU  - Cody Jones
+PY  - 2024
+JO  - arXiv preprint
+UR  - https://arxiv.org/abs/2409.17595
+ER  - 
+
+TY  - JOUR
+ID  - W13
+TI  - How to factor 2048 bit RSA integers with less than a million noisy qubits
+AU  - Craig Gidney
+PY  - 2025
+JO  - arXiv preprint
+UR  - https://arxiv.org/abs/2505.15917
+ER  - 

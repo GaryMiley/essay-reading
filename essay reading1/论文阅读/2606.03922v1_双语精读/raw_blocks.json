@@ -1,0 +1,1042 @@
+[
+  {
+    "page": 1,
+    "bbox": [
+      100.81600189208984,
+      52.69361877441406,
+      515.434326171875,
+      64.64881896972656
+    ],
+    "text": "Fast single-atom preparation in optical tweezers via Rydberg blockade\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      156.9770050048828,
+      74.54588317871094,
+      458.6230773925781,
+      88.12451171875
+    ],
+    "text": "Yiyi Li,1, ∗Vernon M. Hughes,1, 2, ∗Michael Peper,1 Yicheng Bao,1\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      164.302001953125,
+      86.99992370605469,
+      451.2991638183594,
+      100.5775146484375
+    ],
+    "text": "Chenyuan Li,1, 2 Sanzhar Bissenali,1, 3 and Jeff D. Thompson1, †\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      153.9600067138672,
+      103.86835479736328,
+      462.16168212890625,
+      156.1509552001953
+    ],
+    "text": "1Department of Electrical and Computer Engineering,\nPrinceton University, Princeton, New Jersey 08544, USA\n2Department of Physics, Princeton University, Princeton, NJ 08544, USA\n3California Institute of Technology, Pasadena, California 91125, USA\n(Dated: June 3, 2026)\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      108.79501342773438,
+      164.1205291748047,
+      507.39654541015625,
+      309.0769348144531
+    ],
+    "text": "Continuously replenished optical tweezer arrays will unlock unlimited-depth quantum circuits\nwith neutral atom qubits. A key bottleneck limiting the cycle time of these systems is removing\natoms from tweezers initially loaded with more than one atom. In the conventional technique of\nlight-assisted collisions, slow collisional dynamics limit the timescale for removing excess atoms to\nseveral milliseconds. Here, we propose and demonstrate a scheme for selectively removing one atom\nat a time from multiply occupied tweezers on a microsecond timescale, using intra-tweezer Rydberg\nblockade and autoionization. We demonstrate the protocol in 171Yb in two complementary regimes.\nWith two-photon Rydberg excitation from the ground state, we reduce the multi-atom probability\nto 1% in 64.8 µs, while retaining single atoms in 58.2(2)% of the tweezers, which is comparable to\nthe filling fraction achieved with light-assisted collisions under the same experimental conditions,\nbut over two orders of magnitude faster. With single-photon excitation from the metastable state\n3P0, reduced single-atom loss enables a higher filling fraction of 74.8(3)%, at the cost of additional\ntemporal overhead to prepare the atoms in 3P0. The final filling fraction is limited by an unexplained\ntwo-body loss mechanism, which, if solved, could enable fast, quasi-deterministic loading.\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      124.32302856445312,
+      331.2445373535156,
+      228.76365661621094,
+      340.2109375
+    ],
+    "text": "I.\nINTRODUCTION\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      54.00002670288086,
+      356.09600830078125,
+      299.1397399902344,
+      675.3986206054688
+    ],
+    "text": "Neutral atoms in optical tweezer arrays are a promis-\ning platform for fault-tolerant quantum computing [1–\n5], quantum simulation [6–11], and quantum metrol-\nogy [12, 13]. In all of these applications, quantum op-\nerations begin with a deterministically filled array of\nsingly occupied optical tweezers.\nPreparing such ar-\nrays typically involves several stages, including atom\nloading from a magneto-optical trap (MOT), removal\nof multiply occupied tweezers via light-assisted collisions\n(LAC) [14, 15], measuring the occupied sites, and atom\nrearrangement [16–18].\nHistorically, atom loading had\nthe longest duration of all of these operations, which\ncreated little incentive to make the other steps faster.\nHowever, recent advances in fast atomic reloading from a\ncold reservoir have shortened atom loading times to the\nmillisecond-scale [19–24], which makes the other steps\nrate-limiting.\nThere has been considerable progress on improving\nthe speed of measurement through non-destructive mea-\nsurements in free-space [25, 26] and cavity arrays [27],\nas well as destructive measurements [28, 29]. Similarly,\nmany works have studied accelerated rearrangement pro-\ntocols [30–32] and novel optical systems architectures for\nfast rearrangement [33, 34]. However, there has been less\nprogress on improving the speed of single-atom prepara-\ntion.\nLoading atoms into an optical tweezer from a MOT\nor an atomic reservoir results in a Poisson distribu-\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      55.327999114990234,
+      702.8538818359375,
+      239.22886657714844,
+      721.960205078125
+    ],
+    "text": "∗These authors contributed equally to this work.\n† jdthompson@princeton.edu\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      317.0140075683594,
+      330.4659118652344,
+      562.1436157226562,
+      535.197509765625
+    ],
+    "text": "tion of atom occupancies.\nThe prevailing approach to\npreparing singly occupied tweezers is light-assisted col-\nlisions [14, 15], which eject atom pairs until the occu-\npancy of each tweezer is either zero or one atom, reach-\ning a steady-state filling fraction of 50 −60%. As LAC\nrelies on molecular potentials acting over length scales\nof tens of nanometers, the resulting collisional rates of\natoms in optical tweezers are small [35–37], leading to\npreparation times around 10 ms in typical optical tweez-\ners, across many atomic species [20, 23, 24]. By tailoring\nthe optical potentials used for LAC, the collision dynam-\nics can be modified to preferentially remove one atom\nat a time, increasing the final occupancy at the expense\nof increasing the preparation time to tens or hundreds\nof milliseconds [38–42]. We note that millisecond-scale\nLAC has been achieved in more tightly confining opti-\ncal traps including 3D optical lattices [43] and nanofiber\ntraps [44].\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      317.0140075683594,
+      543.4169311523438,
+      562.1536254882812,
+      725.2344970703125
+    ],
+    "text": "A conceptually distinct strategy exploits the Rydberg\nblockade for single atom preparation [45, 46].\nIn this\nscheme, the Rydberg blockade is used to transfer at most\none atom into a different hyperfine state, while the re-\nmaining atoms are pushed out of the trap. As the Ryd-\nberg interaction acts over micrometer length scales, the\nprotocol duration is not limited by the rate of collisions\nbetween ground state atoms, and is instead limited by\nthe time required to eject atoms from the trap, which\ncan be as short as 10 microseconds [1]. Using this keep-\none approach, a single-atom preparation fidelity of 62 %\nwas achieved [46]. Extensions to higher single-atom occu-\npancy with larger initial fillings have been proposed, but\nthe practical performance is limited by collisions with\nnearby ground state atoms, Rydberg spaghetti effects,\nand long-range finite blockade effects [47–49].\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      10.940000534057617,
+      186.5699462890625,
+      37.619998931884766,
+      605.4299926757812
+    ],
+    "text": "arXiv:2606.03922v1  [physics.atom-ph]  2 Jun 2026\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      557.1129760742188,
+      28.347885131835938,
+      562.0942993164062,
+      38.31048583984375
+    ],
+    "text": "2\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      54.0,
+      222.1854705810547,
+      299.14141845703125,
+      265.5506896972656
+    ],
+    "text": "FIG. 1.\n(a) Collective Rabi oscillations for various\natom numbers N (colors indicated in the legend), with\non-resonance excitation (top) and detuned excitation (bot-\ntom, ∆= Ωwhere the effective Rabi frequency is Ω′ =\n√\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      54.0,
+      261.4544982910156,
+      299.14141845703125,
+      335.7598571777344
+    ],
+    "text": "Ω2 + ∆2).\nDashed lines denote single-atom 2π pulse du-\nrations. (b) Scheme for single-atom preparation, involving m\ncycles with two steps per cycle. First, a Rydberg 2π pulse\nexcites one atom from a multiply occupied tweezer to the\nRydberg state (orange), while keeping the atom in a singly\noccupied tweezer in the ground state (blue). Second, autoion-\nization removes Rydberg population from the trap.\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      53.999969482421875,
+      370.0669250488281,
+      299.1297607421875,
+      723.7405395507812
+    ],
+    "text": "In this work, we demonstrate a distinct method of\nusing the Rydberg blockade to prepare singly occupied\ntweezers, using repeated cycles of Rydberg excitation and\nautoionization to eject extra atoms one at a time. This\nremove-one approach is fast — each cycle of Rydberg\nexcitation and autoionization occurs on the microsecond\ntimescale — and can reach high loading probabilities by\navoiding multi-atom loss in a single cycle. In a 171Yb\ntweezer array using two-photon Rydberg excitation from\nthe ground state, we achieve 1% multi-atom occupancy\nwith 18 cycles of excitation and ejection with a total\nduration of 64.8 µs, over two orders of magnitude faster\nthan LAC under the same experimental conditions. The\nsingle-atom filling fraction is 58.2(2) %, which is limited\nby single-atom loss (2 % per cycle) caused by ground-\nRydberg decoherence from intermediate state scatter-\ning and finite Rydberg lifetime during the Rydberg ex-\ncitation step.\nTo circumvent this limitation, we apply\nthe same approach using single-photon excitation to a\nRydberg state with higher principal quantum number\nfrom the metastable state 3P0. This reduces the single-\natom loss to 0.26% per cycle, and increases the final\nsingle-atom filling fraction to 74.8(3) %. However, in this\nregime, the single-atom occupancy becomes limited by\nan unexplained two-atom loss process, and the protocol\nduration extends to several milliseconds, because of the\nneed to pre-cool atoms before transferring to 3P0. This\ntechnique requires no additional hardware or control be-\nyond what is already needed for high-fidelity two-qubit\ngates, and can be implemented in any atomic species\nwhere fast Rydberg state removal can be engineered. Fu-\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      317.01397705078125,
+      54.25096130371094,
+      562.1239013671875,
+      75.6705322265625
+    ],
+    "text": "ture work reducing the unexplained two-atom loss could\nenable fast, near-deterministic tweezer loading.\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      317.0899658203125,
+      102.32347106933594,
+      562.0162353515625,
+      121.75086975097656
+    ],
+    "text": "II.\nSINGLE-ATOM PREPARATION USING THE\nRYDBERG BLOCKADE\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      317.0139465332031,
+      138.14390563964844,
+      562.1338500976562,
+      195.18646240234375
+    ],
+    "text": "The basic mechanism underlying our protocol is il-\nlustrated in Fig. 1.\nFor N atoms in a tweezer within\nthe Rydberg blockade radius (Fig. 1(a)), the Rabi fre-\nquency of collective excitation to the singly-excited state\n|W⟩=\n1\n√\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      355.47198486328125,
+      176.6597442626953,
+      477.8068542480469,
+      199.22955322265625
+    ],
+    "text": "N\nPN\ni=1 |g1 · · · ri · · · gN⟩is\n√\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      317.01397705078125,
+      185.2239227294922,
+      562.1336059570312,
+      249.16156005859375
+    ],
+    "text": "NΩ, where Ωis the\nsingle-atom Rabi frequency [50]. Applying a pulse with\nduration T = 2π/Ωreturns the atom to the ground state\nwhen N = 1, but leaves one atom in the Rydberg state\nwith probability P(|W⟩) =\n1\n2\n\u0010\n1 −cos(2π\n√\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      317.0140380859375,
+      232.5203399658203,
+      562.134033203125,
+      329.5115051269531
+    ],
+    "text": "N)\n\u0011\nwhen\nN > 1. Using autoionization to eject any Rydberg pop-\nulation at the end of the pulse from the trap [51–53], we\ncan implement N →N−1 population transfer, while pre-\nserving N = 1 population (Fig. 1(b)). The process can\nbe repeated to reduce the multi-atom occupancy to the\ndesired level Pth. An on-resonance 2π pulse also returns\nall atoms to the ground state when\n√\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      317.0140075683594,
+      319.5489196777344,
+      562.143798828125,
+      375.3395080566406
+    ],
+    "text": "N is an integer\n(N = 4, 9, . . . ), which would lead to population accu-\nmulation at these atom numbers. This problem can be\ncircumvented by detuning the Rydberg excitation by ∆,\nchanging the Rabi frequency scaling to\n√\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      498.2229919433594,
+      362.4989318847656,
+      546.6965942382812,
+      375.3395080566406
+    ],
+    "text": "NΩ2 + ∆2.\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      383.2770080566406,
+      401.991455078125,
+      495.83221435546875,
+      410.9578552246094
+    ],
+    "text": "A.\nExperimental setup\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      317.0139465332031,
+      427.3519287109375,
+      562.1536254882812,
+      723.7405395507812
+    ],
+    "text": "Using an apparatus previously described in Ref. [23],\nwe first demonstrate the proposed scheme by perform-\ning Rydberg excitation from the ground state. In brief,\ntweezers are loaded from a continuously maintained\nreservoir of cold 171Yb atoms and subsequently trans-\nported out of the reservoir with a movable tweezer ar-\nray.\nThe atoms are then optically pumped into the\n|g⟩= |1S0, mF = −1/2⟩state using 556 nm light on\nthe\n3P1 intercombination line (Fig.\n2(a)), followed\nby excitation to the Rydberg state.\nThe Rydberg\nstate |r⟩= |36.28, L = 2, F = 5/2, mF = −5/2⟩is cho-\nsen such that the interaction strength V is large com-\npared to the Rabi frequency for interatomic separations\nwithin a tweezer (V = 275 MHz at ∼1 µm), but neg-\nligible for atoms in neighboring traps (V < 7 kHz at\n6.25 µm, see Appendix A). We use a two-photon exci-\ntation through an intermediate state |e⟩= |6s6p 1P1⟩,\nwith counterpropagating beams at wavelengths of 399 nm\nand 395 nm. Details of the laser parameters are given\nin Appendix B. To avoid anti-trapping of the Rydberg\nstate and differential light shifts on the Rydberg transi-\ntion caused by the tweezer light, we adiabatically ramp\nto intensity-modulated tweezers with a modulation pe-\nriod of 1.8 µs [4].\nDuring the trap off period, we per-\nform Rydberg excitation followed by an autoionization\npulse with a 369 nm laser driving a transition to a 6pνd\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      557.1129760742188,
+      28.347885131835938,
+      562.0942993164062,
+      38.31048583984375
+    ],
+    "text": "3\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      54.0,
+      337.4894714355469,
+      562.2064819335938,
+      451.0638427734375
+    ],
+    "text": "FIG. 2.\n(a) Relevant transitions for the two-photon excitation scheme.\nThe 556 nm laser is used for optical pumping,\n399 nm and 395 nm are used for two-photon Rydberg excitations, and 369 nm is used for autoionization of the Rydberg state.\n(b) Timing diagram of the protocol for the two-photon excitation scheme. (c) Exemplary single-shot image of the 4×25 tweezer\narray with number-resolved imaging. (d) Photon-count histogram of number-resolved images recorded after loading N = 1.9\natoms per tweezer. Dashed lines show Gaussian fits for each atom number N, while the solid black line is the cumulative\nfit. The inset shows the extracted atom-number probability P(N), compared with a Poisson distribution (black dashed bars).\n(e) Experimental data (circles) and simulation (solid line) of single-atom Rabi oscillations between the ground and Rydberg\nstates, with a Rabi frequency of Ω/2π = 4.6 MHz and detuning ∆= 0. (f) Multi-atom collective Rabi oscillations. Circles\nshow the measured probability P(N) as a function of Rydberg pulse duration, for an initial average loading of N = 1.35.\nSolid lines are simulation curves described in the main text. The Rabi frequency is Ω/2π = 4.7 MHz and the detuning is\n∆/2π = −0.4 MHz.\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      53.99998474121094,
+      475.44091796875,
+      299.1297912597656,
+      599.9735107421875
+    ],
+    "text": "state. The Rydberg state is autoionized with a 1/e re-\nmoval time of τ1/e = 170 ns. To ensure complete removal\nof Rydberg population, the autoionization pulse remains\non until the next Rydberg excitation pulse, with a pulse\nduration of ∼3µs. During the autoionization time, we\nalso perform optical pumping again to transfer popula-\ntion that decayed to |1S0, mF = +1/2⟩back to |g⟩. To al-\nlow enough time for optical pumping, Rydberg excitation\nis performed during every other trap-off period. Each cy-\ncle consisting of a Rydberg 2π pulse, autoionization and\noptical pumping takes a combined 3.6 µs (Fig. 2(b)).\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      53.99995422363281,
+      610.6649169921875,
+      299.1396484375,
+      723.740478515625
+    ],
+    "text": "To characterize the protocol performance and probe\ncollective Rydberg dynamics, we measure the atom occu-\npancies in the optical tweezers by performing high-speed\nnumber-resolved imaging on the 1S0 →\n1P1 (399 nm)\ntransition in 10 µs [26]. The imaging time is much shorter\nthan the timescale of light-assisted collisions by the imag-\ning light, allowing the atom-number distribution in the\ntweezers to be measured before collisional loss occurs. An\nexample single-shot image of the stochastically loaded\n4 × 25 array is shown in Fig. 2(c), while a photon-count\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      317.01397705078125,
+      475.44091796875,
+      562.1538696289062,
+      531.2315063476562
+    ],
+    "text": "histogram is presented in Fig. 2(d).\nWe extract the\natom number distribution by fitting the photon-count\nhistogram with a sum of seven Gaussian functions. The\nprobability P(N) is obtained from the enclosed area of\neach Gaussian function.\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      328.8229675292969,
+      560.7874755859375,
+      550.302001953125,
+      569.7538452148438
+    ],
+    "text": "B.\nCollective intra-tweezer Rydberg dynamics\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      317.01397705078125,
+      586.6949462890625,
+      562.1636352539062,
+      723.740478515625
+    ],
+    "text": "An example of single-atom Rabi oscillations is shown in\nFig. 2(e), where the Rabi frequency is Ω/2π = 4.6 MHz.\nThe observed oscillations agree with a master-equation\nsimulation using experimental parameters, and the visi-\nbility of the Rabi oscillations is limited by intermediate\nstate scattering (T Rabi\n2\n= 2.7 µs) and the Rydberg-state\nlifetime (7 µs).\nTo confirm that multiple atoms are blockaded within a\ntweezer, we measure the atom number distribution as a\nfunction of the Rydberg excitation duration (Fig. 2(f)).\nThe results exhibit complex multi-frequency Rabi oscil-\nlations, where the oscillation of P(N) has components of\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      557.1129760742188,
+      28.347885131835938,
+      562.0942993164062,
+      38.31048583984375
+    ],
+    "text": "4\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      53.999908447265625,
+      243.49046325683594,
+      562.197265625,
+      359.5968933105469
+    ],
+    "text": "FIG. 3.\n(a) Experimental results (circles) and simulations (dashed and solid lines) for P(0) (red), P(1) (blue), and P(> 1)\n(gray) as a function of total protocol duration. Dashed lines depict master-equation-based simulations described in the main\ntext. Solid lines include an additional 8% probability of N = 2 →0 loss per pulse. (b) Experimental data (squares) and\nsimulations (solid lines) for LAC. The solid lines are based on population evolutions with fitted rates of γ1→0 = 0(3) s−1,\nγ2→0 = 353(4) s−1, and γ2→1 = 177(6) s−1. The insets in (a) and (b) show the same data on a logarithmic y-axis scale. The\naverage initial number of atoms loaded is N = 2.3 for both (a) and (b). (c) Single-atom filling fraction P ∗(1), after reaching\nP(> 1) < Pth, as a function of average number of atoms loaded, N. The dark and light blue stars denote P ∗(1) for Pth = 1%\nand 0.1%, respectively, extracted from the data in (a), while the circles depict the experimental results for Pth = 1% from a\ndifferent dataset. The dashed (solid) lines depict simulations without (with) the 8% probability of N = 2 →0 loss per pulse.\nThe gray shaded region represents the initial N = 0 probability given by e−N. (d) The number of cycles required (m∗) to reach\nP(> 1) < Pth, as a function of average number of atoms loaded, N.\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      54.0,
+      374.99981689453125,
+      62.29884719848633,
+      384.96240234375
+    ],
+    "text": "√\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      62.301998138427734,
+      375.4148254394531,
+      111.00483703613281,
+      393.5265197753906
+    ],
+    "text": "NΩand\n√\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      54.000003814697266,
+      383.5639343261719,
+      299.1197509765625,
+      496.6395263671875
+    ],
+    "text": "N + 1Ω. The complex multi-frequency os-\ncillations are well captured by a master-equation-based\nsimulation that incorporates the single-atom dynamics\nand Rydberg blockade, with an extra phenomenological\ndephasing rate ΓN for atom numbers N ≥2 (details\nof the simulation are discussed in Appendix B). This\nmulti-atom decoherence is also observed in Ref. [46, 47],\nwhere possible explanations include short-range effects\nfrom ground-Rydberg molecules or Rydberg spaghetti\nand long-range effects such as finite blockade [48, 49, 54].\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      79.06401062011719,
+      527.2694702148438,
+      274.0025634765625,
+      536.23583984375
+    ],
+    "text": "C.\nSingle-atom preparation performance\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      54.0,
+      553.3799438476562,
+      299.1397399902344,
+      723.7405395507812
+    ],
+    "text": "Now, we turn to demonstrating single-atom prepara-\ntion using the approach. Fig. 3(a) shows the probability\nto find zero, one or more than one atom in the tweez-\ners after a variable number of repetitions, starting from\nN = 2.3 atoms and using a detuning of ∆/Ω= 0.75.\nAfter m = 18 cycles (total duration 64.8 µs), the multi-\natom probability reaches Pth = 1% while maintaining\na single-atom filling fraction of 58.2(2)%. For compar-\nison, LAC using the same initial conditions and trap\ndepth achieves a similar filling fraction at 1% multi-atom\noccupancy (53.9(2)%), but requires 10 ms (Fig. 3(b)).\nLowering the multi-atom threshold to 0.1% requires ad-\nditional excitation cycles, increasing the protocol dura-\ntion to 165.6 µs and reducing the final filling fraction to\n35.6(4)%.\nThis reduction in the filling fraction arises\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      317.0140075683594,
+      383.56396484375,
+      562.114013671875,
+      439.35455322265625
+    ],
+    "text": "from single-atom loss, which is independently measured\nto be 2.0(2)% per cycle for the detuning ∆/Ω= 0.75, re-\nduced from 5.4(1)% per cycle for on-resonant pulses due\nto decreased intermediate-state scattering and less time\nspent in the Rydberg state.\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      317.0140075683594,
+      444.5059814453125,
+      562.1438598632812,
+      591.9525756835938
+    ],
+    "text": "To understand the population evolution, we com-\npare the measurements with master-equation simula-\ntions (dashed line in Fig. 3(a)).\nHowever, we observe\ntwo effects not captured by the model. First, as shown\nin Fig. 3(a), the measured zero-atom population increases\nfaster than predicted from single-atom loss alone, which\ncan be empirically reproduced by including an 8% prob-\nability of 2 →0 loss per cycle in the simulations (solid\nlines in Fig. 3(a)). Second, we observe that the removal\nof multi-atom population slows down later in the pro-\ntocol (inset, Fig. 3(a)), resulting in additional pulses\ncompared to simulations for reaching lower multi-atom\nthresholds. Neither effect is understood.\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      317.01397705078125,
+      595.7333984375,
+      562.1338500976562,
+      723.7405395507812
+    ],
+    "text": "The ultimate filling fraction, P ∗(1), is limited by the\ninitial filling, single-atom losses, and two-atom losses.\nWe study this systematically by varying the initial load-\ning N by changing the tweezer loading time. As shown\nin Fig. 3(c), P ∗(1) initially increases with N, reflecting\nthe decreasing initial empty-tweezer probability e−N, but\nsaturates near N = 2. This trend is reproduced quali-\ntatively by our simulations as above. We observe that\nthe experimentally achieved filling fractions are system-\natically lower than the simulations, which we attribute\nto the simulations not capturing the observed slowdown\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      557.1129760742188,
+      28.347885131835938,
+      562.0942993164062,
+      38.31048583984375
+    ],
+    "text": "5\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      54.0,
+      387.4894714355469,
+      299.1683349609375,
+      502.1268615722656
+    ],
+    "text": "FIG. 4.\nSingle-atom preparation with single-photon Ryd-\nberg transitions. (a) Relevant energy levels for single-photon\ntransitions from the metastable\n3P0 state.\n(b) Probabil-\nity distribution of atom number without applying Rydberg\npulses (colored bars), compared with a Poisson distribution\n(black dashed bars). (c) Exemplary single-atom Rabi oscilla-\ntions. (d) Multi-atom collective Rabi oscillations, measured\nwith N = 1.4. (e) P(0) (red), P(1) (blue), and P(> 1) (gray)\nas a function of the number of cycles, m, starting from\nN = 2.0.\nThe inset depicts logarithmic scaling of the y-\naxis, with dashed lines showing Pth = 10−2 and Pth = 10−3\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      53.99995422363281,
+      502.5584716796875,
+      299.1234436035156,
+      595.2108764648438
+    ],
+    "text": "and solid lines showing the simulation results. (f) The single-\natom filling fraction, P ∗(1), after reaching P(> 1) < Pth as\na function of the average number of atoms N at m = 0 cy-\ncles.\nThe gray shaded region represents the initial N = 0\nprobability. (g) The number of cycles required (m∗) to reach\nP(> 1) < Pth. In panels (f) and (g), the dark blue circles\ndenote experimental data with Pth = 1% and the light blue\ntriangles correspond to Pth = 0.1%. The solid lines in panels\n(d-g) are based on simulations as described in Appendix C.\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      54.00001525878906,
+      621.2769165039062,
+      299.1397399902344,
+      723.7405395507812
+    ],
+    "text": "described above. In addition, the discrepancy between\nthe circle and star data arises from fluctuations in the\n394 nm laser power, which changes the resonance and\ncalibrated 2π pulse duration, leading to slightly higher\nsingle-atom loss for the circle data.\nWe find that prior cooling of the atoms in tweezers is\nnot required for the protocol, avoiding additional tempo-\nral overhead. The atoms have a temperature of 80 µK,\nas set by the reservoir temperature. Cooling the atoms\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      317.0140380859375,
+      54.25096130371094,
+      562.1537475585938,
+      144.41339111328125
+    ],
+    "text": "to 20 µK (requiring 1 ms) before the protocol does not\nsignificantly modify the observed dynamics, apart from\nadditional LAC-induced losses during Doppler cooling.\nAlthough additional cooling is required for subsequent\ncoherent qubit operations, this cooling can be incorpo-\nrated into the identification imaging step performed after\nthe protocol and therefore does not introduce additional\ntemporal overhead.\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      330.0490417480469,
+      171.78135681152344,
+      549.0534057617188,
+      191.20875549316406
+    ],
+    "text": "III.\nSINGLE-ATOM PREPARATION WITH\nSINGLE-PHOTON RYDBERG EXCITATION\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      317.01385498046875,
+      207.73777770996094,
+      562.1339111328125,
+      723.7402954101562
+    ],
+    "text": "Further reducing the single-atom loss with two-photon\nexcitation requires both suppressing intermediate-state\nscattering and choosing a Rydberg state with higher prin-\ncipal quantum number ν, which has a longer lifetime.\nUsing the intermediate state 1P1 in ytterbium, this is\nchallenging because of both the difficulty of generating\nsufficiently high optical power at 395 nm and the broad\nlinewidth of the 1P1 state (Γ/2π = 29.1 MHz).\nThis\ncontrasts with alkali-atom platforms, where low-loss two-\nphoton Rydberg excitation is readily achievable [55]. We\novercome this limitation by using single-photon excita-\ntion from the metastable 3P0 state [28].\nTo prepare atoms in |3P0, mF = +1/2⟩, we perform\ncooling (4 ms) followed by optical pumping (∼1 ms) via\na Raman transition to the 5d6s 3D1 state [28] (Fig. 4(a)).\nAccidental light-assisted collisions during cooling lead to\na sub-Poissonian atom-number distribution even without\napplying any Rydberg pulses, yet the majority of tweez-\ners remain multiply-occupied (Fig. 4(b)). Atom occupan-\ncies are measured after the protocol by depumping the\n|3P0, mF = +1/2⟩atoms back to the ground state. Ad-\nditional details of the experimental implementation are\ngiven in Appendix C.\nWe\nexcite\nto\nthe\nRydberg\nstate\n|r′⟩\n=\n|ν = 52.31, L = 0, F = 1/2, mF = −1/2⟩,\nchosen\nfor\ncompatibility with high-fidelity two-qubit gates [56],\nfrom |3P0, mF = +1/2⟩using a single-photon transition\ndriven by a 302 nm laser.\nRepresentative single-atom\nRabi oscillations and coherent multi-atom Rabi oscilla-\ntions between |3P0, mF = +1/2⟩and |r′⟩with a Rabi\nfrequency of Ω/2π = 6 MHz are shown in Fig. 4(c,d).\nThe single-atom loss is reduced to 0.26(2)% per 2π pulse\nbecause of the absence of intermediate-state scattering\nand the longer lifetime of the higher-ν Rydberg state.\nThe reduced single-atom loss enables higher single-\natom filling fractions than in the two-photon implemen-\ntation. We achieve a filling fraction of 74.8(3)% when\nreaching a multi-atom probability below Pth = 1% in\nm = 11 cycles, and a filling fraction of 72.4(3)% when\nPth = 0.1% with 24 cycles (Fig. 4(e)).\nIn contrast\nto the two-photon implementation, where extending the\nprotocol to lower Pth leads to a significant reduction in\nP ∗(1), the single-photon implementation exhibits only a\n∼2% decrease in filling fraction between these thresh-\nolds because of the low single-atom loss.\nWith this\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      557.1129760742188,
+      28.347885131835938,
+      562.0942993164062,
+      38.31048583984375
+    ],
+    "text": "6\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      53.999969482421875,
+      54.25090026855469,
+      299.1097717285156,
+      87.12750244140625
+    ],
+    "text": "approach, filling fractions above 70% can be achieved\nwith an average number of atoms as low as N = 1.5\nat m = 0 (Fig. 4(f,g)).\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      54.0,
+      93.36192321777344,
+      299.1396484375,
+      286.6360778808594
+    ],
+    "text": "The achieved single-atom filling fraction is no longer\nlimited by single-atom loss, but instead by the observed\nN →N −2 loss, which is evident in the sharp rise of\nP(0) probability in the first few rounds of the protocol.\nThe N = 2 →0 loss probability is fitted to be 18%\nper cycle, over 2× larger than the losses observed with\nthe two-photon implementation. The origin of this two-\nbody loss remains unclear. Possible mechanisms include\nblockade violations via Rydberg spaghetti [49] at short in-\nteratomic distances, or effects from Rydberg atoms inter-\nacting with nearby 3P0 atoms in the form of molecules or\ncollisions [48, 54, 57, 58]. The time required for cooling\nand state-preparation of atoms in 3P0 accounts for the\nmajority of the total protocol duration. However, these\noverheads are not fundamental to the protocol and could\nbe shortened in future implementations by, for example,\nstarting with colder atomic samples.\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      130.81600952148438,
+      335.73602294921875,
+      222.25537109375,
+      344.7024230957031
+    ],
+    "text": "IV.\nDISCUSSION\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      54.0000114440918,
+      365.3274841308594,
+      299.1198425292969,
+      512.7741088867188
+    ],
+    "text": "We have demonstrated a fast single-atom preparation\nprotocol in optical tweezers, achieving over two orders\nof magnitude speedup compared to conventional light-\nassisted collisions by exploiting intra-tweezer Rydberg\nblockade. The essential ingredients for this protocol are\nlow-loss Rydberg excitation and fast removal of Ryd-\nberg atoms. Low-loss Rydberg excitation can be readily\nachieved with tweezer-array experiments using the same\ningredients necessary to achieve high-fidelity two-qubit\ngates.\nAutoionization is a generic feature of alkaline\nearth atoms [51, 53] but can be replaced by other Ry-\ndberg removal techniques such as anti-trapping or field\nionization [59–61].\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      53.99999237060547,
+      519.0084838867188,
+      299.1398010253906,
+      723.7405395507812
+    ],
+    "text": "This protocol can in principle be extended to determin-\nistic loading, due to the N →N −1 ejection mechanism\nand the high survival probability of single atoms. Op-\nerating in the near-deterministic regime could eliminate\nthe need for taking a non-destructive image and rear-\nrangement, removing the other two processes with ma-\njor temporal overhead in operating a continuous tweezer\narray. Two-body losses are the main obstacle to achiev-\ning higher filling fractions; their origin is not yet under-\nstood, and they are observed to be 8% for our two-photon\nimplementation from the ground state and 18% for our\nsingle-photon implementation from the metastable state.\nA single-atom filling fraction of 99% can be reached with\nsingle and two-atom losses of 0.1% and 0.05%, respec-\ntively, starting from N = 6 atoms per tweezer (see Ap-\npendix D). This initial loading is lower than our estimate\nof N ≈60 for reaching the same level of determinism with\nthe keep-one approach [46].\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      365.8030090332031,
+      55.02952575683594,
+      513.3360595703125,
+      63.99592590332031
+    ],
+    "text": "V.\nACKNOWLEDGEMENTS\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      317.0140075683594,
+      80.78398132324219,
+      562.1537475585938,
+      205.3162841796875
+    ],
+    "text": "We acknowledge helpful conversations with Genyue\nLiu,\nGuillaume Bornet,\nBichen Zhang,\nDeniz Kur-\ndak, and Mingxuan Xiao.\nThis work was supported\nby the Gordon and Betty Moore Foundation (grant\nDOI 10.37807/gbmf12253), the Army Research Office\n(W911NF2410358), the National Science Foundation\nthrough the CAREER program (PHY-2047620), DARPA\nMeasQuIT (HR00112490363), the Office of Naval Re-\nsearch (N00014-23-1-2621), and the NSF Center for Ro-\nbust Quantum Simulation (OMA-2120757). J.D.T. is a\nco-founder and shareholder of Logiqal, Inc.\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      349.2019958496094,
+      234.0582733154297,
+      529.919921875,
+      243.02467346191406
+    ],
+    "text": "Appendix A: Choice of Rydberg states\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      317.01397705078125,
+      259.812744140625,
+      562.1238403320312,
+      349.97430419921875
+    ],
+    "text": "We choose the Rydberg states and tweezer spacings\nsuch that the interaction strengths are large for atoms\nwithin the same tweezer, ensuring strong blockade dur-\ning Rydberg excitations, while remaining weak for atoms\nin neighboring tweezers. To estimate the relevant inter-\naction scales under the experimental trapping conditions,\nwe calculate distributions of effective Rydberg interaction\nstrengths\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      359.719970703125,
+      385.33770751953125,
+      410.1415100097656,
+      396.1413269042969
+    ],
+    "text": "Veff(R, θ) =\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      412.9089660644531,
+      375.4641418457031,
+      435.1919250488281,
+      392.99871826171875
+    ],
+    "text": " X\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      425.7889709472656,
+      399.655517578125,
+      430.0220642089844,
+      406.62933349609375
+    ],
+    "text": "k\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      436.84698486328125,
+      378.05511474609375,
+      479.33404541015625,
+      405.95068359375
+    ],
+    "text": "\f\f\f\f\nck(R, θ)\n∆k(R, θ)\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      480.5340270996094,
+      378.05535888671875,
+      483.8515625,
+      405.950927734375
+    ],
+    "text": "\f\f\f\f\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      483.85504150390625,
+      372.61138916015625,
+      514.4694213867188,
+      385.42694091796875
+    ],
+    "text": "2!−1/2\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      516.6210327148438,
+      385.33795166015625,
+      562.1002197265625,
+      395.300537109375
+    ],
+    "text": ",\n(A1)\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      317.0140380859375,
+      418.423828125,
+      562.1437377929688,
+      565.99951171875
+    ],
+    "text": "where ck(R, θ) = ⟨Φk(R, θ) | rr⟩is the overlap ampli-\ntude between the interacting pair eigenstate |Φk(R, θ)⟩\nand the target Rydberg pair state |rr⟩, ∆k(R, θ) denotes\nthe corresponding pair-state energy defect, and θ is the\nangle between the internuclear axis and the quantization\naxis defined by the magnetic field. Based on the thermal\natomic position distributions of R and θ, the resulting\natom-pair-interaction-strength distributions for the two-\nphoton and single-photon excitation schemes are shown\nin Fig. 5. The spread of the intra-tweezer distributions\nreflects contributions from both the thermal spread in\nR and the angular anisotropy of the interaction at short\ninteratomic distances.\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      317.5680236816406,
+      594.7415161132812,
+      561.5618896484375,
+      614.1688842773438
+    ],
+    "text": "Appendix B: Details of Rydberg excitation from the\nground state\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      382.04901123046875,
+      630.738525390625,
+      497.0699768066406,
+      639.7048950195312
+    ],
+    "text": "1.\nExperimental details\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      317.01397705078125,
+      656.3638305664062,
+      562.1138305664062,
+      725.2345581054688
+    ],
+    "text": "To excite ground state atoms to the Rydberg state |r⟩,\nwe use a two-photon excitation with typical Rabi fre-\nquencies of Ω399/2π = 130 MHz (beam power P = 2 mW,\nbeam waist w0 = 500 µm) and Ω395/2π = 70 MHz (P =\n280 mW, w0 = 50 µm), and an intermediate state detun-\ning of ∆e = −1020 MHz. The sign ∆e∆r < 0 is chosen\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      557.1129760742188,
+      28.347885131835938,
+      562.0942993164062,
+      38.31048583984375
+    ],
+    "text": "7\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.99998474121094,
+      223.46849060058594,
+      299.14141845703125,
+      316.1218566894531
+    ],
+    "text": "FIG. 5.\nCumulative distribution functions (CDF) of effective\nRydberg interaction strengths for atom pairs within the same\ntweezer (black) and in neighboring tweezers (red): (a) for the\n|36.28, L = 2, F = 5/2⟩state, for a temperature of T = 80 µK\nand trap frequencies (ωrad, ωax) = 2π × (89 kHz, 15 kHz),\nwith an inter-tweezer spacing of 6.25 µm; and (b) for the\n|52.31, L = 0, F = 1/2⟩state for a temperature of T = 9 µK\nand trap frequencies (ωrad, ωax) = 2π ×(65 kHz, 11 kHz), with\nan inter-tweezer spacing of 10 µm.\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.99998474121094,
+      341.21893310546875,
+      299.1197509765625,
+      374.09552001953125
+    ],
+    "text": "to mitigate intermediate state scattering [55]. After Ry-\ndberg excitation, an autoionization pulse drives a tran-\nsition to a 6pνd state lying energetically above the Yb+\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.999969482421875,
+      375.5899353027344,
+      299.1297607421875,
+      534.4945068359375
+    ],
+    "text": "ion core. Approximately 93% of the Rydberg population\nis ionized (P369 = 18 mW, w0 = 50 µm, τ1/e = 170 ns),\nlimited by the finite Rydberg lifetime and scattering of\nthe |r⟩state back to |g⟩induced by 395 nm photons. The\nprotocol is performed in 488 nm tweezers with depth of\n380 µK. The magnetic field of 8.5 G is oriented perpen-\ndicular to the tweezer axial direction. Due to the orien-\ntation of the beams with respect to the 4 × 25 tweezer\narray, we only select out 50 traps lying along the direction\nof propagation of the beams for analysis of experiments\ninvolving Rydberg dynamics. To evaluate the protocol\nperformance when multi-atom probabilities are less than\na few percent, we employ thresholding rather than fitting\nP(N) by Gaussian functions.\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      125.44696807861328,
+      561.6804809570312,
+      227.6370849609375,
+      570.6468505859375
+    ],
+    "text": "2.\nSimulation details\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.99995422363281,
+      585.8617553710938,
+      299.1397399902344,
+      723.7405395507812
+    ],
+    "text": "For the two-photon Rydberg excitations from 1S0, we\nmodel the Rabi oscillations and protocol with master-\nequation-based simulations with collapse operators to ac-\ncount for intermediate state scattering and finite Ryd-\nberg lifetime. For multiple atoms within a tweezer, we ac-\ncount for the Rydberg blockade with a V/2π = 100 MHz\ninteraction energy for pairs of atoms in the Rydberg\nstate.\nOur measurements of the 1S0 population also include\nRydberg atoms that are not properly autoionized, and\nreturn to the ground state via decay or scattering. We ac-\ncount for this in simulations by multiplying the Rydberg\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      317.01397705078125,
+      54.25096130371094,
+      562.15380859375,
+      226.98748779296875
+    ],
+    "text": "population at the end of the Rydberg pulse by a fixed\nprobability of autoionizing a Rydberg atom.\nThe au-\ntoionization probability is 93%, which was independently\ncomputed based on measurements of the autoionization\ntimescale, Rydberg lifetime, and inferred 395 nm scatter-\ning.\nThis probability is used for Fig. 2(e) and Fig. 3,\nhowever, we find a better fit to the data in Fig. 2(f) with\nan autoionization probability of 90%, likely as a result of\nfluctuating 369 nm laser intensity.\nFor multiple atoms within a tweezer, we include an\nextra dephasing collapse operator √ΓNσz.\nWe fit ΓN\nfor N = 2 through N = 4 to minimize the residuals\nbetween the simulated values and experimental data from\nFig. 2(f). The fitted values are Γ2/2π = 0.116(3) MHz,\nΓ3/2π = 0.194(6) MHz, and Γ4 = 0.18(3) MHz.\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      317.50604248046875,
+      254.1204071044922,
+      561.6254272460938,
+      274.54376220703125
+    ],
+    "text": "Appendix C: Details of Rydberg excitation from the\n3P0 state\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      382.0490417480469,
+      290.09539794921875,
+      497.07000732421875,
+      299.0617980957031
+    ],
+    "text": "1.\nExperimental details\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      317.0140380859375,
+      315.8278503417969,
+      562.1536865234375,
+      429.7454833984375
+    ],
+    "text": "In order to limit atom losses during the preparation\nand readout of 3P0, it is necessary to cool the atoms\nusing gray-molasses cooling detailed in Ref. [23].\nThe\natomic temperature of the 3P0 atoms when the proto-\ncol is performed is 9 µK. Light-assisted collisions during\nthe cooling process result in a sub-Poissonian distribution\nof the atom number, as well as higher temperatures for\nmultiple atoms in a trap due to collisional heating. The\nsub-Poissonian atom distribution after cooling, pumping\nto 3P0, and depumping can be modeled by a Mandel pa-\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      317.0140380859375,
+      428.9789123535156,
+      385.16632080078125,
+      444.1044616699219
+    ],
+    "text": "rameter Q =\nσ2\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      317.01385498046875,
+      434.0127868652344,
+      562.1436767578125,
+      725.2344970703125
+    ],
+    "text": "N\nN −1 ranging from 0 to −0.25 for N = 0\nthrough N = 2.0. For simulations in Fig. 4(f,g), we inter-\npolate Q linearly in this range to approximate the initial\natom distributions prior to Rydberg evolution.\nAfter cooling, atoms are prepared in the metastable\nstate |3P0, mF = +1/2⟩using optical pumping.\nFirst,\nwe apply a global σ+ 556 nm beam that drives the\n|1S0, mF = −1/2⟩\n→\n|3P1, mF = +1/2⟩transition to\nprepare the atoms in |1S0, mF = +1/2⟩state. Then, we\ncoherently excite atoms to 5d6s 3D1 using a two-photon\nRaman transition |1S0, mF = 1/2⟩→|3P1, mF = 3/2⟩\n(556 nm) and |3P1, mF = 3/2⟩→|5d6s 3D1, mF = 3/2⟩\n(1539 nm). The 5d6s 3D1 state decays into the desired\n|3P0, mF = +1/2⟩state, as well as 6s6p 3P1 and 6s6p 3P2.\n6s6p 3P1 decays back to 1S0 and is pumped again, and\n6s6p 3P2 is constantly depumped through the 6s6d 3D2\nstate using a 497 nm laser. The 3P0 atoms are trapped\nin 488 nm tweezers with trap depth of 220 µK. The mag-\nnetic field of 75 G is oriented perpendicular to the tweezer\naxial direction. To readout the atom population, we use\nthe spin-selective depumping scheme detailed in Ref. [23]\nto only transfer atoms in |3P0, mF = +1/2⟩back to 1S0\nprior to number-resolved imaging.\nA 302 nm laser with σ−polarization, power of P =\n73 mW and beam waist of w0 = 20 µm is used to drive\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      557.1129760742188,
+      28.347885131835938,
+      562.0942993164062,
+      38.31048583984375
+    ],
+    "text": "8\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      53.99993896484375,
+      52.881370544433594,
+      299.119873046875,
+      155.87030029296875
+    ],
+    "text": "the |3P0, mF = +1/2⟩to the Rydberg state |r′⟩. Since\nthis |r′⟩state has a higher ν compared to the state chosen\nfor the ground state excitation, the interaction strength\nand blockade radius are larger, so we increase the tweezer\nspacing to 10 µm. As a result of this larger spacing and\nthe smaller beam waist of the 302 nm laser, the protocol\nperformance is characterized in a 1D array of 7 atoms.\nThe autoionization removal time of the |r′⟩state is τ1/e =\n44(5) ns.\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      125.44693756103516,
+      179.32127380371094,
+      227.63705444335938,
+      188.2876739501953
+    ],
+    "text": "2.\nSimulation details\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      53.99993896484375,
+      202.89356994628906,
+      299.1297607421875,
+      342.04522705078125
+    ],
+    "text": "For the single-photon Rydberg excitations from 3P0,\nin both the multi-atom Rabi oscillations and single-atom\npreparation data we observe that the N = 0 population\nincreases by more than expected from just the single-\natom losses of 0.26(2)%. The population evolutions are\nconsistent with an additional N →N −2 loss channel.\nThus, we include a two-atom loss modeled with an ex-\nponential decay, with phenomenological rate τ (N)\n2b , which\nwe fit for each N ≥2. From the measured autoionization\ntimescale of 44(5) ns and Rydberg lifetime of 43(2) µs,\nwe estimate a 99.9% probability of autoionizing Rydberg\natoms.\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      94.83793640136719,
+      365.4961853027344,
+      258.2506408691406,
+      374.46258544921875
+    ],
+    "text": "Appendix D: Deterministic loading\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      53.999935150146484,
+      390.34765625,
+      299.1296691894531,
+      676.12158203125
+    ],
+    "text": "In our experimental results, we do not observe pop-\nulation accumulation at certain atom numbers N (i.e.\nN = 4, 9, ... for ∆= 0), despite operating at a sin-\ngle static detuning. This is a result of ground-Rydberg\nmulti-atom dephasing and two-atom losses. Should these\nmulti-atom Rydberg effects be mitigated in future ex-\nperiments, the question of optimal pulse sequencing be-\ncomes relevant for quick multi-atom removal that pre-\nvents population accumulation at certain N. For deter-\nministic loading in the presence of small single and two-\natom losses, it is important to control the population\nevolution so that a majority of the population is succes-\nsively moved from higher to lower N. One mechanism\nfor controlling the population evolution is to use differ-\nent detunings at each cycle, in order to engineer higher\n(or lower) N →N −1 transition rates (see Fig. 6(a)).\nTherefore, we simulate protocols with different detun-\nings for each pulse, based on analytic expressions for su-\nperatom Rabi oscillations with small single and two-atom\nlosses. The single-atom losses are modeled based on the\nRydberg lifetime, and two-atom losses are modeled as\nproportional to the pulse length. Given some initial mean\nnumber of atoms loaded, N, and single and two-atom loss\nprobabilities, we find an optimal sequence of detunings\nS = {∆1, ..., ∆m} by minimizing a cost function\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      65.94900512695312,
+      683.6897583007812,
+      299.0838317871094,
+      695.2764892578125
+    ],
+    "text": "C(S) = −P(1)S + k1m + k2θ(P(> 1)S −Pth),\n(D1)\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      53.99999237060547,
+      702.3209228515625,
+      299.0894775390625,
+      725.2344970703125
+    ],
+    "text": "where P(1)S and P(> 1)S are the single and multi-atom\nprobabilities after m pulses, Pth is a multi-atom thresh-\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      317.0140075683594,
+      339.5904541015625,
+      562.1552124023438,
+      369.47784423828125
+    ],
+    "text": "FIG. 6.\n(a) The probability of exciting a single atom to the\nRydberg state for N blockaded atoms as a function of detun-\ning ∆at the single-atom 2π pulse time T = 2π/\n√\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      317.0139465332031,
+      357.9384765625,
+      562.1642456054688,
+      557.7718505859375
+    ],
+    "text": "Ω2 + ∆2,\nfor N = 2 through N = 6.\n(b) The single-atom probabil-\nity, P ∗(1), after reaching P(> 1) < 0.1% as a function of\nN, for sequences of optimized detunings. The three curves\ncorrespond to different single (L1) and two-atom (L2) loss\nprobabilities of {L1 = 0.1%, L2 = 0.05%} (solid dark blue),\n{L1 = 0.25%, L2 = 0.25%} (dot-dashed medium blue), and\n{L1 = 1%, L2 = 1%} (dashed light blue). (c) The number\nof cycles required (m∗) to reach P(> 1) < 0.1% as a func-\ntion of N, for the sequences corresponding to the curves in\n(b). (d) The probability evolution for reaching a single-atom\nfilling fraction of 99% with N = 6 with a single-atom loss\nprobability of 0.1% and two-atom loss probability of 0.05%\n(dark blue curve in (b-c)).\nThe solid red, blue, and black\nlines correspond to N = 0, N = 1, and N > 1. The dashed\ncurves depict P(N) values for individual N > 1, with the\ngreen and pink curves for N = 2 and N = 6, respectively,\nhighlighted. (e) The sequence of detunings used at each step\nto produce the population evolution in (d).\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      317.01397705078125,
+      585.8839111328125,
+      562.1240234375,
+      723.7405395507812
+    ],
+    "text": "old, and θ is the Heaviside step function. The constants\nk1 = 0.001 and k2 = 103 penalize longer sequences and\nsequences that do not yield a multi-atom probability be-\nlow the threshold, respectively. The first term −P(1)S\nmaximizes the final single-atom probability.\nBecause\nk1 = 0.001, a sequence that requires an extra pulse com-\npared to another sequence is only deemed more optimal\nif it increases P(1) by more than 0.1%.\nIn Fig. 6(b-c), we present P ∗(1) and m∗as a function\nof N, for different single and two-atom loss probabilities.\nThese loss probabilities are given for on-resonant pulses.\nA single-atom filling fraction of 99% can be reached with\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      557.1129760742188,
+      28.347885131835938,
+      562.0942993164062,
+      38.31048583984375
+    ],
+    "text": "9\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      53.999969482421875,
+      54.25090026855469,
+      299.1396789550781,
+      87.12750244140625
+    ],
+    "text": "a single-atom loss probability of L1 = 0.1%, two-atom\nloss probability of L2 = 0.05%, N = 6, and m = 26. The\npopulation evolution and detuning sequence for reaching\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      317.01397705078125,
+      54.25090026855469,
+      562.1142578125,
+      87.12750244140625
+    ],
+    "text": "99% are shown in Fig. 6(d-e). Meanwhile, 99.9% can be\nreached with L1 = 0.008%, L2 = 0.005%, N = 10, and\nm = 39.\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      58.607994079589844,
+      133.85948181152344,
+      299.1765441894531,
+      718.1688232421875
+    ],
+    "text": "[1] D. Bluvstein, S. J. Evered, A. A. Geim, S. H. Li,\nH. Zhou, T. Manovitz, S. Ebadi, M. Cain, M. Kali-\nnowski, D. Hangleiter, J. P. Bonilla Ataides, N. Maskara,\nI. Cong, X. Gao, P. Sales Rodriguez, T. Karolyshyn,\nG. Semeghini, M. J. Gullans, M. Greiner, V. Vuleti´c,\nand M. D. Lukin, Logical quantum processor based on\nreconfigurable atom arrays, Nature 626, 58 (2024).\n[2] B. W. Reichardt, A. Paetznick, D. Aasen, I. Basov,\nJ. M. Bello-Rivas, P. Bonderson, R. Chao, W. van Dam,\nM. B. Hastings, R. V. Mishmash, A. Paz, M. P. da Silva,\nA. Sundaram, K. M. Svore, A. Vaschillo, Z. Wang,\nM. Zanner, W. B. Cairncross, C.-A. Chen, D. Crow,\nH. Kim, J. M. Kindem, J. King, M. McDonald, M. A.\nNorcia, A. Ryou, M. Stone, L. Wadleigh, K. Barnes,\nP. Battaglino, T. C. Bohdanowicz, G. Booth, A. Brown,\nM. O. Brown, K. Cassella, R. Coxe, J. M. Epstein,\nM. Feldkamp, C. Griger, E. Halperin, A. Heinz, F. Hum-\nmel, M. Jaffe, A. M. W. Jones, E. Kapit, K. Kotru,\nJ. Lauigan, M. Li, J. Marjanovic, E. Megidish, M. Mered-\nith, R. Morshead, J. A. Muniz, S. Narayanaswami,\nC. Nishiguchi, T. Paule, K. A. Pawlak, K. L. Pudenz,\nD. Rodr´ıguez P´erez, J. Simon, A. Smull, D. Stack, M. Ur-\nbanek, R. J. M. van de Veerdonk, Z. Vendeiro, R. T.\nWeverka, T. Wilkason, T.-Y. Wu, X. Xie, E. Zalys-\nGeller,\nX. Zhang, and B. J. Bloom, Fault-tolerant\nquantum computation with a neutral atom processor,\narXiv:2411.11822.\n[3] M. J. Bedalov, M. Blakely, P. D. Buttler, C. Carna-\nhan, F. T. Chong, W. C. Chung, D. C. Cole, P. Goipo-\nria, P. Gokhale, B. Heim, G. T. Hickman, E. B. Jones,\nR. A. Jones, P. Khalate, J.-S. Kim, K. W. Kuper,\nM. T. Lichtman, S. Lee, D. Mason, N. A. Neff-Mallon,\nT. W. Noel, V. Omole, A. G. Radnaev, R. Rines,\nM. Saffman, E. Shabtai, M. H. Teo, B. Thotakura,\nT. Tomesh, and A. K. Tucker, Fault-Tolerant Operation\nand Materials Science with Neutral Atom Logical Qubits,\narXiv:2412.07670.\n[4] B. Zhang, G. Liu, G. Bornet, S. P. Horvath, P. Peng,\nS. Ma, S. Huang, S. Puri, and J. D. Thompson, Leverag-\ning erasure errors in logical qubits with metastable 171Yb\natoms, arXiv:2506.13724.\n[5] P. Mathiot, E. Garnaoui, A.-U. Leriche, E. Philip, B. Al-\nbrecht, C. Briosne-Fr´ejaville, L. Cardarelli, A. Cornil-\nlot, G. Cournez, L. Couturier, J. D. Hond, R. E. Kous-\nsaifi, T. Eritzpokoff, F. Fasola, A. A. Gentile, C. Gyurik,\nC. Hamot, L. Henriet, G. Herc´e, M. Kaicher, L. Lass-\nabli`ere, F.-M. L. R´egent, E. Leroux, Y. Machu, H. Ma-\nmann, L. Ortiz, A. Paine, T. Pansiot, A. Peloquin,\nF. Ponciano, J. Ripoll, R. Selvarajan, A. Signoles,\nH. Silv´erio, S. Tan, M. Taouzinet, S. Touati, L. Vignoli,\nA. Browaeys, and P. Scholl, Benchmarking a machine-\nlearning differential equations solver on a neutral-atom\nlogical processor, arXiv:2605.21276.\n[6] H. Labuhn, D. Barredo, S. Ravets, S. De L´es´eleuc,\nT. Macr`ı, T. Lahaye, and A. Browaeys, Tunable two-\ndimensional arrays of single Rydberg atoms for realizing\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      317.01397705078125,
+      133.8594207763672,
+      562.1912231445312,
+      718.1687622070312
+    ],
+    "text": "quantum Ising models, Nature 534, 667 (2016).\n[7] H. Bernien, S. Schwartz, A. Keesling, H. Levine, A. Om-\nran, H. Pichler, S. Choi, A. S. Zibrov, M. Endres,\nM. Greiner, V. Vuleti´c, and M. D. Lukin, Probing many-\nbody dynamics on a 51-atom quantum simulator, Nature\n551, 579 (2017).\n[8] A. Browaeys and T. Lahaye, Many-body physics with\nindividually controlled Rydberg atoms, Nat. Phys. 16,\n132 (2020).\n[9] S. Ebadi, T. T. Wang, H. Levine, A. Keesling, G. Se-\nmeghini, A. Omran, D. Bluvstein, R. Samajdar, H. Pich-\nler, W. W. Ho, S. Choi, S. Sachdev, M. Greiner,\nV. Vuleti´c, and M. D. Lukin, Quantum phases of matter\non a 256-atom programmable quantum simulator, Nature\n595, 227 (2021).\n[10] P. Scholl, M. Schuler, H. J. Williams, A. A. Eberharter,\nD. Barredo, K.-N. Schymik, V. Lienhard, L.-P. Henry,\nT. C. Lang, T. Lahaye, A. M. L¨auchli, and A. Browaeys,\nQuantum simulation of 2D antiferromagnets with hun-\ndreds of Rydberg atoms, Nature 595, 233 (2021).\n[11] J. Choi, A. L. Shaw, I. S. Madjarov, X. Xie, R. Finkel-\nstein, J. P. Covey, J. S. Cotler, D. K. Mark, H.-Y. Huang,\nA. Kale, H. Pichler, F. G. S. L. Brand˜ao, S. Choi, and\nM. Endres, Preparing random states and benchmarking\nwith many-body quantum chaos, Nature 613, 468 (2023).\n[12] A. Cao, W. J. Eckner, T. Lukin Yelin, A. W. Young,\nS. Jandura, L. Yan, K. Kim, G. Pupillo, J. Ye, N. Dark-\nwah Oppong, and A. M. Kaufman, Multi-qubit gates and\nSchr¨odinger cat states in an optical clock, Nature 634,\n315 (2024).\n[13] A. L. Shaw, R. Finkelstein, R. B.-S. Tsai, P. Scholl, T. H.\nYoon, J. Choi, and M. Endres, Multi-ensemble metrology\nby programming local rotations with atom movements,\nNat. Phys. 20, 195 (2024).\n[14] N. Schlosser, G. Reymond, I. Protsenko, and P. Grangier,\nSub-poissonian loading of single atoms in a microscopic\ndipole trap, Nature 411, 1024 (2001).\n[15] N. Schlosser, G. Reymond, and P. Grangier, Collisional\nBlockade in Microscopic Optical Dipole Traps, Phys.\nRev. Lett. 89, 023005 (2002).\n[16] D. Barredo, S. de L´es´eleuc, V. Lienhard, T. Lahaye, and\nA. Browaeys, An atom-by-atom assembler of defect-free\narbitrary two-dimensional atomic arrays, Science 354,\n1021 (2016).\n[17] M. Endres, H. Bernien, A. Keesling, H. Levine, E. R.\nAnschuetz,\nA.\nKrajenbrink,\nC.\nSenko,\nV.\nVuletic,\nM. Greiner, and M. D. Lukin, Atom-by-atom assembly\nof defect-free one-dimensional cold atom arrays, Science\n354, 1024 (2016).\n[18] H. Kim, W. Lee, H.-g. Lee, H. Jo, Y. Song, and J. Ahn,\nIn situ single-atom array synthesis using dynamic holo-\ngraphic optical tweezers, Nat. Commun. 7, 13317 (2016).\n[19] L. Pause, T. Preuschoff, D. Sch¨affner, M. Schlosser, and\nG. Birkl, Reservoir-based deterministic loading of single-\natom tweezer arrays, Phys. Rev. Res. 5, L032009 (2023).\n[20] M. A. Norcia, H. Kim, W. B. Cairncross, M. Stone,\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      552.1320190429688,
+      28.347885131835938,
+      562.0946655273438,
+      38.31048583984375
+    ],
+    "text": "10\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      54.00000762939453,
+      55.02946472167969,
+      299.17724609375,
+      723.0248413085938
+    ],
+    "text": "A.\nRyou,\nM.\nJaffe,\nM.\nO.\nBrown,\nK.\nBarnes,\nP. Battaglino, T. C. Bohdanowicz, A. Brown, K. Cas-\nsella,\nC.-A. Chen,\nR. Coxe,\nD. Crow,\nJ. Epstein,\nC.\nGriger,\nE.\nHalperin,\nF.\nHummel,\nA.\nM.\nW.\nJones, J. M. Kindem, J. King, K. Kotru, J. Lauigan,\nM. Li, M. Lu, E. Megidish, J. Marjanovic, M. Mc-\nDonald, T. Mittiga, J. A. Muniz, S. Narayanaswami,\nC. Nishiguchi, T. Paule, K. A. Pawlak, L. S. Peng,\nK. L. Pudenz, D. Rodr´ıguez P´erez, A. Smull, D. Stack,\nM. Urbanek, R. J. M. van de Veerdonk, Z. Vendeiro,\nL. Wadleigh, T. Wilkason, T.-Y. Wu, X. Xie, E. Zalys-\nGeller, X. Zhang, and B. J. Bloom, Iterative Assembly of\n171Yb Atom Arrays with Cavity-Enhanced Optical Lat-\ntices, PRX Quantum 5, 030316 (2024).\n[21] F. Gyger, M. Ammenwerth, R. Tao, H. Timme, S. Sni-\ngirev, I. Bloch, and J. Zeiher, Continuous operation of\nlarge-scale atom arrays in optical lattices, Phys. Rev. Res.\n6, 033104 (2024).\n[22] J. A. Muniz, D. Crow, H. Kim, J. M. Kindem, W. B.\nCairncross, A. Ryou, T. C. Bohdanowicz, C.-A. Chen,\nY. Ji, A. M. W. Jones, E. Megidish, C. Nishiguchi, M. Ur-\nbanek, L. Wadleigh, T. Wilkason, D. Aasen, K. Barnes,\nJ. M. Bello-Rivas, I. Bloomfield, G. Booth, A. Brown,\nM. O. Brown, K. Cassella, G. Cowan, J. Epstein, M. Feld-\nkamp, C. Griger, Y. Hassan, A. Heinz, E. Halperin,\nT. Hofler, F. Hummel, M. Jaffe, E. Kapit, K. Kotru,\nJ. Lauigan, J. Marjanovic, M. Meredith, M. McDonald,\nR. Morshead, S. Narayanaswami, K. A. Pawlak, K. L.\nPudenz, D. Rodr´ıguez P´erez, P. Sabharwal, J. Simon,\nA. Smull, M. Sorensen, D. T. Stack, M. Stone, L. Taneja,\nR. J. M. van de Veerdonk, Z. Vendeiro, R. T. Weverka,\nK. White, T.-Y. Wu, X. Xie, E. Zalys-Geller, X. Zhang,\nJ. King, B. J. Bloom, and M. A. Norcia, Repeated An-\ncilla Reuse for Logical Computation on a Neutral Atom\nQuantum Computer, Phys. Rev. X 15, 041040 (2025).\n[23] Y. Li, Y. Bao, M. Peper, C. Li, and J. D. Thompson, Fast,\ncontinuous and coherent atom replacement in a neutral\natom qubit array, arXiv:2506.15633.\n[24] N.-C. Chiu, E. C. Trapp, J. Guo, M. H. Abobeih, L. M.\nStewart, S. Hollerith, P. L. Stroganov, M. Kalinowski,\nA. A. Geim, S. J. Evered, S. H. Li, X. Lyu, L. M. Peters,\nD. Bluvstein, T. T. Wang, M. Greiner, V. Vuleti´c, and\nM. D. Lukin, Continuous operation of a coherent 3,000-\nqubit system, Nature 646, 1075 (2025).\n[25] J. W. Lis, A. Senoo, W. F. McGrew, F. R¨onchen,\nA. Jenkins, and A. M. Kaufman, Midcircuit Operations\nUsing the omg Architecture in Neutral Atom Arrays,\nPhys. Rev. X 13, 041035 (2023).\n[26] A. Muzi Falconi, R. Panza, S. Sbernardori, R. Forti,\nR. Klemt, O. Abdel Karim, M. Marinelli, and F. Scazza,\nMicrosecond-Scale High-Survival and Number-Resolved\nDetection of Ytterbium Atom Arrays, Phys. Rev. Lett.\n135, 203402 (2025).\n[27] A. L. Shaw, A. Soper, D. Shadmany, A. Kumar, L. Palm,\nD.-Y. Koh, V. Kaxiras, L. Taneja, M. Jaffe, D. I. Schus-\nter, and J. Simon, A cavity-array microscope for parallel\nsingle-atom interfacing, Nature , 1 (2026).\n[28] S. Ma, G. Liu, P. Peng, B. Zhang, S. Jandura, J. Claes,\nA. P. Burgers, G. Pupillo, S. Puri, and J. D. Thompson,\nHigh-Fidelity Gates and Mid-Circuit Erasure Conversion\nin an Atomic Qubit, Nature 622, 279 (2023).\n[29] P. Scholl, A. L. Shaw, R. B.-S. Tsai, R. Finkelstein,\nJ. Choi, and M. Endres, Erasure conversion in a high-\nfidelity Rydberg quantum simulator, Nature 622, 273\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      317.0140075683594,
+      55.03044128417969,
+      562.1912841796875,
+      723.0258178710938
+    ],
+    "text": "(2023).\n[30] R. Lin, H.-S. Zhong, Y. Li, Z.-R. Zhao, L.-T. Zheng,\nT.-R. Hu, H.-M. Wu, Z. Wu, W.-J. Ma, Y. Gao, Y.-K.\nZhu, Z.-F. Su, W.-L. Ouyang, Y.-C. Zhang, J. Rui, M.-\nC. Chen, C.-Y. Lu, and J.-W. Pan, AI-Enabled Parallel\nAssembly of Thousands of Defect-Free Neutral Atom Ar-\nrays, Phys. Rev. Lett. 135, 060602 (2025).\n[31] S. Wang, W. Zhang, T. Zhang, S. Mei, Y. Wang, J. Hu,\nand W. Chen, Accelerating the Assembly of Defect-Free\nAtomic Arrays with Maximum Parallelisms, Phys. Rev.\nAppl. 19, 054032 (2023).\n[32] W. Tian, W. J. Wee, A. Qu, B. J. M. Lim, P. R. Datla,\nV. P. W. Koh, and H. Loh, Parallel Assembly of Arbitrary\nDefect-Free Atom Arrays with a Multitweezer Algorithm,\nPhys. Rev. Appl. 19, 034048 (2023).\n[33] X. Wei, Z. Li, A. V. Karve, A. L. Shaw, D. I. Schuster,\nand J. Simon, A 10 Megahertz Spatial Light Modulator,\narXiv:2601.08906.\n[34] E. Bytyqi, J. Sinclair, J. Ramette, and V. Vuleti´c, Device\nfor MHz-rate rastering of arbitrary 2D optical potentials,\narXiv:2602.16025.\n[35] A. Fuhrmanek, R. Bourgain, Y. R. P. Sortais, and\nA. Browaeys, Light-assisted collisions between a few cold\natoms in a microscopic dipole trap, Phys. Rev. A 85,\n062708 (2012).\n[36] S. K. Pampel, M. Marinelli, M. O. Brown, J. P. D’Incao,\nand C. A. Regal, Quantifying Light-Assisted Collisions in\nOptical Tweezers across the Hyperfine Spectrum, Phys.\nRev. Lett. 134, 013202 (2025).\n[37] D.\nS.\nGr¨un,\nL.\nB.\nGiacomelli,\nA.\nTashchilina,\nR. Donofrio, F. Borchers, T. Bland, M. J. Mark, and\nF. Ferlaino, Light-assisted collisions in tweezer-trapped\nlanthanides, Phys. Rev. Res. 8, 023067 (2026).\n[38] T. Gr¨unzweig, A. Hilliard, M. McGovern, and M. Ander-\nsen, Near-deterministic preparation of a single atom in\nan optical microtrap, Nat. Phys. 6, 951 (2010).\n[39] B. J. Lester, N. Luick, A. M. Kaufman, C. M. Reynolds,\nand C. A. Regal, Rapid production of uniformly filled\narrays of neutral atoms, Phys. Rev. Lett. 115, 073003\n(2015).\n[40] M. O. Brown, T. Thiele, C. Kiehl, T.-W. Hsu, and\nC. A. Regal, Gray-Molasses Optical-Tweezer Loading:\nControlling Collisions for Scaling Atom-Array Assembly,\nPhys. Rev. X 9, 011057 (2019).\n[41] A. Jenkins, J. W. Lis, A. Senoo, W. F. McGrew, and\nA. M. Kaufman, Ytterbium Nuclear-Spin Qubits in an\nOptical Tweezer Array, Phys. Rev. X 12, 021027 (2022).\n[42] J. Zhu, C. Chen, L. Zhou, X. Xie, C. Jiang, Z. Ding,\nF. Wu, F. Yang, G. Wang, Q. Gong, P. Zhang, S. Zhang,\nand P. Peng, High-efficiency loading of 2,400 Ytterbium\natoms in optical tweezer arrays, arXiv:2512.19795.\n[43] M. T. DePue, C. McCormick, S. L. Winoto, S. Oliver,\nand D. S. Weiss, Unity Occupation of Sites in a 3D Op-\ntical Lattice, Phys. Rev. Lett. 82, 2262 (1999).\n[44] E.\nVetsch,\nS.\nT.\nDawkins,\nR.\nMitsch,\nD.\nReitz,\nP. Schneeweiss, and A. Rauschenbeutel, Nanofiber-Based\nOptical Trapping of Cold Neutral Atoms, IEEE J. Sel.\nTop. Quantum Electron. 18, 1763 (2012).\n[45] M. Saffman and T. G. Walker, Creating single-atom and\nsingle-photon sources from entangled atomic ensembles,\nPhys. Rev. A 66, 065403 (2002).\n[46] M. Ebert, A. Gill, M. Gibbons, X. Zhang, M. Saffman,\nand T. G. Walker, Atomic Fock State Preparation Using\nRydberg Blockade, Phys. Rev. Lett. 112, 043602 (2014).\n"
+  },
+  {
+    "page": 11,
+    "bbox": [
+      552.1320190429688,
+      28.347885131835938,
+      562.0946655273438,
+      38.31048583984375
+    ],
+    "text": "11\n"
+  },
+  {
+    "page": 11,
+    "bbox": [
+      54.000030517578125,
+      55.02946472167969,
+      299.1609802246094,
+      356.89788818359375
+    ],
+    "text": "[47] M. Ebert, M. Kwon, T. G. Walker, and M. Saffman,\nCoherence and Rydberg Blockade of Atomic Ensemble\nQubits, Phys. Rev. Lett. 115, 093601 (2015).\n[48] A. Gaj, A. T. Krupp, J. B. Balewski, R. L¨ow, S. Hof-\nferberth, and T. Pfau, From molecular spectra to a den-\nsity shift in dense Rydberg gases, Nat. Commun. 5, 4546\n(2014).\n[49] A. Derevianko, P. K´om´ar, T. Topcu, R. M. Kroeze, and\nM. D. Lukin, Effects of molecular resonances on Rydberg\nblockade, Phys. Rev. A 92, 063419 (2015).\n[50] M. D. Lukin, M. Fleischhauer, R. Cote, L. M. Duan,\nD. Jaksch, J. I. Cirac, and P. Zoller, Dipole blockade and\nquantum information processing in mesoscopic atomic\nensembles, Phys. Rev. Lett. 87, 037901 (2001).\n[51] I. S. Madjarov, J. P. Covey, A. L. Shaw, J. Choi, A. Kale,\nA. Cooper, H. Pichler, V. Schkolnik, J. R. Williams, and\nM. Endres, High-fidelity entanglement and detection of\nalkaline-earth Rydberg atoms, Nat. Phys. 16, 857 (2020).\n[52] A. P. Burgers, S. Ma, S. Saskin, J. Wilson, M. A. Alarc´on,\nC. H. Greene, and J. D. Thompson, Controlling Rydberg\nExcitations Using Ion-Core Transitions in Alkaline-Earth\nAtom-Tweezer Arrays, PRX Quantum 3, 020326 (2022).\n[53] A. Cao, T. L. Yelin, W. J. Eckner, N. D. Oppong,\nand A. M. Kaufman, Autoionization-Enhanced Rydberg\nDressing by Fast Contaminant Removal, Phys. Rev. Lett.\n134, 133201 (2025).\n[54] T. Legrand, X. Wang, M. Simi´c, F. Pausewang, W. Alt,\nE. Uru˜nuela, M. T. Eiles, and S. Hofferberth, Reveal-\ning Electron-Ytterbium Interactions through Rydberg\n"
+  },
+  {
+    "page": 11,
+    "bbox": [
+      317.0140380859375,
+      55.02946472167969,
+      562.1824340820312,
+      346.4368896484375
+    ],
+    "text": "Molecular Spectroscopy, arXiv:2512.20609.\n[55] S. J. Evered, D. Bluvstein, M. Kalinowski, S. Ebadi,\nT. Manovitz, H. Zhou, S. H. Li, A. A. Geim, T. T.\nWang, N. Maskara, H. Levine, G. Semeghini, M. Greiner,\nV. Vuleti´c, and M. D. Lukin, High-fidelity parallel entan-\ngling gates on a neutral-atom quantum computer, Nature\n622, 268 (2023).\n[56] G. Liu, G. Bornet, D. Kurdak, M. Xiao, C. Li, B. Zhang,\nand J. D. Thompson, High-fidelity gates leveraging low-\nrank Hessian optimization, Manuscript in prep.\n[57] M. Schlagm¨uller, T. C. Liebisch, F. Engel, K. S. Klein-\nbach, F. B¨ottcher, U. Hermann, K. M. Westphal, A. Gaj,\nR. L¨ow, S. Hofferberth, T. Pfau, J. P´erez-R´ıos, and C. H.\nGreene, Ultracold Chemical Reactions of a Single Ry-\ndberg Atom in a Dense Gas, Phys. Rev. X 6, 031020\n(2016).\n[58] P. Geppert,\nM. Alth¨on,\nD. Fichtner, and H. Ott,\nDiffusive-like redistribution in state-changing collisions\nbetween Rydberg atoms and ground state atoms, Nat.\nCommun. 12, 3900 (2021).\n[59] R. M. Potvliege and C. S. Adams, Photo-ionization in far-\noff-resonance optical lattices, New J. Phys. 8, 163 (2006).\n[60] P. Pillet, W. W. Smith, R. Kachru, N. H. Tran, and T. F.\nGallagher, Microwave Ionization of Na Rydberg Levels,\nPhys. Rev. Lett. 50, 1042 (1983).\n[61] T. F. Gallagher, L. M. Humphrey, W. E. Cooke, R. M.\nHill, and S. A. Edelstein, Field ionization of highly ex-\ncited states of sodium, Phys. Rev. A 16, 1098 (1977).\n"
+  }
+]

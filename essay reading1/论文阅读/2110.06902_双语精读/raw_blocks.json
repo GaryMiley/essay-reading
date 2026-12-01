@@ -1,0 +1,2032 @@
+[
+  {
+    "page": 1,
+    "bbox": [
+      67.6628646850586,
+      54.83614730834961,
+      544.5767822265625,
+      80.76254272460938
+    ],
+    "text": "Controlling Rydberg excitations using ion core transitions in alkaline earth atom\ntweezer arrays\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      152.12355041503906,
+      90.58941650390625,
+      459.88397216796875,
+      117.65821075439453
+    ],
+    "text": "Alex P. Burgers,1 Shuo Ma,1, 2 Sam Saskin,1, 2 Jack Wilson,1 Miguel\nA. Alarc´on,3, 4 Chris H. Greene,3, 4 and JeﬀD. Thompson1, ∗\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      89.85830688476562,
+      120.29820251464844,
+      522.160888671875,
+      162.73191833496094
+    ],
+    "text": "1Princeton University, Department of Electrical and Computer Engineering, Princeton, New Jersey 08544\n2Princeton University, Department of Physics, Princeton, New Jersey 08544\n3Purdue University, Department of Physics and Astronomy, West Lafayette, Indiana 47907\n4Purdue University, Purdue Quantum Science and Engineering Institute, West Lafayette, Indiana 47907\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      106.65319061279297,
+      171.20452880859375,
+      505.4240417480469,
+      296.8819580078125
+    ],
+    "text": "Scalable, local control over gate operations is an outstanding challenge in the ﬁeld of quantum\ncomputing and programmable quantum simulation with Rydberg atom arrays. One approach is\nto use a global ﬁeld to excite atoms to the Rydberg state, and tune individual atoms in and out\nof resonance via local light shifts. In this work, we point out that photon scattering errors from\nlight shifts can be signiﬁcantly reduced if the light shift is applied to the Rydberg state instead\nof the ground state, which can be realized in Rydberg states of alkaline earth atoms using optical\ntransitions in the ion core. As a proof-of-concept, we experimentally demonstrate global control of\nRydberg excitations in a Yb optical tweezer array via light shifts induced by a laser tuned near the\nYb+ 6s →6p1/2 transition. We also perform detailed spectroscopy of the induced light shift and\nscattering rates of the 6sns 3S1 Rydberg states and reveal the existence of satellite lines where losses\nfrom autoionization are strongly suppressed. This work can be readily extended to implement local\ngate operations in Rydberg atom arrays.\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      53.88139724731445,
+      318.8106994628906,
+      297.0830993652344,
+      448.3860778808594
+    ],
+    "text": "Neutral\natoms\ntrapped\nin\nreconﬁgurable\noptical\ntweezer arrays are a leading platform for quantum com-\nputation and quantum simulation.\nKey features of\nthis approach are bottom-up control aﬀorded by optical\ntweezer technology [1–3] and strong, controllable inter-\nactions via Rydberg excitations [4, 5]. In recent years,\nthis platform has been used to microscopically probe the\nproperties and dynamics of quantum phase transitions\n[6–9], to generate and probe large-scale entangled states\n[10, 11], and implement high-ﬁdelity gate operations in\nmulti-qubit arrays [12–14].\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      53.88139724731445,
+      453.9800720214844,
+      297.073486328125,
+      583.5554809570312
+    ],
+    "text": "An outstanding challenge in the ﬁeld of Rydberg atom\narrays is scalable, local addressing of gate operations, es-\npecially for multi-qubit gates involving excitation to the\nRydberg state. Generating rapidly switchable, reconﬁg-\nurable and focused Rydberg excitation beams across an\natomic array is demanding for optical modulators, as the\nintensity, pointing and frequency of these beams must be\ntightly regulated [15]. This challenge is exacerbated for\nthe wavelengths needed for single-photon Rydberg exci-\ntation (near or below 300 nm [14, 16, 17]), for which very\nfew optical materials are transparent.\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      53.88139724731445,
+      589.1495361328125,
+      297.0831298828125,
+      742.646240234375
+    ],
+    "text": "An alternative approach is to apply local light shifts\nusing non-resonant control beams, to tune the ground to\nRydberg (|g⟩→|r⟩) transition on individual sites out of\nresonance with a global Rydberg excitation beam (Fig.\n1a). In addition to relaxing the stability requirements for\nthe addressing beam, this approach also readily scales to\nparallel gate implementation [12], an important consid-\neration for fault-tolerant quantum computing [18]. Local\ncontrol with light shifts has been demonstrated with Ry-\ndberg tweezer arrays [10, 19, 20], and with microwave\ntransitions in optical lattices [21, 22].\nIn the partic-\nular case of implementing Rydberg blockade gates on\nqubits encoded in hyperﬁne atomic levels, the local light\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      314.97003173828125,
+      318.81048583984375,
+      558.161865234375,
+      739.2569580078125
+    ],
+    "text": "shift determines which atoms participate in the gate, and\nwhich are spectators [19]. To avoid spurious interactions\nwith spectator atoms, the magnitude of the light shift\nmust be much larger than the global Rydberg Rabi fre-\nquency. At the same time, photon scattering from lo-\ncal addressing beams must be suppressed to avoid gate\nerrors. Consequently, to achieve high-ﬁdelity operation\nthese conditions must be balanced, requiring both a large\ndetuning and large intensity of the control beam.\nIn this Letter, we point out that the scattering error\ncan be signiﬁcantly reduced if the control beam only cou-\nples to the Rydberg state, |r⟩(Fig. 1b). In this case, the\nscattering errors occur primarily from |r⟩, but the pop-\nulation of this state is suppressed for atoms illuminated\nby the control beam, which remain in the ground state.\nAs a consequence, the control beam can be operated at\nmuch smaller detunings and lower powers.\nUnfortunately, in alkali atoms such as Rb and Cs,\nthere are no strong optical transitions connected to |r⟩.\nIn alkaline earth atoms (AEAs) with two valence elec-\ntrons, the situation is diﬀerent: the Rydberg electron\norbits an optically active ion core, which has strong, al-\nlowed transitions. The far oﬀ-resonance polarizability of\nthese transitions has been used for trapping Yb [23] and\nSr [24] Rydberg atoms, while the short lifetime (via au-\ntoionization decay) of core excited states has been used\nfor eﬃcient state detection in Sr atomic gases [25] and\ntweezer arrays [14].\nIn this work, we explore the use of these ion core tran-\nsitions to control Rydberg excitations in Yb (Fig. 1).\nWe ﬁrst quantify the control ﬁeld intensity Ic needed to\nrealize locally addressed operations with an error rate ϵ\nby shifting the ground states or the Rydberg states, and\nﬁnd that scaling is improved from Ic ∝1/ϵ3 to Ic ∝1/ϵ2\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      314.9700622558594,
+      732.6787719726562,
+      558.1219482421875,
+      742.6460571289062
+    ],
+    "text": "in the latter case. We then experimentally demonstrate\n"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      10.801143646240234,
+      205.51031494140625,
+      37.493682861328125,
+      575.083984375
+    ],
+    "text": "arXiv:2110.06902v1  [quant-ph]  13 Oct 2021\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      553.1349487304688,
+      30.416139602661133,
+      558.1185913085938,
+      40.3834228515625
+    ],
+    "text": "2\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      53.88138198852539,
+      187.4159393310547,
+      558.208740234375,
+      303.1199035644531
+    ],
+    "text": "FIG. 1. (a) In the conventional approach to local control with light shifts, the |g⟩→|r⟩transition is detuned via a shift on |g⟩\ngenerated by driving the |g⟩→|e⟩transition, using a control ﬁeld with Rabi frequency Ωc and detuning ∆. |e⟩is an excited\nstate with linewidth Γ. A second ground state\n\f\fg′\u000b\nused to encode a qubit will typically also experience a light shift. (b) In\nthe approach presented here, the light shift is generated with a control ﬁeld tuned near a transition from |r⟩to another highly\nexcited state,\n\f\fr′\u000b\n, which leaves the ground states unshifted. (c) Levels in 174Yb relevant to this work: |g⟩= 1S0 is coupled\nto the Rydberg state |r⟩= 6sns 3S1 by a two-photon transition through 3P1 with intermediate detuning ∆T P = 40 MHz.\nThe control ﬁeld drives the 6sns →6p1/2ns transition. (d) Schematic of the experiment, indicating the propagation direction\nand polarization of the driving ﬁelds shown in (c). The Rydberg and control beams are focused to approximately 15 µm\n1/e2 radius at the position of the atoms. (e) Rabi oscillations between |g⟩and |r⟩(black) are suppressed by the addition of\nincreasing control beam intensities (black to blue: Ic = 0, 15, 90, 600 W/cm2). The solid lines show the result of a numerical\nsimulation.\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      53.881473541259766,
+      325.2967834472656,
+      297.0830993652344,
+      574.4802856445312
+    ],
+    "text": "control of Rydberg excitations in an optical tweezer ar-\nray of 174Yb atoms [23, 26] using a light shift induced\non the Rydberg state by a control beam tuned near the\n369 nm 6s →6p1/2 transition in the Yb+ ion core. We\ninvestigate the inﬂuence of the control beam on the 6sns\n3S1 Rydberg states in detail, and ﬁnd that, near reso-\nnance, the light shift and autoionization scattering rate\ncan be described by a two-level system model, consistent\nwith the isolated core electron (ICE) approximation for\ndoubly excited Rydberg states [27].\nWe then use the\nglobal control beam to switch on and oﬀthe excita-\ntion of both single atoms and high-ﬁdelity Bell states\n(F > 0.948(12)) in a dimerized array, using a control\nbeam intensity equivalent to only 1.3 µW in a diﬀraction-\nlimited spot. Lastly, we observe that for larger control\nbeam detunings (comparable to the spacing between Ry-\ndberg levels), satellite features called “shake-up” lines\n[28] appear, giving rise to an additional suppression of\nthe scattering rate without altering the light shift. We\ndemonstrate an additional reduction in scattering errors\nfrom the control beam at these special detunings.\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      53.88148880004883,
+      581.815185546875,
+      297.0817565917969,
+      723.3502807617188
+    ],
+    "text": "These\nproof-of-concept\nexperiments\ndemonstrate\nglobal control over Rydberg excitations from |g⟩→|r⟩\nand can be readily extended to locally controlled quan-\ntum gate operations.\nThis extension requires two ad-\nditional steps: focusing the 369 nm light down to sin-\ngle sites, and introducing a second stable level |g′⟩to\ndeﬁne a qubit.\nThis could be the 3P0 clock state in\n174Yb, or an additional hyperﬁne state in an odd iso-\ntope such as 171Yb. The latter approach has the advan-\ntage that the diﬀerential light shift on the qubit levels is\nextremely small, further relaxing the intensity stability\nrequirements for the control beam.\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      63.849178314208984,
+      730.6851196289062,
+      297.04376220703125,
+      740.6524047851562
+    ],
+    "text": "We ﬁrst establish the theoretical scaling of the ad-\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      314.9700622558594,
+      325.2976379394531,
+      558.1619873046875,
+      586.440673828125
+    ],
+    "text": "dressing ﬁdelity with the intensity of the control light.\nWe consider the following scenario: given a regular array\nof atoms with qubits encoded in hyperﬁne ground states\n(Fig. 1a), we wish to apply an entangling Rydberg block-\nade gate using a global Rydberg beam [12, 29] (with Rabi\nfrequency Ωr) to a sparse subset of nearest-neighbor\nqubit pairs, while realizing no operation (up to single-\nqubit phases) on the remaining, spectator qubits. Given\na control beam that shifts the state |g⟩in the specta-\ntor atoms relative to |r⟩by an amount ∆LS = Ω2\nc/(4∆),\nand induces a scattering rate ΓLS = ΓΩ2\nc/(4∆2) [30] (see\nFig. 1a for variable deﬁnitions), there are two dominant\nerrors. The ﬁrst is the probability for a spectator atom\nto be excited oﬀ-resonantly to |r⟩, Pr ∝(Ωr/∆LS)2, and\nthereby blockade the intended gate, which results in an\nerror probability ϵrot ∝Pr.\nThe second is a photon\nscattering error in the spectator atom, with a probabil-\nity ϵsc ∝ΓLStg (tg ∝2π/Ωr is the gate duration). We\nnote that the former error is improved with larger con-\ntrol ﬁeld intensity, while the latter gets worse, resulting\nin a minimum total error that can only be reduced by\nincreasing ∆.\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      314.969970703125,
+      593.7755126953125,
+      558.1565551757812,
+      696.0406494140625
+    ],
+    "text": "There is also an intrinsic gate error on the qubits par-\nticipating in the gate, resulting from the ﬁnite lifetime\nof the Rydberg state, ϵ ∝tgΓr = 2πΓr/Ωr, where Γr\nis the decay rate of |r⟩. A natural condition is that the\naddressing errors should be comparable to the intrinsic\nerror, ϵrot + ϵsc = ϵ, and the minimum detuning and\ncontrol intensity needed to realize this are ˜∆∝Γ/ϵ3/2,\nand ˜Ic ∝|˜Ωc|2 ∝ΓΓr/ϵ3.\n"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      314.9700012207031,
+      694.5537719726562,
+      558.1472778320312,
+      747.7289428710938
+    ],
+    "text": "If the light shift is applied on the state |r⟩by coupling\nto another state |r′⟩(Fig. 1b), the spectator qubit error\nprobability ϵrot is the same, but now the scattering error\nis strongly suppressed, since only the |r⟩state experi-\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      553.1349487304688,
+      30.416139602661133,
+      558.1185913085938,
+      40.3834228515625
+    ],
+    "text": "3\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      53.88132095336914,
+      56.08211898803711,
+      297.0821838378906,
+      740.65234375
+    ],
+    "text": "ences loss. In this case, ϵsc ∝ΓLStgPr, with Pr ∝ϵrot\nas before. Since ϵrot ∝Ω−4\nc\nand ΓLS ∝Ω−2\nc , both er-\nrors now decrease monotonically with increasing control\npower. The condition ϵrot +ϵsc = ϵ can be satisﬁed with\n˜∆∝Γ/√ϵ, and ˜Ic ∝|˜Ωc|2 ∝ΓΓr/ϵ2.\nWe now turn to an experimental demonstration of con-\ntrolling Rydberg excitations by shifting |r⟩using an ion\ncore transition.\nOur experiment begins by creating a\n1D, defect-free array [2, 3] of 10 174Yb atoms in the 1S0\nground state |g⟩. This state is coupled to the 6s75s 3S1\n(mJ = +1) Rydberg state |r⟩in a two-photon process\nvia the 3P1 state (Fig. 1c), with an intermediate state\ndetuning of ∆T P = 40 MHz and two-photon Rabi fre-\nquency Ωr = 2π × 0.7 MHz. The 369 nm control beam\nwith intensity Ic is co-propagating with the Rydberg\nlasers, and is stabilized near the |r⟩→|r′⟩transition\nusing a wavemeter with 60 MHz accuracy. At the end of\nthe experiment, any population in |r⟩is removed using\na second pulse of the 369 nm beam, at full power, before\ndetecting the remaining atoms in |g⟩[14]. Without this\npulse, approximately 20% of atoms in |r⟩return to |g⟩\nbefore detection as they are trapped [23].\nThe essential result is illustrated in Fig. 1e. With the\ncontrol beam turned oﬀ, we observe Rabi oscillations\nbetween |g⟩and |r⟩with a high visibility. Applying the\ncontrol beam with successively higher intensities, these\noscillations become damped and eventually cease, with\nthe atoms remaining in the initial state |g⟩. The control\nlight is detuned by ∆= −5 GHz from the |r⟩→|r′⟩\ntransition. They decay from |r′⟩is predominantly via\nautoionization, which leads to atom loss. Therefore, the\nhigh survival probability in |g⟩directly illustrates that\nthe rate of these scattering events is small.\nWe note\nthat only modest control beam power is required: the\nhighest Ic, 600 W/cm2, is equivalent to only 1.3 µW in\na diﬀraction-limited spot with w0 = λ.\nTo better understand and quantitatively model the\nproperties of the |r⟩→|r′⟩transition, we measure the\nlight shift and scattering rate of |r⟩in the presence of\nthe 369 nm control beam with variable detuning from\nthe Yb+ resonance at f+ = 811.29150(40) THz (Fig.\n2a) [31].\nThe light shift, ∆LS, is extracted from the\nresonance shift of the |g⟩→|r⟩transition, while the\nscattering rate, ΓLS, is measured from the lifetime of\n|r⟩[23], assuming that most scattering events result in\nautoionization of the atom. These measurements have\nbeen performed over a range of powers, with linear scal-\ning observed in all cases.\nThe data is well-described by a two-level system\nmodel, ∆LS = Ω2\nc∆/(4∆2 +Γ2) and ΓLS = ΓΩ2\nc/(4∆2 +\nΓ2) [32]. From a ﬁt to the scattering rate, ΓLS, we ex-\ntract the parameters ∆= f−(f++∆+), Γ = 2π×0.92(3)\nGHz and a dipole moment d = ℏΩc/Ec = 1.46(2)ea0\n(where Ec is the electric ﬁeld strength of the control\nbeam). The transition is centered at a frequency ∆+ =\n−0.73(7) GHz below the Yb+ transition frequency. The\ndipole moment is also consistent with that of the bare\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      371.8294372558594,
+      181.44044494628906,
+      521.935791015625,
+      192.56179809570312
+    ],
+    "text": "10\n5\n0\n5\n10\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      370.4065246582031,
+      188.9673614501953,
+      490.9983825683594,
+      202.59896850585938
+    ],
+    "text": "Detuning from Yb +  resonance [GHz]\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      337.3108825683594,
+      172.57418823242188,
+      341.48138427734375,
+      183.69554138183594
+    ],
+    "text": "0\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      337.3108825683594,
+      153.7481231689453,
+      341.48138427734375,
+      164.86947631835938
+    ],
+    "text": "2\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      337.3108825683594,
+      134.92205810546875,
+      341.48138427734375,
+      146.0434112548828
+    ],
+    "text": "4\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      337.3108825683594,
+      116.09601593017578,
+      341.48138427734375,
+      127.21736907958984
+    ],
+    "text": "6\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      337.3108825683594,
+      97.26996612548828,
+      341.48138427734375,
+      108.39131927490234
+    ],
+    "text": "8\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      333.13568115234375,
+      78.44388580322266,
+      341.4766845703125,
+      89.56523895263672
+    ],
+    "text": "10\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      319.40728759765625,
+      82.63088989257812,
+      330.6133117675781,
+      172.81826782226562
+    ],
+    "text": "Scatt. rate [ s\n1(W/cm2)\n1]\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      320.8717041015625,
+      55.858524322509766,
+      332.2897644042969,
+      69.76021575927734
+    ],
+    "text": "(a)\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      363.2084045410156,
+      271.8157653808594,
+      415.9907531738281,
+      292.51702880859375
+    ],
+    "text": "50\n60\n70\nn *\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      337.3108825683594,
+      250.8275604248047,
+      341.48138427734375,
+      261.94891357421875
+    ],
+    "text": "1\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      337.3108825683594,
+      219.40708923339844,
+      341.48138427734375,
+      246.2386932373047
+    ],
+    "text": "2\n3\n4\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      323.55194091796875,
+      232.94532775878906,
+      334.67327880859375,
+      253.599609375
+    ],
+    "text": " [GHz]\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      331.13592529296875,
+      205.704833984375,
+      342.7343444824219,
+      219.6065216064453
+    ],
+    "text": "(b)\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      460.04083251953125,
+      271.8157653808594,
+      512.8231811523438,
+      292.51702880859375
+    ],
+    "text": "50\n60\n70\nn *\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      520.6388549804688,
+      243.27987670898438,
+      524.8093872070312,
+      254.40122985839844
+    ],
+    "text": "1\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      520.6388549804688,
+      216.4999237060547,
+      524.8093872070312,
+      241.01126098632812
+    ],
+    "text": "2\n3\n4\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      525.0151977539062,
+      227.5553436279297,
+      537.21240234375,
+      262.99066162109375
+    ],
+    "text": "|\n+ | [GHz]\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      427.96832275390625,
+      204.15493774414062,
+      438.8700256347656,
+      218.05662536621094
+    ],
+    "text": "(c)\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      526.1332397460938,
+      158.20755004882812,
+      540.7300415039062,
+      169.3289031982422
+    ],
+    "text": "0.10\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      526.1332397460938,
+      139.9698028564453,
+      540.7300415039062,
+      151.09115600585938
+    ],
+    "text": "0.05\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      520.6388549804688,
+      121.73206329345703,
+      535.2356567382812,
+      132.85340881347656
+    ],
+    "text": "0.00\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      520.6388549804688,
+      103.49431610107422,
+      535.2356567382812,
+      114.61566925048828
+    ],
+    "text": "0.05\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      520.6388549804688,
+      85.2565689086914,
+      535.2356567382812,
+      96.37792205810547
+    ],
+    "text": "0.10\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      541.7722778320312,
+      93.85530090332031,
+      552.978271484375,
+      156.79425048828125
+    ],
+    "text": "LS [MHz (W/cm2)\n1]\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      314.97003173828125,
+      310.400390625,
+      558.1633911132812,
+      390.5820617675781
+    ],
+    "text": "FIG. 2.\n(a) ∆LS (red) and ΓLS (blue) for the 6s75s 3S1\nstate, as a function of the control beam detuning from the\nYb+ 6s →6p1/2 transition frequency, f+. The lines are ﬁts\nto the expressions in the text. (b) The extracted linewidth, Γ\nand (c) center frequency oﬀset ∆+ as a function of n∗= n−δ\nwith δ = 4.439 [23]. A ﬁt to (n∗)−3 is included from which\nwe extract the following: Γ(n∗) = 2π × 2.9 × 1014 s−1/n∗3\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      314.9700927734375,
+      381.4171447753906,
+      456.00970458984375,
+      401.0479736328125
+    ],
+    "text": "and |∆+(n∗)| = 2.2 × 1014 Hz/n∗3.\n"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      314.969970703125,
+      420.3112487792969,
+      558.1619262695312,
+      740.6522827148438
+    ],
+    "text": "Yb+ 6p1/2 transition [33], taking into account a Clebsch-\nGordan coeﬃcient for the σ+/−polarization of the laser.\nThe same model describes the light shift ∆LS, although\nthe magnitude of the light shift is approximately 30%\nsmaller than would be predicted from the parameters\nabove. We have repeated these measurements at n = 50\nand 65 to understand the scaling properties of these pa-\nrameters. Both |∆+| and Γ scale as 1/n∗3 as expected\n(Fig. 2b and c) [28].\nWe now study the eﬀectiveness of the control beam\nat modulating Rydberg excitation induced by Ωr in the\ncase of isolated, non-interacting atoms (Fig.\n3a).\nTo\ndo this, we apply Ωr for a time tg = π/Ωr ≈700 ns\n(π-pulse), while varying the control beam intensity Ic.\nThe control beam detuning is ﬁxed at ∆= −5 GHz.\nIn this experiment, the atoms are spaced by d = 21 µm,\nsuch that the van der Waals interaction is negligible com-\npared to Ωr. In the absence of the control beam, around\n97% of the ground state population is transferred to |r⟩,\nlimited by residual technical noise, Doppler shifts and\nphoton scattering.\nHowever, at the maximum Ic, the\nRydberg excitation is suppressed and the atoms remain\nin |g⟩with 98.7(2)% probability. The data is in excellent\nagreement with a numerical simulation based on param-\neters extracted from Fig. 2a [34].\nNext, we demonstrate control over coherent excita-\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      553.1349487304688,
+      30.416139602661133,
+      558.1185913085938,
+      40.3834228515625
+    ],
+    "text": "4\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      145.42404174804688,
+      289.9390563964844,
+      165.92898559570312
+    ],
+    "text": "10\n2\n10\n1\n100\n101\n102\n103\n0.0\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      129.93899536132812,
+      95.39142608642578,
+      141.4180450439453
+    ],
+    "text": "0.2\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      114.4539566040039,
+      95.39142608642578,
+      125.93299102783203
+    ],
+    "text": "0.4\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      98.96891021728516,
+      95.39142608642578,
+      110.44794464111328
+    ],
+    "text": "0.6\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      83.4838638305664,
+      95.39142608642578,
+      94.96289825439453
+    ],
+    "text": "0.8\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      67.9988021850586,
+      95.39142608642578,
+      79.47783660888672
+    ],
+    "text": "1.0\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      71.48589324951172,
+      81.80561065673828,
+      82.96492767333984,
+      143.19410705566406
+    ],
+    "text": "Ground state pop.\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      111.97268676757812,
+      254.64088439941406,
+      289.9390563964844,
+      266.2720947265625
+    ],
+    "text": "10\n2\n10\n1\n100\n101\n102\n103\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      175.01571655273438,
+      266.2726135253906,
+      209.7846221923828,
+      277.8390197753906
+    ],
+    "text": "Ic [W/cm2]\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      245.76718139648438,
+      95.39142608642578,
+      257.2462158203125
+    ],
+    "text": "0.0\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      230.28213500976562,
+      95.39142608642578,
+      241.76116943359375
+    ],
+    "text": "0.2\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      214.79708862304688,
+      95.39142608642578,
+      226.276123046875
+    ],
+    "text": "0.4\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      199.31204223632812,
+      95.39142608642578,
+      210.79107666015625
+    ],
+    "text": "0.6\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      183.82699584960938,
+      95.39142608642578,
+      195.3060302734375
+    ],
+    "text": "0.8\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      84.62982177734375,
+      168.34194946289062,
+      95.39142608642578,
+      179.82098388671875
+    ],
+    "text": "1.0\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      71.48589324951172,
+      200.4988250732422,
+      82.96492767333984,
+      225.15574645996094
+    ],
+    "text": "Fidelity\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      59.97285079956055,
+      56.33225631713867,
+      70.57962036132812,
+      69.24617004394531
+    ],
+    "text": "(a)\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      59.97285079956055,
+      156.98509216308594,
+      70.74713897705078,
+      169.8990020751953
+    ],
+    "text": "(b)\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      138.8172607421875,
+      204.26492309570312,
+      145.5851593017578,
+      211.8282470703125
+    ],
+    "text": "gg\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      143.45761108398438,
+      215.4519805908203,
+      146.58421325683594,
+      221.77980041503906
+    ],
+    "text": "+\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      53.88136672973633,
+      292.8985290527344,
+      297.0843811035156,
+      444.5163879394531
+    ],
+    "text": "FIG. 3.\n(a) Probability to ﬁnd an atom in |g⟩after an\nattempted π pulse to |r⟩, for varying control intensities Ic\nwith ∆= −5 GHz. At high intensities, the population trans-\nfer is strongly suppressed and 98.7(2)% of the atoms remain\nin |g⟩.\n(b) Final state ﬁdelity with\n\f\fφ+\u000b\n(red points: ex-\nperimental lower bound) and |gg⟩(blue) after a π pulse in\na dimerized array with a strong intra-dimer Rydberg block-\nade. The control beam switches the ﬁnal state from having\n> 0.948(12) ﬁdelity with\n\f\fφ+\u000b\n, to 0.978(3) ﬁdelity with |gg⟩.\nThe curves show simulations of the same quantities using pa-\nrameters from Fig. 2a and adding phenomenological dephas-\ning and detection errors. The green curve shows the exact\nﬁdelity Fφ+, while the red curve shows the experimentally\nmeasurable lower bound on Fφ+.\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      53.88139724731445,
+      466.1838073730469,
+      297.05316162109375,
+      513.5286254882812
+    ],
+    "text": "tions in the Rydberg blockade regime using a dimerized\narray (Fig. 3b). The intra-dimer spacing is 3.15 µm, for\nwhich we estimate a blockade strength V ≫100 MHz\n[35].\nWe apply Ωr for a time tg = π/(\n√\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      53.88136672973633,
+      501.8165588378906,
+      297.0612487792969,
+      543.031005859375
+    ],
+    "text": "2Ωr) ≈500\nns, which drives a π pulse on the blockaded transition\n|gg⟩→\n\f\fφ+\u000b\n= (|gr⟩+ |rg⟩)/\n√\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      53.88138198852539,
+      525.9869384765625,
+      297.0831298828125,
+      740.6524658203125
+    ],
+    "text": "2.\nWhen Ic is small,\nwe extract a lower bound of the state ﬁdelity (with re-\nspect to the Bell state\n\f\fφ+\u000b\n) of Fφ+ > 0.948(12), based\non a lower bound on the state purity after a 2tg pulse\n[14, 34]. However, at the maximum Ic, the oscillations\nare highly suppressed and the ﬁdelity with the starting\nstate is Fgg = 0.978(3).\nLastly, we study the the scattering rate and light\nshift over a broader range of control beam detunings.\nNear the transition to other Rydberg states, such as\n6s75s →6p1/274s (∆≈−19 GHz below the transition\nto 6p1/275s), the scattering rate shows sharp, Fano-like\nfeatures (Fig. 4a) known as “shake-up” resonances [28].\nThese features can be reproduced with a MQDT model\n[34], and arise from zeros in the overlap integral of the\nRydberg electron wavefunction in the initial and ﬁnal\nstates [36]. Experimentally, we observe a dip in the scat-\ntering rate that is a factor of 34 below the value predicted\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      362.2286682128906,
+      173.6953125,
+      509.6942138671875,
+      193.51596069335938
+    ],
+    "text": "40\n30\n20\n10\n0\n [GHz]\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      331.56683349609375,
+      162.8042449951172,
+      346.0577392578125,
+      173.507080078125
+    ],
+    "text": "10\n4\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      331.56683349609375,
+      143.0850372314453,
+      346.0577392578125,
+      153.78787231445312
+    ],
+    "text": "10\n3\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      331.56683349609375,
+      123.30587768554688,
+      346.0577392578125,
+      134.0087127685547
+    ],
+    "text": "10\n2\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      331.56683349609375,
+      103.46680450439453,
+      346.0577392578125,
+      114.16962432861328
+    ],
+    "text": "10\n1\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      334.69830322265625,
+      83.74759674072266,
+      345.515869140625,
+      94.4504165649414
+    ],
+    "text": "100\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      334.69830322265625,
+      63.908546447753906,
+      345.515869140625,
+      74.61136627197266
+    ],
+    "text": "101\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      318.4549255371094,
+      78.80583190917969,
+      329.15777587890625,
+      164.94337463378906
+    ],
+    "text": "Scatt. rate [ s\n1(W/cm2)\n1]\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      370.7981872558594,
+      72.0000228881836,
+      462.4796142578125,
+      82.70759582519531
+    ],
+    "text": "n = 74\nn = 73\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      355.1300354003906,
+      310.0000915527344,
+      517.9642944335938,
+      329.82073974609375
+    ],
+    "text": "0\n1\n2\n3\n4\n5\nPulse duration [ s]\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      332.4842529296875,
+      295.64300537109375,
+      346.4255676269531,
+      306.26495361328125
+    ],
+    "text": "0.80\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      332.4842529296875,
+      272.54833984375,
+      346.4255676269531,
+      283.1702880859375
+    ],
+    "text": "0.85\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      332.4842529296875,
+      249.45362854003906,
+      346.4255676269531,
+      260.0755920410156
+    ],
+    "text": "0.90\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      332.4842529296875,
+      226.3589630126953,
+      346.4255676269531,
+      236.98092651367188
+    ],
+    "text": "0.95\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      332.4842529296875,
+      203.26429748535156,
+      346.4255676269531,
+      213.88626098632812
+    ],
+    "text": "1.00\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      320.32171630859375,
+      229.40972900390625,
+      330.94366455078125,
+      286.2146301269531
+    ],
+    "text": "Ground state pop.\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      322.17669677734375,
+      55.76758575439453,
+      333.08203125,
+      69.04502868652344
+    ],
+    "text": "(a)\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      322.17669677734375,
+      185.09776306152344,
+      333.2542724609375,
+      198.3751983642578
+    ],
+    "text": "(b)\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      526.657470703125,
+      162.8042449951172,
+      541.1483764648438,
+      173.507080078125
+    ],
+    "text": "10\n5\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      526.657470703125,
+      143.0251007080078,
+      541.1483764648438,
+      153.72793579101562
+    ],
+    "text": "10\n4\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      526.657470703125,
+      123.30587768554688,
+      541.1483764648438,
+      134.0087127685547
+    ],
+    "text": "10\n3\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      526.657470703125,
+      103.52674102783203,
+      541.1483764648438,
+      114.22956085205078
+    ],
+    "text": "10\n2\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      526.657470703125,
+      83.68766021728516,
+      541.1483764648438,
+      94.3904800415039
+    ],
+    "text": "10\n1\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      526.657470703125,
+      63.968482971191406,
+      537.4750366210938,
+      74.67130279541016
+    ],
+    "text": "100\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      542.51171875,
+      87.26323699951172,
+      553.2144775390625,
+      155.9403839111328
+    ],
+    "text": "|\nLS| [MHz (W/cm2)\n1]\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      452.2178649902344,
+      289.6043395996094,
+      483.927978515625,
+      306.97186279296875
+    ],
+    "text": "20.0\n17.5\n [GHz]\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      427.8140869140625,
+      279.94525146484375,
+      440.0126953125,
+      289.23944091796875
+    ],
+    "text": "0.00\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      427.8140869140625,
+      260.5870666503906,
+      440.0126953125,
+      269.8812561035156
+    ],
+    "text": "0.02\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      416.7880554199219,
+      249.9832000732422,
+      426.0822448730469,
+      297.0022277832031
+    ],
+    "text": "decay rate [1/us]\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      314.97003173828125,
+      342.76959228515625,
+      558.18115234375,
+      479.6445007324219
+    ],
+    "text": "FIG. 4. (a) |∆LS| (red) and ΓLS (blue) for the 6s75s 3S1\nstate, as in Fig. 2 but over a broader range of detunings with\na ﬁt of ΓLS (blue dashed line) and a MQDT model (purple\nline) of the autoionization spectrum described in the supple-\nmentary information [34]. The positions of the 6p1/2ns states\n(black lines) and the detuning that minimizes the scattering\nrate ∆min = −18.7 GHz (green star) are indicated. (b) Rabi\noscillations to |r⟩(black, Ic = 0) are strongly suppressed by\napplying the control ﬁeld at detunings near ∆min [colors cor-\nrespond to starred points in panel (a)] and show good agree-\nment with simulation (solid lines). We ﬁnd that population\ndecay (inset) from autoionization is suppressed to within our\nexperimental resolution when ∆= ∆min.\n"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      314.9700927734375,
+      503.373291015625,
+      558.161865234375,
+      740.65234375
+    ],
+    "text": "by the two-level model for ΓLS.\nImportantly, the light shift does not show any irreg-\nular behavior near the shake-up resonance. Therefore,\noperating the control laser at a detuning corresponding\nto the scattering minimum (∆min) is beneﬁcial, reducing\nϵsc or allowing the same total addressing error ϵrot+ϵsc to\nbe realized with less power. We experimentally demon-\nstrate the reduction in ϵsc by simultaneously applying Ωr\nand the control light for a long duration (t ≈7π/Ωr), at\nthree detunings near ∆min (Fig. 4b). The light shift\n(∆LS ≈5.8 −4.6 MHz) suppresses coherent oscillations\nto ∼1% for each detuning. However, there is gradual\npopulation loss from ϵsc that is linear in ΓLS, and we\nﬁnd that this loss vanishes, within our experimental res-\nolution at ∆min.\nThe behavior agrees with a master\nequation simulation, where the shake-up resonance is in-\ncorporated as a reduction in Γ to match the experimen-\ntally measured ΓLS at each of the starred detunings in\nFig. 4a.\nIn conclusion, we have demonstrated that a light shift\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      553.1349487304688,
+      30.416139602661133,
+      558.1185913085938,
+      40.3834228515625
+    ],
+    "text": "5\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      53.881351470947266,
+      56.331298828125,
+      297.0730895996094,
+      233.74945068359375
+    ],
+    "text": "of the Rydberg states using a core electron transition\ncan be used to control Rydberg excitations in an opti-\ncal tweezer array. In contrast to applying a light shift\non the ground state, shifting the Rydberg state has re-\nduced laser power requirements to achieve a given er-\nror rate from photon scattering or oﬀ-target excitation.\nThis demonstration was carried out with a global con-\ntrol laser, however, the main application of this result\nwill be with locally addressed control ﬁelds, and using\nthe 171Yb isotope with qubits encoded in the nuclear\nspin sublevels of the J = 0 1S0 or 3P0 states. The latter\napproach has the additional beneﬁt that the qubit states\nexperience negligible diﬀerential light shift from the con-\ntrol ﬁeld, signiﬁcantly relaxing the technical demands for\nlocal control.\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      53.881351470947266,
+      242.55902099609375,
+      297.093017578125,
+      336.2525634765625
+    ],
+    "text": "We acknowledge helpful conversations with Dolev\nBluvstein.\nA.P.B.,\nS.M.,\nS.S.,\nJ.W. and J.D.T.\nwere supported by ARO PECASE (W911NF-18-10215),\nONR (N00014-20-1-2426), DARPA ONISQ (W911NF-\n20-10021) and the Sloan Foundation. S.S. was addition-\nally supported by an ARO QuaGCR fellowship. M.A.A.\nand C. H. G. are supported in part by the AFOSR-\nMURI, grant number FA9550-20-1-0323.\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      53.88132095336914,
+      394.2486267089844,
+      297.11883544921875,
+      740.4032592773438
+    ],
+    "text": "∗jdthompson@princeton.edu\n[1] N. Schlosser, G. Reymond, I. Protsenko, and P. Grang-\nier, Nature 411, 1024 (2001).\n[2] M. Endres, H. Bernien, A. Keesling, H. Levine, E. R.\nAnschuetz,\nA. Krajenbrink,\nC. Senko,\nV. Vuletic,\nM. Greiner, and M. D. Lukin, Science 354, 3752 (2016).\n[3] D. Barredo, S. de L´es´eleuc, V. Lienhard, T. Lahaye, and\nA. Browaeys, Science 354, 1021 (2016).\n[4] M. D. Lukin, M. Fleischhauer, R. Cote, L. M. Duan,\nD. Jaksch, J. I. Cirac, and P. Zoller, Phys. Rev. Lett.\n87, 037901 (2001).\n[5] M. Saﬀman, T. G. Walker, and K. Mølmer, Rev. Mod.\nPhys. 82, 2313 (2010).\n[6] H. Bernien, S. Schwartz, A. Keesling, H. Levine, A. Om-\nran, H. Pichler, S. Choi, A. S. Zibrov, M. Endres,\nM. Greiner, V. Vuleti´c, and M. D. Lukin, Nature 551,\n579 (2017).\n[7] S. de L´es´eleuc, V. Lienhard, P. Scholl, D. Barredo,\nS. Weber, N. Lang, H. P. B¨uchler, T. Lahaye, and\nA. Browaeys, Science 365, 775 (2019).\n[8] P. Scholl, M. Schuler, H. J. Williams, A. A. Eberharter,\nD. Barredo, K.-N. Schymik, V. Lienhard, L.-P. Henry,\nT. C. Lang, T. Lahaye, A. M. L¨auchli, and A. Browaeys,\nNature 595, 233 (2021).\n[9] S. Ebadi, T. T. Wang, H. Levine, A. Keesling, G. Se-\nmeghini, A. Omran, D. Bluvstein, R. Samajdar, H. Pich-\nler, W. W. Ho, S. Choi, S. Sachdev, M. Greiner,\nV. Vuleti´c, and M. D. Lukin, Nature 595, 227 (2021).\n[10] A. Omran, H. Levine, A. Keesling, G. Semeghini, T. T.\nWang, S. Ebadi, H. Bernien, A. S. Zibrov, H. Pichler,\nS. Choi, J. Cui, M. Rossignolo, P. Rembold, S. Mon-\ntangero, T. Calarco, M. Endres, M. Greiner, V. Vuleti´c,\nand M. D. Lukin, Science 365, 570 (2019).\n"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      314.969970703125,
+      57.07880401611328,
+      558.2083129882812,
+      735.8541259765625
+    ],
+    "text": "[11] J. Choi, A. L. Shaw, I. S. Madjarov, X. Xie, J. P. Covey,\nJ. S. Cotler, D. K. Mark, H.-Y. Huang, A. Kale, H. Pich-\nler, F. G. S. L. Brand˜ao, S. Choi, and M. Endres, Emer-\ngent randomness and benchmarking from many-body\nquantum chaos (2021), arXiv:2103.03535 [quant-ph].\n[12] H. Levine, A. Keesling, G. Semeghini, A. Omran, T. T.\nWang, S. Ebadi, H. Bernien, M. Greiner, V. Vuleti´c,\nH. Pichler, and M. D. Lukin, Phys. Rev. Lett. 123,\n170503 (2019).\n[13] T. M. Graham, M. Kwon, B. Grinkemeyer, Z. Marra,\nX. Jiang, M. T. Lichtman, Y. Sun, M. Ebert, and\nM. Saﬀman, Phys. Rev. Lett. 123, 230501 (2019).\n[14] I. S. Madjarov, J. P. Covey, A. L. Shaw, J. Choi, A. Kale,\nA. Cooper, H. Pichler, V. Schkolnik, J. R. Williams, and\nM. Endres, Nature Physics 16, 857 (2020).\n[15] C. Monroe and J. Kim, Science 339, 1164 (2013).\n[16] P. Schauß, M. Cheneau, M. Endres, T. Fukuhara,\nS. Hild, A. Omran, T. Pohl, C. Gross, S. Kuhr, and\nI. Bloch, Nature 491, 87 (2012).\n[17] A. M. Hankin, Y.-Y. Jau, L. P. Parazzoli, C. W. Chou,\nD. J. Armstrong, A. J. Landahl, and G. W. Biedermann,\nPhys. Rev. A 89, 033416 (2014).\n[18] J. Preskill, Fault-tolerant quantum computation, in In-\ntroduction to Quantum Computation and Information\n(WORLD SCIENTIFIC, 1998) pp. 213–269.\n[19] H. Labuhn, S. Ravets, D. Barredo, L. B´eguin, F. No-\ngrette, T. Lahaye, and A. Browaeys, Phys. Rev. A 90,\n023415 (2014).\n[20] H.\nLevine,\nA.\nKeesling,\nA.\nOmran,\nH.\nBernien,\nS. Schwartz, A. S. Zibrov, M. Endres, M. Greiner,\nV. Vuleti´c, and M. D. Lukin, Phys. Rev. Lett. 121,\n123603 (2018).\n[21] C. Weitenberg, M. Endres, J. F. Sherson, M. Cheneau,\nP. Schauß, T. Fukuhara, I. Bloch, and S. Kuhr, Nature\n471, 319 (2011).\n[22] Y. Wang, X. Zhang, T. A. Corcovilos, A. Kumar, and\nD. S. Weiss, Phys. Rev. Lett. 115, 043003 (2015).\n[23] J. Wilson, S. Saskin, Y. Meng, S. Ma, R. Dilip, A. P.\nBurgers, and J. D. Thompson, Trapped arrays of al-\nkaline earth rydberg atoms in optical tweezers (2019),\narXiv:1912.08754 [quant-ph].\n[24] R. G. Corti˜nas, M. Favier, B. Ravon, P. M´ehaignerie,\nY. Machu, J. M. Raimond, C. Sayrin, and M. Brune,\nPhys. Rev. Lett. 124, 123201 (2020).\n[25] G. Lochead, D. Boddy, D. P. Sadler, C. S. Adams, and\nM. P. A. Jones, Phys. Rev. A 87, 053409 (2013).\n[26] S. Saskin, J. T. Wilson, B. Grinkemeyer, and J. D.\nThompson, Phys. Rev. Lett. 122, 143002 (2019).\n[27] W. E. Cooke, T. F. Gallagher, S. A. Edelstein, and R. M.\nHill, Phys. Rev. Lett. 40, 178 (1978).\n[28] T. F. Gallagher, J. Opt. Soc. Am. B 4, 794 (1987).\n[29] M. Saﬀman, I. I. Beterov, A. Dalal, E. J. P´aez, and B. C.\nSanders, Phys. Rev. A 101, 062309 (2020).\n[30] This is the total scattering rate including both Raman\nand Rayleigh scattering, but we treat it as Raman scat-\ntering when ∆< ∆f, the ﬁne structure splitting [37].\nGiven the required value of ∆derived below, this is self-\nconsistent for gate errors ϵ ≳10−4 in Rb and Cs, given\n∆r/Γ ≈106 in these atoms.\n[31] I. Zalivako, I. Semerikov, A. Borisenko, V. Smirnov,\nP. Vishnyakov, M. Aksenov, P. Sidorov, N. Kolachevsky,\nand K. Khabarova, Journal of Russian Laser Research\n40, 375 (2019).\n[32] R. Grimm, M. Weidem¨uller, and Y. B. Ovchinnikov,\nAdv. At. Mol. Opt. Phys. 42, 95 (2000).\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      553.1349487304688,
+      30.416139602661133,
+      558.1185913085938,
+      40.3834228515625
+    ],
+    "text": "6\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      53.881351470947266,
+      57.07880401611328,
+      297.07470703125,
+      124.7292251586914
+    ],
+    "text": "[33] S. Olmschenk, D. Hayes, D. N. Matsukevich, P. Maunz,\nD. L. Moehring, K. C. Younge, and C. Monroe, Phys.\nRev. A 80, 022502 (2009).\n[34] See supplementary information.\n[35] We\nextract\na\nscaled C6\ncoeﬃcient\nof C6n−11\n≈\n−21+9\n−7(a.u.) at n = 50 by determining the onset of block-\n"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      314.969970703125,
+      57.07886505126953,
+      558.208251953125,
+      128.8430633544922
+    ],
+    "text": "aded Rabi oscillations vs. the separation between atoms.\nThe error is due to the uncertainty of our imaging system\nmagniﬁcation.\n[36] N. H. Tran, R. Kachru, and T. F. Gallagher, Phys. Rev.\nA 26, 3016 (1982).\n[37] R. A. Cline, J. D. Miller, M. R. Matthews, and D. J.\nHeinzen, Opt. Lett. 19, 207 (1994).\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      70.50218963623047,
+      54.83614730834961,
+      541.7107543945312,
+      80.76254272460938
+    ],
+    "text": "Supplementary Information for “Controlling Rydberg excitations using ion core\ntransitions in alkaline earth atom tweezer arrays”\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      168.42120361328125,
+      90.58941650390625,
+      443.08428955078125,
+      104.67266845703125
+    ],
+    "text": "Alex P. Burgers,1 Shuo Ma,1, 2 Sam Saskin,1, 2 Jack Wilson,1\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      156.01536560058594,
+      103.54754638671875,
+      455.4901123046875,
+      117.62969970703125
+    ],
+    "text": "Miguel A. Alarc´on,3, 4 Chris H. Greene,3, 4 and JeﬀD. Thompson1\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      89.85830688476562,
+      120.55931091308594,
+      522.160888671875,
+      163.7764129638672
+    ],
+    "text": "1Princeton University, Department of Electrical and Computer Engineering, Princeton, New Jersey 08544\n2Princeton University, Department of Physics, Princeton, New Jersey 08544\n3Purdue University, Department of Physics and Astronomy, West Lafayette, Indiana 47907\n4Purdue University, Purdue Quantum Science and Engineering Institute, West Lafayette, Indiana 47907\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      289.2239685058594,
+      194.82659912109375,
+      322.7830505371094,
+      203.79722595214844
+    ],
+    "text": "MQDT\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.88140869140625,
+      220.48150634765625,
+      558.196044921875,
+      338.3564758300781
+    ],
+    "text": "In order to describe the autoionization process we propose a ﬁve channel model that aims to ﬁt the spectrum\nby ﬁnding the appropriate multichannel quantum defect theory (MQDT) parameters. The control laser couples to\nodd parity 6p1/2nl states with both J′ = 0 and J′ = 1. Under the assumption that photoionization occurs via an\nisolated core excitation (ICE) process, the odd J′ = 2 symmetry is not accessible for ﬁnal Rydberg states attached\nto the 6p1/2 threshold. Omitting the open f shell channels that are suspected to be irrelevant, there are in total 18\nchannels, from which 5 correspond to J′ = 0 and 13 correspond to J′ = 1.\nThe simplest semi-realistic model includes only a single open channel (as proposed for Ba in Ref. [1]), and only\nthe 6p1/2 closed channels, which results in a total of 5 channels: two for J′ = 0 and three for J′ = 1 (Table SI).\nThe latter restriction is justiﬁed by the form of the dipole matrix elements in the ICE, which involves the overlap\nbetween the radial wavefunctions in the closed channels.\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      257.6461181640625,
+      359.0226745605469,
+      279.2832336425781,
+      367.9932861328125
+    ],
+    "text": "J = 0\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      234.704345703125,
+      372.7181091308594,
+      301.7301330566406,
+      396.03125
+    ],
+    "text": "j = 1 6s1/2ϵp1/2\nj = 2 6p1/2ns1/2\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      332.4722595214844,
+      352.1754455566406,
+      354.109375,
+      361.14605712890625
+    ],
+    "text": "J = 1\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      309.2883605957031,
+      365.870849609375,
+      376.79644775390625,
+      402.8794860839844
+    ],
+    "text": "j = 1 6s1/2ϵp1/2\nj = 2 6p1/2ns1/2\nj = 3 6p1/2nd3/2\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      191.36398315429688,
+      413.99249267578125,
+      420.67974853515625,
+      422.9631042480469
+    ],
+    "text": "TABLE SI. Five channel model with a single continuum.\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.881351470947266,
+      441.4262390136719,
+      558.2158813476562,
+      523.4193115234375
+    ],
+    "text": "The matrix K describing the short-range behavior is parameterized by the µ matrix [2], which we ﬁt to the\nexperimental data. This matrix is connected to the K matrix by K = tan(πµ) where the tan is understood to be a\nmatrix function.\nTo compare to the data, we compute the photoionization rate, R as a function of the energy of the autoionizing\natomic state E = E75 +ω, where E75 = 50421.0303 cm−1 is the energy of the 6s75s 3S1 state [3], and ω is the control\nlaser frequency. Adopting the notation of Ref. [4] for the outgoing wave function of the autoionizing state, and the\napproximate overlap of the closed channel functions [5], we ﬁnd:\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      120.35765075683594,
+      540.16259765625,
+      161.08645629882812,
+      556.873046875
+    ],
+    "text": "R(E) =π\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      155.93234252929688,
+      545.0335083007812,
+      220.5409393310547,
+      570.7870483398438
+    ],
+    "text": "2 E2\noD2\n6p1/2,6s1/2\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      223.19692993164062,
+      529.3634033203125,
+      351.887451171875,
+      565.0183715820312
+    ],
+    "text": " \n2 sin [π(ν(E) −ν0)] ν(E)2ν2\n0\n√\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      254.09144592285156,
+      553.090576171875,
+      338.88067626953125,
+      573.2632446289062
+    ],
+    "text": "6ν3/2\n0\nπ(ν(E)2 −ν2\n0)\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      353.5781555175781,
+      529.3634033203125,
+      558.1246948242188,
+      558.5896606445312
+    ],
+    "text": "!2 \u0010\f\fZJ=1\n21\n(E)\n\f\f2 +\n\f\fZJ=0\n21\n(E)\n\f\f2\u0011\n(S1)\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.88144302368164,
+      577.5908203125,
+      558.1312866210938,
+      591.230224609375
+    ],
+    "text": "Here ν0 = 70.561 is the eﬀective quantum number of the 6s75s 3S1 state with respect to the 6s1/2 threshold [3],\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.881473541259766,
+      584.30322265625,
+      118.57247161865234,
+      605.97509765625
+    ],
+    "text": "and ν(E) =\nq\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      53.88132095336914,
+      595.7586669921875,
+      558.2060546875,
+      740.6524047851562
+    ],
+    "text": "RYb/(I6p1/2 −E) is the eﬀective quantum number of the ﬁnal autoionizing state with respect to the\n6p1/2 threshold, I6p1/2, with the Yb Rydberg constant RYb = R × mYb/(mYb + me). Z21(E) is the coeﬃcient of\nthe closed channel function in the incoming wave boundary condition wave function as described in Ref. [4], and\nD6p1/2,6s1/2 = 2.6829ea0 is the reduced matrix element of the electric dipole operator in the core states [6]. The µ\nmatrix that produces the best agreeemnt with the experimental photoionization spectrum (Fig. 4a) is given in Table\nSII.\nThe counter-intuitive structure of this spectrum is worth some explanation. Since the electric dipole matrix element\nfor an ICE is proportional to the overlap between closed channel functions, and in this limited MQDT model all\nthe closed channels are attached to the same threshold, the ionization rates vanish exactly when ν0 −ν(E) is an\ninteger diﬀerent from zero. This exact vanishing will not happen if closed channels attached to the 6p3/2 channels\nare included, which may be the origin of the ﬁnite scattering rate at ∆min observed in the experiment. This can also\nbe modiﬁed by considering an initial wave function that includes amplitude in channels other than one attached to\n"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      10.801143646240234,
+      205.51031494140625,
+      37.493682861328125,
+      575.083984375
+    ],
+    "text": "arXiv:2110.06902v1  [quant-ph]  13 Oct 2021\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      553.1349487304688,
+      30.416139602661133,
+      558.1185913085938,
+      40.3834228515625
+    ],
+    "text": "2\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      229.99111938476562,
+      55.59971618652344,
+      377.9239501953125,
+      67.46788024902344
+    ],
+    "text": "µ0\n1,1\nµ0\n1,2\nµ0\n2,2\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      207.49755859375,
+      74.47587585449219,
+      404.003173828125,
+      94.34891510009766
+    ],
+    "text": "8.58074 × 10−3 1.71383 × 10−1 −4.83877 × 10−1\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      141.10935974121094,
+      115.97209167480469,
+      470.3913879394531,
+      127.84031677246094
+    ],
+    "text": "µ1\n1,1\nµ1\n1,2\nµ1\n1,3\nµ1\n2,2\nµ1\n2,3\nµ1\n3,3\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      118.61579895019531,
+      134.84825134277344,
+      492.8849182128906,
+      154.72128295898438
+    ],
+    "text": "3.68692 × 10−2 −1.37765 4.42814 × 10−2 −1.35495 × 10−2 −7.41744 × 10−1 1.02353 × 10−2\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      137.43263244628906,
+      160.1312255859375,
+      470.52789306640625,
+      169.1018524169922
+    ],
+    "text": "TABLE SII. µ matrix elements corresponding to the ﬁt in Fig. 4 of the main text.\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      53.88136672973633,
+      194.37779235839844,
+      558.1961669921875,
+      329.0520324707031
+    ],
+    "text": "the 6s1/2 threshold. However, a complete MQDT model for the 3S1 series in 174Yb does not exist as this series was\nonly recently observed for the ﬁrst time [3].\nThe ﬁve-channel model has more parameters than can be accurately constrained by the experimental data. In order\nto ﬁt both the satellite lines and the main feature, it has proved necessary for the J′ = 0 and J′ = 1 ns resonances\nto be close in energy and overlapping, since the main feature at zero detuning does not suggest a composite peak.\nHowever, their relative energy ordering and widths are not strongly constrained by the current experimental data,\nwhich does not distinguish these symmetries. Similarly, the small outlying feature in the ﬁt at detuning ∆≈−11\nGHz and ∆≈−31 GHz comes from the zero of a Fano resonance [7] in the J′ = 1 states. This feature is not observed\nin the sparsely sampled data in this detuning range, and could in fact lie elsewhere.\nWe can also compute the light shift predited by the MQDT model. Adapting the formula of Ref. [8] to the\nautoionizing states, we ﬁnd the following energy shift:\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      65.11872863769531,
+      365.7586669921875,
+      116.44915008544922,
+      389.5458984375
+    ],
+    "text": "∆E75 = −1\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      111.46543884277344,
+      370.6295166015625,
+      175.5458221435547,
+      389.5458984375
+    ],
+    "text": "4E2\noD2\n6p1/2,6s1/2\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      178.20179748535156,
+      351.96905517578125,
+      186.9231719970703,
+      361.93634033203125
+    ],
+    "text": "\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      178.20179748535156,
+      354.95947265625,
+      336.6872863769531,
+      390.6144104003906
+    ],
+    "text": "P\nZ  \n2 sin [π(ν(E) −ν0)] ν(E)2ν2\n0\n√\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      238.8913116455078,
+      378.68670654296875,
+      323.6805114746094,
+      398.86029052734375
+    ],
+    "text": "6ν3/2\n0\nπ(ν(E)2 −ν2\n0)\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      338.37799072265625,
+      354.9595031738281,
+      545.1130981445312,
+      397.8778076171875
+    ],
+    "text": "!2 \u0000\n|ZJ=1\n21\n(E)|2 + |ZJ=0\n21\n(E)|2\u0001\n1\nE −E75 −ω dE\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      185.20108032226562,
+      418.043212890625,
+      205.48439025878906,
+      428.010498046875
+    ],
+    "text": "+ iπ\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      208.6951141357422,
+      400.5008544921875,
+      306.015869140625,
+      436.15582275390625
+    ],
+    "text": " \n2 sin [π(ν −ν0)] ν2ν2\n0\n√\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      231.74795532226562,
+      424.2290954589844,
+      300.851806640625,
+      444.4017028808594
+    ],
+    "text": "6ν3/2\n0\nπ(ν2 −ν2\n0)\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      307.7065734863281,
+      397.11224365234375,
+      449.3703918457031,
+      443.7095031738281
+    ],
+    "text": "!2 \u0000\n|ZJ=1\n21\n|2 + |ZJ=0\n21\n|2\u0001\n\f\f\f\f\f\f\nE=E75+ω\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      450.1166076660156,
+      397.5104064941406,
+      458.8379821777344,
+      407.4776916503906
+    ],
+    "text": "\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      450.1166076660156,
+      415.45184326171875,
+      463.2703857421875,
+      428.0104675292969
+    ],
+    "text": ",\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      539.8447875976562,
+      443.4601135253906,
+      558.1246948242188,
+      453.4273986816406
+    ],
+    "text": "(S2)\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      53.88144302368164,
+      460.6412048339844,
+      558.2159423828125,
+      542.3731689453125
+    ],
+    "text": "where P indicates the Cauchy principal value of the integral. The real part of ∆E75 gives the light shift, while the\nimaginary part reproduces the photoionization rate in agreement with Eq. (S1), R = −2Im(∆E75). In Fig. S1, we\nplot the real part along with the light shift data from Figs. 2a and 4a from the main text. The predicted light shift\nfrom the MQDT model is scaled by 0.7 to account for the 30% discrepancy between the predicted light shift from\nthe scattering rate model and the data, as was noted in the main text. The absence of a feature in the light shift\nnear the satellite lines reﬂects the fact that the integral in Eq. S2 derives most of its weight from the main resonance\nnear zero detuning.\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      200.99755859375,
+      574.865966796875,
+      411.03546142578125,
+      583.8366088867188
+    ],
+    "text": "BELL STATE FIDELITY MEASUREMENT\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      53.881412506103516,
+      601.623291015625,
+      558.2059936523438,
+      648.4697875976562
+    ],
+    "text": "The Bell state ﬁdelity Fφ+ is not directly accessible in the experiment without a local probe or the ability to\nperform single-qubit rotations on the |g⟩−|r⟩subspace without the inﬂuence of the Rydberg blockade. Therefore, we\nquantify the ﬁdelity with a lower bound using the method from Ref. [9], which is based on the state purity extracted\nfrom the populations at a time 2tg:\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      109.09335327148438,
+      663.193359375,
+      162.62680053710938,
+      686.9805297851562
+    ],
+    "text": "Fφ+(tg) > 1\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      157.64312744140625,
+      655.0955200195312,
+      285.1566162109375,
+      686.7401123046875
+    ],
+    "text": "2 [ρgr,gr(tg) + ρrg,rg(tg)] +\ns\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      285.1570129394531,
+      659.9688110351562,
+      335.2765197753906,
+      679.9028930664062
+    ],
+    "text": "max(0, (\nX\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      326.66253662109375,
+      666.8070678710938,
+      558.1246337890625,
+      690.9158325195312
+    ],
+    "text": "i\nρi,i(2tg)2 −1)/2 + ρgr,gr(tg)ρrg,rg(tg))\n(S3)\n"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      53.88138198852539,
+      706.763916015625,
+      558.1309814453125,
+      740.6524047851562
+    ],
+    "text": "We use the two-atom basis populations (shown in Table SIII) averaged over the smallest three values of Ic to calculate\nthe ﬁdelity quoted in the text, Fφ+ > 0.948(12). We note that these populations correspond to raw measurement\noutcomes, and are not corrected for any state preparation or measurement errors.\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      553.1349487304688,
+      30.416139602661133,
+      558.1185913085938,
+      40.3834228515625
+    ],
+    "text": "3\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      218.28895568847656,
+      220.5126190185547,
+      441.8852233886719,
+      233.5015869140625
+    ],
+    "text": "30\n25\n20\n15\n10\n5\n0\n5\n10\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      244.80691528320312,
+      228.9710693359375,
+      405.770263671875,
+      247.16622924804688
+    ],
+    "text": "Detuning from Yb +  resonance [GHz]\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      182.80267333984375,
+      204.5366668701172,
+      199.85069274902344,
+      217.525634765625
+    ],
+    "text": "0.20\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      182.80267333984375,
+      185.65249633789062,
+      199.85069274902344,
+      198.64146423339844
+    ],
+    "text": "0.15\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      182.80267333984375,
+      166.76832580566406,
+      199.85069274902344,
+      179.75729370117188
+    ],
+    "text": "0.10\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      182.80267333984375,
+      147.88414001464844,
+      199.85069274902344,
+      160.87310791015625
+    ],
+    "text": "0.05\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      182.7962646484375,
+      128.99996948242188,
+      199.8442840576172,
+      141.9889373779297
+    ],
+    "text": "0.00\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      182.7962646484375,
+      110.11579895019531,
+      199.8442840576172,
+      123.10476684570312
+    ],
+    "text": "0.05\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      182.7962646484375,
+      91.23162841796875,
+      199.8442840576172,
+      104.22059631347656
+    ],
+    "text": "0.10\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      182.7962646484375,
+      72.34744262695312,
+      199.8442840576172,
+      85.33641052246094
+    ],
+    "text": "0.15\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      158.06130981445312,
+      96.3385009765625,
+      173.01885986328125,
+      180.34800720214844
+    ],
+    "text": "LS [MHz (W/cm2)\n1]\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      285.0692138671875,
+      67.90422821044922,
+      312.4962463378906,
+      82.74876403808594
+    ],
+    "text": "n = 74\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      53.881385803222656,
+      267.3505859375,
+      558.2094116210938,
+      286.787109375
+    ],
+    "text": "FIG. S1.\nScaled light shift curve using the MQDT model parameters and Eqn. S2 with data from the main text. Importantly,\nthe MQDT model for the light shift does not predict a feature near the satellite lines (n=74 indicated with a black line).\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      257.774169921875,
+      303.91778564453125,
+      354.24072265625,
+      367.4690246582031
+    ],
+    "text": "tg\n2tg\nρgr,gr 0.487(8) 0.013(2)\nρrg,rg 0.494(8) 0.013(2)\nρrr,rr 0.005(1) 0.006(1)\nρgg,gg 0.014(2) 0.968(3)\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      53.881324768066406,
+      378.23370361328125,
+      558.1425170898438,
+      397.67022705078125
+    ],
+    "text": "TABLE SIII. Two-atom basis populations for the lowest three values of Ic at tg and 2tg used to calculate the ﬁdelity from\nEqn. S3\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      268.4171142578125,
+      421.03582763671875,
+      343.5729675292969,
+      430.0064392089844
+    ],
+    "text": "SIMULATIONS\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      53.88132095336914,
+      446.4295959472656,
+      558.1466674804688,
+      468.35748291015625
+    ],
+    "text": "Here we provide details of the single and two-atom simulations used to model the Rydberg excitation dynamics in\nthe presence of the control ﬁeld, as presented in Fig. 3 of the main text.\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      277.16021728515625,
+      492.0111389160156,
+      334.8592834472656,
+      500.98175048828125
+    ],
+    "text": "Isolated atoms\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      63.8489875793457,
+      517.4039306640625,
+      483.8204040527344,
+      527.3712158203125
+    ],
+    "text": "For isolated, non-interacting atoms, we solve the master equation for the following Hamiltonian:\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      201.27955627441406,
+      535.4884033203125,
+      239.41859436035156,
+      553.693603515625
+    ],
+    "text": "H1 = Ωr\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      231.83599853515625,
+      535.4884033203125,
+      317.7799987792969,
+      559.0360717773438
+    ],
+    "text": "2 (σ+\nr,g + σ−\nr,g) + Ωc\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      310.15380859375,
+      539.9869995117188,
+      558.1246948242188,
+      559.2756958007812
+    ],
+    "text": "2 (σ+\nr,r′ + σ−\nr,r′) −∆Pr′\n(S4)\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      53.881446838378906,
+      564.2994384765625,
+      558.12890625,
+      591.0691528320312
+    ],
+    "text": "We include an additional state, |d⟩, in the Hilbert space to capture decay from the autoionizing state |r′⟩, governed\nby the collapse operator c1 =\n√\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      53.88135528564453,
+      572.6608276367188,
+      558.1494750976562,
+      650.8732299804688
+    ],
+    "text": "Γσ−\nr′,d. We also include an additional collapse operator, c2 = √γrσz\ng,r to incorporate\nthe observed dephasing of the Rabi oscillations at a phenomenological level. The dephasing rate, γr, is chosen to\nmatch the simulated ground state population after a π-pulse, Pg(π/Ωr), to the experimental value when Ic = 0. We\nthen compute Pg(π/Ωr) as a function of Ic to generate the curve in Fig. 3a.\nTo facilitate the comparison with the experiment, the simulated Pg is multiplied by the ground state detection\nﬁdelity Fg = 0.994, extracted from an independent measurement with no Rydberg excitation.\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      267.52178955078125,
+      673.0311889648438,
+      344.48974609375,
+      682.0018310546875
+    ],
+    "text": "Two atom blockade\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      53.88142776489258,
+      698.4249267578125,
+      558.1565551757812,
+      720.3528442382812
+    ],
+    "text": "To model the Rydberg excitation dynamics in the presence of interactions, we extend our previous model into the\nfollowing two-atom Hamiltonian:\n"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      224.98281860351562,
+      730.4359130859375,
+      558.124755859375,
+      749.223876953125
+    ],
+    "text": "H2 = H1 ⊗1 + 1 ⊗H1 + UintPr ⊗Pr\n(S5)\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      553.1349487304688,
+      30.416139602661133,
+      558.1185913085938,
+      40.3834228515625
+    ],
+    "text": "4\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      53.881351470947266,
+      47.15597152709961,
+      265.6736755371094,
+      67.7933349609375
+    ],
+    "text": "We now include four collapse operators: c1 =\n√\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      265.6768798828125,
+      47.15597152709961,
+      347.24505615234375,
+      76.38175964355469
+    ],
+    "text": "Γσ−\nr′,d ⊗1, c2 =\n√\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      53.881351470947266,
+      49.38503646850586,
+      558.18603515625,
+      90.2198486328125
+    ],
+    "text": "Γ1 ⊗σ−\nr′,d, c3 = √γrσz\ng,r ⊗1, c4 = √γr1 ⊗σz\ng,r.\nIn order to account for imperfect ground state detection we transform the simulated populations using the following\nmatrix:\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      205.15542602539062,
+      134.17291259765625,
+      260.2732238769531,
+      150.0834503173828
+    ],
+    "text": "T(sim→exp) =\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      263.03961181640625,
+      104.66893768310547,
+      271.760986328125,
+      114.63621520996094
+    ],
+    "text": "\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      263.03961181640625,
+      122.21215057373047,
+      271.760986328125,
+      150.51902770996094
+    ],
+    "text": "\n\n\n\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      271.76068115234375,
+      111.91007232666016,
+      398.12530517578125,
+      173.6394500732422
+    ],
+    "text": "F 2\ng\n0\n0\n0\nFg(1 −Fg)\nFg\n0\n0\nFg(1 −Fg)\n0\nFg\n0\n(1 −Fg)2\n1 −Fg 1 −Fg 1\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      398.12322998046875,
+      104.66887664794922,
+      406.8446044921875,
+      114.63615417480469
+    ],
+    "text": "\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      398.12322998046875,
+      122.21208953857422,
+      558.124755859375,
+      150.5189666748047
+    ],
+    "text": "\n\n\n\n(S6)\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      53.881473541259766,
+      178.37454223632812,
+      558.1210327148438,
+      203.9342041015625
+    ],
+    "text": "We directly simulate the ground state probability Pgg(tg) and the ﬁdelity of the Bell state Fφ+ = Tr [ρ(tg) |φ+⟩⟨φ+|]\nafter a pulse of duration tg = π/\n√\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      53.881351470947266,
+      192.47222900390625,
+      558.2060546875,
+      298.12554931640625
+    ],
+    "text": "2Ωr, for various Ic (here, ρ(t) is the two-atom density matrix at time t). We also\ncompute the ﬁdelity lower bound from Eq. (S3) and plot this in Fig. 3a. The good agreement with the measurement\nsuggests that the observed inﬁdelity is signiﬁcantly limited by the lack of a direct entanglement probe.\nLastly, we note that these simulations treat the |r⟩→|r′⟩transition as a two-level system. However, as discussed\nabove, the observed light shift and scattering rate on this transition are not self-consistently described by a single\nlinewidth and dipole moment, with the apparent strength of the light shift being smaller by a factor of 0.7. To\nincorporate this into the simulation, we increase the linewidth by a factor of 1/0.7, and scale the control intensity\nby 0.7. For values of ∆≫Γ, this accurately reproduces the experimentally measured ∆LS and ΓLS. Without this\nmodiﬁcation, the agreement between the simulation and experiment in Fig. 3b is considerably worse.\n"
+  },
+  {
+    "page": 10,
+    "bbox": [
+      53.881351470947266,
+      344.2247009277344,
+      558.2542114257812,
+      457.8514404296875
+    ],
+    "text": "[1] N. H. Tran, P. Pillet, R. Kachru, and T. F. Gallagher, Physical Review A 29, 2640 (1984).\n[2] N. Y. Du and C. H. Greene, The Journal of Chemical Physics 85, 5430 (1986).\n[3] J. Wilson, S. Saskin, Y. Meng, S. Ma, R. Dilip, A. P. Burgers, and J. D. Thompson, Trapped arrays of alkaline earth\nrydberg atoms in optical tweezers (2019), arXiv:1912.08754 [quant-ph].\n[4] M. Aymar, C. H. Greene, and E. Luc-Koenig, Rev. Mod. Phys. 68, 1015 (1996).\n[5] S. A. Bhatti, C. L. Cromer, and W. E. Cooke, Physical Review A 24, 161 (1981).\n[6] U. I. Safronova and M. S. Safronova, Phys. Rev. A 79, 022512 (2009).\n[7] U. Fano, Physical Review 124, 1866 (1961).\n[8] B. Shore, The theory of coherent atomic excitation (Wiley, New York, 1990).\n[9] I. S. Madjarov, J. P. Covey, A. L. Shaw, J. Choi, A. Kale, A. Cooper, H. Pichler, V. Schkolnik, J. R. Williams, and\nM. Endres, Nature Physics 16, 857 (2020).\n"
+  }
+]

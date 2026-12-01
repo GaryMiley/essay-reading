@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "aligned_blocks": 146,
+  "body_blocks": 69,
+  "figures": 11,
+  "tables": 1,
+  "references": 62,
+  "all_pages_represented": true,
+  "no_untranslated_blocks": true,
+  "all_assets_present": true,
+  "source_sha256_matches": true,
+  "key_numeric_checks": 45,
+  "browser": {
+    "desktop": {
+      "width": 1600,
+      "scrollWidth": 1600,
+      "blocks": 146,
+      "originals": 146,
+      "translations": 146,
+      "figures": 12,
+      "brokenImages": [],
+      "columns": "462.141px 462.141px 369.719px"
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "columns": "block"
+    },
+    "links": [],
+    "errors": []
+  },
+  "source_coverage_note": "Every non-reference substantive prose span is mapped. Remaining text contains headings, figure labels/ticks and page/footer text, visually retained in crops or represented by section titles.",
+  "unmapped_text_for_audit": {
+    "1": "I. INTRODUCTION\narXiv:2606.04079v1  [quant-ph]  2 Jun 2026",
+    "2": "2\nErrors\nTime, Cycles\nSZ Reloading\nData Atom Heating Atom Loss\nAtom Swap\nSZ Depletion\nLow-Loss Imaging, Replace from SZ\nMechanisms:\nMitigations:\nContinuous Operation\nMeasure\nReﬁll\nSE + Swap\nMeasure\nReﬁll\nSE + Swap\nTime\nReload\n...\nRepeat\n(b)\n(a)\n(c)\n(d)\nTime, Cycles\nInteraction Zone (IZ)\nMeasurement Zone (MZ)\nStorage Zone (SZ)\nLoading Zone (LZ)\nRegister\nMOT\nGate Connectivity\nReplace SZ Reload\nLZ Reload\n",
+    "3": "3\nII. ARCHITECTURE\nIII. LOSS-TOLERANT TWISTED TORIC CODE\nMEMOR Y\n",
+    "4": "4\n(a) (b)\n(c)\nIV. ARBITRARIL Y REPEA T ABLE SYNDROME\nEXTRACTION\n",
+    "5": "5\nV. LOGICAL ERRORS SUPPRESSION WITH\nCODE DIST ANCE\n",
+    "6": "6\n2 4 6 8 10\nCycles\n0.00\n0.01\n0.02\n0.03\n0.04\n0.05\n0.06Z Logical Error Rate\n(a)\nNo atom reloads\ndet8\ndet16\n0 10 20 30 40 50 60 70 80 90\nCycles\n0.0\n0.1\n0.2\n0.3\n0.4\n0.5Logical Error Rate\nNo reload Atom reloads\n(b)\ndet8\ndZ = 3\ndX = 4\ndet16\ndZ = 4\ndX = 6\n0.0% 0.2% 0.4% 0.6% 0.8%\nLER\n2Q loss\n2Q stochastic\nSPAM (loss)\nIdle stochastic\n1Q stochastic\nIdle loss\nSPAM (non-loss)\n(c)\n6 cycles\ndet8\ndet16\nVI. A ROBUST REPETITION CODE MEMOR Y\nSURP ASSING PHYSICAL QUBIT DECA Y\n",
+    "7": "7\n(a)\n(b)\nWall-clock time Wall-clock time MCM Replace\n(Reload)\nParity Checks X X\nVII. OUTLOOK\n",
+    "8": "8\n",
+    "11": "11\nSI. SZ RELOADING SEQUENCE\nSII. 1Q GA TES\nSIII. TWISTED TORIC CODES\n",
+    "12": "12\nCircuit Operation Reload Operation\nMOT & Transport\nDuration\n80 - 150 ms\nLoad LZ\nMove to MZ\nSE Circuit\nMove to RZ\nLZ to SZ & MZ\n10 ms\n2.9 / 5.8 ms\n2.9 / 5.8 ms\n~ 90 ms\n       LAC block            22.6 ms\nLAC \n𝛑 pulse\nLAC\n𝛑 pulse\n11 ms\n0.3 ms\n0.3 ms\n11 ms\nOperation Duration\nLAC\nblock\nHandoff to cavity \nBuffer & 𝛑 pulse\nMCM image\n3 ms\n12.6 ms\n4.2 ms\nOperation Duration\nMCM\nblock\n𝛑 pulse 0.3 ms\nHandoff to tweezer 1.0 ms\n       MCM block           33.7 ms\nImage \nBuffer\nCooling\nOP\n5 ms\n1.3 ms\n0.3 ms\n6 ms\nOperation Duration\nMCM\nimage\n      MCM image          12.6 ms\nA. Swapped Syndrome Extraction Schedule\nSIV. LOSS-A W ARE DECODING\n",
+    "13": "13\n",
+    "14": "14\n",
+    "15": "15\nSV. ERROR P ARAMETERS\n",
+    "16": "16\nSVI. SIMULA TIONS\n",
+    "17": "17\nSwap+SE\nData\nInitial Load\nFinalDet2Det 1Det 0 Det 3\nAncilla\nSwap+SE\n MCM 0 Replace Swap+SE MCM 1 Replace Swap+SE MCM 2 Replace Swap+SE MCM 3 Replace\n...\nInitial load loss\nCZ loss\nMove loss\nMCM data qubit loss\nMCM reset loss\nSVII. SUPPLEMENT AL DA T A\n",
+    "18": "18\n0 10 20 30 40 50 60\nDetector index\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25Firing frequency\n(a) d=4, c=4\nExperiment\nSim A\nSim B\n0 20 40 60 80\nDetector index\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25\nd=4, c=6\n0 20 40 60 80 100 120\nDetector index\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25\nd=4, c=8\n0 20 40 60 80 100 120\nDetector index\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25Firing frequency\nd=6, c=4\nExperiment\nSim A\nSim B\n0 25 50 75 100 125 150 175 200\nDetector index\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25\nd=6, c=6\n0 50 100 150 200 250\nDetector index\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25\n0.30\nd=6, c=8\n0 1 2 3 4 5 6 7 8\nCycle index\n0.00\n0.02\n0.04\n0.06\n0.08\n0.10Loss fraction per cycle\n(b) Atom loss by cycle, d=4\nc=4\nSim A\nSim B\nc=6\nc=8\n0 1 2 3 4 5 6 7 8\nCycle index\n0.00\n0.02\n0.04\n0.06\n0.08\n0.10\nAtom loss by cycle, d=6\nc=4\nSim A\nSim B\nc=6\nc=8\n0 3 6 9 12 15 18 21 24\nDetectors fired per bulk cycle\n10 5\n10 4\n10 3\n10 2\n10 1\nProbability\n(c) Detector firing distribution\nd=4 exp\nd=4 Sim A\nd=4 Sim B\nd=6 exp\nd=6 Sim A\nd=6 Sim B\n0.00 0.02 0.04 0.06 0.08 0.10\nLoss fraction\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25\n0.30Bulk detector firing freq\n(d) Det freq vs loss, d=4\nExperiment\nSim A\nSim B\n0.00 0.02 0.04 0.06 0.08 0.10\nLoss fraction\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25\n0.30\nDet freq vs loss, d=6\nExperiment\nSim A\nSim B\n0 10 20 30 40 50 60 70 80 90\nCycles\n0.0\n0.1\n0.2\n0.3\n0.4\n0.5Logical Error Rate\nNo reload Atom reloads(e) LER vs cycles\nX\nZ\ndet8\ndX=3, dZ=4\nExperiment\nSim A\nSim B\ndet16\ndX=4, dZ=6\nExperiment\nSim A\nSim B\n",
+    "19": "19\n4 6 8\nCycles\n0.00\n0.01\n0.02\n0.03\n0.04\n0.05\n0.06\n0.07\n0.08Z Logical Error Rate\n0409 · 11h 56m\nd=4 (3,150 shots/pt)\nd=6 (1,440 shots/pt)\n4 6 8\nCycles\n0411 · 11h 37m\nd=4 (2,695 shots/pt)\nd=6 (980 1,080 shots/pt)\n4 6 8\nCycles\n0417 · 16h 48m\nd=4 (3,920 3,955 shots/pt)\nd=6 (1,590 1,600 shots/pt)\n4 6 8\nCycles\n0.00\n0.01\n0.02\n0.03\n0.04\n0.05\n0.06\n0.07\n0.08Z Logical Error Rate\n0427 · 61h 20m\nd=4 (13,055 shots/pt)\nd=6 (5,400 shots/pt)\n4 6 8\nCycles\n0518 · 64h 20m\nd=4 (13,200 shots/pt)\nd=6 (11,560 shots/pt)\n4 6 8\nCycles\n0519 · 14h 23m\nd=4 (2,970 shots/pt)\nd=6 (2,600 shots/pt)\n"
+  }
+}

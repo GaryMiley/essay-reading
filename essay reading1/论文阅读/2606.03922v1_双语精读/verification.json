@@ -1,0 +1,42 @@
+{
+  "version": "arXiv:2606.03922v1",
+  "revised": "2026-11-09",
+  "pdf_pages": 11,
+  "source_prose_paragraphs": 35,
+  "bilingual_blocks": 106,
+  "original_figures": 6,
+  "bibliographic_entries": 61,
+  "interpretive_notes": 16,
+  "mathml_expressions": 733,
+  "broken_internal_anchors": 0,
+  "verified_figure_files": 6,
+  "numbered_equations": [
+    "A1",
+    "D1"
+  ],
+  "reader": {
+    "standalone_file": true,
+    "browser": "Chrome with Playwright offline context",
+    "viewport_widths": [
+      1440,
+      390,
+      320
+    ],
+    "network_requests": 0,
+    "bilingual_blocks": 106,
+    "figures": 6,
+    "equation_crops": [
+      "A1",
+      "D1"
+    ],
+    "modes": 3,
+    "checks": [
+      "source text and caption matches",
+      "page and section navigation",
+      "citation and equation anchors",
+      "preserved paragraph position",
+      "native MathML",
+      "image dialogs and Escape"
+    ]
+  }
+}

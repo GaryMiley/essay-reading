@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1300">
+<title>⁸⁷Rb里德堡激发：激光元件与双光子跃迁</title>
+<desc>上半部分按功能展示钛宝石倍频420 nm光与经参考腔滤波、注入锁定及光纤放大的1013 nm光。下半部分展示5S基态经大失谐6P中间态耦合到70S里德堡态；虚线是单光子能量位置，不是真实能级。</desc>
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="0.6"/></pattern>
+ <marker id="cyan" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#22d3ee"/></marker>
+ <marker id="rose" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#fb7185"/></marker>
+ <marker id="gray" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto-start-reverse"><path d="M0 0L9 3.5L0 7Z" fill="#94a3b8"/></marker>
+ <marker id="violet" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#a78bfa"/></marker>
+ <style>
+ text{font-family:'Microsoft YaHei','Noto Sans SC','PingFang SC',sans-serif;fill:#e2e8f0;font-size:20px}
+ .title{font-size:33px;font-weight:700;fill:#f8fafc}.subtitle{font-size:18px;fill:#94a3b8}.section{font-size:25px;font-weight:700;fill:#fbbf24}.name{font-size:21px;font-weight:600}.sub{font-size:16px;fill:#94a3b8}.note{font-size:18px;fill:#cbd5e1}.formula{font-family:'Cambria Math','Microsoft YaHei',serif;font-size:26px}.level{font-size:25px;font-weight:600}.small{font-size:15px;fill:#94a3b8}.box{fill:#0f172a;stroke-width:1.7}.wire{fill:none;stroke-width:2.5}.beam{fill:none;stroke-width:4}
+ </style>
+</defs>
+<rect width="1500" height="1300" fill="#0f172a"/><rect width="1500" height="1300" fill="url(#grid)"/>
+<text x="40" y="58" class="title">⁸⁷Rb 里德堡激发：激光链路与双光子跃迁</text>
+<text x="40" y="92" class="subtitle">Omran et al. (2019) · Supplementary Materials p.7 · 功能示意，省略分束器、锁频电子学及调制光学</text>
+
+<rect x="30" y="120" width="1440" height="450" rx="16" fill="none" stroke="#334155"/>
+<text x="52" y="159" class="section">A  元件如何分工</text>
+<!-- connections -->
+<path d="M290 229H340M580 229H630M870 229H1210" class="wire" stroke="#22d3ee" marker-end="url(#cyan)"/>
+<path d="M580 399H630M870 399H920M1160 399H1210" class="wire" stroke="#fb7185" marker-end="url(#rose)"/>
+<path d="M1330 350V278" class="wire" stroke="#fb7185" marker-end="url(#rose)"/>
+<path d="M170 350V278" class="wire" stroke="#fbbf24" stroke-dasharray="7 6" marker-end="url(#gray)"/>
+<path d="M290 399H340" class="wire" stroke="#fbbf24" stroke-dasharray="7 6" marker-end="url(#gray)"/>
+<!-- component masks and boxes -->
+<rect x="50" y="190" width="240" height="88" rx="9" class="box" stroke="#22d3ee"/>
+<text x="170" y="222" text-anchor="middle" class="name">钛宝石激光器</text><text x="170" y="250" text-anchor="middle" class="sub">SolsTiS · 基频约 840 nm</text>
+<rect x="340" y="190" width="240" height="88" rx="9" class="box" stroke="#22d3ee"/>
+<text x="460" y="222" text-anchor="middle" class="name">非线性倍频 SHG</text><text x="460" y="250" text-anchor="middle" class="sub">频率 ×2，波长 ÷2</text>
+<rect x="630" y="190" width="240" height="88" rx="9" class="box" stroke="#22d3ee"/>
+<text x="750" y="222" text-anchor="middle" class="name">420 nm 蓝光</text><text x="750" y="250" text-anchor="middle" class="sub">耦合 5S ↔ 6P</text>
+<rect x="1210" y="190" width="240" height="88" rx="9" class="box" stroke="#34d399"/>
+<text x="1330" y="222" text-anchor="middle" class="name">⁸⁷Rb 原子阵列</text><text x="1330" y="250" text-anchor="middle" class="sub">两束光共同产生相干耦合</text>
+<text x="1005" y="212" text-anchor="middle" style="fill:#22d3ee">420 nm</text><text x="1348" y="319" style="fill:#fb7185">1013 nm</text>
+<rect x="50" y="350" width="240" height="98" rx="9" class="box" stroke="#fbbf24"/>
+<text x="170" y="384" text-anchor="middle" class="name">超稳参考腔</text><text x="170" y="412" text-anchor="middle" class="sub">Stable Laser Systems</text><text x="170" y="436" text-anchor="middle" class="small">提供稳定的频率参考</text>
+<rect x="340" y="350" width="240" height="98" rx="9" class="box" stroke="#a78bfa"/>
+<text x="460" y="384" text-anchor="middle" class="name">外腔二极管 ECDL</text><text x="460" y="412" text-anchor="middle" class="sub">MOGLabs CEL002 · 主激光</text><text x="460" y="436" text-anchor="middle" class="small">锁到同一参考腔</text>
+<rect x="630" y="350" width="240" height="98" rx="9" class="box" stroke="#fbbf24"/>
+<text x="750" y="384" text-anchor="middle" class="name">参考腔透射滤波</text><text x="750" y="412" text-anchor="middle" class="sub">取频谱更干净的透射光</text><text x="750" y="436" text-anchor="middle" class="small">与左侧为同一腔的不同功能</text>
+<rect x="920" y="350" width="240" height="98" rx="9" class="box" stroke="#a78bfa"/>
+<text x="1040" y="384" text-anchor="middle" class="name">FP 激光二极管</text><text x="1040" y="412" text-anchor="middle" class="sub">被滤波后的主光注入锁定</text><text x="1040" y="436" text-anchor="middle" class="small">产生放大器所需的种子光</text>
+<rect x="1210" y="350" width="240" height="98" rx="9" class="box" stroke="#fb7185"/>
+<text x="1330" y="384" text-anchor="middle" class="name">高功率光纤放大器</text><text x="1330" y="412" text-anchor="middle" class="sub">Azurlight Systems</text><text x="1330" y="436" text-anchor="middle" class="small">提高 1013 nm 光功率</text>
+<text x="52" y="492" class="note">锁频：抑制频率漂移　｜　腔透射滤波：抑制高频相位噪声　｜　注入锁定：使从激光跟随主激光</text>
+<text x="52" y="529" class="small">实线＝光的传递；黄虚线＝频率参考关系，不表示完整反馈光路。基频约840 nm与图1的840 nm局域寻址光不是同一功能链路。</text>
+
+<rect x="30" y="595" width="1440" height="600" rx="16" fill="none" stroke="#334155"/>
+<text x="52" y="638" class="section">B  跃迁图：经大失谐中间态的相干双光子激发</text>
+<text x="52" y="674" class="subtitle">示意取补偿光移后的双光子共振；能级间距不按比例。虚线不是一个真实原子能级。</text>
+<!-- energy axis and levels -->
+<path d="M100 1090V710" class="wire" stroke="#94a3b8" marker-end="url(#gray)"/><text x="77" y="731" text-anchor="end" class="sub">能量</text>
+<path d="M165 1060H650" stroke="#e2e8f0" stroke-width="3"/>
+<path d="M165 895H650" stroke="#fbbf24" stroke-width="3"/>
+<path d="M165 830H650" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M165 735H650" stroke="#e2e8f0" stroke-width="3"/>
+<!-- photon arrows on ladder -->
+<path d="M245 1054V837" class="beam" stroke="#22d3ee" marker-end="url(#cyan)"/>
+<path d="M245 824V742" class="beam" stroke="#fb7185" marker-end="url(#rose)"/>
+<text x="285" y="973" style="fill:#22d3ee;font-weight:600">吸收 420 nm 光子</text><text x="285" y="1006" class="sub">Ω₄₂₀ / 2π ≈ 174 MHz</text>
+<text x="285" y="777" style="fill:#fb7185;font-weight:600">吸收 1013 nm 光子</text><text x="285" y="806" class="sub">Ω₁₀₁₃ / 2π ≈ 115 MHz</text>
+<path d="M603 839V887" stroke="#fbbf24" stroke-width="2" marker-start="url(#gray)" marker-end="url(#gray)"/>
+<text x="670" y="858" style="fill:#fbbf24">ℏΔᵢₙₜ</text><text x="670" y="886" class="sub">Δᵢₙₜ / 2π ≈ +2 GHz</text>
+<text x="670" y="930" class="level">|e⟩ = |6P₃/₂, F = 3, mF = −3⟩</text>
+<text x="670" y="958" class="sub">真实中间态；大失谐使其布居受到抑制</text>
+<text x="670" y="1048" class="level">|g⟩ = |0⟩ = |5S₁/₂, F = 2, mF = −2⟩</text>
+<text x="670" y="1077" class="sub">原子的初始电子基态</text>
+<text x="670" y="729" class="level">|r⟩ = |1⟩ = |70S₁/₂, mJ = −1/2⟩</text>
+<text x="670" y="759" class="sub">目标里德堡态</text>
+<text x="165" y="1110" class="small">虚线位置：Eɡ + ℏω₄₂₀。420 nm 在中间态跃迁蓝侧；两光子合能可与 g → r 共振。</text>
+<text x="165" y="1153" class="formula" style="fill:#a78bfa">Ωₑff ≈ Ω₄₂₀ Ω₁₀₁₃ / (2Δᵢₙₜ) ≈ 2π × 5 MHz</text>
+
+<text x="40" y="1231" class="note">两个失谐要区分：Δᵢₙₜ 是约2 GHz的中间态失谐；δ₂γ = ω₄₂₀ + ω₁₀₁₃ − (Eᵣ − Eɡ)/ℏ 是双光子失谐。</text>
+<text x="40" y="1268" class="small">原论文 p.7；滤波／注入锁定与蓝失谐方向参考 Levine et al., PRL 121, 123603 (2018), arXiv:1806.04682。功能解释图，非实验完整光路。</text>
+</svg>

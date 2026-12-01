@@ -1,0 +1,878 @@
+
+=== PAGE 1 ===
+          Generation and manipulation of Schr¨odinger cat states in Rydberg atom arrays
+
+                    A. Omran,1, ∗H. Levine,1, ∗A. Keesling,1 G. Semeghini,1 T. T. Wang,1, 2 S. Ebadi,1 H.
+                      Bernien,3 A. S. Zibrov,1 H. Pichler,1, 4 S. Choi,5 J. Cui,6 M. Rossignolo,7 P. Rembold,6 S.
+                    Montangero,8 T. Calarco,6, 9 M. Endres,10 M. Greiner,1 V. Vuleti´c,11 and M. D. Lukin1, †
+                               1Department of Physics, Harvard University, Cambridge, MA 02138, USA
+                                 2Department of Physics, Gordon College, Wenham, MA 01984, USA
+                                3Institute for Molecular Engineering, University of Chicago, Chicago, IL 60637, USA
+                      4ITAMP, Harvard-Smithsonian Center for Astrophysics, Cambridge, MA 02138, USA
+                          5Department of Physics, University of California Berkeley, Berkeley, CA 94720, USA
+                       6Forschungszentrum J¨ulich, Institute of Quantum Control (PGI-8), D-52425 J¨ulich, Germany
+                             7Institute for Quantum Optics and IQST Center, Universit¨at Ulm, D-89081 Ulm, Germany
+                 8Dipartimento di Fisica e Astronomia ”G. Galilei”, Universit`a degli Studi di Padova & INFN, I-35131 Italy
+                                9Institute for Theoretical Physics, University of Cologne, D-50937 Cologne, Germany
+               10Division of Physics, Mathematics and Astronomy, California Institute of Technology, Pasadena, CA 91125, USA
+                                   11Department of Physics and Research Laboratory of Electronics,2019                              Massachusetts Institute of Technology, Cambridge, MA 02139, USA
+
+                    Quantum entanglement involving coherent superpositions of macroscopically distinct states is
+                  among the most striking features of quantum theory, but its realization is challenging because suchAug                  states are extremely fragile.  Using a programmable quantum simulator based on neutral atom
+                        arrays with interactions mediated by Rydberg states, we demonstrate the creation of “Schr¨odinger
+9                       cat” states of the Greenberger-Horne-Zeilinger (GHZ) type with up to 20 qubits. Our approach is
+                      based on engineering the energy spectrum and using optimal control of the many-body system. We
+                         further demonstrate entanglement manipulation by using GHZ states to distribute entanglement to
+                         distant sites in the array, establishing important ingredients for quantum information processing
+                    and quantum metrology.
+
+
+            Greenberger-Horne-Zeilinger (GHZ) states constitute     tral 87Rb atoms, in which the qubits are encoded in an
+        an important class of entangled many-body states [1].    atomic ground state |0⟩and a Rydberg state |1⟩(phase[quant-ph]
+        Such states provide an important resource for applica-    convention is provided in [27]). Our entangling operation
+          tions ranging from quantum metrology [2] to quantum     relies on the strong van-der-Waals interaction between
+          error correction [3]. However, these are among the most   atoms in states |1⟩and on engineering the energy spec-
+           fragile many-body states because a single error on any   trum of the quantum many-body system to allow for a ro-
+         one of the N qubits collapses the superposition, result-    bust quantum evolution from an initial product state to a
+          ing in a statistical mixture.  Remarkably, despite their   GHZ state. For both generating and characterizing GHZ
+          highly entangled nature, GHZ states can be character-    states (Fig. 1), all the atoms were homogeneously cou-
+          ized by just two diagonal and two oﬀ-diagonal terms in    pled to the Rydberg state |1⟩by means of a two-photon
+         the N-particle density matrix. In contrast to quantifying    transition with an eﬀective coupling strength Ω(t) and
+         the degree of entanglement in general many-body states,    detuning ∆(t) [19, 20]. In addition, we used addressing
+         which is extremely challenging [4–6], the GHZ state ﬁ-   beams to introduce local energy shifts δi on speciﬁc sites
+           delity (F > 0.5) constitutes an accessible witness for N-     i along the array (Fig. 1A). The resulting many-body
+          partite entanglement [7]. For these reasons, GHZ state    Hamiltonian is
+          creation can serve as an important benchmark for charac-                                                          N      N
+                                                                         Ω(t)                                                                                     V                 the quality                                of any given                                quantum                                              hardware.                                                    Such   H                         XarXiv:1905.05721v3    terizing                                                                                            ∆i(t)ni + X                                                                                                              ninj  (2)                                                                                                    σ(i)x − X                                 ℏ=                                                                     2          states have                   been previously                                   generated                                       and                                                    characterized                                                                                    i=1                                                                                              i=1                                                                                                                 i<j |i −j|6
+        by using systems of nuclear spins [8, 9], individually con-
+           trolled optical photons [10–12], trapped ions [7, 13–15],    where σ(i)x = |0⟩⟨1|i + |1⟩⟨0|i is the qubit ﬂip operator,
+        and superconducting quantum circuits [16, 17].  Large-    ∆i(t) = ∆(t)+δi is the local eﬀective detuning set by the
+          scale superposition states have also been generated in   Rydberg laser and the local light shift, ni = |1⟩⟨1|i is the
+         systems of microwave photons [18] and atomic ensembles   number of Rydberg excitations on site i, and V  is the in-
+         without individual particle addressing [2].                   teraction strength of two Rydberg atoms on neighboring
+            Here, we demonstrate the preparation of N-particle     sites. The separation between adjacent sites was chosen
+      GHZ states                                                so that the nearest-neighbor interaction V = 2π ·24 MHz
+                           1                             ≫Ωresults in the Rydberg blockade [21–23], forbidding
+            |GHZN⟩= √  (|0101 · · · ⟩+ |1010 · · · ⟩)      (1)    the simultaneous excitation of adjacent atoms into the
+                            2
+                                                                         state |1⟩.
+          in a one dimensional array of individually trapped neu-     To prepare GHZ states, we uesd arrays with an even
+=== PAGE 2 ===
+                                                                                                     2
+
+
+                                                        edges excited, such as |10010 · · · 01⟩.  To isolate a co-
+    A                840 nm                                 herent superposition of states |AN⟩and AN  , we in-
+                                    5.74¹m                     troduced local light  shifts δe using oﬀ-resonant laser
+              Rydberg
+                  lasers                                   beams at 840 nm, generated with an acousto-optic de-
+                 ¢®                                           ®                               ﬂector (AOD), which energetically penalize the excita-                    =                                        j²                   ­j1
+                                     ®                                           ®                                 tion of edge atoms (Fig. 1A), and eﬀectively eliminate
+                          ±e        j0 = j±                               the contribution of undesired components. In this case,
+    B 8                                                the ground state for positive detuning is given by the
+                                     GHZ state (1) and there exists in principle an adiabatic
+          6
+                                                  pathway                                                                  that                                                                      transforms                                                                                 the state                                                                               |GN⟩into                                                                           |GHZN⟩by               (MHz)                                                             adiabatically                                                                           increasing                                                                            ∆(t)                                                                              from                                                                                             negative                                                                                                        to positive          4
+         gap                                   ²±²±²±±²               values (Fig. 1B).                                             ²±²±±²±²                                             ²±±²±²±²     ±e          2
+                   Energy                                               suchIn practice,a GHZ statethe timegrowsnecessarywith systemto adiabaticallysize and becomesprepare
+          0
+             ±±±±±±±±         Sweep          ±²±²±²±²²±²±²±²±               prohibitively long for large N, owing to small energy gaps
+                                                               in the many-body spectrum. To address this limitation,
+                -10      -5      0      5      10     15
+                          Detuning (MHz)                    we used optimal control methods to ﬁnd laser pulses that
+                              ®                    ®                    maximize the GHZ state preparation ﬁdelity while min-
+    C        j1010⋯  +eiN±pt=2 j0101⋯                         imizing the amount of time necessary. Our speciﬁc im-
+                                                         plementation, the remote dressed chopped-random basis
+                                                        algorithm (RedCRAB) [25, 26], yields optimal shapes of
+           420 nm                                            the laser intensity and detuning for the given experimen-
+                                                                    tal conditions [27].  For N ≤8 atoms, we performed
+                                         ®
+                            ±p          j0                                  this optimization using δe/(2π) ≈−4.5 MHz light shifts
+                                                  on the edge atoms.  For larger systems of N > 8, the
+                                                         preparation was found to be more robust by increasing
+                                                         the edge light shifts to δe/(2π) ≈−6 MHz and addingFIG.  1.   Experimental scheme and entanglement proce-
+dure.  A, 87Rb atoms  initially in a ground state |0⟩=    δ4,N−3/(2π) ≈−1.5 MHz light shifts on the third site
+ 5S1/2, F = 2, mF = −2  are coupled to a Rydberg state |1⟩=    from both edges.
+ 70S1/2, mJ = −1/2 by a light ﬁeld with a coupling strength     Our experiments are based on the optical tweezer
+Ω/(2π) ≤5 MHz and a variable detuning ∆. Local addressing    platform and experimental procedure described previ-
+beams at 840 nm target the edge atoms, reducing the energy    ously [20].  After the initialization of a defect-free N-
+of |0⟩at those sites by a light shift δe. B, Many-body energy                                                atom array, the traps were switched oﬀwhile the atoms
+gap spectrum of N = 8 atoms, including energy shifts on the
+                                                     were illuminated with the Rydberg and local light shiftedge atoms. For positive detuning, the states with one ground
+state atom on the edges are favored over states with a Ryd-    beams. The internal state of the atoms is subsequently
+berg atom on both edges. An adiabatic pathway connects the   measured by imaging state |0⟩atoms recaptured in the
+state |GN⟩= |000 · · · ⟩with the two GHZ components. Gray    traps, while Rydberg atoms are repelled by the trapping
+lines in the spectrum are energies associated with antisym-     light [28]. The results of such experiments for a 20-atom
+metric states, which are not coupled to the initial state by    array are demonstrated in Fig. 2. After applying the op-
+Hamiltonian (2). C, Method to control the phase φ of GHZ
+                                                         timized pulse shown in Fig. 2B, we measured the proba-
+states. Every other site of the array is illuminated with a local
+                                                                      bility of observing diﬀerent patterns pn = ⟨n| ρ |n⟩in theaddressing beam at 420 nm, which imposes a negative diﬀer-
+ential light shift δp on the |0⟩-to-|1⟩transition. The oﬀset    computational basis, where ρ is the density operator of
+in state |0101 · · · ⟩relative to |1010 · · · ⟩leads to an evolving    the prepared state. The measured probability to observe
+dynamical phase.                                         each one of the 220 possible patterns in a 20-atom array
+                                                                               is shown in Fig. 2A. The states |A20⟩and A20  clearly
+                                                       stand out (Fig. 2A, blue bars) with a combined probabil-
+number N of atoms. For large negative detuning ∆of     ity of 0.585(14) and almost equal probability of observing
+the Rydberg laser, the many-body ground state of the    each one.
+Hamiltonian (2) is |GN⟩= |0000 · · · ⟩. For large uniform     To characterize the experimentally prepared state ρ,
+positive detuning ∆i = ∆, the ground-state manifold   we evaluated the GHZ state ﬁdelity
+consists of N/2 + 1 nearly degenerate classical conﬁg-
+urations with N/2 Rydberg excitations. These include                            1
+                                      F = ⟨GHZN| ρ |GHZN⟩=                                                                         pAN + pAN + cN + c∗Nin particular the two target antiferromagnetic conﬁgura-                                                                              2
+tions |AN⟩= |0101 · · · 01⟩and AN = |1010 · · · 10⟩[24],                                                           (3)
+as well as other states with nearly identical energy (up to    where pAN and pAN are the populations in the target
+a weak second-nearest neighbor interaction), with both   components and cN = AN ρ |AN⟩is the oﬀ-diagonal
+=== PAGE 3 ===
+                                                                                                     3
+
+
+             A       Stateprep.
+
+                                                                                                      Raw
+                                0.4
+                                                                                                                                                            Inferred
+
+                                0.2                                                                                                          Probability
+                            0 ±±±±±⋯!                Computational basis state             Ã²²²²²⋯
+            B                         C       Stateprep. Á Ux                                             5
+                           15                                                                                             (MHz)     0.5                                                (MHz)
+                            0                0        0                                                                                        ­=2¼   Parity                                              ¢=2¼                             -15                            -0.5                      Raw     Inferred
+                             0                                          0.5                                                                                 0                                                                                                  ¼=4           ¼=2                                          1         ¡¼=2        ¡¼=4                            Time                                            (¹s)                                                              Phase per                                                                     atom Á
+
+
+FIG. 2. Characterization of a 20-atom GHZ state. A, Probability of observing diﬀerent patterns, showing a large population
+of the two target patterns out of 220 = 1, 048, 576 possible states. Shown here are the raw measured values (blue bars) and
+the populations inferred by using maximum likelihood estimation (orange bars) for the two target states. (Insets) ﬂuorescence
+images of the two target patterns, where red circles mark empty sites corresponding to atoms in state |1⟩. B, Optimal control
+pulse used for state preparation. C, Parity oscillations produced by acquiring a relative phase between the GHZ components.
+We apply a staggered ﬁeld with a shift of δp/(2π) = ±3.8 MHz on all sites, followed by an operation Ux so that subsequent
+parity measurements are sensitive to φ [27]. From the population measurement and the oscillation amplitude, we infer a lower
+bound on the 20-atom GHZ ﬁdelity of F ≥0.542(18). Error bars denote 68% conﬁdence intervals.
+
+
+matrix element, which can be measured by using the    these measurements, we extracted a lower bound for the
+maximal sensitivity of the GHZ state to a staggered mag-    20-atom GHZ state ﬁdelity of F ≥0.542(18).
+netic ﬁeld.  Speciﬁcally, evolving the system with the      This protocol was applied for multiple system sizes of
+Hamiltonian Hp = ℏδp/2 PNi=1(−1)iσ(i)z  , the amplitude    4 ≤N ≤20, using 1.1 µs control pulses optimized for
+cN acquires a phase φ at a rate of ˙φ = Nδp. Measuring    each N individually. Consistent with expected GHZ dy-
+an observable that oscillates at this frequency provides a    namics (Fig. 1C) [13], the frequency of the measured par-
+lower bound on the coherence |cN| through the oscilla-     ity oscillations grows linearly with N (Fig. 3A). Extract-
+tion contrast [27, 29]. In our experiments, the staggered    ing the GHZ ﬁdelity from these measurements shows that
+ﬁeld was implemented by applying oﬀ-resonant focused   we surpass the threshold of F = 0.5 for all system sizes
+beams of equal intensity at 420 nm, generated by another    studied (Fig. 3B and table S1). We further characterized
+AOD, to every other site of the array (Fig. 1C), resulting    the lifetime of the created GHZ state by measuring the
+in a local energy shift δp [27].  Subsequently, we drove    parity signal after a variable delay (Fig. 3C). These obser-
+the atoms resonantly, applying a unitary operation Ux    vations are most consistent with Gaussian decay, while
+in order to change the measurement basis [27], so that    characteristic lifetimes are reduced relatively slowly for
+                                                             increasing system sizes, indicating the presence of a non-a measurement of the parity P = Qi σ(i)z  becomes sensi-
+                                                   Markovian environment [3, 14].tive to the phase of cN. The measured parity is shown in
+                                                As an application of our entanglement manipulationFig. 2C as a function of the phase accumulated on each
+                                                           technique, we demonstrate its use for entanglement dis-atom, demonstrating the coherence of the created state.
+                                                             tribution between distant atoms.  Speciﬁcally, we con-
+  To extract the entanglement ﬁdelity for large atomic    sider the preparation of Bell states between atoms at
+states, we carefully characterized our detection process    the two opposite edges of the array. Our approach was
+used to identify atoms in |0⟩and |1⟩because it has a small    based on ﬁrst creating the GHZ state by using the above
+but ﬁnite error. We have independently determined the    procedure, followed by an operation that disentangles all
+probability to misidentify the state of a particle to be    but two target atoms. The latter is realized by shifting
+p(1|0) = 0.0063(1), and p(0|1) = 0.0227(42) [27]. Subse-    the transition frequencies of the two target edge atoms
+quently, we use a maximum-likelihood estimation proce-   by using two strong, blue-detuned addressing beams at
+dure to infer the properties of created states on the basis    420 nm.  Subsequently, we performed a reverse detun-
+of the raw measurement results. Using this procedure, we    ing sweep of the Rydberg laser that eﬀectively disentan-
+infer a probability of preparing states |A20⟩and A20  to    gles all atoms except those at the edges.  The result-
+be 0.782(32) (Fig. 2A, orange bars) and an amplitude of    ing state corresponds to a coherent superposition of two
+oscillation of 0.301(18) (Fig. 2C, orange points). From    pinned excitations that can be converted into a Bell state
+=== PAGE 4 ===
+                                                                                                     4
+
+
+                   A        State                 B  1
+                                                        prep. Á Ux
+                                        1              N = 4   F
+
+                                        0
+                                                                                                                                                                                                                                                           Fidelity 0.75                                              -1
+                                        1              N = 8              GHZ  0.5     Exp.Sim. (inferred)(optimal)
+                                        0
+                                                                                                  Sim. (initial guess)
+                                              -1
+                                        1              N = 12                   4       8      12      16      20                                                                                                     Cluster size
+                                                                                         Parity                                        0                   C       Stateprep.  ¿  Ux
+                                                                                  3
+                                              -1
+                                        1              N = 16          P0.6           N=8
+                                                                                                                                  0.3
+                                        0                                                              (¹s) 2                                      Parity
+                                                                                                              0
+                                              -1                                                                   0      1      2
+                                        1              N = 20                                       Hold time ¿ (¹s)
+                                                                                  1                                                                                                                                                                                                                                                                   Lifetime
+                                        0
+
+                                              -1
+                                     ¡¼=2    ¡¼=4      0       ¼=4      ¼=2     0  4       8      12      16      20
+                                           Phase per atom Á                               Cluster size
+
+
+FIG. 3. Quantifying entanglement for diﬀerent system sizes. A, Parity oscillations measured on diﬀerent system sizes. We
+apply a staggered ﬁeld with a shift of δp/(2π) = ±3.8 MHz on all sites and observe a scaling of the phase accumulation rate
+proportional to the system size N. B, Inferred GHZ ﬁdelity for diﬀerent system sizes (orange circles) [27]. Blue diamonds show
+the result of simulations that account for dephasing during state preparation, decay from oﬀ-resonant photon scattering, and
+imperfect detection of coherence through parity oscillations [27]. Pale blue triangles show identical simulations for the initial
+guess pulses for the RedCRAB optimization, consisting of a T = 1.1 µs linear detuning sweep and Ω(t) = Ωmax[1−cos12(πt/T)].
+The gray shaded area marks a region not measurable with our parity observable [27]. C, Lifetime of the GHZ state coherence.
+For all system sizes N, we measure the state parity after a variable delay following the GHZ state preparation, which (inset)
+decays to zero. We ﬁt the individual parity data to the tail of a Gaussian decay curve because we assume that the dephasing
+started during state preparation - before τ = 0. The gray line shows a theoretical prediction with no free parameters, accounting
+for known dephasing mechanisms in our system.
+
+
+           √
+|Φ+⟩= (|00⟩+|11⟩)/  2 by applying a resonant π/2 pulse    de-excitations in the many-body spectrum, related to the
+on the edge atoms (Fig. 4A).                                recently proposed mechanisms for quantum optimization
+                                                    speedup [27, 30, 31].  To demonstrate this protocol experimentally, we pre-
+pare a GHZ-state of 8 atoms, and turn on the detuned     The measured entanglement ﬁdelity is partially lim-
+420 nm addressing beams on the edge atoms, resulting in    ited by imperfect qubit rotations used for parity mea-
+a shift of δ1,8/(2π) = 6 MHz. We then used an optimized    surements. Speciﬁcally, the qubit rotation operation Ux
+Rydberg laser pulse to distribute the entanglement and    in our experiment is induced by an interacting Hamil-
+observed the patterns |00000000⟩and |10000001⟩with a    tonian, which complicates this step [27]. The resulting
+total probability of 0.729(9) after accounting for detec-    evolution can be understood in terms of quantum many-
+tion errors (Fig. 4B). We veriﬁed the coherence of the re-   body scars [20, 32], which gives rise to coherent qubit ro-
+mote Bell pair by applying an additional π/2 pulse with a    tations, even in the presence of strong interactions. The
+variable laser phase, and observed parity oscillations with    deviations from an ideal parity measurement arise from
+an amplitude of 0.481(24) (Fig. 4C). Combining these    the Rydberg blockade constraint and long-range interac-
+results, we obtained the edge atom Bell state ﬁdelity of    tions [27].  These grow with the system size, resulting
+0.605(13).                                                     in ﬁnite ﬁdelities even for a perfect initial GHZ state
+                                                               (Fig. 3B, gray shaded area). Our quoted ﬁdelity values  Regarding our experimental observations, the optimal
+                                                  do not include the correction for this imperfection andcontrol provides a substantial improvement over na¨ıve
+                                                            represent the lower bound on the actual GHZ state ﬁ-analytic pulses (Fig. 3B), while bringing our protocol
+                                                                       delities.close to the speed set by a more conventional protocol of
+building up entanglement through a series of two-qubit      Entanglement generation, manipulation and lifetime
+operations [27]. By contrast, a simple linear detuning    are further limited by several sources of decoherence. The
+sweep only allows for the creation of GHZ states for    ﬁnite temperature of the atoms leads to random Doppler
+N ≤16 within a ﬁxed 1.1 µs window (Fig. 3B), even un-     shifts on every site as well as position ﬂuctuations that
+der ideal conditions. Our analysis reveals that the reason    inﬂuence interaction energies. These thermal dephasing
+for this improvement stems from diabatic excitations and   mechanisms lead to a Gaussian decay of the GHZ state
+=== PAGE 5 ===
+                                                                                                     5
+
+
+                                                Our experiments demonstrate a new promising ap-
+                                                            ¼             proach for the deterministic creation and manipulation  A               B         State  Distr.                                                           prep.        2
+                                                                  of large-scale entangled states, enabling the realization
+                                                            0.4
+                                            0.4             Prob.                    of GHZ-type entanglement in system  sizes  of up to                                                                                                                                           population            0         N = 20 atoms.  These results show the utility of this
+                                            0.2          ±±±²²±²²Pattern         approach for benchmarking quantum hardware, demon-              Reverse
+             sweep                                           strating that Rydberg atom arrays constitute a competi-
+                                      0                                                                                                 Rydberg     1 2 3 4 5 6 7 8       tive platform for quantum information science and engi-
+                                                 Position            neering.  Speciﬁcally, the entanglement generation and
+                 C        State                                                                              Distr. ¼2 (0) ¼2 (Á)          distribution could potentially be used for applications                                                           prep.
+                                      1                                                                                     Inferred      that                                                            range                                                              from quantum                                                                               metrology                                                                                and                                                                                 quantum                                                                                                                  net-      ¼                               ¼
+       2                                   2         parity 0.5                                                      working                                                                    to quantum                                                                                    error correction                                                                                and                                                                                quantum                                                                                             com-
+                                      0                        putation. Our method can be extended by mapping the                                                       atom
+                                             -0.5                    Rydberg qubit states used here to ground-state hyper-
+                                                   ﬁne sublevels, so that the entangled atoms can remain                                                       Edge  -1
+                                        0   ¼=2   ¼   3¼=2  2¼    trapped and maintain their quantum coherence over very
+                                         ¼=2-pulse phase Á                                                          long times [22, 23, 27, 33]. This could enable the sophis-
+                                                              ticated manipulation of entanglement and realization of
+                                                     deep quantum circuits for applications such as quantumFIG. 4. Demonstration of entanglement distribution. A, Ex-
+perimental protocol for N = 8. Edge atoms are addressed by    optimization [30, 31].
+light shift beams, and a reverse sweep of the Rydberg laser      During the completion of this work, we became aware
+detuning is performed to disentangle the bulk of the array,    of related results demonstrating large GHZ state prepa-
+leaving a Bell state Ψ+ ∝|1 · · · 0⟩+ |0 · · · 1⟩on the edge.    ration using superconducting quantum circuits [34, 35].
+A π/2 pulse resonant only with the edge atoms is applied
+to convert the state Ψ+  to Φ+ ∝|0 · · · 0⟩+ |1 · · · 1⟩. B,
+Measured Rydberg populations on each site after entangle-                                         ACKNOWLEDGMENTS
+ment distribution. (Inset) Probabilities for diﬀerent patterns
+on the edge atoms, which are consistent with the Bell state
+ Φ+  . Blue bars show the raw data, while orange bars are the    We thank Dries Sels and Christian Reimer for helpful
+statistically inferred probabilities given our detection errors.    discussions. The authors acknowledge ﬁnancial support
+C, Measurement of the Bell state coherence. GHZ entangle-    from the Center for Ultracold Atoms, the National Sci-
+ment is distributed to the edges, and a π/2 pulse is applied                                                        ence Foundation, Vannevar Bush Faculty Fellowship, the
+at laser phase φ = 0, followed by a second π/2 pulse at vary-
+                                        US Department of Energy and the Oﬃce of Naval Re-
+ing phase φ. The amplitude of the parity oscillation provides
+                                                              search.  H.L. acknowledges support from the Nationala lower bound on the coherence of the Bell state, yielding a
+ﬁdelity of F ≥0.605(13).                                  Defense Science and Engineering Graduate (NDSEG)
+                                                                fellowship.  G.S. acknowledges support from a fellow-
+                                                           ship from the Max Planck/Harvard Research Center for
+coherence, whose time scale decreases with the system   Quantum Optics.   J.C., S.M., and T.C. acknowledge     √
+size as 1/ N, which is in good agreement with our ob-    funding from the EC H2020 grants 765267 (QuSCo),
+servations (Fig. 3C). Additionally, oﬀ-resonant laser scat-    817482 (PASQuANS), and QuantERA QTFLAG; the
+tering introduces a small rate of decoherence on each  DFG SPP 1929 (GiRyd) and TWITTER; the IQST Al-
+site in the array. We ﬁnd that numerical simulations     liance; and the Italian PRIN 2017.
+of the state preparation accounting for these imperfec-
+tions predict higher GHZ ﬁdelities than those obtained
+experimentally (Fig. 3B) [27]. We can attribute this dis-
+crepancy to several additional sources of errors.  Laser
+                                                   ∗These authors contributed equally to this work
+phase noise likely contributes to the ﬁnite ﬁdelity of the        †                                                      To whom correspondence should be addressed; E-mail:
+state preparation.  Drifts in the beam positions of the        lukin@physics.harvard.edu
+Rydberg lasers can lead to changing light shifts, giving       [1] D. M. Greenberger, M. A. Horne, A. Zeilinger, Bell’s
+rise to uncontrolled detunings, and drifts in the address-        Theorem, Quantum Theory and Conceptions of the Uni-
+ing beam positions can lead to an imbalance in the local         verse, M. Kafatos, ed., Fundamental Theories of Physics
+energy shifts and thereby in the populations of the two         (Springer Netherlands, Dordrecht, 1989), pp. 69–72.
+                                                                                  [2] L. Pezz`e, A. Smerzi, M. K. Oberthaler, R. Schmied,GHZ components, limiting the maximum possible coher-
+                                                                      P. Treutlein, Rev. Mod. Phys. 90, 035005 (2018).
+ence. This analysis highlights the utility of GHZ states                                                                                  [3] M. A. Nielsen, I. L. Chuang, Quantum Computation and
+for uncovering sources of errors. We emphasize that all       Quantum Information: 10th Anniversary Edition (Cam-
+of these known error sources can be mitigated through         bridge University Press, New York, NY, USA, 2011),
+technical improvements [27].                                   10th edn.
+=== PAGE 6 ===
+                                                                                                     6
+
+
+ [4] L. Amico, R. Fazio, A. Osterloh, V. Vedral, Rev. Mod.
+    Phys. 80, 517 (2008).
+ [5] O. G¨uhne, G. T´oth, Physics Reports 474, 1 (2009).
+ [6] R. Islam, et al., Nature 528, 77 (2015).
+ [7] C. A. Sackett, et al., Nature 404, 256 (2000).
+ [8] R. Laﬂamme, E. Knill, W. H. Zurek, P. Catasti, S. V. S.
+    Mariappan, Philosophical Transactions of the Royal So-
+     ciety of London. Series A: Mathematical, Physical and
+    Engineering Sciences 356, 1941 (1998).
+ [9] P. Neumann, et al., Science 320, 1326 (2008).
+[10] D. Bouwmeester, J.-W. Pan, M. Daniell, H. Weinfurter,
+    A. Zeilinger, Phys. Rev. Lett. 82, 1345 (1999).
+[11] J.-W.  Pan,  M.  Daniell,  S.  Gasparoni,  G.  Weihs,
+    A. Zeilinger, Phys. Rev. Lett. 86, 4435 (2001).
+[12] X.-L. Wang, et al., Phys. Rev. Lett. 120, 260502 (2018).
+[13] D. Leibfried, et al., Nature 438, 639 (2005).
+[14] T. Monz, et al., Phys. Rev. Lett. 106, 130506 (2011).
+[15] N. Friis, et al., Phys. Rev. X. 8, 021012 (2018).
+[16] L. DiCarlo, et al., Nature 467, 574 (2010).
+[17] C. Song, et al., Phys. Rev. Lett. 119, 180511 (2017).
+[18] B. Vlastakis, et al., Science 342, 607 (2013).
+[19] H. Labuhn, et al., Nature 534, 667 (2016).
+[20] H. Bernien, et al., Nature 551, 579 (2017).
+[21] D. Jaksch, et al., Phys. Rev. Lett. 85, 2208 (2000).
+[22] T. Wilk, et al., Phys. Rev. Lett. 104, 010502 (2010).
+[23] L. Isenhower, et al., Phys. Rev. Lett. 104, 010503 (2010).
+[24] R. Islam, et al., Science 340, 583 (2013).
+[25] N. Rach, M. M. M¨uller, T. Calarco, S. Montangero, Phys.
+    Rev. A 92, 062343 (2015).
+[26] R. Heck, et al., PNAS 115, E11231 (2018).
+[27] See Supplementary Materials
+[28] S. de L´es´eleuc, D. Barredo, V. Lienhard, A. Browaeys,
+    T. Lahaye, Phys. Rev. A 97, 053803 (2018).
+[29] M. G¨arttner, et al., Nature Physics 13, 781 (2017).
+[30] E. Farhi, J. Goldstone, S. Gutmann, arXiv:1411.4028
+     (2014).
+[31] L. Zhou, S.-T. Wang, S. Choi, H. Pichler, M. D. Lukin,
+    arXiv:1812.01041 [cond-mat, physics:quant-ph] (2018).
+[32] C. J. Turner, A. A. Michailidis, D. A. Abanin, M. Serbyn,
+    Z. Papi´c, Nature Physics 14, 745 (2018).
+[33] C. J. Picken, R. Legaie, K. McDonnell, J. D. Pritchard,
+   Quantum Sci. Technol. 4, 015011 (2018).
+[34] C. Song, et al., arXiv:1905.00320 (2019).
+[35] K. X. Wei, et al., arXiv:1905.05720 (2019).
+=== PAGE 7 ===
+                                                                                                     7
+
+
+     SUPPLEMENTARY MATERIALS
+
+
+               Experimental setup
+
+
+  The Rydberg excitations are enabled by a two-color
+laser system at 420 nm and 1013 nm wavelength. The
+420 nm light is derived from a frequency-doubled tita-
+nium sapphire laser (M Squared SolsTiS 4000 PSX F)
+locked to an ultrastable reference cavity (by Stable Laser
+Systems). The 1013 nm light is obtained from a high-
+power ﬁber ampliﬁer (ALS-IR-1015-10-A-SP by Azur
+Light Systems). The seed light is derived from a Fabry-
+P´erot laser diode injection locked to an external cav-
+ity diode laser (CEL002 by MOGLabs) stabilized to the
+same reference cavity and ﬁltered by the cavity trans-
+mission [36]. The detuning of both Rydberg lasers to the
+intermediate state  6P3/2, F = 3, mF = −3   is approxi-
+mately 2π × 2 GHz. The individual Rabi frequencies of
+the two Rydberg lasers are Ω420/(2π) ≈174 MHz and
+Ω1013/(2π) ≈115 MHz.  This gives a two-photon Rabi    FIG. S1. RedCRAB optimization loop. The remote dCRAB
+frequency of Ω= Ω420Ω1013/(2∆) ≈2π × 5 MHz. We     server generates and transmits a trial set of controls to the
+                                                                     user, who evaluates the corresponding performance in terms
+deﬁne the local phases of each atom’s states |0⟩and |1⟩
+                                                                       of a FoM and sends the feedback information to the server,
+in the reference frame associated with the local phases of                                                             concluding one iteration loop.  In the next loop, the server
+Rydberg excitation lasers, such that the two GHZ compo-    tends to generate an improved set of controls based on previ-
+nents have a relative phase φ = 0 after state preparation.    ous feedback information. The optimization continues until it
+  To drive the optimal control pulses, we modulate the    converges. The FoM evaluation can be achieved either by nu-
+420 nm Rydberg laser with an acousto-optic modula-    merical calculation (open-loop optimization) or experimental
+tor (AOM) driven by an arbitrary waveform generator    measurement (closed-loop optimization).
+(AWG, M4i.6631-x8 by Spectrum). We correct the non-
+linear response of the AOM to the drive amplitude by a
+feed-forward approach to obtain the target output inten-   body systems to exploit complex phenomena [26, 41–49].
+sity pattern. Furthermore, the AOM eﬃciency changes   Quantum optimal control theory identiﬁes the optimal
+with changing frequency, which we compensate by feed-    shape of a time-dependent control pulse to drive a quan-
+ing forward onto the waveform amplitude to suppress the   tum many-body system to accomplish given task, e.g.
+intensity variations with frequency. In addition, the light    state preparation or quantum gate implementation. The
+shift on the Rydberg transition from the 420 nm laser    quality of the transformation is certiﬁed by a Figure of
+can be as large as 2π × 4 MHz. While the pulse intensity    Merit (FoM) that can be calculated or measured, e.g. the
+changes, this light shift changes, modifying the detuning    ﬁdelity of the ﬁnal state with respect to the target one,
+proﬁle. We therefore correct the frequency proﬁle as a    the ﬁnal occupation, or the energy.
+function of the pulse intensity to compensate this shift.      In this work, the optimization  is achieved through
+These steps ensure that the experimentally applied pulse   RedCRAB, the remote version of the dressed Chopped
+is a faithful representation of the desired proﬁle.        RAndom Basis (dCRAB) optimal control via a cloud
+  The local addressing beam patterns are generated by    server [26, 41, 48].  Within the optimization, control
+two AODs (DTSX400-800 by AA Opto-electronic), each    ﬁelds such as the Rabi coupling Ω(t) are adjusted as
+driven by multiple frequencies obtained from an arbitrary    Ω(t) = Ω0(t) + f(t), where Ω0(t) is an initial guess func-
+waveform generator (M4i.6631-x8 by Spectrum).            tion obtained from physical intuition or existing sub-
+                                                       optimal solutions.  The correcting function f(t) is ex-
+                                                  panded by randomized basis functions.  In this work,
+                Optimal control                  we chose a truncated Fourier  basis.   Thus,  f(t) =
+                                                            Γ(t) Pnck=1[Ak sin(ωkt)+Bk cos(ωkt)], where ωk = 2π(k+
+  Optimal control was originally developed as a tool to    rk)/τ  are randomized Fourier frequencies with rk ∈
+harness chemical reactions to obtain the largest amount    [−0.5, 0.5], τ  is the ﬁnal time, and Γ(t) is a ﬁxed scal-
+of desired products with given resources, and then intro-    ing function to keep the values at initial and ﬁnal times
+duced in quantum information processing as a standard    unchanged, i.e., Γ(0) = Γ(τ) = 0. The optimization task
+way of designing quantum protocols and quantum de-     is then translated into a search for the optimal combina-
+vices [37–40] as well as in manipulating quantum many-    tion of {Ak, Bk} with a given rk to maximize the ﬁdelity
+=== PAGE 8 ===
+                                                                                                     8
+
+
+
+                    5
+                               (MHz)
+
+          ­ 2¼
+                    0
+                               (MHz) 150
+                     N = 4        N = 8        N = 12       N = 16       N = 20
+          ¢ 2¼-15
+                     0      0.5     1 0      0.5     1 0      0.5     1 0      0.5     1 0      0.5     1
+                                                 Time (¹s)
+
+
+
+FIG. S2. Optimal control pulse diagrams. Shown are the Rabi frequency (top) and detuning proﬁles (bottom) for the diﬀerent
+system sizes investigated here.
+
+
+between the target state and the time evolved state at    protocol. However, the adiabaticity does not improve for
+τ. It can be solved by iteratively updating {Ak, Bk} us-    larger system sizes, owing to the shrinking energy gaps.
+ing a standard Nelder-Mead algorithm [50]. In the basic
+version of the CRAB algorithm, all rk are ﬁxed and the
+local control landscape is explored for all nc frequencies               Optimal control dynamics
+simultaneously. This leads to a restriction in the number
+of frequencies that can be eﬃciently optimised. Using the     To gain insight into the timescales required to prepare
+dressed CRAB (dCRAB) algorithm, only one Fourier fre-    a GHZ state in our setup, we can compare our optimal
+quency ωk is optimised at a time. We then move on to    control protocol with a minimal quantum circuit consist-
+ωk+1 after a certain number of iterations of the CRAB    ing of a series of two-qubit gates that would achieve the
+routine. This enables the method to include an arbitrar-   same task. In this circuit, a Bell pair is created in the
+ily large number of Fourier components and deriving the    ﬁrst layer p = 1 in the middle of the array using the Ryd-
+solutions without – whenever no other constraints are    berg blockade, which for our maximal coupling strength                                                 √
+present – being trapped by local optima [25].                 of Ω/(2π) = 5 MHz takes 100 ns/  2. The entanglement
+  In the RedCRAB optimization, the server generates    can be spread to the two atoms adjacent to this Bell pair
+and transmits a trial set of controls to the client user, who   by simultaneously applying a pair of local π pulses of
+will then evaluate the corresponding FoM and communi-    100 ns to those sites, corresponding to controlled rota-
+cates the feedback information to the server ﬁnishing one     tions. A sequence of such gate layers p = 2, ..., 10, in-
+iteration loop (Fig. S1). The optimization continues it-    cluding operations on qubit pairs and the free evolution
+eratively and the optimal set of controls, as well as the    of other qubits, leads to the same GHZ state we prepare.
+corresponding FoM are derived. In the RedCRAB opti-    This gate sequence requires approximately 1 µs, which is
+mization, the user can either evaluate the FoM by numer-    within 10% of the total evolution time required in our
+ical calculation, namely open-loop optimization, or by    optimal control sequence, which builds up the entangle-
+experimental measurement, which is called closed-loop   ment in parallel. Furthermore, the ﬁdelity of each layer
+optimization. In this work, open-loop optimization was    of such a circuit eﬀectively acting on all N = 20 qubits
+carried out only. The resulting controls could later serve    needs to be higher than 0.94 to achieve the 20-qubit GHZ
+as the initial guess for a future closed-loop optimization.    ﬁdelity demonstrated in this work.
+This last step would ensure that the resulting controls are       It  is interesting to compare this required evolution
+robust, since all unknown or not modelled experimental    time with a parameter ramp that tries to adiabatically
+defects and perturbations would automatically be cor-    connect the  initial state to the GHZ state.  To this
+rected for.                                                end, we parametrize the detuning and Rabi frequency as
+  For the open-loop optimization of the pulse, we con-   ∆(s) = (1 −s)∆0 + s∆1 and Ω(s) = Ωmax[1 −cos12(πs)]
+strained the preparation time to 1.1 µs and allowed the    respectively. A na¨ıve (unoptimized) linear ramp of the
+detuning ∆/(2π) to vary between −20 MHz and 20 MHz,    detuning corresponds to choosing s = t/T. Alternatively,
+while Ω/(2π) could vary between 0 −5 MHz. The result-    one can adjust the local ramp speed to minimize diabatic
+ing pulses are shown in Fig. S2.  While shorter pulses    transitions, for example by choosing s(t) minimizing
+can work suﬃciently well for smaller system sizes, we
+                                                                  ds  2                                                                                  |⟨En(s)|∂sH(s)|E0(s)⟩|2use an equal pulse duration for all N for better com-                        X                                    D =
+parability. We ﬁnd that the optimized pulses for larger                   dt          (En(s) −E0(s))2                                                                      n>0
+systems appear smoother than for smaller system sizes,
+where the pulses bear less resemblance to an adiabatic    during a ramp of duration T. Here |En(s)⟩are the instan-
+=== PAGE 9 ===
+                                                                                                     9
+
+
+                                           QUANTIFYING DETECTION
+       100
+
+                                                The many-body dynamics involving coherent excita-
+                                                             tion to Rydberg states occurs during a few-microsecond
+       10-1
+                                                      time window in which the optical tweezers are turned
+ F                                                   oﬀ. After the coherent dynamics, the tweezers are turned -
+ 1                                                back on, and atoms in the ground state |0⟩are recap-
+       10-2                                                             tured. However, there is a small but ﬁnite chance of los-
+                Linear                                                           ing these atoms. To quantify this error, we perform the
+              Optimized adiabatic                                     GHZ state preparation experiment while disabling the
+              Optimal control
+       10-3                                             420 nm Rydberg pulse. This keeps all atoms in state |0⟩,
+            0.1     0.2        0.5     1      2             and we measure the loss probability to ﬁnd a 0.9937(1)
+                        Total time T (¹s)                     detection ﬁdelity.
+                                                Atoms in state |1⟩on the other hand have a small
+                                                      chance of being misidentiﬁed as being in state |0⟩, as
+FIG. S3. Comparison of ramping proﬁle ﬁdelities. Compari-
+                                                           these atoms can decay prematurely from the Rydbergson of linear ramps (blue) to optimized adiabatic ramps (or-
+ange) for N = 12 as a function of the total ramp time T. The    state to the ground state and get recaptured by the tweez-
+optimal control pulse used in the experiment takes T = 1.1 µs     ers. This error probability can be measured by prepar-
+and achieves a higher ﬁdelity than either the linear ramp or    ing atoms at suﬃciently large distances as to be non-
+the optimized adiabatic ramp.                                 interacting and applying a calibrated π pulse to transfer
+                                                                           all atoms to |1⟩and measure the probability of recaptur-
+                                                           ing them. However, part of this signal is given by the π
+taneous eigenstates of the Hamiltonian H(s) speciﬁed by    pulse inﬁdelity, i.e. a small fraction of atoms which did
+the parameters Ω(s) and ∆(s), with |E0(s)⟩denoting the    not get excited to |1⟩in the ﬁrst place.
+instantaneous ground state. In Fig. S3, we show the re-     To quantify the π pulse ﬁdelity, we note that a Ryd-
+sults of numerical simulations using both the linear sweep    berg atom that decays and is recaptured can decay either
+and a sweep that minimizes the strength of diabatic pro-    into the F = 2 or F = 1 ground states with branching
+cesses quantiﬁed by D. Both sweep proﬁles require larger    ratios α and β, respectively (α + β = 1). Our initial op-
+total evolution time T than the optimal control pulse to     tical pumping of atoms into |0⟩has high ﬁdelity > 0.998,
+reach similar ﬁdelities.                                measured using microwave spectroscopy on diﬀerent sub-
+  To understand the origin of the speedup through op-     levels of the F = 2 manifold. Thus, the ﬁnal population
+timal control, we numerically simulate the correspond-    of F = 1 atoms should be given only by Rydberg atom
+ing evolution and analyze the population of the instanta-    decay/recapture events. Following a π pulse to excite all
+neous energy eigenstates (Fig. S4). The optimal control   atoms to the Rydberg state, the ﬁnal measured popula-
+dynamics can be divided into three diﬀerent regions: (I)    tion in F = 1 is p1 = p×β, where p is the total decay and
+A fast initial quench, (II) a slow quench, and (III) a fast    recapture probability of a Rydberg atom. Meanwhile, the
+ﬁnal quench. Even though the change in the Hamilto-    ﬁnal measured population in F = 2 is p2 = p × α + ϵ,
+nian parameters in region (I) is rather rapid, the system    which includes both decay events from Rydberg atoms
+remains mostly in the instantaneous ground state, with    as well as residual population ϵ left from an imperfect π
+negligible populations of the exited states, since the en-    pulse. Experimentally, we separately measure the total
+ergy gap is large. In contrast, in region (II) the parame-    recaptured ground state population (p1 + p2), as well as
+ters change slows down, reﬂecting the fact that the energy    the F = 1 population p1 only (by a resonant push-out
+gap becomes minimal. Unlike the adiabatic case however,    of F = 2 atoms). We additionally can vary the over-
+one can observe nontrivial population dynamics, with a     all recapture probability p by changing the depth of the
+temporary population of excited states. Importantly, the    tweezers that we recapture atoms in, which changes the
+optimal control ﬁnds a path in the parameter space such    repulsive force exerted by the optical tweezers on Ryd-
+that the population is mostly recaptured in the ground    berg atoms [28]. We measure p1 and (p1 + p2) at four
+state at the end of region (II). Finally, in region (III) the    diﬀerent total recapture probabilities to extract the π
+gap is large again and the system parameters are quickly    pulse inﬁdelity as ϵ = 0.006(3) (Fig. S5). From these
+changed to correct also for higher order contributions.    measurements, we conclude a Rydberg detection ﬁdelity
+This suggests that it actively uses diabatic transitions    of 0.9773(42).
+that go beyond the adiabatic principle. This mechanism      Detection errors of |0⟩can be mitigated by implement-
+is related to the recently discussed speedup in the con-    ing ground-state cooling in the tweezers [51, 52], which
+text of the quantum approximate optimization algorithm    reduces the probability of loss after releasing the atoms.
+(QAOA) [30, 31].                                 The detection ﬁdelity of |1⟩can be improved by using
+=== PAGE 10 ===
+                                                                                                    10
+
+ A                                             5        A 8          Ground state atoms  B (%) 2
+                                                                                6         F = 1 atoms
+          (MHz) 10                                                                                (MHz)               (%)         0                                      0                  4                                1                                                                                                                                                                                                                                                                                                                                                                                                                                                                    population
+                                                                                2              1          ¢=2¼ -10                                                                           ­=2¼                                                  Population
+                                                     =
+                                                                                0                                                     F 0 B    15                                                                                                 0.0     2.5     5.0     7.5                                                                                                                   0     2     4     6     8          (MHz)                                                                      Recapture trap depth        Total ground state population (%)
+        10
+      gap
+         5                                              FIG. S5.  Quantifying detection errors.  A, Measurement
+                                                                       of the recaptured Rydberg atoms in the ground state (blue            Energy  0         1                                        1          points) and in the F = 1 ground-state manifold (orange C                                                             points) as a function of the tweezer depth upon recapture.
+                                                  B, Recaptured populations in all ground state levels. The
+         0.5          I                   II             III     0.1        intersection with the horizontal axis gives an estimate of the
+                                                       atoms that were not excited to the Rydberg state, bounding                     Probability                                                      the π pulse ﬁdelity.
+         0                                              0.01
+          0       0.25       0.5      0.75      1
+                      Time (¹s)
+                                                To properly infer the obtained ﬁdelities, we account for
+                                                           these imperfections using the following procedure:
+FIG. S4.  Dynamics of an optimized 20-atom GHZ state     Coherences: The coherences are extracted from the
+preparation. A, Optimized control parameters Ω(t) and ∆(t)    amplitude of parity oscillations. Each point in the par-
+for N = 20 atoms. B, Energy eigenvalues of instantaneous                                                                    ity oscillation is analyzed from the measured distribution
+eigenstates of the Hamiltonian relative to the ground state
+                                                                  of the number of excitations in the system. We encodeenergy.  The population in each energy eigenstate is color
+coded on a logarithmic scale. Light gray points correspond to    this measured probability distribution in the vector W,
+populations smaller than 0.01. C, Probability in each instan-    where Wn is the probability to observe exactly n excita-
+taneous eigenstate as the initial state evolves under the time-    tions in the system (0 ≤n ≤N). The true probability
+dependent Hamiltonian. The probability is dominated by the    distribution of excitation numbers, prior to the eﬀect of
+ground state and a few excited states. The time evolution    detection errors, is denoted V.  Detection errors trans-
+is computed by exact numerical integration of Schr¨odinger’s                                                    form this distribution according to a matrix M, where
+equation, and 100 lowest energy eigenstates are obtained by
+                                    Mmn encodes the probability that a state with n excita-using Krylov subspace method algorithms.  For computa-
+tional eﬃciency, we only consider the even parity sector of    tions will be detected as having m excitations. Each ma-
+the Hamiltonian with no more than three nearest neighbor-     trix element is calculated using combinatoric arguments
+ing Rydberg excitations owing to the Rydberg blockade.       from the measured detection ﬁdelities. We determine the
+                                                           true distribution V as the one that minimizes the cost
+                                                           function |MV −W|2. (Fig. S6B). This procedure is sim-
+Rydberg states with a longer radiative lifetime, actively     ilar to applying the inverse matrix M −1 to the measured
+ionizing the Rydberg atoms by electric or optical ﬁelds,    distribution W, but is more robust in the presence of sta-
+or by pulling them away from the trapping region with     tistical noise on the measured distribution. Error bars on
+electric ﬁeld gradients.                                    the inferred values are evaluated by random sampling of
+                                                           detection ﬁdelities, given our measured values and uncer-
+                                                                    tainties.
+     ACCOUNTING FOR DETECTION             Populations: We carry out a similar procedure for
+           IMPERFECTIONS                     the population data; however, we are interested in as-
+                                                              sessing the probability of two particular target states,
+  The small imperfections in state detection of single    which are deﬁned not only by their number of excita-
+qubits leads to a prominent eﬀect on the analysis of large    tions but also by their staggered magnetizations Mn =
+systems. The probability for a single detection error is  PNi=1(−1)i⟨σ(i)z  ⟩. Our procedure therefore operates by
+suﬃciently low that multiple errors per chain are very    grouping all possible microstates according to their com-
+unlikely, and we observe that the reduction in probabil-   mon staggered magnetization and number  of  excita-
+ity of observing the correct GHZ pattern is dominated    tions (Fig. S6C). For N particles, there are in general
+by these errors, as opposed to excitations of the system   (N/2 + 1)2 such groups. As before, we denote the raw
+(Fig. S6A). This conclusion is further conﬁrmed by not-   measured distribution with respect to these groups as
+ing that near-ideal correlations extend across the entire  W. We construct a detection error matrix M that re-
+system (Fig. S7).                                             distributes populations between groups according to the
+=== PAGE 11 ===
+                                                                                                    11
+
+  A                   B 0.4                 C 0.4
+                                                                               Inferred
+                                                      0.3
+                                                                               Inferred + sim. errors
+                                                      0.2            Raw                       0.3
+                                                      0.1
+
+                                              0                                            0.2            Pattern                                                                                                                                                                                              Probability 0.3                                                                                                                                                          Probability
+                                                      0.2                                            0.1
+
+                                                      0.1
+
+                                              0                                      0
+       0          1          2          3       0       5      10      15      20       -20       -10       0       10       20
+                   Probability (%)                  Number of excitations                  Staggered magnetization
+
+
+FIG. S6. Inference of parity and populations. A, Histogram of observed patterns after preparing a 20-atom GHZ state. Open
+circles denote atoms in |0⟩and ﬁlled circles denote atoms in state |1⟩. Blue domains mark regions where a single detection error
+has likely occurred, since such patterns are energetically costly at large positive detuning of the Rydberg laser. Red domains
+mark true domain walls, where the antiferromagnetic order is broken. Following the correct GHZ patterns, the 14 most observed
+patterns are consistent with a single detection error. B, Distribution of number of excitations measured for two diﬀerent times
+of the parity oscillation for a 20-atom array, with the upper (lower) plot at φ = 0 (φ = π/20) of phase accumulation per atom,
+showing a net positive (negative) parity. Blue bars show directly measured values, orange bars show the statistically inferred
+parent distribution, and red bars denote the parent distribution after adding simulated errors to compare to the raw data. C,
+Staggered magnetization Mn extracted from the measurement of GHZ populations for 20 atoms. The vertically split bars with
+diﬀerent shading denote diﬀerent occurrences of number of excitations.
+
+
+measured detection error rates. We optimize over all pos-      Applying Hst to the system for time T results in uni-
+sible true distributions to ﬁnd the inferred distribution    tary phase accumulation U(T) = exp (−iHstT/ℏ). We
+V that minimizes the cost function |MV −W|2. Follow-    then apply a unitary U to the system and measure in the
+ing this procedure, we sum the populations in the two    computational basis. From repeated measurements, we
+groups that uniquely deﬁne the two target GHZ compo-    calculate the expectation value of the global parity oper-
+nents with a staggered magnetization of ±N, and N/2    ator P = Qi σ(i)z  as a function of the phase accumulation
+excitations.                                            time T.  Denote the time-dependent expectation value
+                                                   E(T), where −1 ≤E(T) ≤1.
+                                       We show that if E(T) has a frequency component that
+       Bounding the GHZ state coherence
+                                                                    oscillates at a frequency of Nδ, then the amplitude of
+                                                                 this frequency component sets a lower bound for |β|. Im-
+ We expand an experimental GHZ-like density matrix    portantly, this holds for any unitary U used to detect the
+in the following form                                   phase accumulation.
+                                                     Proof: The expectation value E(T) can be written
+       ρ =α1 |AN⟩⟨AN| + α2 AN  AN
+                                                       (1)    explicitly as the expectation value of the time-evolved
+       + β |AN⟩ AN + β∗ AN ⟨AN| + ρ′           observable P →U †(T)U†PUU(T). In particular,
+
+where |AN⟩= |0101 · · · ⟩and AN = |1010 · · · ⟩are the                                                     E(T) = Tr[ρU †(T)U†PUU(T)]
+target GHZ components, αi characterizes the diagonal
+populations in these states (0 ≤αi ≤1), β charac-           = X ⟨n| ρU †(T)U†PUU(T) |n⟩       (4)
+terizes the oﬀ-diagonal coherence between these states                     n
+(0 ≤|β| ≤1/2), and ρ′ contains all other parts of the
+                                                    where |n⟩labels all computational basis states. Since thedensity matrix. The GHZ ﬁdelity of state ρ is given by:
+                                                      phase accumulation Hamiltonian Hst is diagonal in the
+                            α1 + α2                  computational basis, the basis states |n⟩are eigenvectors    F = ⟨GHZN| ρ |GHZN⟩=     + Re(β)    (2)
+                                2                         of U(T) with eigenvalues denoting the phase accumula-
+                                                                  tion. Speciﬁcally,  To measure the coherence |β|, we implement a stag-
+gered magnetic ﬁeld to which the target GHZ state is               ℏδ                       Mn/2maximally sensitive:                                      Hst |n⟩=  Mn |n⟩⇒U(T) |n⟩= e−iδT      |n⟩   (5)
+                                                                2
+                     ℏδ N
+               Hst = X(−1)iσ(i)z                (3)    where Mn is the staggered magnetization of state |n⟩de-
+                     2                           i=1                         ﬁned earlier. The staggered magnetization of the state
+=== PAGE 12 ===
+                                                                                                    12
+
+|AN⟩is maximal: MAN = N, and the staggered mag-     A                                                                        B  0.25                                                                                                     20                               0.25
+netization of AN   is minimal: MAN = −N. Note that            17
+all other computational basis states have strictly smaller            14
+staggered magnetizations. Inserting an identity operator    j 11                           0 j)         0                                                                                                                                                               Site                                                                                                      8                                                                                    g(2)(i;           g(2)(d)in Eq. (4):
+                                                                                                      5
+ E(T) = X ⟨n| ρ |m⟩⟨m| U(T)†U†PUU(T) |n⟩                            1                                 -0.25       -0.25
+                                                                                                       1    5   8                                                                                                                   11                                                                                                                       14  17  20                 0      4                                                                                                                                                               8                                                                                                                                                                      12     16     20         n,m                                                                                                                             Site                                                                                                                                                                  i                                                                                                                                                       Distance                                                                                                                                                      d (sites)                                                       (6)
+    = X e−iδT (Mn−Mm)/2 ⟨n| ρ |m⟩⟨m| U†PU |n⟩
+         n,m                                           FIG. S7.  Density-density correlations for a 20-atom GHZ
+                                                                       state. A, We evaluate the correlation function g(2)(i, j) =  The highest frequency component comes from the
+                                                      ⟨ninj⟩−⟨ni⟩⟨nj⟩and observe strong correlations of Rydbergstates with maximally separated staggered magnetiza-
+                                                                   excitations across the entire system. B, The density-density
+tion, |n⟩= |An⟩and |m⟩= An  .  Separating out this                                                                    correlations over distance, given by g(2)(d) ∝Pi g(2)(i, i + d)
+frequency component as F(T), we obtain:                  decay only very slowly throughout the array.
+ F(T) =2Re e−iNδT ⟨AN| ρ AN  AN U†PU |AN⟩
+                                                       (7)
+     =2Re βe−iNδT AN U†PU |AN⟩             We must express all operations on the GHZ state in this
+                                              new notation.  In particular, the transverse ﬁeld of the We note that the parity matrix element is bounded
+                                                                                   atoms gets trans-                                                                         x  applied to individualas 0 ≤ ⟨AN|U†PU|AN⟩ ≤1.  Furthermore, the ma-    form ℏΩ/2 Pi σ(i)                                               √
+trix element is real-valued and positive for the unitary U    formed to an operation ℏΩ/  2 Pj S(j)x  on all dimers.
+considered in the experiment. Fitting F(T) to an oscil-                                                       Furthermore, the staggered ﬁeld ℏδ/2 Pi(−1)iσ(i)z we ap-
+lation with amplitude C ≥0 and phase φ according to                                                          ply to individual atoms to rotate the GHZ phase is equiv-
+F(T) = C cos(NδT −φ), we produce our lower bound for                                                              alent to an operation of the form ℏδ Pj S(j)z   acting on
+the oﬀ-diagonal coherence β:                                                            individual dimers.
+                  |β| ≥C/2;  arg(β) = φ             (8)     The parity operator in the single-qubit basis P =
+                            Qi σ(i)z  can be transformed into the dimer basis as
+
+                  Parity detection                                          P = Y −|+⟩⟨+|j −|−⟩⟨−|j + |0⟩⟨0|j        (10)
+                                                                                               j
+  The ideal observable to measure GHZ phase is the par-
+ity Px = Qi σ(i)x  . However, the presence of Rydberg in-   by noting that the three dimer states are eigenstates of
+                                                  P, i.e. P |±⟩= −|±⟩and P |0⟩= |0⟩.teractions and the Rydberg blockade prevents us from
+                                                   Assuming we begin from a GHZ state, applying a rota-rotating all qubits such that we can measure in this ba-                            √
+                                                             tion on all dimers for a duration given by Ωt = π/  2 sat-sis.  Instead, in this work we generate a unitary Ux =
+                                                           urates the diﬀerence in P between GHZ states of opposite
+exp −iΩt/2 Pi σ(i)x −iHintt/ℏ  by resonantly driving                                                          phase. This shows that such a protocol would be optimal
+all atoms in the presence of these interactions given by                                                                                          if the dimer approximation were exact. However, interac-
+Hint for a ﬁxed, optimized time (Fig. S8), and subse-                                                              tions between dimers cannot be neglected. In particular,
+quently measure the parity P = Qi σ(i)z  in the computa-    the Rydberg blockade suppresses conﬁgurations of the
+tional basis. The ﬁnite duration of the unitary Ux incurs    form |· · · −+ · · · ⟩owing to the strong nearest-neighbor
+a small amount of additional inﬁdelity, owing both to de-    interaction V , and neighboring dimers of the same type
+phasing and an additional laser scattering. However, we    such as |· · · ± ± · · · ⟩have a weak interaction given by the
+estimate that this eﬀect should only lead to small losses    next-to-nearest neighbor interaction strength V2 = V/26.
+in ﬁdelity on the percent level.                   We can thus express the interactions in the system as
+  While it is not obvious that the parity observable used
+here is suitable, we can understand the parity oscillations           N/2−1                                                            Hint
+in the picture of weakly interacting spin-1 particles de-                                     = X V2 |+⟩⟨+|j |+⟩⟨+|j+1 + V2 |−⟩⟨−|j |−⟩⟨−|j+1                                                   ℏ
+ﬁned on dimers of neighboring pairs of sites.  For two             j=1
+adjacent sites, we can deﬁne eigenstates of a spin-1 Sz       + V |−⟩⟨−|j |+⟩⟨+|j+1
+operator as |◦•⟩= |−⟩, |◦◦⟩= |0⟩, and |•◦⟩= |+⟩. In                                                       (11)
+this notation, the antiferromagnetic GHZ state we pre-   An exact simulation of the dimer rotation under the in-
+pare is given by a ferromagnetic GHZ state in the spin-1    teraction Hamiltonian (11) shows that both these interac-
+basis:                                                        tion eﬀects reduce the parity contrast by a small amount.
+                 1                                      In the recently discussed context of quantum many-body
+     |GHZN⟩= √  (|+ + + · · · ⟩+ |−−−· · · ⟩)    (9)
+                  2                                        scars [20, 32, 53, 54], these eﬀects of residual interactions
+=== PAGE 13 ===
+                                                                                                    13
+
+
+
+                  State                   prep.                                                                      (¼2 )x  Á      ¼y       (¼2 )y
+                                                                                                                    1           0.8       Ux                                                      20
+
+
+           0.6
+                                                                                                                                     0.75
+
+           0.4                Parity                                                                                                                                                                                                                                        position                                                   0.5        probability                                                                          10
+           0.2                                                                                                  Atom                                                                                                                                     0.25  Rydberg           0
+              70      80      90     100     110     120
+                            Pulse time (ns)
+                                                                           1                                                                                                                    0
+                                                                           ¡¼=2   ¡¼=4     0 0     ¼=4    ¼=2
+FIG. S8. Parity signal measured as a function of the time the                          Phase Á
+operation Ux is applied. The total time includes delays in the
+AOM response and the ﬁnite laser pulse rise time.
+                                                       FIG. S9.  Phase accumulation measured on an array of 20
+                                                                               sites. The left panel demonstrates application of a negative
+                                                              staggered ﬁeld by applying local addressing beams on the odd
+lead of small deviations from a stable periodic trajectory     sites in the array. The right panel shows a positive staggered
+through phase space.                                         ﬁeld by instead applying local addressing beams on the even
+                                                                           sites in the array. Phase is accumulated on each site at a rate
+                                                                       of 2π × 3.8 MHz.
+
+
+
+            Staggered ﬁeld calibration                          Measured GHZ ﬁdelities
+
+  To apply the staggered ﬁeld (3), we address each of the      For each system size N, we measure the GHZ pop-
+even sites in the array with a focused oﬀ-resonant laser    ulations and  the GHZ  coherence by  parity  oscilla-
+beam at 420 nm.  However, the unitary in question re-    tions (Figs. 2, 3 of the main text). From the raw measure-
+quires a staggered ﬁeld with opposite sign on every site.    ments, we infer the true GHZ ﬁdelity using the maximum
+We compensate for the missing acquired phase on the    likelihood procedure discussed in Section “Accounting for
+sites in between the addressed ones by shifting the phase    detection imperfections”. All measured values are shown
+of the Rydberg laser, through a change in phase of the    in table S1. Error bars on raw populations represent a
+radio-frequency drive of the AOM. The intensity of each   68% conﬁdence interval for the measured value.  Error
+addressing beam is measured by applying a spin-echo se-    bars on the raw coherences are ﬁt uncertainties from the
+quence with an addressing pulse of variable duration to    parity oscillations. Error bars on the inferred values in-
+determine the light shift on the Rydberg transition. We    clude propagation of the uncertainty in the estimation of
+correct for inhomogeneous intensities so that all atoms    the detection ﬁdelities.
+are subject to the same light shift.
+
+ We measure and calibrate the staggered ﬁeld by mea-
+suring the eﬀect of the ﬁeld on each atom individually.               Experimental Imperfections
+To do so, we alternately rearrange the atoms to form dif-
+ferent subsets of the 20-atom system that are suﬃciently    We identify a number of experimental imperfections
+far apart to avoid interactions between them. In this con-    that to varying degrees can limit the coherent control of
+ﬁguration, every atom is then subject to a π/2 rotation    our atomic system.
+about the x-axis, followed by the staggered ﬁeld for vari-
+able duration, then a π/2 rotation about the y-axis, to        1. Atomic temperature: The atom temperature of
+distinguish positive from negative phase evolution. With      ∼10 µK leads to ﬂuctuating Doppler shifts in the
+an additional π rotation about the y-axis, we perform a         addressing lasers of order ∼2π ×43 kHz, as well as
+spin echo to mitigate eﬀects of dephasing. The outcome         ﬂuctuations in atomic position that leads to varia-
+of this protocol is shown in Fig. S9 and demonstrates          tion in Rydberg interactions strengths. These ﬂuc-
+the implementation of the staggered magnetic ﬁeld. By          tuations are included in the simulations shown in
+switching the local addressing beams to the opposite set         the main text Fig. 3. These eﬀects can be dramati-
+of alternating sites, we switch the sign of the staggered           cally reduced by improved atomic cooling, most no-
+ﬁeld, enabling the measurement of both positive and neg-          tably by sideband cooling within the optical tweez-
+ative phase accumulation.                                           ers to the motional ground state [51, 52].
+=== PAGE 14 ===
+                                                                                                    14
+
+
+                          System size N     4        8       12       16       20
+
+                    Raw populations  0.893(6)  0.797(8)  0.695(9)  0.629(12) 0.585(14)
+                                      Inferred 0.946(10) 0.892(17) 0.824(21) 0.791(29) 0.782(32)
+                     Raw coherence 0.710(12) 0.516(11) 0.371(10) 0.282(11) 0.211(11)
+                                      Inferred 0.759(11) 0.598(16) 0.462(19) 0.373(19) 0.301(18)
+                       Raw ﬁdelity  0.801(7)  0.657(7)  0.533(7)  0.455(8)  0.398(9)
+                                      Inferred  0.852(7)  0.745(12) 0.643(14) 0.582(17) 0.542(18)
+
+
+          TABLE S1. Measured GHZ data for all system sizes. Errors denote 68% conﬁdence intervals.
+
+
+   2. Laser  scattering:  The two-photon  excitation    using the method described in this work. A ground-state
+     scheme to our chosen Rydberg state leads to oﬀ-    qubit π pulse followed by a π pulse on the Rydberg tran-
+     resonant scattering from the intermediate state,     sition transforms the state into  |˜0˜1˜0˜1 · · · ⟩+ |˜1˜0˜1˜0 · · · ⟩,
+      6P3/2.  This scattering rate has a timescale of    enabling the long-lived storage of entanglement. Addi-
+     50 −100µs for the two laser ﬁelds, and can be re-     tionally, local qubit rotations can ﬂip the state of every
+     duced by higher laser powers and further detuning    other site to prepare the canonical form of the GHZ state,
+     from the intermediate state.                                              |˜0˜0˜0 · · · ⟩+ |˜1˜1˜1 · · · ⟩, which can achieve entanglement-
+                                                    enhanced metrological sensitivity to homogeneous exter-
+   3. Rydberg state lifetime: The 70S Rydberg state                                                           nal ﬁelds [2]. Incorporating this type of hyperﬁne qubit
+     has an estimated lifetime of 150 µs [55], limited                                                       encoding with Rydberg qubit control will be important
+     both by radiative decay and blackbody-stimulated                                                                  for realizing quantum gates and deeper quantum circuits
+      transitions. This eﬀect could be mitigated by se-                                                               in future experiments.
+      lecting a higher Rydberg state with a longer life-
+     time or by cryogenic cooling of the blackbody en-
+     vironment.
+
+  Additional error sources that may limit our coherence                                                   ∗These authors contributed equally to this work
+properties include laser phase noise, which can be miti-        † To whom correspondence should be addressed; E-mail:
+gated by better laser sources and stabilization schemes,        lukin@physics.harvard.edu
+and ﬂuctuations in local addressing beam intensities and     [36] H. Levine, et al., Phys. Rev. Lett. 121, 123603 (2018).
+positions, which can be addressed by active feedback on     [37] S. Montangero, T. Calarco, R. Fazio, Phys. Rev. Lett.
+the beam positions and improved thermal and mechan-        99, 170501 (2007).
+                                                                         [38] C. Brif, R. Chakrabarti, H. Rabitz, New J. Phys. 12,ical stability of the setup. Simulations predict that we
+                                                             075008 (2010).
+could go beyond the system sizes studied here.  While                                                                         [39] J. Cui, F. Mintert, New J. Phys. 17, 093014 (2015).
+GHZ states of N = 24 could be within reach with cur-     [40] C. P. Koch,  J. Phys.:  Condens. Matter 28, 213001
+rent parameters, generation of even larger GHZ states         (2016).
+should be feasible with the additional technical improve-     [41] P. Doria, T. Calarco, S. Montangero, Phys. Rev. Lett.
+ments discussed above.                                       106, 190501 (2011).
+                                                                         [42] S. J. Glaser, et al., Eur. Phys. J. D 69, 279 (2015).
+                                                                         [43] I. Brouzos, et al., Phys. Rev. A 92, 062110 (2015).
+                                                                         [44] S. Lloyd, S. Montangero, Phys. Rev. Lett. 113, 010502    GROUND-STATE QUBIT ENCODING
+                                                                      (2014).
+                                                                         [45] S. van Frank, et al., Scientiﬁc Reports 6, 34187 (2016).
+  The GHZ  state  parity  could be more  easily  de-     [46] M. M. M¨uller, et al., Phys. Rev. A 87, 053412 (2013).
+tected and manipulated  if the qubits were encoded in     [47] T. Caneva, et al., Phys. Rev. Lett. 103, 240501 (2009).
+a basis of hyperﬁne sublevels of the electronic ground     [48] T. Caneva, T. Calarco, R. Fazio, G. E. Santoro, S. Mon-
+state.   In  particular, one can consider two alterna-         tangero, Phys. Rev. A 84, 012312 (2011).
+                                                                         [49] J.  Cui,  R.  van  Bijnen,  T.  Pohl,  S.  Montangero,tive qubit states |˜0⟩=  5S1/2, F = 1, mF = −1  and
+                                                             T. Calarco, Quantum Sci. Technol. 2, 035006 (2017).
+|˜1⟩= 5S1/2, F = 2, mF = −2  . Rotations between these     [50] J. A. Nelder, R. Mead, Comput J 7, 308 (1965).
+states are possible through stimulated Raman transitions     [51] A. M. Kaufman, B. J. Lester, C. A. Regal, Phys. Rev. X
+or microwave driving, and the interactions are introduced         2, 041014 (2012).
+by coupling |˜1⟩to a Rydberg level |r⟩. This type of hyper-     [52] J. D. Thompson, T. G. Tiecke, A. S. Zibrov, V. Vuletic,
+ﬁne encoding has been employed in multiple experiments       M. D. Lukin, Phys. Rev. Lett. 110, 133001 (2013).
+with cold Rydberg atoms [22, 23, 33]. To prepare GHZ     [53] V. Khemani, C. R. Laumann, A. Chandran, Phys. Rev.
+                                           B 99, 161101 (2019).states in this basis, all atoms can be initialized in |˜1⟩and
+the system transferred to the state |˜1r˜1r · · · ⟩+|r˜1r˜1 · · · ⟩
+=== PAGE 15 ===
+                                                                                                    15
+
+
+[54] W. W. Ho, S. Choi, H. Pichler, M. D. Lukin, Phys. Rev.
+     Lett. 122, 040603 (2019).
+[55] I.  I. Beterov,  I.  I. Ryabtsev, D. B. Tretyakov, V. M.
+    Entin, Phys. Rev. A 79, 052504 (2009).
