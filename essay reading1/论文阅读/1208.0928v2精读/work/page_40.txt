@@ -1,0 +1,152 @@
+40
+be more straightforward. Note that a 104 × 104 array of
+physical qubits with inter-qubit spacing of 100 µm im￾plies a physical size for the 2D array of about 1 × 1 m2
+,
+which is perhaps manageable, so “large” qubits are not
+unrealistic.
+These considerations appear to point to superconduct￾ing circuits as one of the best candidates for implement￾ing the surface code: All of the physical and operating pa￾rameters for superconducting circuits fall into the ranges
+discussed here. There are clearly significant challenges
+in achieving sufficient gate and measurement fidelities.
+This is compounded by the need for tight integration of
+superconducting quantum circuitry with classical logic,
+all operating in tandem. However, we believe that with a
+continued, and significant, investment in superconduct￾ing quantum circuits, and in developing the necessary
+accompanying high-speed and closely-integrated classical
+logic, a quantum computer could be built.
+XVIII. ACKNOWLEDGEMENTS
+We thank John Preskill for providing us with a brief
+history of surface code theory development, and James
+Wenner for assistance with numerical simulations. We
+also thank Frank K. Wilhelm, Michael R. Geller, Daniel
+Sank and James Wenner for their critical readings of a
+draft of this article. M.M. acknowledges support from an
+Elings Postdoctoral Fellowship. Support for this work
+was provided by IARPA under ARO award W911NF￾08-1-0336 and under ARO award W911NF-09-1-0375.
+A.G.F. acknowledges support from the Australian Re￾search Council Centre of Excellence for Quantum Com￾putation and Communication Technology (project num￾ber CE110001027), with support from the US National
+Security Agency and the US Army Research Office un￾der contract number W911NF-08-1-0527, and by the In￾telligence Advanced Research Projects Activity (IARPA)
+via Department of Interior National Business Center con￾tract number D11PC20166. The U.S. Government is au￾thorized to reproduce and distribute reprints for Govern￾mental purposes notwithstanding any copyright annota￾tion thereon. Disclaimer: The views and conclusions con￾tained herein are those of the authors and should not be
+interpreted as necessarily representing the official policies
+or endorsements, either expressed or implied, of IARPA,
+DoI/NBC, or the U.S. Government.
+Appendix A: Notation
+The notation in this article is mostly standard. We use
+the following conventions:
+1. Ground state for Zˆ quantization axis: |gi =
+
+1
+0
+
+.
+2. Excited state |ei =
+
+0
+1
+
+.
+3. In the same Zˆ axis basis, the operator
+
+Zˆ = ˆσz =
+1 0
+0 −1
+
+, with eigenvalues +1, −1 for |gi, |ei.
+The measurement MZ returns these eigenvalues
+and projects to these respective eigenstates. Note
+the Zˆ eigenvalue for |ei is smaller than that for |gi;
+the Hamiltonian is positively proportional to −Zˆ.
+4. Operator Xˆ = ˆσx =
+
+0 1
+1 0 
+with eigenvalues
++1 and −1 for eigenstates |+i = √
+1
+2
+
+1
+1
+
+=
+√
+1
+2
+(|gi+|ei) and |−i = √
+1
+2
+
+1
+−1
+
+= √
+1
+2
+(|gi−|ei),
+respectively. The measurement MX returns these
+eigenvalues and projects to these respective eigen￾states.
+5. Operator Yˆ is real, unlike the Pauli σy, with Yˆ =
+−iσˆy = ZˆXˆ =
+
+0 1
+−1 0 
+.
+6. We have the commutation relations [X, ˆ Yˆ ] = −2Zˆ,
+[Y , ˆ Zˆ] = −2Xˆ, and [Z, ˆ Xˆ] = +2Yˆ (not having an i
+in the definition for Yˆ interrupts the cyclic permu￾tation of the Pauli operators).
+7. Hadamard operator Hˆ = √
+1
+2
+
+Xˆ + Zˆ
+
+=
+√
+1
+2
+
+1 1
+1 −1
+
+. Note that Hˆ |gi = |+i, Hˆ |ei = |−i,
+Hˆ |+i = |gi, Hˆ |−i = |ei, Hˆ 2 = ˆI.
+8. The Sˆ gate is another Zˆ-axis rotation, represented
+in the Zˆ basis by the matrix Sˆ =
+
+1 0
+0 i
+
+.
+9. The Tˆ gate is a Zˆ-axis rotation, represented in the
+Zˆ basis by the matrix Tˆ =
+
+1 0
+0 e
+iπ/4
+
+. This gate
+is also called the π/8 gate, as one can also write it
+in the form Tˆ = e
+iπ/8
+
+e
+−iπ/8 0
+0 e
+iπ/8
+
+. Note that
+Tˆ2 = Sˆ, Sˆ2 = Zˆ, Sˆ4 = ˆI.
+10. A controlled-NOT Cˆ in the basis |ggi, |gei, |egi,
+|eei, where the first state is the control and the
+second the target, is given by
+Cˆ =
+
+
+1 0 0 0
+0 1 0 0
+0 0 0 1
+0 0 1 0
+
+ . (A1)
+Hence if the control is in |gi the CNOT is equivalent
+to ˆI operating on the target, while if the control is
+in |ei the CNOT is equivalent to Xˆ operating on
+the target.

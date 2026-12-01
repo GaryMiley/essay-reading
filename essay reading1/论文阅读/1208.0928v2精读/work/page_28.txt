@@ -1,0 +1,133 @@
+28
+(a)
+XL2
+ˆ
+X L1
+ˆ
+e
+X1
+e
+X2
+e
+X3
+e
+X4
+e
+X5
+e
+X6
+e
+X7
+e
+X8
+XL1
+ˆ
+e
+X9
+e
+X10
+e
+X11
+e
+X12
+(b) (c) (d) (e)
+XL1 ’ ˆ ’’
+f
+Xs2
+f
+Xs3
+f
+Xs4
+f
+Xs6
+f
+Xs7
+f
+Xs8
+f
+Xs9
+f
+Xs1
+(f)
+XL1
+ˆ’’’
+L2 I
+ˆ
+Z-cut
+X-cut
+FIG. 21. (Color online) A braid on a Z-cut qubit, where the lower Z-cut hole of the qubit is braided around the upper X-cut
+hole of an X-cut qubit. The braid’s effect on the XˆL1 operator on Z-cut qubit 1 is displayed. (a) Z-cut qubit (above) and
+X-cut qubit (below) with corresponding logical operators; data qubits are shown as open circles. (b) Extension for first move in
+braid, where data qubits are measured along Xˆ, with measurement outcomes X
+e
+1 , Xe
+2 , . . . Xe
+8 . (c) XˆL1 operator is extended in
+length to Xˆ′
+L1. (d) Extension for second move in braid, where data qubits are measured along Xˆ with measurement outcomes
+X
+e
+9 , . . . Xe
+12. (e) Xˆ′′
+L1 operator is extended in length, comprising the original chain plus a closed loop of data qubit operators,
+the loop enclosing the upper hole of the X-cut qubit. (f) The loop part of the Xˆ′′
+L1 operator is moved through the enclosed
+stabilized cells, leaving a loop of Xˆ data qubit operators that is equal to XˆL2 on the second qubit, with XˆL1 unchanged from
+before the braid (other than possible sign changes).
+(a)
+X L2
+ˆ
+(b) (c)
+L1 I Z-cut ˆ
+X-cut
+X L2
+ˆ
+L1 I
+ˆ
+L1 I
+ˆ
+X L2
+ˆ
+(d)
+X L2
+ˆ
+L1 I
+ˆ
+FIG. 22. (Color online) (a)-(d) Illustration of the braid transformation of the IˆL1 ⊗ XˆL2 operator product. After the move,
+there is no net change of either operator.
+changes). The braid therefore performs the transforma￾tion
+ˆIL1 ⊗ ZˆL2 → ZˆL1 ⊗ ZˆL2. (28)
+ZˆL1 ⊗ ˆIL2 → ZˆL1 ⊗ ˆIL2: Finally we consider the braid
+transformation of ZˆL1 on the first qubit with ˆIL2 on the
+second qubit. Braiding the first qubit hole through the
+second qubit drags the loop of Zˆ operators along as it
+did for the empty loop braid, but as the loop preserves
+its closed form during the two moves, it does not generate
+a chain or loop of operators that can act on the second
+qubit, so the braid transformation does nothing (other
+than sign changes). Hence we find
+ZˆL1 ⊗ ˆIL2 → ZˆL1 ⊗ ˆIL2. (29)
+In general, a braid transformation leaves logical op￾erators that are built from closed loops of data qubit
+operators unchanged, and there is no braid-induced in￾teraction with the other qubit hole. By contrast, logical
+operators that are built from open chains of data qubit
+operators linking the two qubit holes end up leaving a
+loop of operators surrounding the other qubit hole. The
+different braid outcomes arise because the first logical
+qubit is a Z-cut qubit, for which the XˆL operator is an
+open chain that interacts with the second qubit, while
+the second logical qubit is an X-cut qubit, for which the
+ZˆL operator is an open chain that interacts with the first
+qubit.
+The braid is made of two move transformations that
+induce sign changes in the first qubit’s logical operators,
+which appear as qubit 1 byproduct logical operators XˆL1
+and ZˆL1 acting on the surface code wavefunction, as was
+discussed for the one-cell and multi-cell moves. The braid
+transformation also generates sign changes in the second
+qubit’s logical operators, even though that qubit is not
+displaced during the braid. These sign changes generate
+qubit 2 byproduct logical operators XˆL2 and ZˆL2 acting
+on the wavefunction. Details regarding the byproduct
+operators are given in Appendix I.
+We now turn to a discussion of the CNOT gate, and
+make clear why the transformations we have detailed ac-

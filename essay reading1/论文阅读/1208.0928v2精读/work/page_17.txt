@@ -1,0 +1,305 @@
+17
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+(a) (b)
+Z6
+Z5
+Z3
+Z4
+X6
+X5
+X3
+X4
+X2
+X3 Z3
+Z2
+X1 Z1
+XL
+ZL XL
+ZL
+FIG. 11. (Color online) (a) A double Z-cut and (b) a dou￾ble X-cut qubit, formed in a large array by turning off two
+measure-Z and two measure-X qubits, respectively; the array
+is assumed to extend outwards indefinitely. For the double
+Z-cut qubit the logical operators comprise an XˆL = Xˆ1Xˆ2Xˆ3
+chain that links one Z-cut hole’s internal X boundary to the
+other, and a ZˆL = Zˆ3Zˆ4Zˆ5Zˆ6 loop that encloses the lower Z￾cut hole. For the X-cut qubit we have the ZˆL = Zˆ1Zˆ2Zˆ3 chain
+that links the two internal X-cut holes’ Z boundaries and the
+XˆL = Xˆ3Xˆ4Xˆ5Xˆ6 loop that encloses the lower X-cut hole.
+The XˆL and ZˆL operator chains share one data qubit, data
+qubit 3 for both examples, so the operators anti-commute.
+Note that the loop operators (ZˆL for the Z-cut qubit and XˆL
+for the X-cut qubit) can surround either of the two holes in
+the qubit, as discussed in the text.
+from this point forward, we will simply call these Z-cut
+and X-cut qubits.
+The two different types of logical qubits, Z-cut and X￾cut, are needed to perform the topological braid trans￾formation that provides the logical CNOT operation in
+the surface code: Only braids between mixed qubit types
+give the needed functionality. However, as we discuss be￾low, a topological CNOT can be performed between two
+Z-cut qubits, by using an X-cut qubit as an intermediary;
+similarly, a CNOT between two X-cut qubits can be per￾formed using a Z-cut as an intermediary. An arbitrary
+quantum computation can therefore be completed using
+mostly one flavor of logical qubit, with the other qubit
+type only making appearances in a supporting role.
+The logical qubits we have introduced are “small” in
+that we only turn off a single measure qubit (removing a
+single stabilizer) in each of the two holes. For the Z-cut
+qubit shown in Fig. 11, the ZˆL loop consists of four data
+qubit Zˆ operators, and the XˆL operator chain linking the
+two qubit holes has three data qubit Xˆ operators. Hence
+the distance for this qubit is only d = 3, meaning these
+logical qubits are relatively fault-intolerant. Moving the
+two holes further apart would increase the distance to
+d = 4, limited by the length of the ZˆL loop. In Section
+XII we describe how to create and initialize larger dis￾tance d logical qubits, which as discussed in Sect. VII are
+significantly more fault-tolerant.
+IX. SOFTWARE-IMPLEMENTED ZˆL AND XˆL
+We now must inform the reader of a curious aspect
+of the surface code: The logical operators XˆL and ZˆL
+that we have spent so much time discussing are not ac￾tually implemented in the surface code hardware! These
+operations are handled entirely by the classical control
+software, as we shall describe in a moment. These log￾ical gates could be implemented by performing physical
+bit-flip and phase-flip operations on the data qubits, as
+the surface code is fairly tolerant to errors in these types
+of single-qubit gates; however, a hardware-based solution
+will always have a higher error rate than one implemented
+in the control software. Instead, whenever a particular
+quantum algorithm calls for an XˆL or ZˆL operator, the
+operator is commuted through each subsequent logical
+operation in the algorithm until a second identical op￾eration is called for, in which case the two cancel (since
+Xˆ 2
+L = Zˆ2
+L = ˆIL), or until a measurement of the logical
+qubit is performed, in which case the operator is applied
+to the measurement outcome (hence an XˆL would be ap￾plied by reversing the sign of a ZˆL measurement, while
+it would have no effect on an XˆL measurement, and sim￾ilarly for a ZˆL operator combined with an XˆL or a ZˆL
+measurement, respectively).
+We demonstrate the concept with an example, accom￾panied by the warning that this example uses a number
+of results that we have not introduced; the reader may
+want to return to this example after reading the discus￾sion of the Heisenberg representation of the CNOT in
+Sect. XIV C. We represent the two-qubit CNOT opera￾tion with the two-qubit operator CˆL, which transforms
+two-qubit operators such as ˆIL⊗ZˆL according to the rules
+described there (so e.g. CˆL(
+ˆIL ⊗ ZˆL) = (ZˆL ⊗ ZˆL)CˆL).
+Consider the circuit fragment shown in Fig. 12a, in
+which a ZˆL operator on logical qubit 1 and the identity
+ˆIL operator on qubit 2 is followed by a logical Hadamard
+on qubit 1, a logical CNOT in which qubit 1 is the control
+and qubit 2 the target, and a second logical Hadamard on
+qubit 1, with the circuit terminated by XˆL measurements
+of both logical qubits.
+Rather than actually applying the ZˆL operator to qubit
+1, the ZˆL operator is instead commuted through the
+Hadamard, which transforms ZˆL to XˆL (using HˆLZˆL =
+XˆLHˆL; see e.g. [2]). This is shown in Fig. 12b. The XˆL
+on qubit 1 and ˆIL on qubit 2 are then commuted through
+the CNOT, using CˆL(XˆL ⊗ ˆIL) = (XˆL ⊗ XˆL)CˆL, leaving
+XˆL on qubit 1 and XˆL on qubit 2 after the CNOT, as
+shown in Fig. 12c. Commuting the first qubit XˆL through
+the second Hadamard, this becomes ZˆL on qubit 1 with
+XˆL on qubit 2 (Fig. 12d). We have now reached the ter￾minal measurements at the end of the circuit. At this

@@ -1,0 +1,118 @@
+3
+realize a physical entangling gate on each twin pair of the
+blocks (Figs. 1a,2a). This process realizes a high-fidelity,
+fault-tolerant transversal CNOT in a single parallel step.
+Improving entangling gates with code distance
+A key property of QEC codes is that, for error rates
+below some threshold, the performance should improve
+with system size, associated with a so-called code dis￾tance [4, 24]. Recently, this property has been experi￾mentally verified by reducing idling errors of a code [6].
+Neutral atom qubits can be idly stored for long times
+with low errors, and the central challenge is to improve
+entangling operations with code distance. Thus moti￾vated, we realize a transversal CNOT gate using logical
+qubits encoded in two surface codes (Fig. 2). Surface
+codes have stabilizers that are used for detecting and cor￾recting errors without disrupting the logical state [4, 24].
+The stabilizers form a 2D lattice of 4-body plaquettes of
+X and Z operators, which commute with the XL (ZL)
+logical operators that run horizontally (vertically) along
+the lattice (Fig. 2d). By measuring stabilizers one can
+detect the presence of physical qubit errors, decode (in￾fer what error occured), and correct the error simply by
+applying a software ZL/XL correction [24]. Such a code
+can detect and correct a certain number of errors deter￾mined by the linear dimension of the system (the code
+distance d).
+To test the performance of our logical entangling gate,
+we first initialize the logical qubits by preparing phys￾ical qubits of two blocks in |+⟩ and |0⟩ states, respec￾tively, and performing a single round of stabilizer mea￾surements with parallel operations [7]. While this state
+preparation is non-fault-tolerant (nFT) beyond d = 3, we
+are still able to probe error suppression of the transver￾sal CNOT (Methods). Specifically, we prepare the two
+logicals in state |+L⟩ and |0L⟩, perform the transversal
+CNOT, and then projectively measure to evaluate the
+logical Bell state stabilizers X1
+LX2
+L
+and Z
+1
+LZ
+2
+L
+(Fig. 2c).
+For decoding and correcting the logical state, we observe
+there are strong correlations between the stabilizers of
+the two blocks (ED Fig. 4) due to propagation of physical
+errors between the codes during the transversal CNOT
+(Fig. 2b) [36]. We utilize these correlations to improve
+performance by decoding the logical qubits jointly, real￾ized by a joint decoding graph that includes edges and
+hyperedges connecting the stabilizers of the two logical
+qubits (Fig. 2b). Using this correlated decoding proce￾dure, we measure ≈ 0.95 populations in the XLXL and
+ZLZL bases (Fig. 2c), showing entanglement between the
+d = 7 logical qubits.
+Studying the performance as a function of code size
+(Fig. 2d) reveals that the logical Bell pair improves with
+larger code distance, demonstrating improvement of the
+entangling operation. In contrast, we note that when
+conventional decoding, i.e. independent minimum-weight
+perfect matching within both codes [4], is used, the fi￾a b
+c
+d
+1. Encode
+logical qubits
+2. Parallel move
+(interlace)
+3. Pulse global laser
+(transversal CNOT) CNOT
+L L +
++L
+L
+X
+X X
+Physical error
+XX ZZ
+X/Z
+X/Z
+0.2
+0.3
+0.4
+3 5 7
+Surface code distance d
+0.07
+0.09
+0.11
+ Logical Bell pair error
+26 74 146
+Number of physical qubits per Bell pair
+Conventional decoding
+Correlated decoding
++++- -+ -- 00 01 10 11 0
+0.5
+d=7
+Probability
+Logical bitstring
+Data Ancilla X stab. Z stab.
+Control stabilizers Target stabilizers
+X
+Hyperedge
+ZL
+XL
+d = 7
+d = 3 (four pairs)
+d = 5
+FIG. 2. Transversal entangling gates between two sur￾face codes. a, Illustration of transversal CNOT between
+two d = 7 surface codes based on parallel atom transport. b,
+The concept of correlated decoding. Physical errors propa￾gate between physical qubit pairs during transversal CNOT
+gates, creating correlations that can be utilized for improved
+decoding. We account for these correlations, arising from de￾terministic error propagation (as opposed to correlated error
+events), by adding edges and hyperedges that connect the de￾coding graphs of the two logical qubits. c, Populations of
+entangled d = 7 surface codes measured in the XX and ZZ
+basis. d, Measured Bell pair error as a function of code dis￾tance, for both conventional (top) and correlated (bottom)
+decoding. We estimate Bell error with the average of the ZZ
+populations and the XX parities (Methods). To reduce code
+distance we simply remove selected atoms the grid, as shown
+on the right, ensuring unchanged experimental conditions (for
+d = 3, four logical Bell pairs are generated in parallel). Error
+bars represent standard error of the mean. See ED Figs. 4, 5
+for additional surface code data.
+delity decreases with code distance. This is in part due
+to the nFT state preparation, whose effect is partially
+mitigated by the correlated decoding (Methods).
+We emphasize that while these results demonstrate
+surpassing an effective threshold for the entire circuit
+(implying we surpass the threshold of the transversal
+CNOT), such a threshold is higher due to projective read-

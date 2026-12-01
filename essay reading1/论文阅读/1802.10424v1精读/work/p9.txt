@@ -1,0 +1,33 @@
+[50] The fluctuating phase φ(t) of the blue laser is taken equal to
+2φ (t) as its frequency components are within the bandwidth
+950
+of the cavity used for frequency doubling.
+[51] I. I. Beterov, I. I. Ryabtsev, D. B. Tretyakov, and V. M. Entin,
+Quasiclassical calculations of blackbody-radiation-induced de-
+population rates and effective lifetimes of Rydberg nS, nP , and
+nD alkali-metal atoms with n ≤ 80, Phys. Rev. A 79, 052504
+(2009).
+[52] E. A. Goldschmidt, T. Boulier, R. C. Brown, S. B. Koller, J. T.
+Young, A. V. Gorshkov, S. L. Rolston, and J. V. Porto, Anoma-
+lous Broadening in Driven Dissipative Rydberg Systems, Phys.
+Rev. Lett. 116, 113001 (2016).
+[53] J. Zeiher, R. van Bijnen, P. Schauß, S. Hild, J.-y. Choi,
+T. Pohl, I. Bloch, and C. Gross, Many-body interferometry of a
+Rydberg-dressed spin lattice, Nat. Phys. 12, 1095 (2016).
+=== RIGHT ===
+9
+[54] K. Gillen-Christandl, G. D. Gillen, M. J. Piotrowicz, and
+M. Saffman, Comparison of Gaussian and super Gaussian
+laser beams for addressing atomic qubits, Applied Physics B
+122, 131 (2016).
+[55] H. Levine, A. Keesling, A. Omran, H. Bernien, S. Schwartz, A.
+S. Zibrov, M. Endres, M. Greiner, V. Vuletic`, M. D. Lukin, Im-
+proved coherent control of Rydberg atom qubits and entangled
+pairs, in preparation (2018).
+[56] T. Cubel, B. K. Teo, V. S. Malinovsky, J. R. Guest, A. Reinhard,
+B. Knuffman, P. R. Berman, and G. Raithel, Coherent popula-
+tion transfer of ground-state atoms into Rydberg states, Phys.
+Rev. A 72, 023405 (2005).
+[57] N. V. Vitanov, A. A. Rangelov, B. W. Shore, and K. Bergmann,
+Stimulated Raman adiabatic passage in physics, chemistry, and
+beyond, Rev. Mod. Phys. 89, 015006 (2017).

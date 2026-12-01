@@ -1,0 +1,164 @@
+4
+be both “off” and “on” at the same time. A measure￾ment MZ of the qubit will however return only one of
+two possible measurement outcomes, +1 with the qubit
+state projected to |gi, or −1 with the qubit state pro￾jected to |ei. A quantum state is furthermore relatively
+delicate, easily perturbed by interactions with the out￾side world. These interactions can be intentional, or can
+arise from errors, energy decay from |ei to |gi, or from
+fluctuations in the energy difference between the qubit
+eigenstates, i.e. fluctuations in the qubit transition fre￾quency. When unintended, these changes to the qubit
+state comprise quantum errors, and present one of the
+largest challenges in quantum computing.
+Qubit errors can be modeled by introducing random Xˆ
+bit-flip and Zˆ phase-flip operators in the evolution of the
+qubit state (we note that the Yˆ operator is the combi￾nation Yˆ = ZˆXˆ, and is thus a combined bit- and phase￾flip). If these errors are rare, the amplitudes for these
+operators will be correspondingly small. This modeling
+of errors can describe a quite wide range of single-qubit
+errors; see e.g. Ref. [42].
+The operator model for single-qubit errors implies that
+these errors can, in principle, be undone by quantum cor￾rection gates: An erroneous Zˆ can be canceled by sub￾sequently applying an intentional Zˆ, since Zˆ2 = ˆI. If
+we detect all the errors, we can correct them by repeat￾edly applying quantum correction gates. However, one
+feature of the surface code is that errors only need to be
+corrected when they affect measurement outcomes, and
+thus one merely needs to identify errors, and then cor￾rect any measurements that are affected by these errors.
+This can be done entirely in the classical system used to
+control the surface code, as we describe in Section IX.
+For example, a Zˆ phase-flip error that is detected imme￾diately can be corrected by changing the sign of any sub￾sequent Xˆ measurements, whereas an Xˆ error will have
+no effect on the same Xˆ measurement; any subsequent
+Zˆ measurements would similarly have to be corrected for
+an Xˆ error but not for a Zˆ error. This means that as long
+as errors can be detected promptly, they can be undone
+in classical software. One of the important aspects of the
+surface code is therefore a focus on error detection rather
+than error correction.
+As errors occur from the random and unpredictable
+appearance of Xˆ and Zˆ operations, they must be de￾tected by repeatedly measuring each qubit, which can
+be done with combined Xˆ and Zˆ measurements. How￾ever, because [X, ˆ Zˆ] 6= 0, sequential measurements of
+Xˆ and Zˆ on the same qubit conflict with one another,
+causing random projections of the qubit state onto these
+operators’ respective eigenstates, completely destroying
+the quantum state. Specifically, a Zˆ measurement MZ
+probabilistically projects the qubit state onto |gi or |ei,
+yielding the corresponding +1 or −1 eigenvalues respec￾tively, with complete loss of the initial state’s amplitude
+and phase (unless it was originally in a Zˆ eigenstate).
+A subsequent measurement MX of Xˆ will project the
+qubit state onto the Xˆ eigenstates |+i = (|gi + |ei) /
+√
+2
+or |−i = (|gi − |ei) /
+√
+2, with +1 and −1 measurement
+outcomes, respectively, again destroying the state ampli￾tude and phase. This again is in contrast with classical
+logic, in which a logic element has only bit-flip errors be￾tween “off” and “on”, and measurement of the logic state
+does not perturb that state.
+The projective measurement problem can however be
+avoided by measuring more than one qubit at a time,
+making non-destructive quantum error detection possi￾ble. Consider a two-qubit system, with qubits a and b,
+which we measure using the two-qubit operators Xˆ
+aXˆ
+b
+and Zˆ
+aZˆ
+b. These operators, even though they represent
+separate Xˆ and Zˆ measurements, actually commute:
+h
+Xˆ
+aXˆ
+b,Zˆ
+aZˆ
+b
+i
+=
+
+Xˆ
+aXˆ
+b
+ Zˆ
+aZˆ
+b
+
+−
+
+Zˆ
+aZˆ
+b
+ Xˆ
+aXˆ
+b
+
+= Xˆ
+aZˆ
+aXˆ
+bZˆ
+b − Zˆ
+aXˆ
+aZˆ
+bXˆ
+b
+=
+
+−Zˆ
+aXˆ
+a
+ −Zˆ
+bXˆ
+b
+
+− Zˆ
+aXˆ
+aZˆ
+bXˆ
+b
+= 0.
+(2)
+We have used the fact that operators on different qubits
+always commute, so e.g. [Xˆ
+a,Zˆ
+b] = 0. Measurements of
+these two-qubit operators are thus compatible, so a two￾qubit state can actually be a simultaneous eigenstate of
+both Xˆ
+aXˆ
+b and Zˆ
+aZˆ
+b.
+7
+In Table II we display the four simultaneous eigenstates
+of Xˆ
+aXˆ
+b and Zˆ
+aZˆ
+b, with their corresponding eigenvalues.
+We see that these states are actually the four Bell states.
+We note that each qubit has two degrees of freedom (ig￾noring the overall phase), so the pair has four degrees of
+freedom. Specifying the two-operator eigenvalues, which
+are by definition real and thus impose two constraints
+on the qubits, restricts the system to only one quantum
+state. The operators Xˆ
+aXˆ
+b and Zˆ
+aZˆ
+b therefore form a
+complete set for this two-qubit system.
+Any of the eigenstates in Table II can be repeatedly
+measured by Xˆ
+aXˆ
+b and Zˆ
+aZˆ
+b, and these measurements
+will not change the state. If there is an externally￾induced Xˆ or Zˆ error on one of the qubits, then the two￾qubit measurements will project the qubit state onto one
+of the other two-qubit eigenstates, and the measurement
+eigenvalues will change, signaling that an error has oc￾curred. For example, consider the state (|ggi+|eei)/
+√
+2,
+with eigenvalues (+1, +1), in the first line of Table II. An
+7 The careful reader may be confused by our notation: When we
+use a qubit operator product such as XˆZˆ without subscripts
+on the operators, the two operators act on the same qubit; the
+2 × 2 matrix representations of each operator are multiplied to￾gether to give a 2 × 2 matrix representation for the product.
+When we instead have subscripts, such as XˆaXˆ
+b, the operators
+act on different qubits, so formally we should write this as an
+outer product Xˆa ⊗ Xˆ
+b; this outer product operator acts on a 4-
+dimensional Hilbert space, so its matrix representation is a 4 × 4
+matrix formed by the outer product of the two 2 × 2 representa￾tions of Xˆa and Xˆ
+b.

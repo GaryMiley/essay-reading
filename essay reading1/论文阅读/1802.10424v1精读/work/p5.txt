@@ -1,0 +1,82 @@
+FIG. 7. Influence of laser phase noise. (a): Estimated spectral den-
+sity S (f) of the frequency noise of the 795 nm (red) and 950 nm
+ν
+laser (blue). Solid lines: usual noise, dashed line: enhanced noise
+(see text). (b): Simulated Rabi oscillation in the presence of usual
+phase noise. Many Rabi oscillations (thin lines), each for a given
+realization of the random processes φ (t), are averaged (thick black
+i
+line). (c): With intentional extra noise added in the 950 nm laser
+the damping is increased, and the simulation compares well with the
+experimentally observed Rabi oscillation on n = 54 (red circles).
+phase noise will have the highest detrimental effects for Rabi
+frequencies Ω/(2π) around this value (phase fluctuations at
+2πf (cid:28) Ω are seen as a constant phase by the atoms and do
+not have any influence, while high-frequency ones are aver-
+aged out during the evolution of the atom, resulting in very
+little dephasing).
+In order to assess quantitatively the influence of laser phase
+noise, rather than calculating analytically a sensitivity func-
+tion [48], we perform a direct simulation of the dynamics of
+the atom in the presence of phase-fluctuating Rabi frequencies
+of the red and blue lasers. We first draw, for i ∈ {795, 950}
+a realization φ (t) of a random process with the appropriate,
+i
+experimentally measured spectral noise density S (f ) (see
+φi
+e.g. [49], page 65). We then numerically solve the appropriate
+=== RIGHT ===
+5
+dynamical equations (either the Schro¨dinger equation, either
+the OBEs) with Rabi frequencies Ω(t) = Ω exp(iφ(t)) for
+0
+both the red and the blue lasers [50], and average over typ-
+ically 100 realizations of the phase noise. In Fig. 7(b), we
+show all individual realizations (thin red lines) and their aver-
+age (solid black line) for the typical frequency noise spectra,
+assuming no other damping process, with a global Rabi fre-
+quency of 1 MHz and observe a slow damping of the oscil-
+lation. The influence of the phase noise is better seen when
+increasing it on purpose in the 950 nm laser, by applying
+too much gain in the feedback loop, as shown in Fig. 7(a)
+in dashed line. In these conditions, the experimental Rabi os-
+cillation damping is increased [disks in Fig. 7(c)]. The agree-
+ment between this experiment and the parameter-free simula-
+tion validates our estimate of the phase noise and its modeling.
+D. Other possible effects
+Several other effects can in principle contribute to damp-
+ing and dephasing of the Rabi oscillations. First, the Rydberg
+states have a finite lifetime due to spontaneous emission lead-
+ing to decay to low-lying excited states and to black-body ra-
+diation transferring the atom to close-by Rydberg states [51].
+The latter has been shown to be detrimental to Rydberg-
+dressing experiments with many particles [52, 53]. We have
+solved the OBEs with and without including the finite lifetime
+of Rydberg states n > 50 and observed no significant differ-
+ences on the timescale of a few microseconds for the single-
+atom Rabi oscillation. Thus, so far, this finite lifetime is not a
+limitation in our setup.
+If the excitation beams are not perfectly centered on the trap
+position, the atom sits on a spatial gradient of Rabi frequency
+and light-shift, and thus its random thermal motion from shot
+to shot gives rise to dephasing. We have checked that for our
+experimental parameters, this effect should be negligible un-
+less the excitation beams are strongly misaligned. Another
+dephasing mechanism is the shot-to-shot variation in the pulse
+areas of the excitation beams. We have estimated the relative
+fluctuations of the intensity of the pulses to be below 0.2%
+rms, which does not lead to any measurable dephasing over
+our experimental timescales.
+Finally, stray transverse electric fields leading to mixing
+between different Zeeman sublevels of the targeted Rydberg
+state could lead to a degradation of the Rabi oscillation, as
+|g(cid:105) would be coupled to several Rydberg states with different
+coupling strengths. However, using eight independent elec-
+trodes under vacuum, we zero out the electric field to better
+than |E| < 5 mV/cm by performing Stark spectroscopy on
+high-n Rydberg states (typically n ∼ 100). For such low val-
+ues of E, the expected effect of stray fields is negligible.
+IV. COMBINING ALL EFFECTS; PROSPECTS FOR
+IMPROVEMENT
+Having developed a quantitative modeling of each of the
+experimentally relevant imperfections listed above, we can

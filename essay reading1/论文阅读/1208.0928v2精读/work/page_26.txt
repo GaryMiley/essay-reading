@@ -1,0 +1,125 @@
+26
+of three data qubit Xˆ operators linking the two holes
+(Fig. 19a). As shown in Fig. 19b-e, this operator is ex￾tended in each of the moves, such that after the second
+move, the Xˆ′′
+L
+operator in Fig. 19e includes the original
+chain of three data qubit operators in addition to a closed
+loop of Xˆ operators, Xˆ
+loop = Xˆ
+1 . . . Xˆ
+12. This closed loop
+encloses only fully stabilized cells, with stabilizers Xˆ
+s1,
+Xˆ
+s2 . . . Xˆ
+s9, so Xˆ
+loop = Xˆ
+s1 . . . Xˆ
+s9. The quiescent state
+|ψi is necessarily an eigenstate of Xˆ
+loop, with eigenvalue
+given by the measurement outcomes of the enclosed sta￾bilizers, Xloop = Xs1 . . . Xs9. Another way to understand
+this is that the closed loop of operators Xˆ
+loop can be de￾formed through all the enclosed Xˆ stabilizers, leaving
+only a product of measurement outcomes.
+The ZˆL operator is the loop of physical qubit Zˆ op￾erators that encloses the lower qubit hole. As shown
+in Fig. 20, the braid transformation alternately extends
+and then collapses the operator loop that surrounds the
+Z-cut hole, once for each of the two moves; other than
+sign changes from Zˆ stabilizers that the loop passes over,
+the final ZˆL loop is the same as the initial loop. The
+difference between the transformation of XˆL and ZˆL is
+the key to how the braid acts as a CNOT.
+Details of the braid transformation involving just one
+logical qubit are given in the captions for Figs. 19 and 20,
+with a discussion of the sign changes and byproduct oper￾ators given in Appendix H. Note that in Figs. 19 and 20,
+while we separate the actions that affect the XˆL operator
+from those that affect ZˆL, all Xˆ measurements of the iso￾lated data qubits and measurements of the Zˆ stabilizers
+are performed as part of the braid, independent of what
+logical operators are involved in the transformation, just
+as they are for the one-cell and multi-cell moves.
+B. Braiding two qubits
+We now turn to the less trivial situation where the
+braid path encloses another logical qubit hole. The eas￾iest way to understand this is to examine how operators
+on the two logical qubits are transformed by the braid.
+The two-qubit operators will be outer products of the
+single-qubit operators XˆL, ZˆL and ˆIL. The YˆL operator
+is the product of ZˆL and XˆL, and its transformation can
+be understood in terms of the XˆL and ZˆL transforma￾tions.
+We quickly review two-qubit operators, using as an
+example XˆL⊗ZˆL. We write the two-qubit logical state as
+|aLbLi, where |aLi represents the state of the first logical
+qubit and |bLi that of the second qubit. The notation
+XˆL ⊗ ZˆL means that XˆL acts on the first qubit state
+|aLi, and ZˆL acts on the second qubit state |bLi. Using
+the eigenstates |gLi and |eLi as basis states, the outer
+product XˆL ⊗ZˆL can be represented in the standard two￾qubit basis |gLgLi, |gLeLi, |eLgLi, |eLeLi by the 4 × 4
+matrix
+XˆL ⊗ ZˆL =
+
+0 1
+1 0 
+⊗
+
+1 0
+0 −1
+
+=
+
+
+0 0 1 0
+0 0 0 −1
+1 0 0 0
+0 −1 0 0
+
+ .
+(25)
+We will see that the braid transforms each two-qubit
+operator into some other two-qubit operator, with the
+outcome depending on the particular pair of operators,
+and on the order in which their product is formed (so
+that e.g. XˆL ⊗ ZˆL does not transform the same way as
+ZˆL ⊗ XˆL). The outcome of a braid also depends on what
+types of qubits we are braiding together; we focus here on
+braiding a Z-cut qubit through an X-cut qubit, as shown
+in Fig. 21. As we will see, only a braid between a Z-cut
+and an X-cut qubit yields an operator transformation
+that is equivalent to a logical CNOT. It is not possible to
+obtain the desired CNOT transformations when braiding
+two Z-cut qubits together, or two X-cut qubits; we discuss
+these situations in Sect. XIV D.
+In Fig. 21, the Z-cut qubit is in the upper part of the
+figure, with the braid moving the lower Z-cut hole of
+this qubit around a closed loop. The X-cut qubit is in
+the lower part of the figure, with the braid taking the
+Z-cut hole between the two X-cut holes, enclosing the
+upper X-cut hole in the braid loop. As we will work out
+later, proving that a braid is equivalent to a CNOT only
+involves showing that four of the sixteen possible two￾qubit operator combinations transform correctly; these
+are XˆL ⊗ ˆIL,
+ˆIL ⊗XˆL, ZˆL ⊗ ˆIL and ˆIL ⊗ZˆL. The transfor￾mations for all the other two-qubit combinations of XˆL,
+ZˆL and ˆIL can be constructed from these four. Here we
+give a brief outline of these transformations, with details
+given in Appendix I.
+XˆL1 ⊗ ˆIL2 → XˆL1 ⊗ XˆL2: Figure 21 shows the trans￾formation of XˆL1 on the first, Z-cut qubit, with no oper￾ation (ˆIL2) on the second qubit. As with the empty loop
+braid, the extension of XˆL1 operator chain in the two
+moves creates an operator Xˆ′′
+L1
+that comprises a closed
+loop of Xˆ operators in addition to the original operator
+chain XˆL1. The loop encloses the X-cut qubit’s upper
+hole. For the empty loop braid, we could move the loop
+through all the enclosed cells, as these were all stabi￾lized, so the loop operator resolved to a simple product
+of measurement outcomes. Here, we cannot do this, as
+the X-cut hole is inside the loop and is not stabilized; in￾stead, we can transform the loop through each stabilized
+cell, until it wraps tightly around the X-cut hole. This
+loop of Xˆ operators is then equivalent to XˆL2, a logical
+Xˆ operation on the second qubit. The remaining chain
+of operators in Xˆ′′′
+L1
+is the same as the original XˆL1 chain
+prior to the braid. We see therefore that the braid takes
+XˆL1 on the first qubit and ˆIL2 on the second qubit to
+XˆL1 on the first qubit and XˆL2 on the second qubit, i.e.
+XˆL1 ⊗ ˆIL2 → XˆL1 ⊗ XˆL2, (26)

@@ -1,0 +1,130 @@
+41
+11. A Toffoli gate is a three-qubit, controlled-controlled
+NOT gate. In the basis |gggi, |ggei, |gegi, |geei,
+|eggi, |egei, |eegi, |eeei, where the first and second
+states are the two controls and the third state is
+the target, the Toffoli is represented by
+
+
+1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 1 0
+
+
+. (A2)
+Hence if both controls are in |ei the Toffoli is equiv￾alent to Xˆ operating on the target, while otherwise
+the Toffoli is equivalent to ˆI operating on the tar￾get.
+12. The jth Z (X) stabilizer operator Zˆ
+sj (Xˆ
+sj ) is a
+product Zˆ
+sj = Zˆ
+j,aZˆ
+j,bZˆ
+j,cZˆ
+j,d of its four neigh￾boring a, b, c and d physical qubit Zˆ operators
+(analogously for Xˆ). Each cycle of the surface code
+yields a measurement of these operators, yielding
+the measurement outcome Zsj (Xsj ).
+We have chosen to modify the names we apply to many
+of the functional elements in the surface code, using terms
+we believe are more suggestive of each element’s function.
+We have compiled these names changes as shown in Table
+V.
+Published
+terminology
+(Ref. [20]) This paper
+code state quiescent state
+X syndrome (light) measure-X (orange/light)
+Z syndrome (dark) measure-Z (green/dark)
+syndrome symbol • measure symbol •
+data symbol ◦ data symbol ◦
+Z, X, H, I Zˆ, Xˆ, Hˆ , Iˆ
+smooth boundary X boundary
+rough boundary Z boundary
+rough/primal qubit single X-cut qubit
+smooth/dual qubit single Z-cut qubit
+double rough defect (double) X-cut qubit
+double smooth defect (double) Z-cut qubit
+measurement Xabcd
+measurement Zabcd
+TABLE V. Translation between the “traditional” language
+used in the published literature (e.g. from [20]) and the ter￾minology used here.
+Appendix B: Zˆ and Xˆ stabilizer circuits
+In this Appendix, we explicitly work through the op￾eration of the surface code Zˆ and Xˆ stabilizer circuits
+(b) H H
+(a)
+- +
+- +
+g
+1
+g
+2 3 4 5 6
+I I
+a
+b
+a
+b Z
+Z
+X
+X
+Z
+X
+Z
+X
+7 8
+Xa
+ˆ Xb
+ˆ Za
+ˆ Zb
+ˆ
+FIG. 34. (Color online) (a) Two data qubits a and b are
+stabilized by one measure-Z and one measure-X qubit, con￾nected as shown. (b) Quantum circuit for the two measure
+qubits operating on the two data qubits. The CNOT order
+is critical: First, the measure-X qubit acts as the control of
+the CNOT on data qubits a followed by that on b; the two
+CNOTs are preceded and followed by a Hadamard Hˆ . The
+measure-Z qubit is then the target of a CNOT with a as the
+control, followed by that with b as a control. The two identity
+Iˆ operators for the measure-Z process, which are performed
+by simply waiting, ensure that the timing on the measure-Z
+qubit matches that of the measure-X qubit. The measurement
+operators that correspond to steps 3 through 6 of the control
+sequence, followed by the projective measurement at the end
+of the circuit, are indicated below the relevant CNOTs, with
+the measure-X qubit stabilizing the product XˆaXˆb and the
+measure-Z qubit stabilizing ZˆaZˆb.
+shown in Fig. 1b and c of the main text, respectively.
+For simplicity, we will look at a system with just two
+data qubits, a and b, stabilized by one measure-Z and
+one measure-X qubit; the extension to the full four-qubit
+stabilization is straightforward. The simplified layout
+and corresponding stabilizer circuits are shown in Fig. 34,
+which now involve two CNOTs per measure qubit instead
+of the four CNOTs in the full circuit.
+The claim is that this circuit will stabilize the two data
+qubits a and b in a simultaneous eigenstate of Xˆ
+aXˆ
+b and
+Zˆ
+aZˆ
+b, i.e. precisely the Bell states listed in Table II in the
+main text, with the measurement outcomes correspond￾ing to the eigenvalues listed in that table. We show how
+this occurs, using an arbitrary entangled state of the two
+data qubits as an input to the circuits in Fig. 34. Note
+the circuit will entangle all the qubits together during
+the CNOT operations; we write the quantum states in
+the form |ψXψaψbψZi, i.e. the first element is the state
+of the measure-X qubit, the second and third those of
+data qubits a and b, respectively, and the fourth ele￾ment that of the measure-Z qubit (this order makes the
+CNOTs easier to compute, with the measure-X control￾ling data qubits a and b, and the data qubits controlling
+the measure-Z qubit).
+The state after executing the Nth step of the circuit is
+|ψN i. We work through each numbered step in Fig. 34.
+Step 1: The measure-X and measure-Z qubits are reset
+to their ground states. The data qubits can be entangled

@@ -1,0 +1,106 @@
+16
+accept a given measurement. Sliding this confidence thresh￾old enables a continuous trade-off (in data analysis) between
+the fidelity of the algorithm and the acceptance probability.
+When sliding-scale error detection is applied, in all applicable
+cases we also apply error correction to return to the codespace.
+We apply such a sliding-scale error detection for the color￾code logical GHZ fidelity measurements in Fig. 3d. One pos￾sible method would be to discard measurements based on the
+number of detected stabilizer errors. However, this is subop￾timal, both because on the color code a single physical qubit
+error can result from anywhere between 1 and 3 stabilizer er￾rors, and also because errors deterministically propagate be￾tween codes during the transversal CNOT gates, such that a
+single physical error on one code can lead to detected errors
+on all codes, but which are still all correctable errors. As such,
+we perform the sliding-scale error detection utilizing the cor￾related decoding technique, and set the confidence threshold
+as a threshold weight of the overall correction weight on the
+decoding hypergraph. For example, in the color code GHZ
+experiment, a stabilizer error on all 4 logical qubits which is
+just consistent with a single physical qubit error that propa￾gated to all 4 logical qubits, is in fact a low-weight (or, high￾probability) error as it corresponds to just a single physical
+qubit error. If the weight of hypergraph correction (inversely
+related to log of the probability that a given error mechanism
+would have occurred leading to the observed syndrome out￾come) is below the cut-off threshold weight, then the measure￾ment is accepted; otherwise, it is rejected. For each thresh￾old we then calculate the average algorithm result (y-axis of
+Fig. 3d), as well as the fraction of accepted data (x-axis of
+Fig. 3d).
+In Fig. 5 with [[8,3,2]] codes, for 3, 6, 24, and 48 logical
+qubits we apply our sliding-scale detection simply as given
+by the total number of stabilizer errors detected, although as
+illustrated above this can likely be improved by considering
+which stabilizer error patterns are more likely to cause an
+algorithmic failure. For the 12 logical qubits, in order to
+have a more fine-grained sliding-scale, for each of the 24 = 16
+possible stabilizer outcomes we calculate the XEB to rank
+the likelihood that each of the observed stabilizer outcomes
+leads to an algorithmic failure, and then use this ranking
+when deciding whether a given measurement is above/below
+the cut-off threshold. In Fig. 6b we set the threshold by
+the number of stabilizer errors, and in Fig. 6d, to have
+more fine-grained sliding-scale information we take different
+subsets of stabilizer outcome events that are all below the
+threshold of allowed number of stabilizer errors, and calculate
+the y-axis (Pauli expectation value) and x-axis (purity) for
+all of them. Broadly, there are many ways to perform this
+sliding-scale error detection, and this can be useful both
+as continuous trade-offs between fidelity and acceptance
+probability, as well as for use in techniques such as zero-noise
+extrapolation in data analysis (Fig. 6d).
+Overview of QEC methods
+Here we provide a brief overview of key QEC methods used
+in our work.
+Code distance, decoding, and thresholds. [[n, k, d]] notation
+describes a code with a number of physical qubits n, a num￾ber of logical qubits k, and a code distance d. The code
+distance d sets how many errors a code can detect or correct.
+The code distance is the minimum Hamming distance between
+valid codewords (logical states), i.e. the weight of the small￾est logical operator [82]. In the case of the two-dimensional
+surface and color codes studied here, d is equivalent to the
+linear dimension of the system [24].
+Following this definition, quantum codes of distance d can
+detect any arbitrary error of weight up to d − 1. Such errors
+cause stabilizer violations, indicating that errors occurred.
+Postselecting on the results with no such stabilizer violations
+corresponds to performing error detection, which protects the
+quantum information up to d − 1 errors at the cost of posts￾election overhead. Conversely, codes can correct fewer errors
+than they detect (but without any postselection overhead).
+The correction procedure brings the system back to the clos￾est logical state (codeword); thus, if more than d/2 errors
+occur, the resulting state may be closer to a codeword differ￾ent from the initial one, resulting in a logical error [82]. For
+this reason, codes of distance d can correct any arbitrary error
+of weight up to (d−1)/2 (rounded down if d is even [24]). The
+process of decoding refers to analyzing the observed pattern
+of errors and determining what correction to apply to return
+back to the original code state and undo the physical errors
+created. In many cases, such as with the 2D surface and color
+codes, one does not need to apply the correction in hardware
+(physically flipping the qubits); instead it is sufficient to undo
+an unintended XL/ZL operator that was applied by hardware
+errors by simply applying a “software” XL/ZL operator [24],
+also described as Pauli frame tracking [83].
+As the size of an error correcting code and the corre￾sponding code distance is increased, so are the opportunities
+for errors to occur as the number of physical qubits in￾creases. This leads to a threshold behavior in quantum
+error correction: if the density of errors p is above a (pos￾sibly circuit-dependent) characteristic error rate pth, then
+increasing code distance will worsen performance. However,
+if p < pth, then increasing code distance will improve
+performance [24]. Theoretically, since one requires (d + 1)/2
+errors to create a logical error, the logical error rate will be
+exponentially suppressed as ∝ (p/pth)
+(d+1)/2
+at sufficiently
+low error rates [24]. The performance improvement with
+increasing code distance, observed for the preparation and
+entangling operation in Fig. 2, implies that we surpass
+the threshold of this circuit. We note that in this regime,
+improving fidelities by e.g. a factor of 2x can then lead
+to an error reduction of 24 = 16x for the distance-7 code
+studied, and further exponential suppression with increasing
+code distance. This rapid suppression of errors with reduced
+error rate and increased code distance is the theoretical basis
+for realizing large-scale computation. We emphasize that
+thresholds can be circuit-dependent, as discussed in detail in
+the surface code section below.
+Fault-tolerance and transversal gates. A common definition
+of fault-tolerance in quantum circuits [82] (which we use in
+this work) is that a weight-1 error (i.e. an error affecting one
+physical qubit), cannot propagate into a weight-2 error (now
+affecting two physical qubits) within a logical block. This
+property implies that errors cannot spread within a logical
+block, and thereby prevents a single error from growing un￾controllably and causing a logical error.
+Distance-3 codes, which are of significant historical impor￾tance [3, 84], can correct any weight-1 error. Fault-tolerance
+is particularly important for these codes, since otherwise a
+weight-1 error can lead to a weight-2 error and thereby cause
+a logical fault. An important characteristic of a fault-tolerant
+circuit that uses distance-3 codes [82] is that (in the low error

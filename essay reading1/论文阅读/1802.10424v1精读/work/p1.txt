@@ -1,0 +1,57 @@
+Analysis of imperfections in the coherent optical excitation
+of single atoms to Rydberg states
+Sylvain de Le´se´leuc, Daniel Barredo, Vincent Lienhard, Antoine Browaeys, and Thierry Lahaye
+Laboratoire Charles Fabry, Institut d’Optique Graduate School, CNRS,
+Universite´ Paris-Saclay, 91127 Palaiseau Cedex, France
+We study experimentally various physical limitations and technical imperfections that lead to damping and
+finite contrast of optically-driven Rabi oscillations between ground and Rydberg states of a single atom. Finite
+contrast is due to preparation and detection errors and we show how to model and measure them accurately.
+Part of these errors originates from the finite lifetime of Rydberg states and we observe its n3-scaling with the
+principal quantum number n. To explain the damping of Rabi oscillations, we use simple numerical models,
+taking into account independently measured experimental imperfections, and show that the observed damping
+actually results from the accumulation of several small effects, each at the level of a few percents. We discuss
+prospects for improving the coherence of ground-Rydberg Rabi oscillations in view of applications in quantum
+simulation and quantum information processing with arrays of single Rydberg atoms.
+Arrays of single atoms trapped in optical tweezers and ex- Typical 1/e damping times, for a 2 MHz Rabi frequency, are
+cited to Rydberg states are a promising platform for quantum about 5 µs, much lower than the lifetime of Rydberg states,
+simulation [1–5] and quantum information processing [6]. in the ∼ 200 µs range. This limits for instance the fidelity of
+They combine a hyperfine qubit with demonstrated individual preparation of |r(cid:105) by a π-pulse to about 95%. The purpose of
+control and one-qubit gates with high fidelities [7–9], the pos- the present study is to understand quantitatively the origins of
+sibility to scale the system to large numbers of qubits [10–12] these limitations.
+and strong interactions. Coherent ground-Rydberg Rabi oscil- As we shall see below, they arise from the combination of
+lations have been observed in dilute gases [13, 14], in single several small effects due to technical imperfections in the ex-
+atoms [15–18] and in blockaded ensemble “superatoms” [19– periment. As trying to decrease one type of imperfection may
+21]. Long coherence times of ground-Rydberg Rabi oscil- actually enhance another one, it is desirable to have a detailed
+lations are a crucial element in the context of both quan- understanding of all the effects at play in order to reach for the
+tum simulation, to accurately emulate interacting systems and best experimental trade-off. To do so we model these imper-
+study their ground-state or dynamical properties [2–4, 22–24], fections as simply as possible, and compare the predictions of
+and quantum information processing, for the implementation our models with the observed behavior, sometimes by delib-
+of two-qubit gates. Recent experimental efforts have shown erately increasing the magnitude of the deleterious effects.
+an improvement in the fidelities of two-qubit gates [25, 26], This article is organized as follows: after briefly recalling
+but they still remain below their theoretically predicted in- the characteristics of our setup, we review and quantify (i) the
+trinsic fidelities [27, 28], as compared to other experimental finite efficiencies of state preparation and detection, that give
+platforms such as trapped ions [29, 30] or superconducting a finite contrast for the Rabi flopping, but without any damp-
+qubits [31–33]. Part of this is due to imperfections in the co- ing, and (ii) the effects giving rise to damping or dephasing,
+herent optical excitation of single atoms to Rydberg states. among which the most significant ones are the Doppler effect,
+In all such experiments reported so far, one observes that the spontaneous emission via the intermediate state used for
+the optically driven Rabi oscillations between the ground state the two-photon excitation, and the laser phase noise. Then,
+|g(cid:105) and the targeted Rydberg state |r(cid:105) are damped and have combining all the effects in a global simulation, we compare
+a finite contrast. Figure 1 gives a typical example; similar with experimental results and discuss possible routes towards
+behaviors are observed in other setups [3, 18, 21, 34, 35]. an improvement of the fidelities.
+I. EXPERIMENTAL SETUP
+The geometry of our experimental setup [2] is shown in
+Fig. 2(a). A Rydberg excitation sequence is as follows. We
+first check for the presence of a single 87Rb atom in the 1 mK-
+deep tweezers by shinning the molasses beams during 50 ms
+and collecting the fluorescence photons on an EMCCD cam-
+era. The atom is then cooled from a temperature of 60 µK
+after imaging to about T = 30 µK by first increasing the de-
+tuning of the molasses beam and then by adiabatic lowering
+FIG. 1. A typical Rabi oscillation between the ground state |g(cid:105) and of the trap depth [36]. An external magnetic field along z of
+the Rydberg state |r(cid:105) (with n = 62) when all the parameters are typically 7 G is then switched on to define the quantization
+optimized on the experiment. The solid line is a fit by a damped sine. axis, and, after 50 ms, we optically pump the atom into the
+8102
+beF
+82
+]hp-mota.scisyhp[
+1v42401.2081:viXra

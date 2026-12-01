@@ -1,0 +1,132 @@
+44
+Appendix D: Measuring an X-cut qubit in the ZˆL
+basis
+Here we give the procedure for the “difficult” measure￾ment of an X-cut qubit in the ZˆL basis, using Fig. 15 in
+the main text.
+1. We start with the logical X-cut qubit in some state
+(Fig. 15a).
+2. We turn off the two measure-X qubits between the
+two cuts, and also switch the neighboring measure￾Z qubits from four-terminal to three-terminal mea￾surements. We measure the three data qubits in￾side the rectangular cut in the Zˆ basis (Fig. 15b);
+the product of these measurements is the value of
+ZˆL. By combining the three-terminal measure-Z
+outcomes with the single data qubit Zˆ measure￾ments, we can maintain the surface code error
+tracking.
+3. We reset the three data qubits to their ground
+states |gi. This step is not strictly necessary if the
+Zˆ measurement in the prior step has a high fidelity
+for projecting to the Zˆ eigenstates.
+4. We “destroy” the logical qubit by resuming full
+four-terminal Zˆ stabilization and turning all the
+measure-X qubits back on, leaving us with the orig￾inal 2D array (Fig. 15d). Because the data qubits
+were set to |gi, the measure-X qubits will report
+random outcomes on this step.
+Note that the measurement MZ of the individual qubits
+in step 2 projects the data qubits onto a product eigen￾state of Zˆ
+a, Zˆ
+b and Zˆ
+c of the three individual qubits,
+which was not the state prior to this measurement; how￾ever, as ZˆL commutes with the individual Zˆ
+j data qubit
+operators, this projection commutes with ZˆL, so the
+product of the individual measurement outcomes ZaZbZc
+is equal to the eigenvalue ZL of ZˆL.
+Appendix E: Making a larger qubit
+Here we describe how to make a distance d = 8 logical
+qubit, twice the distance of the logical qubits we have
+been discussing, in which only one stabilizer was turned
+off per qubit hole. Figure 16, which accompanies this
+description, can be found in the main text.
+We first define the the logical operator ZˆL as the chain
+ZˆL = Zˆ
+1Zˆ
+2Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6Zˆ
+7Zˆ
+8. (E1)
+This is shown outlined in red (gray) in Fig. 16; the analo￾gous XˆL chain, that links the two larger-distance qubits,
+is not shown.
+1. In one surface code cycle, we stop measuring the
+four Zˆ stabilizers Zˆ
+s1, Zˆ
+s2, Zˆ
+s3 and Zˆ
+s4 inside the
+ZˆL loop. Note we are using a shorthand notation
+for the stabilizers, where Zˆ
+s1 represents the four￾element stabilizer Zˆ
+s1 = Zˆ
+1aZˆ
+1bZˆ
+1cZˆ
+1d; Zˆ
+1a is the
+first Zˆ physical qubit operator in the Zˆ stabilizer
+loop, etc. The ZˆL operator is the product of these
+four Zˆ stabilizers, ZˆL = Zˆ
+s1Zˆ
+s2Zˆ
+s3Zˆ
+s4, so the ini￾tial qubit logical state will be either |gLi or |eLi, as
+determined by the product of the stable outcomes
+Zs1Zs2Zs3Zs4 = ±1.
+2. In the same surface code cycle, we turn off the one
+Xˆ stabilizer Xˆ
+s1 inside the ZˆL loop, and we also
+turn the Xˆ stabilizers bordering the qubit hole from
+four-terminal to three-terminal measurements. We
+perform Xˆ measurements of the four internal data
+qubits, projecting them onto a product of Xˆ eigen￾states. This can be done either by direct measure￾ments of these data qubits, if the hardware allows
+this, or by using the now-idle measure-Z qubits to
+perform the measurement. This measurement al￾lows us to continue to track errors, by combining
+these measurements with the three-terminal Xˆ sta￾bilizer measurements bordering the hole.
+Appendix F: One-cell qubit move
+This appendix describes the details in moving a Z-cut
+logical qubit by one cell in the surface code array. The
+figure that relates to this process, Fig. 17, is in the main
+text. The move involves the following four steps:
+1. We extend the logical operator ZˆL by multiplying
+it by the set of single-qubit Zˆ operators Zˆ
+6Zˆ
+7Zˆ
+8Zˆ
+9
+that comprise the Zˆ stabilizer just below the lower
+Z-cut hole, as shown in Fig. 17a:
+Zˆe
+L ≡ (Zˆ
+6Zˆ
+7Zˆ
+8Zˆ
+9)ZˆL
+= Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+7Zˆ
+8Zˆ
+9.
+(F1)
+Zˆe
+L now encircles two cells, as illustrated in Fig. 17b.
+The result of operating with Zˆe
+L
+on a quiescent state
+|ψi is the same as ZˆL, other than a possible sign
+change from the stabilizer outcome Z6789 = ±1.
+2. We turn off the Zˆ stabilizer Zˆ
+6Zˆ
+7Zˆ
+8Zˆ
+9. We also
+switch the two Xˆ stabilizers that neighbor data
+qubit 6 from four-terminal to three-terminal mea￾surements, so that they no longer measure data
+qubit 6. This data qubit is now not stabilized
+by any measurements; we therefore perform an Xˆ
+measurement of data qubit 6, projecting it to |+i
+or |−i with the eigenvalue outcome X6 = ±1. This
+measurement is either performed directly on the
+data qubit, if allowed by the physical implementa￾tion, or by the idle measure-Z qubit just below data
+qubit 6 (see Fig. 17a). The product of this measure￾ment outcome with the adjacent three-terminal Xˆ

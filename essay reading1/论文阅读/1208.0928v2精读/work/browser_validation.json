@@ -1,0 +1,20 @@
+{
+  "desktop": {
+    "width": 1640,
+    "scrollWidth": 1640,
+    "entries": 542,
+    "figures": 42,
+    "pages": 54,
+    "mathErrors": 0,
+    "missingImages": [],
+    "duplicateIds": []
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390
+  },
+  "exact": "已定位 S0197",
+  "keyword": "1 / 43",
+  "errors": [],
+  "failed": []
+}

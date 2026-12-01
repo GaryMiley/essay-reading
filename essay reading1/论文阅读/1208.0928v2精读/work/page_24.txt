@@ -1,0 +1,183 @@
+24
+B. Byproduct operators
+One problem that is created in the move transforma￾tion is that the extension of XˆL through multiplication by
+Xˆ
+6 can yield an extended Xˆ′
+L
+that differs in sign from XˆL;
+this will occur if the measurement outcome X6 = −1.
+Similarly the final Zˆ′
+L
+can differ in sign from ZˆL, depend￾ing on the product of the two Zˆ stabilizer measurement
+outcomes involved in the move. Given the initial state
+|ψi prior to the transformation, the transformation cou￾pled with these sign changes results in
+|ψi → Xˆ′pZ
+L Zˆ′pX
+L
+|ψ
+′
+i, (20)
+where |ψ
+′
+i is the desired state, which would result if there
+were no sign changes in the logical operators. Hence we
+must operate on the resulting state with the operator
+product Zˆ′pX
+L Xˆ′pZ
+L
+to regain the desired state |ψ
+′
+i.
+The additional bit- and phase-flip operators appear￾ing in Eq. (20) are called “byproduct operators”. The
+power pX appearing in Eq. (20) is determined by whether
+a sign change occurred in XˆL during the move, with
+pX = 0(1) if a sign change did not (did) occur; the power
+pZ is determined similarly for sign changes in ZˆL. The
+byproduct operator Zˆ′
+L
+corrects the sign of the trans￾formed Xˆ′
+L
+through their anti-commutation relation, and
+the byproduct operator Xˆ′
+L
+similarly corrects Zˆ′
+L
+.
+We do not actually apply the byproduct operators as
+explicit gates; instead, we simply track these additional
+XˆL and ZˆL operators in the control software, as dis￾cussed in Sect. IX. These corrective operators are thus
+only applied when the logical qubit is measured, revers￾ing the sign of a ZˆL measurement if that qubit has an
+XˆL byproduct operator, and reversing the sign of an XˆL
+measurement if that qubit has a ZˆL byproduct opera￾tor. Two corrective XˆLs or two corrective ZˆLs cancel, as
+Xˆ 2
+L = Zˆ2
+L = ˆIL.
+We can also look at what happens to our descrip￾tion of the 2D array wavefunction |ψi in terms of the
+stabilizer and logical qubit subspaces. Prior to the
+move, we have |ψi = |Qi|qLi; after the move, we have
+Xˆ′pZ
+L Zˆ′pX
+L
+|ψ
+′
+i = Xˆ′pZ
+L Zˆ′pX
+L
+|Q′
+i|q
+′
+L
+i, where |Q′
+i|q
+′
+L
+i is the
+desired state. The byproduct operators only affect the
+logical state, so we can write the equivalent to Eq. (20)
+as
+|qLi → Xˆ′pZ
+L Zˆ′pX
+L
+|q
+′
+Li, (21)
+where |q
+′
+L
+i is the desired logical state.
+C. Multi-cell logical qubit move
+We can easily generalize the one-cell move to a multi￾cell move. A multi-cell move can be done in the same
+number of surface code clock cycles as a one-cell move,
+and we can translate the logical qubit hole over an un￾limited number of cells. Multi-cell moves are performed
+(a)
+XL
+ˆ
+ZL
+ˆ
+i
+Zs2
+i
+Zs3
+i
+Zs,n
+…
+XL
+ˆ
+e
+Z L
+ˆ
+e
+X1
+e
+X 2
+e
+X n-1
+…
+f
+Zs2
+f
+Zs,	n-1
+f
+Zs1
+…
+XL
+ˆ
+ZL
+ˆ
+’
+’
+(b) (c)
+FIG. 18. (Color online) Process for moving a Z-cut logical
+qubit hole through multiple cells, using a simplified repre￾sentation where the XˆL chain is a blue (light) line linking
+the logical qubit holes and passing through the data qubits
+(open circles), and the ZˆL loop is in red (gray). The up￾per (gray) and lower (white) Z-cut holes enclose idle Zˆ sta￾bilizers; the outlines of these holes have measure-X qubits on
+the vertices with data qubits on the edges. (a) Initial state,
+showing the logical operators XˆL and ZˆL, with the initial
+(pre-move) software-corrected Zˆ stabilizer measurement out￾comes Z
+i
+s2, Zi
+s3 . . . Zi
+s,n. The Zˆ stabilizers involved in the next
+step are shown with thin black outlines; the jth stabilizer Zˆs,j
+is the stabilizer cell marked by that stabilizer’s initial mea￾surement outcome Z
+i
+s,j . (b) Extension of ZˆL to Zˆe
+L, with Xˆ
+measurements of the isolated data qubits yielding the mea￾surement eigenvalues X
+e
+1 , Xe
+2 , . . . Xe
+n−1 (data qubits filled in
+blue (light)). (c) Final state, with Zˆ′
+L the shifted ZˆL logical
+operator and Xˆ′
+L the extended chain for XˆL, with the Zˆ sta￾bilizers (thin black outlines) turned back on; after waiting d
+surface code cycles, we establish the software-corrected final
+(post-move) measurement outcomes Z
+f
+s1
+, Zf
+s2
+, . . . Zf
+s,n−1
+.
+by extending the one-cell move to a contiguous strip of
+cells. A multi-cell move is shown in Fig. 18 for a Z-cut
+qubit hole, using a somewhat more abstract representa￾tion than we used in Fig. 17; we have mostly dropped
+identification of the individual physical qubits, but the
+analogy with Fig. 17 should be clear. Details for the
+multi-cell move are given in the figure caption and in
+Appendix G.
+Briefly, ZˆL is extended by multiplying it by all the
+stabilizers through which the logical qubit is to be moved,
+giving the extended Zˆe
+L
+:
+Zˆe
+L = (Zˆ
+s2Zˆ
+s3 . . .Zˆ
+s,n)ZˆL. (22)
+Here each stabilizer operator Zˆ
+sj represents the prod￾uct of the four Zˆ operators on the four data qubits sur￾rounding the jth stabilizer cell. These stabilizers are then
+turned off, and the four-terminal Xˆ stabilizers adjacent

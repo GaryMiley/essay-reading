@@ -1,0 +1,79 @@
+32
+-0.10
+-0.05
+0.00
+0.05
+0.10
+0 Threshold
+2 4 6 8 10
+Frequency
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+0.12
+0.14
+0.16
+|Tr(Pρ)|2
+0 10 20 30
+Subsystem Size
+0
+5
+10
+15
+Physical Entanglement Entropy
+a b
+0 5 10 15
+Subsystem Size
+0
+2
+4
+6
+8
+Physical Entanglement Entropy
+c dIncreasing error detection
+noise floor
+e f
+Subsystem Size
+Logical Entanglement Entropy
+3
+6
+12
+12
+10
+8
+6
+4
+2
+0
+0 2 4 6 8 10 12
+Subsytem size 1
+Subsystem size 12
+16x2 physical qubits 32x2 physical qubits
+Logical system size
+10-2 10-1 100
+Accepted fraction
+1
+10
+100
+1000 Signal-to-noise ratio (SNR)
+Extended Data Fig. 9. Additional Bell basis measurement results. a, Histogram of |tr(P ρ)|
+2
+for all 46 Pauli strings P in
+the 6 logical qubit circuit, as a function of stabilizer postselection threshold (i.e. number of correct stabilizers across the 6x2
+logical qubits). Blue (red) indicate Pauli strings that are expected to have |tr(P ρ)|
+2 = 0.0625 (0). The separation between the
+histograms improves as more postselection is applied. b, Signal-to-noise (purity divided by statistical uncertainty of purity) as
+a function of sliding-scale error detection (converted into accepted fraction), for the 12 logical qubit two-copy measurements,
+where subsystem size 1 indicates a single logical qubit in one copy, and subsystem size 12 indicates all logical qubits. For
+subsystem size 1, the signal-to-noise ratio gets worse as data is discarded, since the signal does not change (maximally mixed)
+but the number of repetitions decreases. In contrast, for the global purity, the signal-to-noise increases as near-unity purities
+are faster to measure [111]. c,d, Entanglement entropy when analyzing the circuit as a physical Bell basis measurement
+as opposed to a logical Bell basis measurement. For logical entanglement entropy calculations we average over all possible
+subsystems of that given subsystem size, which we find behaves very similarly to e.g. contiguous subsystems due to the high￾dimensional hypercube connectivity. In the physical qubit entanglement entropy calculations, we randomly choose from the
+possible subsystems as there are many. c, 6 logical (16 physical) qubits per copy; d, 12 logical (32 physical) qubits per copy.
+The finite sampling imposes a noise floor for very high entanglement entropy values. e, Entanglement entropy measurements,
+as in Fig. 6b of main text, but as a function of logical subsystem size. f, Logical circuits used for benchmarking magic. For 1
+CCZ, we include U1 and omit U0; for 2 CCZ, we include U0 and omit U1; for the 3 CCZ, we include both U0 and U1.

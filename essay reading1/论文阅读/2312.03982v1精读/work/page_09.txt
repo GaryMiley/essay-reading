@@ -1,0 +1,100 @@
+9
+[1] Preskill, J. Quantum Computing in the NISQ era and
+beyond. Quantum 2, 79 (2018).
+[2] Shor, P. W. Fault-tolerant quantum computation. In
+Annual Symposium on Foundations of Computer Sci￾ence - Proceedings, 56–65 (IEEE, 1996).
+[3] Steane, A. Multiple-particle interference and quantum
+error correction. Proceedings of the Royal Society of
+London. Series A: Mathematical, Physical and Engi￾neering Sciences 452, 2551–2577 (1996).
+[4] Dennis, E., Kitaev, A., Landahl, A. & Preskill, J.
+Topological quantum memory. Journal of Mathematical
+Physics 43, 4452–4505 (2002). arXiv:0110143 [quant￾ph].
+[5] Ryan-Anderson, C. et al. Implementing Fault-tolerant
+Entangling Gates on the Five-qubit Code and the Color
+Code (2022). arXiv:2208.01863.
+[6] Quantum, G. Suppressing quantum errors by scaling a
+surface code logical qubit. Nature 614, 676–681 (2023).
+[7] Bluvstein, D. et al. A quantum processor based on co￾herent transport of entangled atom arrays. Nature 604,
+451–456 (2022).
+[8] Evered, S. J. et al. High-fidelity parallel entangling
+gates on a neutral-atom quantum computer. Nature
+622, 268–272 (2023).
+[9] Beugnon, J. et al. Two-dimensional transport and trans￾fer of a single atomic qubit in optical tweezers. Nature
+Physics 3, 696–699 (2007).
+[10] Deist, E. et al. Mid-Circuit Cavity Measurement in
+a Neutral Atom Array. Physical Review Letters 129,
+203602 (2022).
+[11] Singh, K. et al. Mid-circuit correction of correlated
+phase errors using an array of spectator qubits. Sci￾ence 380, 1265–1269 (2023).
+[12] Graham, T. M. et al. Mid-circuit measure￾ments on a neutral atom quantum processor (2023).
+arXiv:2303.10051v2.
+[13] Ma, S. et al. High-fidelity gates and mid-circuit erasure
+conversion in an atomic qubit. Nature 622, 279–284
+(2023).
+[14] Lis, J. W. et al. Mid-circuit operations using
+the omg-architecture in neutral atom arrays (2023).
+arXiv:2305.19266.
+[15] Norcia, M. A. et al. Mid-circuit qubit measurement
+and rearrangement in a 171 Yb atomic array (2023).
+arXiv:2305.19119v3.
+[16] Campbell, E. T. The smallest interesting colour code
+(2016). URL https://earltcampbell.com/2016/09/
+26/the-smallest-interesting-colour-code/.
+[17] Vasmer, M. & Kubica, A. Morphing Quantum Codes.
+Physical Review Applied 10, 030319 (2022).
+[18] Arute, F. et al. Quantum supremacy using a pro￾grammable superconducting processor. Nature 574,
+505–510 (2019).
+[19] Kuriyattil, S., Hashizume, T., Bentsen, G. & Daley,
+A. J. Onset of Scrambling as a Dynamical Transition in
+Tunable-Range Quantum Circuits. PRX Quantum 4,
+030325 (2023).
+[20] Bremner, M. J., Montanaro, A. & Shepherd, D. J.
+Average-Case Complexity Versus Approximate Simula￾tion of Commuting Quantum Computations. Physical
+Review Letters 117, 080501 (2016).
+[21] Daley, A. J., Pichler, H., Schachenmayer, J. & Zoller, P.
+Measuring Entanglement Growth in Quench Dynamics
+of Bosons in an Optical Lattice. Physical Review Letters
+109, 020505 (2012).
+[22] Huang, H. Y. et al. Quantum advantage in learn￾ing from experiments. Science 376, 1182–1186 (2022).
+arXiv:2112.00778.
+[23] Gidney, C. & Eker˚a, M. How to factor 2048 bit RSA in￾tegers in 8 hours using 20 million noisy qubits. Quantum
+5, 433 (2021).
+[24] Fowler, A. G., Mariantoni, M., Martinis, J. M. & Cle￾land, A. N. Surface codes: Towards practical large-scale
+quantum computation. Physical Review A 86, 032324
+(2012).
+[25] Self, C. N., Benedetti, M. & Amaro, D. Protecting Ex￾pressive Circuits with a Quantum Error Detection Code
+(2022). arXiv:2211.06703v1.
+[26] Honciuc Menendez, D., Ray, A. & Vasmer, M. Im￾plementing fault-tolerant non-Clifford gates using the
+[[8,3,2]] color code arXiv:2309.08663v1.
+[27] Wang, Y. et al. Fault-Tolerant One-Bit Ad￾dition with the Smallest Interesting Colour Code
+arXiv:2309.09893v1.
+[28] Andersen, T. I. et al. Non-Abelian braiding of graph
+vertices in a superconducting processor. Nature 618,
+264–269 (2023).
+[29] Patterson, D. A. & Hennessy, J. L. Computer Organi￾zation and Design: The Hardware Software Interface -
+RISC-V Edition (2018).
+[30] Ebadi, S. et al. Quantum phases of matter on a 256-
+atom programmable quantum simulator. Nature 595,
+227–232 (2021).
+[31] Scholl, P. et al. Quantum simulation of 2D antiferro￾magnets with hundreds of Rydberg atoms. Nature 595,
+233–238 (2021).
+[32] Jaksch, D. et al. Fast quantum gates for neutral atoms.
+Physical Review Letters 85, 2208–2211 (2000).
+[33] Scholl, P. et al. Erasure conversion in a high-fidelity Ry￾dberg quantum simulator. Nature 622, 273–278 (2023).
+[34] Graham, T. M. et al. Multi-qubit entanglement and al￾gorithms on a neutral-atom quantum computer. Nature
+604, 457–462 (2022).
+[35] Cong, I. et al. Hardware-Efficient, Fault-Tolerant Quan￾tum Computation with Rydberg Atoms. Physical Re￾view X 12, 021049 (2022). arXiv:2105.13501.
+[36] Beverland, M. E., Kubica, A. & Svore, K. M. Cost of
+Universality: A Comparative Study of the Overhead of
+State Distillation and Code Switching with Color Codes.
+PRX Quantum 2, 020341 (2021).
+[37] Bomb´ın, H. Gauge color codes: optimal transversal
+gates and gauge fixing in topological stabilizer codes.
+New Journal of Physics 17, 083002 (2015).
+[38] Goto, H. Minimizing resource overheads for fault￾tolerant preparation of encoded states of the Steane
+code. Scientific Reports 6, 19578 (2016).
+[39] Flammia, S. T. & Liu, Y. K. Direct fidelity estimation
+from few Pauli measurements. Physical Review Letters
+106, 230501 (2011).
+[40] Egan, L. et al. Fault-tolerant control of an error￾corrected qubit. Nature 598, 281–286 (2021).
+[41] Postler, L. et al. Demonstration of fault-tolerant uni-

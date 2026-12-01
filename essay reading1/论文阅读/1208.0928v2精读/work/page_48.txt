@@ -1,0 +1,135 @@
+48
+two byproduct operators ZˆpX1
+L1
+and ZˆpX2
+L2
+, such that we
+end up with
+ZˆpX1
+L1 ZˆpX2
+L2
+|ψ
+′′i. (I4)
+This is not yet the whole story, as we still need to deter￾mine the byproduct operators associated with any braid￾induced sign changes of the ZˆL1 and ZˆL2 operators; see
+Eq. (I8) for the complete expression.
+Ignoring any byproduct operators, the braid therefore
+generates the transformation
+XˆL ⊗ ˆIL → XˆL ⊗ XˆL. (I5)
+XˆL ⊗ XˆL → XˆL ⊗ ˆIL: Here we apply the braid trans￾formation to the outer product of two XˆL operators
+on the two logical qubits. This is thus a braid trans￾formation of the result of the braid we just discussed,
+XˆL ⊗ ˆIL → XˆL ⊗ XˆL. A braid is not a reversible pro￾cess, as there are projective measurements involved dur￾ing the moves, but as we will see, the braid transfor￾mation of XˆL ⊗ XˆL reverses the braid transformation of
+XˆL ⊗ ˆIL. The simple argument is the following: When we
+start with XˆL ⊗ XˆL, the braid process “wraps” the XˆL
+chain from the Z-cut qubit 1 around the loop represent￾ing XˆL for the X-cut qubit 2, just as with XˆL ⊗ ˆIL. We
+can again deform the loop in Z-cut qubit 1’s transformed
+XˆL through the enclosed Xˆ stabilizers, so that it wraps
+tightly around the X-cut qubit 2, giving us the equivalent
+of two XˆL bit-flips on the X-cut qubit 2; these however
+cancel out (Xˆ 2
+L = ˆIL), leaving us with ˆIL as the resulting
+operation on qubit 2. Note there is no net modification of
+the Z-cut qubit 1 XˆL operator during this process, other
+than byproduct operations on the wavefunction. Hence
+we find XˆL ⊗ XˆL → XˆL ⊗ ˆIL under the braid transfor￾mation.
+We write out the detailed process. For the first move,
+just as with XˆL1 ⊗ ˆIL2, we have
+XˆL1XˆL2 →
+
+Xˆ
+1 . . . Xˆ
+8XˆL1
+
+XˆL2
+= Xˆ′
+L1XˆL2.
+(I6)
+In the second move, we have
+Xˆ′
+L1XˆL2 →
+
+Xˆ
+9 . . . Xˆ
+12Xˆ′
+L1
+
+XˆL2
+→
+
+Xˆ
+s1 . . . Xˆ
+s4XˆL2Xˆ
+s6 . . . Xˆ
+s9
+
+Xˆ′′
+L1XˆL2
+→ Xˆ′′
+L1Xˆ′′
+L2XˆL2
+→ Xˆ′′
+L1
+ˆIL2,
+(I7)
+where we use the double primes on Xˆ′′
+L2
+to distinguish the
+second XˆL2 logical operator on qubit 2 from the original
+XˆL2. However the product of these XˆL2 operators is the
+identity, as in the last line of this equation.
+In general, performing the same braid operation twice
+is equivalent to an identity, other than the appearance of
+byproduct operators.
+ˆIL ⊗ XˆL → ˆIL ⊗ XˆL: Consider now a braid involving
+ˆIL1 directed at the Z-cut qubit 1, and XˆL2 directed at
+the X-cut qubit 2; this is shown in Fig. 22a through d.
+The XˆL2 operator is a loop of Xˆ bit-flips on the data
+qubits surrounding the X-cut qubit’s upper hole. The
+braid has no effect on the identity ˆIL1, as the identity
+involves no operations, so dragging the upper qubit hole
+around a closed loop does not leave a trail of operators
+from the moving qubit that can interact with the X-cut
+qubit 2, and vice versa. Hence the braid leaves these two
+operators unchanged, as in Fig. 22d, and ˆIL ⊗XˆL → ˆIL ⊗
+XˆL (other than byproduct operators not shown here).
+ˆIL ⊗ZˆL → ZˆL ⊗ZˆL: Consider now the braid involving
+ˆIL1 directed at the Z-cut qubit 1, and ZˆL2 directed at
+the X-cut qubit 2; this is shown in Fig. 23a. This is com￾pletely analogous to XˆL ⊗ ˆIL but with the roles of the Z￾and X-cut qubits exchanged. We deform the X-cut qubit
+2 ZˆL2 operator so that it has the form shown in Fig. 23b.
+The qubit 1 hole is moved through this path until it re￾turns to its original location, shown in Fig. 23c. We can
+then multiply the ZˆL2 operator by all the Zˆ stabilizers
+shown in the dashed boxes in Fig. 23d, Zˆ
+s1,Zˆ
+s2 . . .Zˆ
+s7,
+whose stable measurement outcomes are all known, us￾ing the identity ZˆL2 = ZˆL1Zˆ
+s1 . . .Zˆ
+s7Zˆ′
+L2
+, where ZˆL1 is
+the loop of Zˆ data qubit operators surrounding the lower
+qubit 1 hole, thus corresponding to ZˆL on that qubit, and
+Zˆ′
+L2
+is the original ZˆL2 chain, as shown in Fig. 23d. We
+have thus generated a ZˆL1 phase-flip operation on Z-cut
+qubit 1. Other than possible byproduct operators, the
+ZˆL2 operation on the X-cut qubit 2 is not modified by the
+braid. Hence we see that ˆIL ⊗ZˆL transforms to ZˆL ⊗ZˆL.
+Performing this braid a second time, i.e. starting now
+with ZˆL ⊗ ZˆL, will generate a second ZˆL1 operation on
+the Z-cut qubit 1, so this will transform back to the orig￾inal pair of operators, i.e. to (ZˆL ·ZˆL)⊗ZˆL = ˆIL ⊗ZˆL, in
+a manner completely analogous to XˆL ⊗ XˆL → XˆL ⊗ ˆIL.
+ZˆL ⊗ ˆIL → ZˆL ⊗ ˆIL: Finally, consider the braid trans￾formation involving a ZˆL1 operation on the Z-cut qubit
+1, and ˆIL2 directed at the X-cut qubit 2. This situation
+is completely analogous to ˆIL ⊗ XˆL: ZˆL1 is a loop of Zˆ
+phase-flips of the data qubits surrounding the Z-cut hole,
+and during the braid the wavefunction acquires byprod￾uct operators. The loop however does not enclose the
+X-cut qubit 2 in a way that interacts with that qubit, so
+the braid does nothing to X-cut qubit 2. Hence we see
+that other than byproduct operators, ZˆL ⊗ ˆIL transforms
+to ZˆL ⊗ ˆIL.
+Byproduct operators for two-qubit transformations
+When discussing the XˆL ⊗ ˆIL → XˆL ⊗ XˆL transforma￾tion, we gave expressions for the powers pX1 and pX2 that
+determine whether there is a sign change associated with
+the final XˆL1XˆL2 operators that must be corrected with
+phase-flips ZˆL1 and ZˆL2. Braid transformations that re￾sult in ZˆL1 or ZˆL2 operators must similarly be corrected

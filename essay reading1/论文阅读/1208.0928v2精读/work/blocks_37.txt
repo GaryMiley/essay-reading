@@ -1,0 +1,333 @@
+
+[S0586 p.37 caption]
+TABLE IV. TˆL logic circuit outcomes and commutation relations for TˆL with ZˆL and XˆL. The measurement MZ indicates which state is output from the circuit. .
+
+[S0587 p.37 heading]
+B. Short qubits and state distillation
+
+[S0588 p.37 body]
+The ancilla |YLi and |ALi states used in the SˆL and TˆL gates are XˆL rotations of |gLi by 90◦ and 45◦ , respectively, which are not easy to perform in the surface code. Consider a distance d = 3 Z-cut qubit, with
+
+[S0589 p.37 body]
+XˆL = Xˆ 1Xˆ 2Xˆ 3 the operator chain connecting the two Z-cut holes. There is no obvious way to perform an arbitrary rotation of this logical qubit. For example, how
+
+[S0590 p.37 body]
+would we perform a differential rotation of the state |ψLi using ǫXˆL, with the desired final state (ˆIL + ǫXˆL)|ψLi? You cannot perform this rotation by operating with ˆI + ǫXˆ j on each of the j = 1, 2, 3 data qubits, as this will give the result (ˆI + ǫXˆ 1 + ǫXˆ 2 + ǫXˆ 3))|ψLi, to first order in ǫ, which is not what we want. To get around this problem, we need to create a qubit in which the XˆL chain is just one qubit in length; such a “short qubit” would of course be error-prone, but if we minimize the number of surface code cycles in which the qubit remains small, these errors will not accumulate significantly.
+
+[S0591 p.37 body]
+We can create and initialize a short X-cut qubit using the procedure shown in Fig. 31, which is known as “state injection”; details are in Appendix K.
+
+[S0592 p.37 body]
+The state injected in the short qubit is necessarily imprecise; even the best possible classically-controlled state
+
+[S0593 p.37 body]
+preparation will have insufficient precision to achieve error rates below 10−14, needed for our example Shor’s algorithm problem. The two target states we are interested
+
+[S0594 p.37 body]
+in, |YLi and |ALi, can however be made significantly more precise through distillation. This is a probabilistic process in which an imperfect input state can be purified by multiple executions of a particular logic circuit, with the output state from each execution rapidly approaching the perfect desired result. Circuits for distilling the |YLi and |ALi ancilla states are shown in Figs. 32
+
+[S0595 p.37 body]
+and 33, which implement the 7-qubit Steane [50] and the 15-qubit Reed-Muller encodings [17], respectively. These circuits may look very complicated, but the reader should note that these circuits only involve single-control, multitarget logical CNOTs, and as discussed in Sect. XIV E, these CNOTs take the same number of surface code cycles as a single-target logical CNOT. Hence, to complete the |YLi distillation, only six logical CNOT cycles are
+
+[S0596 p.37 caption]
+FIG. 31. (Color online) Sequence to generate a short X-cut qubit. (a) Surface code array, with the array extending indefinitely outside the region shown here. (b) Two Xˆ stabilizers are turned off, creating a short X-cut qubit, with a single data qubit separating the two holes. (c) In the next surface code cycle, the central data qubit (qubit 5) is measured along Xˆ simultaneously with the measurement of the four-terminal Zˆ stabilizers adjacent to it; the remainder of the array has the standard surface code cycle for all stabilizers. This creates a logical qubit initialized in either |+Li (X5 = +1) or |−Li (X5 = −1). Prior to starting the next surface code cycle, the central data qubit is rotated using RˆZ (θ) to the desired final state |gLi + e iθ|eLi. (d) The surface code stabilization is restarted. After this the short qubit is enlarged to protect against errors.
+
+[S0597 p.37 body]
+needed, and for the |ALi distillation, at most eight such cycles are needed. Hence the temporal overhead to complete a distillation is actually relatively small; the surface code can implement these circuits very efficiently.
+
+[S0598 p.37 body]
+In the circuit shown in Fig. 32, a logical Bell pair is created, and one logical qubit from the pair is entangled with
+
+[S0599 p.37 body]
+six other logical qubits using the Steane code. Each of the seven encoded qubits is then rotated with an approximate SˆL gate, each of these gates using an approximate |YˆLi states as an ancilla. In the first stage of distillation, each of these ancilla states is directly produced by
+
+[S0600 p.37 body]
+state injection in a short qubit, while in later distillation stages the ancillae will be purified versions of these states. The distillation circuit generates one output state |ψLi in the other logical qubit of the Bell pair, and performs seven XˆL measurements of the other qubits. The
+
+[S0601 p.37 body]
+measurement outcomes are used to interpret the output state |ψLi, by evaluating the three Steane code Xˆ stabilizers Xˆ S1 = XˆL3XˆL4XˆL5XˆL6, Xˆ S2 = XˆL2XˆL5XˆL6XˆL7 and Xˆ S3 = XˆL1XˆL4XˆL6XˆL7 (numbering as in Fig. 32). These products are evaluated by taking the appropriate
+
+[S0602 p.38 caption]
+FIG. 32. (Color online) Distillation circuit for the |YLi ancilla state. A logical Bell pair is created (dashed box, bottom left), and one qubit from the pair is encoded with 6 ancilla logical qubits using the Steane code [17, 51]. The seven encoded qubits are then each rotated with an SˆL gate (dotted blue); the ancilla states used by the SˆL gates are precisely the |YLi states that are being purified, produced in the first round of distillation by state injection in a short qubit, or are from a prior round of distillation. The output from each SˆL gate is then measured along XˆL, and the results indicate whether the output state |ψLi in the other qubit of the Bell pair should be discarded, or is a purified version of |YLi, possibly involving a ZˆL phase-flip (in software) as discussed in the main text.
+
+[S0603 p.38 body]
+products of the individual XˆLj measurements.24 If each of the stabilizer measurement outcomes {XS1, XS2, XS3} is equal to {+1, +1, +1}, then the output state |ψLi is a purified version of |YLi and will be kept (otherwise the state is discarded). If the product of all the individual logical measurements is XL1XL2 . . . XL7 = −1, nothing additional is needed, but if this product is +1, then the output will include a ZˆL byproduct operator.
+
+[S0604 p.38 body]
+If the ancilla |YLi states used in the SˆL gates in Fig. 32 are perfect, and the circuit is operated flawlessly, the output state |ψLi will always be a perfect |YLi. The ancilla |YLi states can however suffer from errors; a YˆL error does nothing, as YˆL|YLi = i|YLi, while ZˆL|YLi = |Y ⋆ L i and XˆL|YLi = −i|Y ⋆ L i. If there is a probability p of having an XˆL or ZˆL error, and the circuit is operated flawlessly, then the output state will have a probability 7p 3 ≪ p of having an error. The output will be successfully distilled with a probability 1 − 7p.
+
+[S0605 p.38 body]
+Clearly the distillation converges rapidly to a nearly perfect output state. If one cycle of distillation does not result in a sufficiently accurate output, more cycles can be added. To run the circuit twice, one needs to prepare
+
+[S0606 p.38 body]
+24 Note that the Steane code stabilizers XˆSj are formed from products of logical operators, and are not to be confused with the surface code stabilizers!
+
+[S0607 p.38 caption]
+FIG. 33. (Color online) Distillation circuit for the |ALi ancilla state [19, 51]. (a) A logical Bell pair is created (dashed box, bottom left), and one qubit from the pair encoded with 14 ancilla logical qubits using the Reed-Muller code [17, 51]. The fifteen encoded logical qubits are then each rotated with a Tˆ† L gate (dotted blue). The ancillae for the Tˆ† L gates are the |ALi states that are being purified, prepared either by state injection in a short qubit or are produced in a previous distillation round. Following the Tˆ† L gates, fifteen XˆL measurements MX are made, with the measurement pattern indicating whether to discard the output state |ψLi of the other qubit of the Bell pair, or indicating that |ψLi is a purified |ALi state, possibly with an additional ZˆL byproduct operator. (b) Diagram for the Tˆ† L gate, which is similar to the TˆL gate in Fig. 30, with a CNOT using the imperfect |ALi (blue, light) as the control on the input state |χLi. When the measurement MZ = −1, the output is XˆLTˆ† L|χLi; the XˆL has no effect when the MX measurement is made in panel (a). When the measurement MZ = +1, the output is TˆL|χLi, and must be corrected (up to byproduct operators) using the SˆL circuit in Fig. 29, giving SˆLTˆL|χLi = ZˆLTˆ† L|χLi. The byproduct operator ZˆL will reverse the sign of the measurement MX that occurs after this gate in panel (a).
+
+[S0608 p.39 body]
+at least 72 = 49 approximate |YLi input states, with the outputs |ψLi of each distillation circuit providing the seven input states for the second distillation circuit.25 If the original states have a probability p of Xˆ or Zˆ errors, the first set of output states will have an error rate 7p
+
+[S0609 p.39 body]
+3 , and the output from the second distillation an error rate 7(7p 3 ) 3 = 74p 9 , with exponential improvement. To run the circuit three times, 73 = 343 input states are required, with an output error rate 713p 27, and so on. Note that if the error rate p is of order 1%, running the distillation circuit twice generates states with an error rate of about 10−15, below the target of 10−14 set by the size of the Shor’s algorithm problem we consider here.
+
+[S0610 p.39 body]
+A similar discussion applies to the |ALi distillation circuit shown in Fig. 33. In this circuit, a logical Bell pair is created, and one qubit from the pair encoded with fourteen other logical qubits using the Reed-Muller code. The fifteen qubits are then rotated with Tˆ† L gates, where each Tˆ† L gate uses an approximation of the |ALi state as an ancilla, either from a short qubit injection in the first round of distillation, or a previously purified |ALi in later rounds.
+
+[S0611 p.39 body]
+The Tˆ† L circuit is shown in Fig. 33b. The Tˆ† L gate is probabilistic, where given the input |χLi, about half the time it generates TˆL|χLi, signalled by the measurement MZ = +1, and SˆL is then applied using the circuit in Fig. 29, giving SˆLTˆL|χLi = ZˆLTˆ† L |χLi, with a ZˆL byproduct operator appearing in the output state. The rest of
+
+[S0612 p.39 body]
+the time the circuit generates XˆLTˆ† L |χLi, signalled by MZ = −1, with a byproduct XˆL.
+
+[S0613 p.39 body]
+The outputs of the Tˆ† L gates are all measured along XˆL, where the sign of the measurement result MX is reversed due to the byproduct ZˆL if the SˆL circuit had to be used. The pattern of measurement outcomes is used to evaluate the four Xˆ stabilizers for the Reed-Muller code, XˆR1 = XˆL4XˆL5 . . . XˆL11, XˆR2 = XˆL1XˆL2 . . . XˆL7XˆL15, XˆR3 = XˆL2 . . . XˆL5XˆL10 . . . XˆL13 and XˆR4 = XˆL1XˆL2XˆL5XˆL6XˆL9XˆL10XˆL13XˆL14 (using the qubit numbering in Fig. 33).26 If each of the measurement outcomes {XR1, XR2, XR3, XR4} is {+1, +1, +1, +1}, the state |ψLi of the other qubit of the Bell pair is a purified |ALi state. If the product of all the measurements XL1XL2 . . . XL15 = +1, no postprocessing is needed, while if this product is −1, then a ZˆL byproduct operator will appear.
+
+[S0614 p.39 body]
+If the probability of an error containing a ZˆL component in the approximate |ALi states is p, the output state |ψLi will have an error rate 35p 3 . The distillation will succeed with a probability 1 − 15p, so if p is of order 1%,
+
+[S0615 p.39 body]
+25 Note that this may take more than 49 attempts, as a fraction of the circuits, of order p, will fail to successfully distill their input states. 26 Again, the Reed-Muller stabilizers here are defined in terms of logical qubits, and should not be confused with the surface code stabilizers.
+
+[S0616 p.39 body]
+the distillation will have to be re-run about one-sixth of the attempts. Additional distillation cycles, built in the same way as for the |YLi distillation, will improve the output exponentially.
+
+[S0617 p.39 heading]
+XVII. PHYSICAL IMPLEMENTATIONS
+
+[S0618 p.39 body]
+We have now covered all the basic aspects of the surface code approach to quantum computing. We have described all the gates that are required to implement e.g.
+
+[S0619 p.39 body]
+Shor’s algorithm or Grover’s search algorithm. The discussion has been mostly theoretical, while the motivation for developing the surface code is of course to find a realistic and practical physical implementation for a quantum computer. There are a number of physical systems
+
+[S0620 p.39 body]
+in which this scheme could in principle be implemented, ranging from cold atoms [52, 53] and ions [54–56], to semiconductor-based approaches [57], to superconducting integrated circuits [58–63]. Each of these systems has certain advantages and certain disadvantages. For any system to be a candidate for a surface code implementation, it must of course meet the requirements for single-qubit and two-qubit gate and measurement fidelities, which is not true for any system to date, although a number of systems are close to these requirements. The surface code clearly also requires a very large number of physical qubits (of order 108 is probably the smallest number needed for a practical factoring computer), so a separate requirement is the ability to assemble and integrate a large number of nominally identical qubits. Furthermore, the operation and error detection of the surface
+
+[S0621 p.39 body]
+code assumes classical logic support, with the classical logic operating significantly faster than the qubits, in order that state preparation, qubit interactions, and error tracking can be maintained with a high level of fidelity.
+
+[S0622 p.39 body]
+Given classical processor clock rates of order 3 GHz, it is difficult to imagine performing the surface code classical processing if the rounds of error detection are applied
+
+[S0623 p.39 body]
+much faster than 106 to 107 Hz. This implies physical quantum gates of duration 10-100 ns, and hence physical qubit coherence times of at least 1-10 µs, if the minimum physical gate fidelities of 99% are to be achieved. Gates operating at these speeds, and physical qubits with these coherence times, have already been achieved experimentally in superconducting systems [64, 65]. We believe that a surface-code cycle time of 200 nanoseconds is thus a reasonable target. Slower surface code operation implies higher qubit overhead or longer factoring times (a surface code cycle time of 2 ms would take 30 years to factor a 600 digit number, as per the scaling in Table I, if no additional qubits were devoted to the task).
+
+[S0624 p.39 body]
+The intimate intermingling of classical and quantum logic requires high-speed interconnects to each qubit, which makes very dense qubit geometries harder to implement. It will be challenging to integrate qubits with spacings of order of or less than 1 µm with classical electronics, while spacings of tens to hundreds of µm should
+
+[S0625 p.40 body]
+be more straightforward. Note that a 104 × 104 array of physical qubits with inter-qubit spacing of 100 µm implies a physical size for the 2D array of about 1 × 1 m2 , which is perhaps manageable, so “large” qubits are not unrealistic.
+
+[S0626 p.40 body]
+These considerations appear to point to superconducting circuits as one of the best candidates for implementing the surface code: All of the physical and operating parameters for superconducting circuits fall into the ranges
+
+[S0627 p.40 body]
+discussed here. There are clearly significant challenges in achieving sufficient gate and measurement fidelities. This is compounded by the need for tight integration of superconducting quantum circuitry with classical logic, all operating in tandem. However, we believe that with a continued, and significant, investment in superconducting quantum circuits, and in developing the necessary accompanying high-speed and closely-integrated classical logic, a quantum computer could be built.
+
+[S0628 p.40 heading]
+XVIII. ACKNOWLEDGEMENTS
+
+[S0629 p.40 body]
+We thank John Preskill for providing us with a brief history of surface code theory development, and James Wenner for assistance with numerical simulations. We also thank Frank K. Wilhelm, Michael R. Geller, Daniel Sank and James Wenner for their critical readings of a draft of this article. M.M. acknowledges support from an Elings Postdoctoral Fellowship. Support for this work was provided by IARPA under ARO award W911NF08-1-0336 and under ARO award W911NF-09-1-0375. A.G.F. acknowledges support from the Australian Research Council Centre of Excellence for Quantum Computation and Communication Technology (project number CE110001027), with support from the US National
+
+[S0630 p.40 body]
+Security Agency and the US Army Research Office under contract number W911NF-08-1-0527, and by the Intelligence Advanced Research Projects Activity (IARPA)
+
+[S0631 p.40 body]
+via Department of Interior National Business Center contract number D11PC20166. The U.S. Government is authorized to reproduce and distribute reprints for Governmental purposes notwithstanding any copyright annotation thereon. Disclaimer: The views and conclusions contained herein are those of the authors and should not be
+
+[S0632 p.40 body]
+interpreted as necessarily representing the official policies or endorsements, either expressed or implied, of IARPA, DoI/NBC, or the U.S. Government.
+
+[S0633 p.40 heading]
+Appendix A: Notation
+
+[S0634 p.40 body]
+The notation in this article is mostly standard. We use the following conventions: 1. Ground state for Zˆ quantization axis: |gi = 1 0
+
+[S0635 p.40 body]
+.
+
+[S0636 p.40 body]
+2. Excited state |ei = 0 1
+
+[S0637 p.40 body]
+.
+
+[S0638 p.40 body]
+3. In the same Zˆ axis basis, the operator
+
+[S0639 p.40 body]
+Zˆ = ˆσz = 1 0 0 −1
+
+[S0640 p.40 body]
+, with eigenvalues +1, −1 for |gi, |ei. The measurement MZ returns these eigenvalues and projects to these respective eigenstates. Note the Zˆ eigenvalue for |ei is smaller than that for |gi; the Hamiltonian is positively proportional to −Zˆ. 4. Operator Xˆ = ˆσx = 0 1 1 0 with eigenvalues +1 and −1 for eigenstates |+i = √ 1 2
+
+[S0641 p.40 body]
+1 1
+
+[S0642 p.40 body]
+=
+
+[S0643 p.40 body]
+√ 1 2 (|gi+|ei) and |−i = √ 1 2
+
+[S0644 p.40 body]
+1 −1
+
+[S0645 p.40 body]
+= √ 1 2 (|gi−|ei), respectively. The measurement MX returns these eigenvalues and projects to these respective eigenstates.
+
+[S0646 p.40 body]
+5. Operator Yˆ is real, unlike the Pauli σy, with Yˆ = −iσˆy = ZˆXˆ =
+
+[S0647 p.40 body]
+0 1 −1 0 . 6. We have the commutation relations [X, ˆ Yˆ ] = −2Zˆ, [Y , ˆ Zˆ] = −2Xˆ, and [Z, ˆ Xˆ] = +2Yˆ (not having an i in the definition for Yˆ interrupts the cyclic permutation of the Pauli operators).
+
+[S0648 p.40 body]
+7. Hadamard operator Hˆ = √ 1 2
+
+[S0649 p.40 body]
+Xˆ + Zˆ = √ 1 2
+
+[S0650 p.40 body]
+1 1 1 −1
+
+[S0651 p.40 body]
+. Note that Hˆ |gi = |+i, Hˆ |ei = |−i, Hˆ |+i = |gi, Hˆ |−i = |ei, Hˆ 2 = ˆI. 8. The Sˆ gate is another Zˆ-axis rotation, represented in the Zˆ basis by the matrix Sˆ = 1 0 0 i
+
+[S0652 p.40 body]
+. 9. The Tˆ gate is a Zˆ-axis rotation, represented in the Zˆ basis by the matrix Tˆ = 1 0 0 e iπ/4
+
+[S0653 p.40 body]
+. This gate is also called the π/8 gate, as one can also write it in the form Tˆ = e iπ/8 e −iπ/8 0 0 e iπ/8
+
+[S0654 p.40 body]
+. Note that Tˆ2 = Sˆ, Sˆ2 = Zˆ, Sˆ4 = ˆI.
+
+[S0655 p.40 body]
+10. A controlled-NOT Cˆ in the basis |ggi, |gei, |egi, |eei, where the first state is the control and the second the target, is given by
+
+[S0656 p.40 body]
+Cˆ =
+
+[S0657 p.40 body]
+ 
+
+[S0658 p.40 body]
+1 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0
+
+[S0659 p.40 body]
+  . (A1)
+
+[S0660 p.40 body]
+Hence if the control is in |gi the CNOT is equivalent to ˆI operating on the target, while if the control is in |ei the CNOT is equivalent to Xˆ operating on the target.
+
+[S0661 p.41 body]
+11. A Toffoli gate is a three-qubit, controlled-controlled NOT gate. In the basis |gggi, |ggei, |gegi, |geei, |eggi, |egei, |eegi, |eeei, where the first and second states are the two controls and the third state is the target, the Toffoli is represented by  
+
+[S0662 p.41 body]
+1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0
+
+[S0663 p.41 body]
+ 
+
+[S0664 p.41 body]
+. (A2)
+
+[S0665 p.41 body]
+Hence if both controls are in |ei the Toffoli is equivalent to Xˆ operating on the target, while otherwise
+
+[S0666 p.41 body]
+the Toffoli is equivalent to ˆI operating on the target.
+
+[S0667 p.41 body]
+12. The jth Z (X) stabilizer operator Zˆ sj (Xˆ sj ) is a product Zˆ sj = Zˆ j,aZˆ j,bZˆ j,cZˆ j,d of its four neighboring a, b, c and d physical qubit Zˆ operators (analogously for Xˆ). Each cycle of the surface code yields a measurement of these operators, yielding the measurement outcome Zsj (Xsj ).
+
+[S0668 p.41 body]
+We have chosen to modify the names we apply to many of the functional elements in the surface code, using terms we believe are more suggestive of each element’s function. We have compiled these names changes as shown in Table V.
+
+[S0669 p.41 caption]
+TABLE V. Translation between the “traditional” language used in the published literature (e.g. from [20]) and the terminology used here.
+
+[S0670 p.41 heading]
+Appendix B: Zˆ and Xˆ stabilizer circuits
+
+[S0671 p.41 body]
+In this Appendix, we explicitly work through the operation of the surface code Zˆ and Xˆ stabilizer circuits
+
+[S0672 p.41 caption]
+FIG. 34. (Color online) (a) Two data qubits a and b are stabilized by one measure-Z and one measure-X qubit, connected as shown. (b) Quantum circuit for the two measure qubits operating on the two data qubits. The CNOT order is critical: First, the measure-X qubit acts as the control of the CNOT on data qubits a followed by that on b; the two CNOTs are preceded and followed by a Hadamard Hˆ . The measure-Z qubit is then the target of a CNOT with a as the control, followed by that with b as a control. The two identity Iˆ operators for the measure-Z process, which are performed by simply waiting, ensure that the timing on the measure-Z qubit matches that of the measure-X qubit. The measurement operators that correspond to steps 3 through 6 of the control sequence, followed by the projective measurement at the end of the circuit, are indicated below the relevant CNOTs, with the measure-X qubit stabilizing the product XˆaXˆb and the measure-Z qubit stabilizing ZˆaZˆb.
+
+[S0673 p.41 body]
+shown in Fig. 1b and c of the main text, respectively. For simplicity, we will look at a system with just two data qubits, a and b, stabilized by one measure-Z and one measure-X qubit; the extension to the full four-qubit stabilization is straightforward. The simplified layout and corresponding stabilizer circuits are shown in Fig. 34, which now involve two CNOTs per measure qubit instead of the four CNOTs in the full circuit.
+
+[S0674 p.41 body]
+The claim is that this circuit will stabilize the two data qubits a and b in a simultaneous eigenstate of Xˆ aXˆ b and Zˆ aZˆ b, i.e. precisely the Bell states listed in Table II in the main text, with the measurement outcomes corresponding to the eigenvalues listed in that table. We show how this occurs, using an arbitrary entangled state of the two data qubits as an input to the circuits in Fig. 34. Note the circuit will entangle all the qubits together during the CNOT operations; we write the quantum states in the form |ψXψaψbψZi, i.e. the first element is the state of the measure-X qubit, the second and third those of data qubits a and b, respectively, and the fourth element that of the measure-Z qubit (this order makes the CNOTs easier to compute, with the measure-X controlling data qubits a and b, and the data qubits controlling the measure-Z qubit).
+
+[S0675 p.41 body]
+The state after executing the Nth step of the circuit is |ψN i. We work through each numbered step in Fig. 34.
+
+[S0676 p.41 body]
+Step 1: The measure-X and measure-Z qubits are reset to their ground states. The data qubits can be entangled
+
+[S0677 p.42 body]
+in a general two-qubit state; using the notation |ψaψbi where ψa represents the state of qubit a and ψb that of qubit b, we can write the data qubit state in the form |ψabi = A|ggi + B|gei + C|egi + D|eei, (B1) where the coefficients A, B, C and D are complex, and we ignore normalization throughout. The state of the full circuit is now |ψ1i = |gi ⊗ (A|ggi + B|gei + C|egi + D|eei) ⊗ |gi
+
+[S0678 p.42 body]
+= A|ggggi + B|ggegi + C|geggi + D|geegi. (B2)
+
+[S0679 p.42 body]
+Step 2: The identity ˆI leaves the state of the measure-Z qubit unchanged. The measure-X qubit undergoes a Hadamard, which takes |gi → |+i = |gi + |ei and |ei → |−i = |gi−|ei (again, ignoring normalization). The state of the full circuit is now |ψ2i = A|ggggi + A|egggi + B|ggegi + B|egegi + C|geggi + C|eeggi + D|geegi + D|eeegi.
+
+[S0680 p.42 body]
+(B3)
+
+[S0681 p.42 body]
+Step 3: The first CNOT transforms the states of a control and target qubit |c ti according to |ggi → |ggi, |gei → |gei, |egi → |eei, and |eei → |egi. By applying the CNOT between the control measure-X qubit and the target data qubit a, the 1st to 2nd element, we obtain |ψ3i = A|ggggi + A|eeggi + B|ggegi + B|eeegi + C|geggi + C|egggi + D|geegi + D|egegi.
+
+[S0682 p.42 body]
+(B4)
+
+[S0683 p.42 body]
+Step 4: The second CNOT applies the control (the measure-X qubit) to the target (data qubit b), the 1st to 3rd element, yielding |ψ4i = A|ggggi + A|eeegi + B|ggegi + B|eeggi + C|geggi + C|egegi + D|geegi + D|egggi.
+
+[S0684 p.42 body]
+(B5)
+
+[S0685 p.42 body]
+Step 5: The third CNOT applies the control (data qubit a) to the target (the measure-Z qubit), the 2nd to 4th elements, |ψ5i = A|ggggi + A|eeeei + B|ggegi + B|eegei + C|gegei + C|egegi + D|geeei + D|egggi.
+
+[S0686 p.42 body]
+(B6)
+
+[S0687 p.42 body]
+Step 6: The fourth and last CNOT applies the control (data qubit b) to the target (the measure-Z qubit), the 3rd to 4th elements, |ψ6i = A|ggggi + A|eeegi + B|ggeei + B|eegei + C|gegei + C|egeei + D|geegi + D|egggi.
+
+[S0688 p.42 body]
+(B7)
+
+[S0689 p.42 body]
+Step 7: The measure-X qubit undergoes its second Hadamard, giving |ψ7i = A|+gggi + A|-eegi + B|+geei + B|-egei + C|+egei + C|-geei + D|+eegi + D|-gggi = (A + D)|gi ⊗ (|ggi + |eei) ⊗ |gi + (A − D)|ei ⊗ (|ggi − |eei) ⊗ |gi + (B + C)|gi ⊗ (|gei + |egi) ⊗ |ei + (B − C)|ei ⊗ (|gei − |egi) ⊗ |ei.
+
+[S0690 p.42 body]
+(B8)
+
+[S0691 p.42 body]
+Step 8: The terminal Zˆ measurements are performed on both the measure-Z and measure-X qubits. Each qubit has two possible outcomes, +1 for the |gi state and −1 for the |ei state. The four possible outcomes and the corresponding projection to the final state of the data qubits are {MX, MZ} = {+1, +1}; |ψabi = |ggi + |eei, {−1, +1}; |ggi − |eei, {+1, −1}; |gei + |egi, {−1, −1}; |gei − |egi.
+
+[S0692 p.42 body]
+(B9)
+
+[S0693 p.42 body]
+The probabilities to project to each of these states is given by the modulus-squared of each corresponding amplitude in Eq. (B8).
+
+[S0694 p.42 body]
+Note that the measurement outcomes, and the corresponding states of the two data qubits, are precisely those
+
+[S0695 p.42 body]
+appearing in Table II for the Bell states. Hence, given an arbitrary input state, at the end of the circuit we project the two data qubits onto one of the four eigenstates of Zˆ aZˆ b and Xˆ aXˆ b.
+
+[S0696 p.42 body]
+If we take one of the output states in Eq. (B9), and use it as an input to the stabilizer circuit, you can easily check that the output will precisely reproduce the input, with the same measurement outcomes. For example, if we have the measurement outcome {MX, MZ} = {−1, −1}, the data qubits end up in the state |gei−|egi. This is the input state in Eq. (B1) with the coefficients A = D = 0 and B = −C = 1. Looking at Eq. (B8), the amplitude coefficients for A + D, A − D, and B + C will all be zero, implying the output state will always project to the

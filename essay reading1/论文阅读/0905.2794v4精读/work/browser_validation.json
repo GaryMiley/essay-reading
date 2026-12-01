@@ -1,0 +1,20 @@
+{
+  "desktop": {
+    "width": 1600,
+    "scrollWidth": 1600,
+    "bodyBlocks": 189,
+    "figures": 33,
+    "references": 157,
+    "mathErrors": 0,
+    "missingImages": [],
+    "fontStatus": "loaded"
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390
+  },
+  "search": true,
+  "toggle": true,
+  "errors": [],
+  "requests": []
+}

@@ -1,0 +1,99 @@
+18
+〉
+〉
+(a)
+〉
+〉
+(b)
+IL
+IL
+XL
+〉
+〉
+(c) XL
+XL
+〉
+〉
+(d) ZL
+XL
+〉
+〉
+(e)
+-
+FIG. 12. (Color online) Example of how ZˆL and XˆL operators
+are handled in the control software. Here we commute a ZˆL
+logical operator (colored blue (light)) on one qubit with an
+identity IˆL (colored blue (light)) on a second qubit through a
+sequence of logical operations (colored black), here including
+two Hadamards and a CNOT, ending with a measurement
+of each qubit. (a) We start with ZˆL operating on qubit 1
+with the IˆL identity on qubit 2. (b) The two operations are
+commuted one step to the right, with ZˆL transformed by the
+Hadamard to an XˆL. (c) The two operations are commuted
+through the CNOT, with XˆL on qubit 1 remaining unchanged
+while IˆL on the second qubit transforms to XˆL. (d) XˆL on
+qubit 1 is transformed by the second Hadamard to ZˆL, and
+finally (e) the ZˆL on qubit 1 changes the sign of the Xˆ mea￾surement from MX = ±1 to −MX = ∓1, while the XˆL on
+qubit 2 does nothing to that qubit’s Xˆ measurement.
+point the measurements are carried out, and the classical
+control software, which has calculated the commutations
+we have stepped through, corrects the measurements as
+needed using the pending operations: The XˆL measure￾ment of qubit 1, MX = ±1, has its sign reversed by the
+pending ZˆL on that qubit to −MX = ∓1, while the XˆL
+measurement of qubit 2 is unaffected by its pending XˆL.
+The roles of the ZˆL and XˆL operators are ended by these
+logical measurements.
+In general, single qubit XˆL and ZˆL operators can be
+commuted through the various one- and two-qubit oper￾ations in any topological quantum circuit, without actu￾ally performing these logical operations, until they either
+cancel with another identical single-qubit operator or are
+used to correct a measurement as described above.16 We
+have shown how this works for a simple circuit involving
+Hadamards and a logical CNOT. We discuss how this is
+done for the SˆL phase gate and the TˆL gate in Sect. XVI.
+X. LOGICAL QUBIT INITIALIZATION AND
+MEASUREMENT
+While we do not actually perform XˆL or ZˆL operations
+on the logical qubits, we do have to initialize and measure
+the qubits. In this section we described two methods to
+initialize logical qubits and two methods to measure the
+logical state.
+A. Initialization.
+There are two ways to initialize a logical qubit state,
+which we will call “easy” and “difficult”. The easy way
+is to initialize the qubit in an eigenstate of the qubit
+cut; for an X-cut qubit, easy initialization is in the |+Li
+or |−Li eigenstates of XˆL, while for a Z-cut qubit, easy
+initialization is in the |gLi or |eLi eigenstates. The pro￾cess is illustrated for an X-cut qubit in Fig. 13, starting
+with a 2D array with no cuts, and stepping immediately
+to one with a double-X cut qubit, achieved by turning
+off two measure-X qubits to create two X-cut holes. We
+know the measurement outcomes of these two measure-X
+qubits just prior turning them off; if we define XˆL as the
+loop surrounding the upper qubit hole, the initial state
+of the qubit corresponds to the measurement outcome of
+the upper measure-X qubit just before it is turned off,
+i.e. |+Li if Xabcd = +1 and |−Li if Xabcd = −1. If
+the initial state is not the desired one, we can apply a
+ZˆL phase-flip to that logical qubit; as discussed above,
+this phase-flip would be applied “in software”, meaning it
+would not actually be applied, but would instead be com￾muted through the quantum circuit until it is canceled
+by a second operator or the logical qubit is measured.
+The alternative to initializing the X-cut logical qubit
+in the XˆL basis is to perform a “difficult” initialization
+in the ZˆL basis, i.e. in either |gLi or |eLi. This can be
+done using a logical Hadamard after initializing in the XˆL
+basis. Logical Hadamards are however somewhat compli￾cated (see Section XV), so it is simpler to initialize in the
+ZˆL basis directly. This is illustrated for an X-cut qubit
+in Fig. 14. Briefly, starting with a fully stabilized array,
+a strip of Xˆ stabilizers is turned off, where each end of
+16 There is an important distinction between what are called “Clif￾ford gates” and “non-Clifford gates”; the set of logical gates we
+are developing here, XˆL, ZˆL, HˆL, SˆL and Sˆ†
+L
+, TˆL and Tˆ†
+L
+, and
+the two-qubit logical CNOT, are all Clifford gates except TˆL
+and Tˆ†
+L
+(see Ref. [47]). We discuss how to commute XˆL and ZˆL
+through the SˆL and TˆL gates in Sect. XVI.

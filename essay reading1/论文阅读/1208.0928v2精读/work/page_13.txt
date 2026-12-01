@@ -1,0 +1,109 @@
+13
+10-2 10-1 100
+101
+102
+103
+104
+105
+Single	step	error	rate	p/pth
+Number	of	qubits nq
+PL
+= 10-20
+10-10
+10-5 5
+10
+20
+40
+d=
+FIG. 6. (Color online) Estimated number of physical qubits
+nq per logical qubit, versus the single-step error rate p, the
+latter normalized to the threshold error rate pth, plotted for
+different target logical error rates PL. Notation on the right
+axis corresponds to the array distance d for a single logical
+qubit.
+sufficient to perform Shor’s algorithm with a reasonable
+chance of success.15
+Similar considerations apply when detecting and iden￾tifying errors in time as opposed to the spatially￾correlated errors discussed above. If the measurement
+process gives errors at the rate pM per surface code cy￾cle, the probability of double errors (the same error twice
+in a row) is p
+2
+M, and so on. A particular pattern of errors
+in time will suffer misidentifications following the same
+scaling as in Eq. (12), so we find that we need roughly the
+same distance d in time (measured in complete surface
+code cycles) as we do in space to maintain the minimum
+logical error rate, assuming the measurement error rate
+pM is comparable to the physical qubit error rate p.
+More complete calculations of this type can be found
+in Ref. [45].
+B. Logical error rate for different error classes
+The logical error rates calculated from simulations such
+as in Fig. 4 depend on which types of errors are simulated,
+as well as the number of opportunities there are for each
+type of error. Errors that occur on the data qubits, pri￾marily data qubit identity (“idle”) operations that are
+replaced by erroneous Xˆ, Yˆ or Zˆ operations, we term
+“class-0” errors. There are four opportunities per sur￾15 The target logical error rate of 10−14 − 10−15 is explained in
+Appendix M, and is mostly due to the need to distill a large
+number of highly purified |ALi states to complete the modular
+exponentiation in Shor’s algorithm.
+face code cycle for such errors on each data qubit (there
+are a total of eight surface code cycle steps in Fig. 1, dur￾ing four of which each data qubit is undergoing a CNOT,
+leaving four steps in which the data qubit is idle). Er￾rors that occur on the measure qubits, namely initializa￾tion, measurement, and Hadamard operations, we term
+“class-1” errors; note that errors occurring during the
+two measure-Z identity ˆI (idle) steps have no impact, as
+they are followed by a ground-state initialization of the
+measure-Z qubit, so these errors cannot propagate. Each
+measure-X qubit has four opportunities for class-1 errors
+per surface code cycle, and each measure-Z two opportu￾nities. There is thus an average of three opportunities per
+surface code cycle for a class-1 error. Finally, errors in
+the measure qubit-data qubit CNOT operations we term
+“class-2” errors. There are four steps per cycle during
+which class-2 errors can occur, corresponding to the four
+CNOTs for each measure qubit.
+The logical error rate is least sensitive to class-1 er￾rors, is more sensitive to class-0 errors, and is the most
+sensitive to class-2 errors. This is demonstrated by simu￾lations in which we examine the dependence of the logical
+error rate PL on the error rate from each error class sepa￾rately, with the error rate from the other error classes set
+to zero, shown in Fig. 7. It is readily apparent that the
+different error classes have very different thresholds, with
+the class-0 errors in Fig. 7a having a per-step threshold
+of 4.3% and a per-cycle threshold of 15.5% (the per-cycle
+value is not quite four times the per-step value, as mul￾tiple errors can cancel). The class-1 measure-Z qubit
+errors shown in Fig. 7b have a per-step threshold of 25%,
+translating to a per-cycle threshold of 50% as there are
+two opportunities for class-1 measure-Z errors per surface
+code cycle; the equivalent plot for measure-X qubits has
+a per-step threshold of 12.5%, and as there are four op￾portunities for class-1 errors per cycle in the measure-X
+qubits, the per-cycle threshold is again 50%. The class-2
+errors shown in Fig. 7c have a per-step threshold of 1.25%
+(per-cycle threshold of ∼ 5%). Clearly the sensitivity to
+class-2 errors is greatest and to class-1 errors the small￾est.
+We can find empirical expressions for the scaling of the
+logical error rates due to each error class:
+Class-0 : PL0 ∼
+
+p0
+pth,0
+de
+with pth,0
+∼= 0.043,
+Class-1 : PL1 ∼
+
+p1
+pth,1
+de
+with pth,1
+∼= 0.12,
+Class-2 : PL2 ∼
+
+p2
+pth,2
+de
+with pth,2
+∼= 0.0125.
+(13)
+Here the rates p0, p1 and p2 and their thresholds are per
+step in the surface code cycle, while the logical error rates
+are per surface code cycle. The logical error rates display
+the same dependence on the error dimension de = (d +
+1)/2 (in terms of the array distance d) as the expression
+for the total logical error rate PL given in Eq. (11), but

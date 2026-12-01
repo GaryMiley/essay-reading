@@ -1,0 +1,888 @@
+=== PAGE 1 LEFT ===
+Analysis of imperfections in t
+of single atoms t
+Sylvain de Le´se´leuc, Daniel Barredo, Vincent L
+Laboratoire Charles Fabry, Institut
+Universite´ Paris-Saclay, 911
+We study experimentally various physical limitation
+finite contrast of optically-driven Rabi oscillations betw
+contrast is due to preparation and detection errors and
+Part of these errors originates from the finite lifetime o
+principal quantum number n. To explain the damping
+taking into account independently measured experimen
+actually results from the accumulation of several small
+prospects for improving the coherence of ground-Rydb
+simulation and quantum information processing with ar
+Arrays of single atoms trapped in optical tweezers and ex-
+cited to Rydberg states are a promising platform for quantum
+simulation [1–5] and quantum information processing [6].
+They combine a hyperfine qubit with demonstrated individual
+control and one-qubit gates with high fidelities [7–9], the pos-
+sibility to scale the system to large numbers of qubits [10–12]
+and strong interactions. Coherent ground-Rydberg Rabi oscil-
+lations have been observed in dilute gases [13, 14], in single
+atoms [15–18] and in blockaded ensemble “superatoms” [19–
+21]. Long coherence times of ground-Rydberg Rabi oscil-
+lations are a crucial element in the context of both quan-
+tum simulation, to accurately emulate interacting systems and
+study their ground-state or dynamical properties [2–4, 22–24],
+and quantum information processing, for the implementation
+of two-qubit gates. Recent experimental efforts have shown
+an improvement in the fidelities of two-qubit gates [25, 26],
+but they still remain below their theoretically predicted in-
+trinsic fidelities [27, 28], as compared to other experimental
+platforms such as trapped ions [29, 30] or superconducting
+qubits [31–33]. Part of this is due to imperfections in the co-
+herent optical excitation of single atoms to Rydberg states.
+In all such experiments reported so far, one observes that
+the optically driven Rabi oscillations between the ground state
+|g(cid:105) and the targeted Rydberg state |r(cid:105) are damped and have
+a finite contrast. Figure 1 gives a typical example; similar
+behaviors are observed in other setups [3, 18, 21, 34, 35].
+FIG. 1. A typical Rabi oscillation between the ground state |g(cid:105) and
+the Rydberg state |r(cid:105) (with n = 62) when all the parameters are
+optimized on the experiment. The solid line is a fit by a damped sine.
+8102
+beF
+82
+]hp-mota.scisyhp[
+1v42401.2081:viXra
+=== RIGHT ===
+the coherent optical excitation
+to Rydberg states
+Lienhard, Antoine Browaeys, and Thierry Lahaye
+d’Optique Graduate School, CNRS,
+127 Palaiseau Cedex, France
+ns and technical imperfections that lead to damping and
+ween ground and Rydberg states of a single atom. Finite
+d we show how to model and measure them accurately.
+of Rydberg states and we observe its n3-scaling with the
+g of Rabi oscillations, we use simple numerical models,
+ntal imperfections, and show that the observed damping
+l effects, each at the level of a few percents. We discuss
+berg Rabi oscillations in view of applications in quantum
+rrays of single Rydberg atoms.
+Typical 1/e damping times, for a 2 MHz Rabi frequency, are
+about 5 µs, much lower than the lifetime of Rydberg states,
+in the ∼ 200 µs range. This limits for instance the fidelity of
+preparation of |r(cid:105) by a π-pulse to about 95%. The purpose of
+the present study is to understand quantitatively the origins of
+these limitations.
+As we shall see below, they arise from the combination of
+several small effects due to technical imperfections in the ex-
+periment. As trying to decrease one type of imperfection may
+actually enhance another one, it is desirable to have a detailed
+understanding of all the effects at play in order to reach for the
+best experimental trade-off. To do so we model these imper-
+fections as simply as possible, and compare the predictions of
+our models with the observed behavior, sometimes by delib-
+erately increasing the magnitude of the deleterious effects.
+This article is organized as follows: after briefly recalling
+the characteristics of our setup, we review and quantify (i) the
+finite efficiencies of state preparation and detection, that give
+a finite contrast for the Rabi flopping, but without any damp-
+ing, and (ii) the effects giving rise to damping or dephasing,
+among which the most significant ones are the Doppler effect,
+the spontaneous emission via the intermediate state used for
+the two-photon excitation, and the laser phase noise. Then,
+combining all the effects in a global simulation, we compare
+with experimental results and discuss possible routes towards
+an improvement of the fidelities.
+I. EXPERIMENTAL SETUP
+The geometry of our experimental setup [2] is shown in
+Fig. 2(a). A Rydberg excitation sequence is as follows. We
+first check for the presence of a single 87Rb atom in the 1 mK-
+deep tweezers by shinning the molasses beams during 50 ms
+and collecting the fluorescence photons on an EMCCD cam-
+era. The atom is then cooled from a temperature of 60 µK
+after imaging to about T = 30 µK by first increasing the de-
+tuning of the molasses beam and then by adiabatic lowering
+of the trap depth [36]. An external magnetic field along z of
+typically 7 G is then switched on to define the quantization
+axis, and, after 50 ms, we optically pump the atom into the
+
+=== PAGE 2 LEFT ===
+FIG. 2. (a): The excitation setup. The tweezers has a 1/e2 ra-
+dius of 1.1 µm, and the blue and red beams have elliptical cross-
+sections, with waists (w , w ) = 24 × 50 µm2 and (w , w ) =
+x y x z
+50 × 200 µm2, respectively. (b): Relevant levels involved in the
+Rydberg excitation (see text).
+ground state |g(cid:105) = |5S , F = 2, m = 2(cid:105).
+1/2 F
+We then switch off the tweezers, and illuminate the atom
+with our Rydberg excitation lasers for a time τ . As shown in
+Fig. 2(b), we use a two-photon scheme (wavelengths 795 nm
+and 475 nm, Rabi frequencies Ω and Ω , polarizations π and
+r b
+σ+) with a single-photon detuning ∆ = 2π × 740 MHz from
+the intermediate state |p(cid:105) = |5P , F (cid:48) = 2, m = 2(cid:105). This
+1/2 F (cid:48)
+results in a coherent coupling with an effective Rabi frequency
+Ω = Ω Ω /(2∆) between |g(cid:105) and a single Rydberg Zeeman
+r b
+state |r(cid:105) = |nD , m = 3/2(cid:105). With this choice of lasers po-
+3/2 J
+larizations, we avoid the off-resonant coupling to other Zee-
+man states, which would lead to dephasing. To vary Ω, we
+tune Ω (by varying the 795 nm laser power) and keep Ω
+r b
+maximized. The latter depends on the principal quantum num-
+ber and, using Autler-Townes spectroscopy [37], we measured
+Ω /(2π) = 34.8(5) × (n(cid:63)/60)−3/2 MHz, with the effective
+b
+principal quantum number n(cid:63) = n − δ , where δ (cid:39) 1.35 is
+0 0
+the quantum defect of 87Rb D states.
+3/2
+Finally, after this excitation time τ , which takes up to a few
+microseconds, we switch on the tweezers again. An atom in
+|g(cid:105) is recaptured with high efficiency (see below), while an
+atom in |r(cid:105) is repelled by the tweezers and thus lost. We then
+take a second fluorescence image to check for the presence
+of the atom. Repeating this sequence (typically 100 to 200
+times) allows us to reconstruct the recapture probability, that
+we denote P as, to a first approximation, it gives the popu-
+g
+lation of |g(cid:105). The inferred Rydberg excitation probability is
+denoted as P = 1 − P .
+r g
+II. STATE PREPARATION AND DETECTION ERRORS
+Even if the excitation process of an atom in |g(cid:105) to the Ryd-
+berg state |r(cid:105) were perfect, the measured recapture probability
+would not show perfectly contrasted oscillations due to state
+preparation and measurement errors (‘SPAM’ errors). We
+identify three different components: (a) the finite efficiency of
+the optical pumping leading to a preparation error with prob-
+ability η, (b) the “false positive” errors in the Rydberg detec-
+tion, as we have a probability ε = P (r|g) to incorrectly infer
+that a ground-state atom was in |r(cid:105) because it was lost, e.g.
+=== RIGHT ===
+2
+FIG. 3. Effect of small but finite values of (ε, ε(cid:48), η) on the measured
+probability P (solid line) assuming a perfect Rabi oscillation P˜
+r r
+(dashed line).
+due to background-gas collisions, and (c) the “false negative”
+errors, with a probability ε(cid:48) = P (g|r) to recapture a Rydberg
+atom which has quickly decayed back to the ground-state.
+We denote by P˜ and P˜ the actual population of the states
+g r
+|g(cid:105) and |r(cid:105) due to the evolution of the system under the excita-
+tion laser, possibly in the presence of the damping and dephas-
+ing mechanisms to be discussed in Sec. III. Due to the nonzero
+values of (η, ε, ε(cid:48)), the measured probabilities of recapture P
+g
+and of loss P are slightly altered and become:
+r
+(cid:104) (cid:105)
+P = η(1 − ε) + (1 − η)(1 − ε) P˜ + ε(cid:48)P˜ , (1)
+g g r
+(cid:104) (cid:105)
+P = ηε + (1 − η) εP˜ + (1 − ε(cid:48) + εε(cid:48))P˜ . (2)
+r g r
+It implies that, even if the “real” population P˜ undergoes a
+r
+perfect Rabi oscillation P˜ (t) = sin2(Ωτ /2), the measured
+r
+one P (t) has a finite contrast. Figure 3 illustrates the effect
+r
+to lowest order in (ε, ε(cid:48), η). In principle, one can invert the
+above equations [38], e.g. using a maximum likelihood pro-
+cedure, to correct the measured populations for these errors
+and recover the “real” populations, even for many qubits [3].
+In our publications we however include these SPAM errors
+on the theoretically calculated populations when comparing
+with data [2, 39]. In the following, we investigate in detail the
+causes of those ‘SPAM’ errors.
+a. Efficiency of optical pumping. The optical pumping
+into |g(cid:105) is not entirely perfect, and we denote by η the proba-
+bility that after optical pumping, the atom is not in |g(cid:105) but in
+another Zeeman or hyperfine state of 5S . Measurements
+1/2
+using microwave transitions between the two hyperfine levels
+of 5S allow us to estimate an upper-bound on the prepara-
+1/2
+tion error η < 0.005.
+b. Detection errors: false positives. The detection of the
+final state of the atom relies on its recapture, which ideally al-
+ways occurs if the atom is in |g(cid:105), and never occurs if it is in |r(cid:105).
+However, there is a finite probability ε to lose a ground-state
+atom during the sequence. A first source of errors are colli-
+sions of the single atom with the background gas, which gives
+a vacuum-limited lifetime of 20 s for an atom in the 1 mK
+deep tweezers without any cooling light. Integrated over the
+(cid:39) 50 ms required to perform the experiment (limited by eddy
+currents when switching off the external B-field), it amounts
+
+=== PAGE 3 LEFT ===
+FIG. 4. Detection errors ε(cid:48) caused by the finite Rydberg state life-
+time. Black solid line: Γ t . Red solid line: Eq. (A1). The
+R recap
+red dashed line takes into account the 4 µs push-out time to remove
+atoms in |g(cid:105), see Appendix A.
+to an error rate of 0.3 %. During the fluorescence imaging,
+when the molasses beam are let on, the single atom lifetime is
+reduced to 8 s while the atom temperature does not increase.
+This could be due to the trapped atom dynamics under illu-
+mination with cooling light [40] or to residual loading from
+background Rb vapor. The atom can thus leave the trap dur-
+ing the 50 ms fluorescence images and we estimate that this
+second cause of detection errors amount to 0.6 %. A third rea-
+son for losing the atom comes from its displacement, due to its
+finite temperature T , when the optical tweezers is switched off
+during the experimental time τ , as explained in Appendix A.
+We calculate that the probability for this event remains below
+1 % for T = 30 µK and τ < 6 µs, such that by adding all
+three contributions we predict a false positive rate ε < 2 %.
+When measuring it by repeating the experimental sequence
+described in Sec. I with the traps switched off during a time
+τ (cid:39) 1 − 6 µs but without shining the excitation beam, we in-
+deed obtain a typical loss rate ε (cid:39) 1 − 2%, in good agreement
+with the above estimate.
+c. Detection errors: false negatives. Conversely, an
+atom that has been excited to |r(cid:105) has a small but nonzero prob-
+ability to be recaptured as it can decay back to the trapped
+ground state before having been expelled from the trapping
+region. An atom in |r(cid:105) is repelled by the optical tweezers due
+to the ponderomotive force (see Appendix A). The effect is
+well captured by a measured characteristic time t = 10 µs
+recap
+during which a Rydberg atom stays in the trapping region.
+The probability of false negative ε(cid:48) = P (g|r) is then directly
+linked to the rate Γ at which a Rydberg state decays to the
+R
+ground-state (via low-lying excited states), which scales with
+the principal quantum number as n−3. For n > 50, t is
+recap
+much shorter than the inverse decay rate Γ−1 > 100 µs and
+R
+we can approximate ε(cid:48) by Γ t (Fig. 4, solid black curve).
+R recap
+For lower n, the approximation is not valid anymore and ε(cid:48) is
+given by Eq. (A1) (solid red curve). We measure the detec-
+tion error by (i) exciting the atom to |r(cid:105) with probability P˜ ,
+r
+(ii) pushing out, with unit efficiency, atoms still in |g(cid:105) [41],
+=== RIGHT ===
+3
+FIG. 5. Influence of the Doppler effect on the Rabi oscillations, for
+a temperature T = 30 µK and Rabi frequencies Ω/(2π) of 250 kHz
+(a), 500 kHz (b), 1 MHz (c), and 2 MHz (d).
+and (iii) observing the presence or absence of the atom, which
+effectively measures ε(cid:48)P˜ . Together with the measurement of
+r
+P and Eq. (2), we extract the real Rydberg fraction P˜ and the
+r r
+false detection error rate ε(cid:48). The results obtained for Rydberg
+states ranging from n = 20 to 90 (disks) show the expected
+n−3-scaling and are in quantitative agreement with our model.
+In our experiments, we use n > 50 Rydberg state and the false
+negative rate is limited to ε(cid:48) < 0.05. This error becomes more
+severe with tweezers schemes also trapping Rydberg states as
+proposed in [42]. To improve this detection method, one could
+consider, e.g, ionizing the Rydberg atoms by applying a strong
+electric field.
+III. DAMPING OF THE RABI OSCILLATIONS
+We now turn to effects that lead to a decreasing amplitude
+of the Rabi oscillation when the excitation time τ increases.
+A. Doppler effect
+The first contribution to damping is the Doppler effect. In
+our setup (Fig. 2(a)), the two excitation lasers with wavevec-
+tors k and k are orthogonal to each other, resulting in an
+r b
+effective wavevector of magnitude k (cid:39) 1.5 × 107 m−1. A
+eff
+temperature T = 30 µK corresponds to a one-dimensional
+(cid:112)
+r.m.s. velocity spread ∆v = k T /m (cid:39) 50 mm/s. This
+B
+means that for each realization of the experiment, the detuning
+of the excitation laser seen by the atom is a random variable
+with a centered Gaussian probability distribution of standard
+deviation k ∆v ∼ 2π × 120 kHz. Figure 5 shows the calcu-
+eff
+lated influence of the Doppler effect for various Rabi frequen-
+cies Ω/(2π). One can see that below 1 MHz, the Doppler
+effect is a very significant source of dephasing, while from
+1 MHz up the effect is hardly noticeable.
+If we exclude more technically demanding ways to substan-
+tially decrease the Doppler effect, e.g. by using three-photon
+
+=== PAGE 4 LEFT ===
+excitation [43] or reducing the temperature by Raman cool-
+ing [44, 45], the above results seem to indicate that one should
+use high Rabi frequencies. However this is not the case, be-
+cause a competing effect arises, namely spontaneous emission
+via the intermediate 5P state.
+1/2
+B. Spontaneous emission from intermediate state
+Although the intermediate state detuning ∆ is large com-
+pared to Ω , there is still a small probability for the atom to
+r,b
+be in the intermediate state |p(cid:105), which has a natural linewidth
+Γ (cid:39) 2π × 6 MHz. From |p(cid:105), the atom decays back to |g(cid:105) with
+a probability 1/3, and to the other sublevels of 5S with a
+1/2
+probability 2/3.
+To take into account this spontaneous emission in the sim-
+plest way, we use a 4-level model for the atoms [17], with
+the states |g(cid:105), |r(cid:105), |p(cid:105) and an extra state |g(cid:48)(cid:105) which accounts
+for all the ground-state sublevels, other than |g(cid:105), to which the
+atom can decay from |p(cid:105) (see Figure 2b). We solve the optical
+Bloch equations (OBEs) for the density matrix ρ:
+dρ 1
+= [H, ρ] + L[ρ] (3)
+dt i(cid:126)
+where the Hamiltonian reads, in the rotating wave approxima-
+tion,
+Ω Ω
+H = r (|g(cid:105)(cid:104)p| + |p(cid:105)(cid:104)g|) + b (|p(cid:105)(cid:104)r| + |r(cid:105)(cid:104)p|) (4)
+2 2
+−∆|p(cid:105)(cid:104)p| − δ|r(cid:105)(cid:104)r|. (5)
+Here δ is the (small) detuning from the two-photon resonance
+condition. The dissipator has the Lindblad form:
+L[ρ] = (cid:88) Γ i (2|i(cid:105)(cid:104)p|ρ|p(cid:105)(cid:104)i| − |p(cid:105)(cid:104)p|ρ − ρ|p(cid:105)(cid:104)p|) , (6)
+2
+i=g,g(cid:48)
+with Γ = Γ/3 and Γ = 2Γ/3. Here, decay of |r(cid:105) is
+g g(cid:48)
+neglected (see Sec. III D). The recapture probability is then
+1 − ρ .
+rr
+Figure 6(a,b) shows the results of such simulations for
+the values of Ω and ∆ that we generally use. The two-
+b
+photon detuning δ was adjusted to compensate for the light-
+shifts (cid:0) Ω2 − Ω2(cid:1) /(4∆). When increasing Ω we observe
+r b r
+a stronger and stronger damping, which also shows a char-
+acteristic asymmetry: the successive maxima of P become
+r
+significantly smaller, while the minima remain quite close to
+zero. This is simple to understand: spontaneous emission via
+|p(cid:105) slowly optically pumps the atoms into the dark state |g(cid:48)(cid:105),
+and these atoms will be detected as ground-state atoms, even
+though, not being any more in |g(cid:105), they have no possibility of
+being excited to |r(cid:105).
+In Fig. 6(c,d) we compare the prediction of the simula-
+tion to experimental data where we reduced ∆ to enhance on
+purpose the effects of spontaneous emission. We get a good
+agreement (without adjustable parameters), giving confidence
+in the simple model we use. We note that the problem of spon-
+taneous emission from an intermediate state is avoided when
+=== RIGHT ===
+4
+FIG. 6. Influence of the spontaneous emission from |p(cid:105). (a-b): Cal-
+culated Rabi oscillation obtained by solving the OBE’s for ∆ =
+2π × 740 MHz, Ω = 2π × 30 MHz, and Ω /(2π) = 30 MHz
+b r
+(a) and 100 MHz (b). (c-d): Comparison between the simulation and
+experimental data (with n = 61), for fixed Ω = 2π × 35 MHz and
+b
+Ω = 2π × 210 MHz, but for decreasing values of the intermediate
+r
+state detuning: (c), ∆ = 2π × 740 MHz, (d): ∆ = 2π × 477 MHz.
+using a direct single-photon excitation scheme [18] or mini-
+mized when choosing a higher intermediate state with smaller
+natural linewidth (for instance, when using an “inverted” two
+photon scheme as in [3], the linewidth of the intermediate
+6P state is only 1.3 MHz).
+1/2
+C. Laser phase noise
+Another important effect giving rise to damping of the os-
+cillations is the fact that the excitation lasers have finite phase
+noise. We use two extended-cavity diode lasers (ECDLs), one
+at 795 nm, and one at 950 nm which is amplified in a tapered
+amplifier and frequency-doubled in a resonant cavity. Both
+ECDLs are locked using the Pound-Drever-Hall (PDH) tech-
+nique on a high-finesse ultra-stable ULE cavity (F ∼ 20, 000
+for both wavelengths). Their phases φ (t) (i = 795, 950)
+i
+are random processes with a power spectral density S (f ),
+φi
+where f denotes the Fourier frequency. Measuring S (f ) di-
+φi
+rectly is not an easy task, but we obtain a reasonable estimate
+of S (f ) for Fourier frequencies f above acoustic frequen-
+φi
+cies, where the cavity noise is negligible, by analyzing the
+in-loop PDH error signal with an RF spectrum analyzer: the
+noise spectral density of the PDH error signal voltage allows
+to retrieve S (f ), knowing the slope of the PDH error sig-
+φi
+nal at the lock point and taking into account the storage time
+of light in the cavity which causes a roll-off of the cavity re-
+sponse to frequency fluctuations (see e.g. [46], page 17).
+Figure 7(a) shows the spectral density of frequency noise
+S (f ), which is related to the phase noise spectral density by
+νi
+S (f ) = f 2S (f ) [47]. The solid lines represent the typi-
+νi φi
+cal frequency noise measured when operating the experiment.
+We observe a broad maximum of noise around 1 MHz, due
+to the limited feedback loop bandwidth, which implies that
+
+=== PAGE 5 LEFT ===
+FIG. 7. Influence of laser phase noise. (a): Estimated spectral den-
+sity S (f) of the frequency noise of the 795 nm (red) and 950 nm
+ν
+laser (blue). Solid lines: usual noise, dashed line: enhanced noise
+(see text). (b): Simulated Rabi oscillation in the presence of usual
+phase noise. Many Rabi oscillations (thin lines), each for a given
+realization of the random processes φ (t), are averaged (thick black
+i
+line). (c): With intentional extra noise added in the 950 nm laser
+the damping is increased, and the simulation compares well with the
+experimentally observed Rabi oscillation on n = 54 (red circles).
+phase noise will have the highest detrimental effects for Rabi
+frequencies Ω/(2π) around this value (phase fluctuations at
+2πf (cid:28) Ω are seen as a constant phase by the atoms and do
+not have any influence, while high-frequency ones are aver-
+aged out during the evolution of the atom, resulting in very
+little dephasing).
+In order to assess quantitatively the influence of laser phase
+noise, rather than calculating analytically a sensitivity func-
+tion [48], we perform a direct simulation of the dynamics of
+the atom in the presence of phase-fluctuating Rabi frequencies
+of the red and blue lasers. We first draw, for i ∈ {795, 950}
+a realization φ (t) of a random process with the appropriate,
+i
+experimentally measured spectral noise density S (f ) (see
+φi
+e.g. [49], page 65). We then numerically solve the appropriate
+=== RIGHT ===
+5
+dynamical equations (either the Schro¨dinger equation, either
+the OBEs) with Rabi frequencies Ω(t) = Ω exp(iφ(t)) for
+0
+both the red and the blue lasers [50], and average over typ-
+ically 100 realizations of the phase noise. In Fig. 7(b), we
+show all individual realizations (thin red lines) and their aver-
+age (solid black line) for the typical frequency noise spectra,
+assuming no other damping process, with a global Rabi fre-
+quency of 1 MHz and observe a slow damping of the oscil-
+lation. The influence of the phase noise is better seen when
+increasing it on purpose in the 950 nm laser, by applying
+too much gain in the feedback loop, as shown in Fig. 7(a)
+in dashed line. In these conditions, the experimental Rabi os-
+cillation damping is increased [disks in Fig. 7(c)]. The agree-
+ment between this experiment and the parameter-free simula-
+tion validates our estimate of the phase noise and its modeling.
+D. Other possible effects
+Several other effects can in principle contribute to damp-
+ing and dephasing of the Rabi oscillations. First, the Rydberg
+states have a finite lifetime due to spontaneous emission lead-
+ing to decay to low-lying excited states and to black-body ra-
+diation transferring the atom to close-by Rydberg states [51].
+The latter has been shown to be detrimental to Rydberg-
+dressing experiments with many particles [52, 53]. We have
+solved the OBEs with and without including the finite lifetime
+of Rydberg states n > 50 and observed no significant differ-
+ences on the timescale of a few microseconds for the single-
+atom Rabi oscillation. Thus, so far, this finite lifetime is not a
+limitation in our setup.
+If the excitation beams are not perfectly centered on the trap
+position, the atom sits on a spatial gradient of Rabi frequency
+and light-shift, and thus its random thermal motion from shot
+to shot gives rise to dephasing. We have checked that for our
+experimental parameters, this effect should be negligible un-
+less the excitation beams are strongly misaligned. Another
+dephasing mechanism is the shot-to-shot variation in the pulse
+areas of the excitation beams. We have estimated the relative
+fluctuations of the intensity of the pulses to be below 0.2%
+rms, which does not lead to any measurable dephasing over
+our experimental timescales.
+Finally, stray transverse electric fields leading to mixing
+between different Zeeman sublevels of the targeted Rydberg
+state could lead to a degradation of the Rabi oscillation, as
+|g(cid:105) would be coupled to several Rydberg states with different
+coupling strengths. However, using eight independent elec-
+trodes under vacuum, we zero out the electric field to better
+than |E| < 5 mV/cm by performing Stark spectroscopy on
+high-n Rydberg states (typically n ∼ 100). For such low val-
+ues of E, the expected effect of stray fields is negligible.
+IV. COMBINING ALL EFFECTS; PROSPECTS FOR
+IMPROVEMENT
+Having developed a quantitative modeling of each of the
+experimentally relevant imperfections listed above, we can
+
+=== PAGE 6 LEFT ===
+FIG. 8. Including all effects in the simulation. (a) Rabi oscillation
+(with n = 61) at Ω/(2π) = 4.8 MHz with the red solid line show-
+ing the result of a parameter-free simulation. The gray-shaded area
+shows the time window used in panel (b) to quantify the damping
+(see text). (b) Influence of the Rabi frequency Ω (varied by changing
+only Ω , with Ω /(2π) = 35 MHz and ∆ = 740 MHz) on the Rabi
+r b
+oscillation damping. Simulations are done with typical experimental
+parameters (see text) for each individual source of damping: Doppler
+effect (dash-dotted line), spontaneous emission (dashed line), laser
+phase noise (dotted line) and combining all of them (solid black line)
+and by adding the SPAM errors (solid red line). The shading on the
+latter curve corresponds to s.e.m. of the Monte-Carlo simulation with
+600 runs.
+now include them all in a global simulation. All parame-
+ters (Rabi frequencies of the red and blue lasers, detuning ∆,
+SPAM errors (η, ε, ε(cid:48)), atomic temperature T , spectral den-
+sity of the phase noise of lasers. . . ) are given their indepen-
+dently measured values. We draw fluctuating parameters ac-
+cording to their respective distributions, integrate the OBEs
+with these parameters, and then average over typically 600 re-
+alizations. Figure 8(a) shows a comparison between an exper-
+imental Rabi oscillation (for Ω/(2π) = 4.8 MHz, disks) and a
+parameter-free simulation (solid line) including all effects de-
+tailed in this work. The fair agreement between data and sim-
+ulation allows us to explore, using our numerical simulation,
+how varying experimental parameters affects the coherence of
+the Rabi oscillation.
+As an example, we show in Fig. 8(b) how the different
+effects depend on the Rabi frequency Ω. The simulations
+are performed for a fixed Rabi frequency of the blue laser
+Ω /(2π) = 35 MHz (typical for n ∼ 60) and a varying
+b
+red laser Rabi frequency Ω . To characterize the damping
+r
+of the Rabi oscillation, we extract from the simulations the
+oscillation amplitude during the fifth half-period [gray shad-
+=== RIGHT ===
+6
+ing in Fig. 8(a)]. When including all effects in the simulation
+(red solid line), we observe that the damping is minimized for
+Ω/(2π) ≈ 2 MHz. For Ω/(2π) < 0.7 MHz, the Doppler ef-
+fect (dash-dotted line) is the dominant source of damping. The
+phase noise influence (dotted line) peaks at Ω/(2π) = 1 MHz
+as predicted from its broad maximum seen in Fig. 7(a). The
+detrimental effect of spontaneous emission (dashed line) is
+minimized when Ω = Ω , giving Ω/(2π) = 0.8 MHz for
+r b
+our current parameters.
+One could possibly improve the coherence by increasing
+the power or decreasing the size of the blue beam, thus in-
+creasing Ω , which would allow, for a fixed Ω, to increase
+blue
+∆ and thus reduce spontaneous emission. However, too small
+a beam waist will increase sensitivity to beam pointing insta-
+bility, and, more importantly, will limit the size of the tweez-
+ers arrays that can be excited homogeneously [54], so ideally
+higher powers for the 475 nm laser would be needed. Another
+solution is to use the inverted excitation scheme, with inter-
+mediate state |6P (cid:105), which has the combined advantage of
+3/2
+having a longer lifetime (∼ 120 ns) and better coupling to
+Rydberg states (at 1013 nm). Using this scheme, the Harvard
+group obtained promising coherence times [3, 55].
+So far we have discussed only experimental situations in
+which the coherent laser drive is continuously on, which is rel-
+evant e.g. for the quantum simulation of Ising models [2, 3].
+However, for implementing quantum gates [6], or for the
+quantum simulation of XY quantum magnets [39], one is in-
+terested in exciting or de-exciting selected atoms quickly and
+efficiently. This can be accomplished with π-pulses, in which
+case we are back to the problem of minimizing the decoher-
+ence of Rabi oscillations, but other schemes can be used, such
+as STIRAP [13, 37, 56, 57], which has the advantage of being
+more forgiving in terms of fine tuning of parameters. We be-
+lieve that the modeling of experimental imperfections devel-
+oped in this work will be useful for finding realistic optimum
+parameters in those scenarios.
+ACKNOWLEDGMENTS
+We thank M. Saffman and G. Biedermann for discussions
+and thoughtful comments on the manuscript, M.J. Martin for
+insightful suggestions during a stay in our group, and M.D.
+Lukin and his group for organizing a workshop at ITAMP
+(Cambridge, MA, USA) with a session dedicated to the issues
+discussed in this article. This work benefited from financial
+support by the EU [H2020 FET-PROACT Project RySQ], by
+the PALM Labex (projects QUANTICA and XYLOS) and by
+the Re´gion ˆIle-de-France in the framework of DIM Nano-K.
+Appendix A: A simple model for ε(cid:48)
+In this appendix, we derive, using a simple model, the value
+of the probability ε(cid:48) for false negatives. Let us assume that, at
+t = 0, just at the end of the excitation sequence, the atom is in
+|r(cid:105). We then switch on the tweezers again, and after a delay
+of about 10 ms (due to the time it takes to open mechanical
+
+=== PAGE 7 LEFT ===
+FIG. 9. Recapture probability p (t) including anti-trapping by
+recap
+the optical tweezers (solid line, red squares) and neglecting the anti-
+trapping (dashed line, red circles). The simulations take parameters
+T = 20 µK, U = 1 mK, and α = 0.17 and the experiment is
+0
+detailed in the text.
+shutters, for instance), the molasses light, in order to excite
+fluorescence of the atom if it is in |g(cid:105). For the atom to emit
+fluorescence at the end, and thus give a false negative, it needs
+(i) to decay to |g(cid:105) at some time t, and (ii) to be recaptured in
+the tweezers after having spent a time t in |r(cid:105) in the presence
+of the tweezers. This means that ε(cid:48) is given by
+(cid:90) ∞
+ε(cid:48) = p (t) p˙ (t) dt. (A1)
+recap g
+0
+In this expression, the quantity p (t) is the probability for
+recap
+an atom in |g(cid:105) to be recaptured by the (attractive) trapping po-
+tential U (r) of the tweezers after having experienced, for a
+duration t, the anti-trapping potential −αU (r), p˙ (t) is the
+g
+time derivative of the population of |g(cid:105) when the atom is ini-
+tially in |r(cid:105), and, finally, the upper limit of the integral can
+safely be replaced by +∞ because the time it takes to switch
+on the molasses light is long compared to the timescales over
+which the integrand is non zero (tens of µs). The ratio α of
+the anti-trapping of |r(cid:105) and trapping potentials of |g(cid:105) depends
+[1] A. Browaeys, D. Barredo, and T. Lahaye, Experimental inves-
+tigations of dipole-dipole interactions between a few Rydberg
+atoms, J. Phys. B 49, 152001 (2016).
+[2] H. Labuhn, D. Barredo, S. Ravets, S. de Le´se´leuc, T. Macr`ı,
+T. Lahaye, and A. Browaeys, Tunable two-dimensional arrays
+of single Rydberg atoms for realizing quantum Ising models,
+Nature 534, 667 (2016).
+[3] H. Bernien, S. Schwartz, A. Keesling, H. Levine, A. Omran,
+H. Pichler, S. Choi, A. S. Zibrov, M. Endres, M. Greiner,
+V. Vuletic´, and M. D. Lukin, Probing many-body dynamics on
+a 51-atom quantum simulator, Nature 551, 579 (2017).
+[4] V. Lienhard, S. de Le´se´leuc, D. Barredo, T. Lahaye,
+A. Browaeys, M. Schuler, L.-P. Henry, and A. M. Luchli,
+Observing the space- and time-dependent growth of correla-
+tions in dynamically tuned synthetic Ising antiferromagnets,
+arXiv:1711.01185 (2017).
+[5] H. Kim, Y. Park, K. Kim, H.-S. Sim, and J. Ahn, Detailed
+=== RIGHT ===
+7
+on the trap laser frequency ν. Assuming that the potential
+experienced by the Rydberg atom is essentially the pondero-
+motive potential exerted by the tweezers on the nearly-free va-
+lence electron, we obtain α = (ν + ν )(ν − ν )/ν2 (cid:39) 0.17
+0 0
+(the trap laser at 852 nm corresponds to ν = 352 THz, and
+ν (cid:39) 382 THz is the average frequency of the D lines of Rb).
+0
+To evaluate (A1), we first focus on p (t). We show
+recap
+in Fig. 9 the effect of the anti-trapping potential on a Ryd-
+berg state |r(cid:105) compared to a free flying atom. The theoreti-
+cal curves are obtained with a Monte-Carlo simulation of the
+classical dynamics of a particle at temperature T = 20 µK
+either in a repulsive potential −αU (r) (solid line), either in
+free flight (dashed line). In a first experiment (squares), we
+excite an atom to |r(cid:105) with a π-pulse, switch on the trap for a
+variable time t and de-excite it back with a second π-pulse.
+The reduced contrast of the experimental data with respect
+to the simulation is due to the finite efficiency of Rydberg
+(de-)excitation. In a second experiment (circles), we simply
+measure the recapture probability of an atom in free flight by
+switching off the trap during a time t. Our models are in ex-
+cellent agreement with the experimental data. We observe that
+the release and recapture measurement [36] of a Rydberg atom
+|r(cid:105) is strongly affected by the slight anti-trapping and drops
+quickly to zero after ∼ 10 µs. This anti-trapping thus plays
+an important role in our detection scheme, where we need the
+Rydberg atom to leave the trapping region as fast as possible
+before it decays back to the ground state.
+Concerning p˙ (t), we can write it as Γ exp(−tΓ ), where
+g R R
+Γ is the rate at which a Rydberg state decays back to the
+R
+ground state [51]. At finite temperature black-body radiation
+does increase the depopulation rate of |r(cid:105), but by transferring
+population to neighboring long-lived Rydberg states, and thus
+it hardly affects the rate at which |g(cid:105) gets populated.
+For values of n > 50, the zero-temperature lifetimes
+1/Γ ∝ n3 of |r(cid:105) are in excess of 100 µs, while the vari-
+R
+ations of p (t) occur on just a few microseconds. One
+recap
+can thus approximate (A1) by ε(cid:48) = Γ t , where t =
+R recap recap
+(cid:82) ∞
+p (t) dt (cid:39) 10 µs is extracted from Fig. 9 and varies
+0 recap
+only logarithmically with the atomic temperature.
+Balance of Thermalization dynamics in Rydberg atom quantum
+simulators, arXiv:1712.02065 (2018).
+[6] M. Saffman, Quantum computing with atomic qubits and Ry-
+dberg interactions: progress and challenges, J. Phys. B 49,
+202001 (2016).
+[7] Y. Wang, X. Zhang, T. A. Corcovilos, A. Kumar, and D. S.
+Weiss, Coherent Addressing of Individual Neutral Atoms in a
+3D Optical Lattice, Phys. Rev. Lett. 115, 043003 (2015).
+[8] T. Xia, M. Lichtman, K. Maller, A. W. Carr, M. J. Piotrow-
+icz, L. Isenhower, and M. Saffman, Randomized Benchmarking
+of Single-Qubit Gates in a 2D Array of Neutral-Atom Qubits,
+Phys. Rev. Lett. 114, 100503 (2015).
+[9] Y. Wang, A. Kumar, T.-Y. Wu, and D. S. Weiss, Single-qubit
+gates based on targeted phase shifts in a 3D neutral atom array,
+Science 352, 1562 (2016).
+[10] D. Barredo, S. de Le´se´leuc, V. Lienhard, T. Lahaye, and
+A. Browaeys, An atom-by-atom assembler of defect-free arbi-
+
+=== PAGE 8 LEFT ===
+trary 2d atomic arrays, Science 354, 1021 (2016).
+[11] M. Endres, H. Bernien, A. Keesling, H. Levine, E. R. An-
+schuetz, A. Krajenbrink, C. Senko, V. Vuletic, M. Greiner,
+and M. D. Lukin, Atom-by-atom assembly of defect-free one-
+dimensional cold atom arrays, Science 354, 1024 (2016).
+[12] D. Barredo, V. Lienhard, S. de Le´se´leuc, T. Lahaye, and
+A. Browaeys, Synthetic three-dimensional atomic structures as-
+sembled atom by atom, arXiv:1712.02727 (2017).
+[13] J. Deiglmayr, M. Reetz-Lamour, T. Amthor, S. Westermann,
+A. de Oliveira, and M. Weidemu¨ller, Coherent excitation of
+Rydberg atoms in an ultracold gas, Optics Comm. 264, 293
+(2006).
+[14] M. Reetz-Lamour, T. Amthor, J. Deiglmayr, and M. Wei-
+demu¨ller, Rabi Oscillations and Excitation Trapping in the Co-
+herent Excitation of a Mesoscopic Frozen Rydberg Gas, Phys.
+Rev. Lett. 100, 253001 (2008).
+[15] T. A. Johnson, E. Urban, T. Henage, L. Isenhower, D. D. Yavuz,
+T. G. Walker, and M. Saffman, Rabi Oscillations between
+Ground and Rydberg States with Dipole-Dipole Atomic Inter-
+actions, Phys. Rev. Lett. 100, 113003 (2008).
+[16] Z. Zuo, M. Fukusen, Y. Tamaki, T. Watanabe, Y. Nakagawa,
+and K. Nakagawa, Single atom Rydberg excitation in a small
+dipole trap, Opt. Express 17, 22898 (2009).
+[17] Y. Miroshnychenko, A. Gae¨tan, C. Evellin, P. Grangier,
+D. Comparat, P. Pillet, T. Wilk, and A. Browaeys, Coherent
+excitation of a single atom to a Rydberg state, Phys. Rev. A 82,
+013405 (2010).
+[18] A. M. Hankin, Y.-Y. Jau, L. P. Parazzoli, C. W. Chou, D. J.
+Armstrong, A. J. Landahl, and G. W. Biedermann, Two-atom
+Rydberg blockade using direct 6S to nP excitation, Phys. Rev.
+A 89, 033416 (2014).
+[19] Y. O. Dudin, L. Li, F. Bariani, and A. Kuzmich, Observa-
+tion of coherent many-body Rabi oscillations, Nat. Phys. 8, 790
+(2012).
+[20] M. Ebert, M. Kwon, T. G. Walker, and M. Saffman, Coherence
+and Rydberg Blockade of Atomic Ensemble Qubits, Phys. Rev.
+Lett. 115, 093601 (2015).
+[21] J. Zeiher, P. Schauß, S. Hild, T. Macr`ı, I. Bloch, and C. Gross,
+Microscopic Characterization of Scalable Coherent Rydberg
+Superatoms, Phys. Rev. X 5, 031015 (2015).
+[22] P. Schauß, M. Cheneau, M. Endres, T. Fukuhara, S. Hild,
+A. Omran, T. Pohl, C. Gross, S. Kuhr, and I. Bloch, Observa-
+tion of mesoscopic crystalline structures in a two-dimensional
+Rydberg gas, Nature 491, 87 (2012).
+[23] P. Schauß, J. Zeiher, T. Fukuhara, S. Hild, M. Cheneau,
+T. Macri, T. Pohl, I. Bloch, and C. Gross, Crystallization in
+Ising quantum magnets, Science 347, 1455 (2015).
+[24] E. Guardado-Sanchez, P. T. Brown, D. Mitra, T. Devakul, D. A.
+Huse, P. Schauss, and W. S. Bakr, Probing quench dynamics
+across a quantum phase transition into a 2D Ising antiferro-
+magnet, arXiv:1711.00887 (2017).
+[25] K. M. Maller, M. T. Lichtman, T. Xia, Y. Sun, M. J. Piotrowicz,
+A. W. Carr, L. Isenhower, and M. Saffman, Rydberg-blockade
+controlled-not gate and entanglement in a two-dimensional ar-
+ray of neutral-atom qubits, Phys. Rev. A 92, 022336 (2015).
+[26] Y.-Y. Jau, A. M. Hankin, T. Keating, I. H. Deutsch, and G. W.
+Biedermann, Entangling atomic spins with a Rydberg-dressed
+spin-flip blockade, Nat. Phys. 12, 71 (2015).
+[27] T. Xia, X. L. Zhang, and M. Saffman, Analysis of a controlled
+phase gate using circular Rydberg states, Phys. Rev. A 88,
+062337 (2013).
+[28] D. Petrosyan, F. Motzoi, M. Saffman, and K. Mølmer, High-
+fidelity Rydberg quantum gate via a two-atom dark state, Phys.
+Rev. A 96, 042306 (2017).
+=== RIGHT ===
+8
+[29] T. Monz, P. Schindler, J. T. Barreiro, M. Chwalla, D. Nigg,
+W. A. Coish, M. Harlander, W. Ha¨nsel, M. Hennrich, and
+R. Blatt, 14-Qubit Entanglement: Creation and Coherence,
+Phys. Rev. Lett. 106, 130506 (2011).
+[30] C. J. Ballance, T. P. Harty, N. M. Linke, M. A. Sepiol,
+and D. M. Lucas, High-Fidelity Quantum Logic Gates Using
+Trapped-Ion Hyperfine Qubits, Phys. Rev. Lett. 117, 060504
+(2016).
+[31] J. M. Chow, J. M. Gambetta, A. D. Co´rcoles, S. T. Merkel, J. A.
+Smolin, C. Rigetti, S. Poletto, G. A. Keefe, M. B. Rothwell,
+J. R. Rozen, M. B. Ketchen, and M. Steffen, Universal Quan-
+tum Gate Set Approaching Fault-Tolerant Thresholds with Su-
+perconducting Qubits, Phys. Rev. Lett. 109, 060501 (2012).
+[32] R. Barends et al., Superconducting quantum circuits at the sur-
+face code threshold for fault tolerance, Nature 508, 500 (2014).
+[33] C. Song et al., 10-Qubit Entanglement and Parallel Logic Op-
+erations with a Superconducting Circuit, Phys. Rev. Lett. 119,
+180511 (2017).
+[34] X. L. Zhang, L. Isenhower, A. T. Gill, T. G. Walker, and
+M. Saffman, Deterministic entanglement of two neutral atoms
+via Rydberg blockade, Phys. Rev. A 82, 030306 (2010).
+[35] Private communications by S. Schwartz, M.J. Martin, and M.
+Saffman.
+[36] C. Tuchendler, A. M. Lance, A. Browaeys, Y. R. P. Sortais, and
+P. Grangier, Energy distribution and cooling of a single atom in
+an optical tweezer, Phys. Rev. A 78, 033425 (2008).
+[37] G. Higgins, F. Pokorny, C. Zhang, Q. Bodart, and M. Hennrich,
+Coherent Control of a Single Trapped Rydberg Ion, Phys. Rev.
+Lett. 119, 220501 (2017).
+[38] C. Shen and L.-M. Duan, Correcting detection errors in quan-
+tum state engineering through data processing, New J. Phys.
+14, 053053 (2012).
+[39] D. Barredo, H. Labuhn, S. Ravets, T. Lahaye, A. Browaeys,
+and C. S. Adams, Coherent Excitation Transfer in a Spin Chain
+of Three Rydberg Atoms, Phys. Rev. Lett. 114, 113002 (2015).
+[40] M. Martinez-Dorantes, W. Alt, J. Gallego, S. Ghosh,
+L. Ratschbacher, and D. Meschede, State-dependent fluores-
+cence of neutral atoms in optical potentials, arXiv:1710.07964
+(2017).
+[41] A laser beam resonant on the |F = 2(cid:105)→|F (cid:48) = 3(cid:105) cycling
+transition at 780 nm is shone during 4 µs (in the presence of a
+repumper beam). Atoms in any hyperfine and Zeeman levels of
+5S are ejected with a probability better than 99.5%, while
+1/2
+atoms in |r(cid:105) are not affected. A similar technique was used for
+the detection of Rydberg states on a dark background in [22].
+[42] S. Zhang, F. Robicheaux, and M. Saffman, Magic-wavelength
+optical traps for Rydberg atoms, Phys. Rev. A 84, 043408
+(2011).
+[43] I. I. Ryabtsev, I. I. Beterov, D. B. Tretyakov, V. M. Entin, and
+E. A. Yakshina, Doppler- and recoil-free laser excitation of
+Rydberg states via three-photon transitions, Phys. Rev. A 84,
+053409 (2011).
+[44] A. M. Kaufman, B. J. Lester, and C. A. Regal, Cooling a Single
+Atom in an Optical Tweezer to Its Quantum Ground State, Phys.
+Rev. X 2, 041014 (2012).
+[45] J. D. Thompson, T. G. Tiecke, A. S. Zibrov, V. Vuletic´, and
+M. D. Lukin, Coherence and Raman Sideband Cooling of a Sin-
+gle Atom in an Optical Tweezer, Phys. Rev. Lett. 110, 133001
+(2013).
+[46] M.G. Tarallo, PhD thesis, Universita` degli studi di Pisa, (2009).
+[47] F. Riehle, Frequency standards, basics and applications, Wiley-
+VCH, Weinheim (2004).
+[48] M.J. Martin, PhD thesis, University of Colorado (2013).
+[49] P. Clade´, PhD thesis, Universite´ Paris 6 (2004).
+
+=== PAGE 9 LEFT ===
+[50] The fluctuating phase φ(t) of the blue laser is taken equal to
+2φ (t) as its frequency components are within the bandwidth
+950
+of the cavity used for frequency doubling.
+[51] I. I. Beterov, I. I. Ryabtsev, D. B. Tretyakov, and V. M. Entin,
+Quasiclassical calculations of blackbody-radiation-induced de-
+population rates and effective lifetimes of Rydberg nS, nP , and
+nD alkali-metal atoms with n ≤ 80, Phys. Rev. A 79, 052504
+(2009).
+[52] E. A. Goldschmidt, T. Boulier, R. C. Brown, S. B. Koller, J. T.
+Young, A. V. Gorshkov, S. L. Rolston, and J. V. Porto, Anoma-
+lous Broadening in Driven Dissipative Rydberg Systems, Phys.
+Rev. Lett. 116, 113001 (2016).
+[53] J. Zeiher, R. van Bijnen, P. Schauß, S. Hild, J.-y. Choi,
+T. Pohl, I. Bloch, and C. Gross, Many-body interferometry of a
+Rydberg-dressed spin lattice, Nat. Phys. 12, 1095 (2016).
+=== RIGHT ===
+9
+[54] K. Gillen-Christandl, G. D. Gillen, M. J. Piotrowicz, and
+M. Saffman, Comparison of Gaussian and super Gaussian
+laser beams for addressing atomic qubits, Applied Physics B
+122, 131 (2016).
+[55] H. Levine, A. Keesling, A. Omran, H. Bernien, S. Schwartz, A.
+S. Zibrov, M. Endres, M. Greiner, V. Vuletic`, M. D. Lukin, Im-
+proved coherent control of Rydberg atom qubits and entangled
+pairs, in preparation (2018).
+[56] T. Cubel, B. K. Teo, V. S. Malinovsky, J. R. Guest, A. Reinhard,
+B. Knuffman, P. R. Berman, and G. Raithel, Coherent popula-
+tion transfer of ground-state atoms into Rydberg states, Phys.
+Rev. A 72, 023405 (2005).
+[57] N. V. Vitanov, A. A. Rangelov, B. W. Shore, and K. Bergmann,
+Stimulated Raman adiabatic passage in physics, chemistry, and
+beyond, Rev. Mod. Phys. 89, 015006 (2017).

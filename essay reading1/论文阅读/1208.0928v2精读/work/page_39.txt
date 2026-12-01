@@ -1,0 +1,112 @@
+39
+at least 72 = 49 approximate |YLi input states, with
+the outputs |ψLi of each distillation circuit providing the
+seven input states for the second distillation circuit.25 If
+the original states have a probability p of Xˆ or Zˆ er￾rors, the first set of output states will have an error rate
+7p
+3
+, and the output from the second distillation an error
+rate 7(7p
+3
+)
+3 = 74p
+9
+, with exponential improvement. To
+run the circuit three times, 73 = 343 input states are re￾quired, with an output error rate 713p
+27, and so on. Note
+that if the error rate p is of order 1%, running the distil￾lation circuit twice generates states with an error rate of
+about 10−15, below the target of 10−14 set by the size of
+the Shor’s algorithm problem we consider here.
+A similar discussion applies to the |ALi distillation cir￾cuit shown in Fig. 33. In this circuit, a logical Bell pair
+is created, and one qubit from the pair encoded with
+fourteen other logical qubits using the Reed-Muller code.
+The fifteen qubits are then rotated with Tˆ†
+L
+gates, where
+each Tˆ†
+L
+gate uses an approximation of the |ALi state as
+an ancilla, either from a short qubit injection in the first
+round of distillation, or a previously purified |ALi in later
+rounds.
+The Tˆ†
+L
+circuit is shown in Fig. 33b. The Tˆ†
+L
+gate is
+probabilistic, where given the input |χLi, about half the
+time it generates TˆL|χLi, signalled by the measurement
+MZ = +1, and SˆL is then applied using the circuit in
+Fig. 29, giving SˆLTˆL|χLi = ZˆLTˆ†
+L
+|χLi, with a ZˆL byprod￾uct operator appearing in the output state. The rest of
+the time the circuit generates XˆLTˆ†
+L
+|χLi, signalled by
+MZ = −1, with a byproduct XˆL.
+The outputs of the Tˆ†
+L
+gates are all measured along
+XˆL, where the sign of the measurement result MX is
+reversed due to the byproduct ZˆL if the SˆL circuit
+had to be used. The pattern of measurement out￾comes is used to evaluate the four Xˆ stabilizers for
+the Reed-Muller code, XˆR1 = XˆL4XˆL5 . . . XˆL11, XˆR2 =
+XˆL1XˆL2 . . . XˆL7XˆL15, XˆR3 = XˆL2 . . . XˆL5XˆL10 . . . XˆL13
+and XˆR4 = XˆL1XˆL2XˆL5XˆL6XˆL9XˆL10XˆL13XˆL14 (us￾ing the qubit numbering in Fig. 33).26 If each of
+the measurement outcomes {XR1, XR2, XR3, XR4} is
+{+1, +1, +1, +1}, the state |ψLi of the other qubit of
+the Bell pair is a purified |ALi state. If the product of
+all the measurements XL1XL2 . . . XL15 = +1, no post￾processing is needed, while if this product is −1, then a
+ZˆL byproduct operator will appear.
+If the probability of an error containing a ZˆL compo￾nent in the approximate |ALi states is p, the output state
+|ψLi will have an error rate 35p
+3
+. The distillation will
+succeed with a probability 1 − 15p, so if p is of order 1%,
+25 Note that this may take more than 49 attempts, as a fraction of
+the circuits, of order p, will fail to successfully distill their input
+states.
+26 Again, the Reed-Muller stabilizers here are defined in terms of
+logical qubits, and should not be confused with the surface code
+stabilizers.
+the distillation will have to be re-run about one-sixth of
+the attempts. Additional distillation cycles, built in the
+same way as for the |YLi distillation, will improve the
+output exponentially.
+XVII. PHYSICAL IMPLEMENTATIONS
+We have now covered all the basic aspects of the sur￾face code approach to quantum computing. We have de￾scribed all the gates that are required to implement e.g.
+Shor’s algorithm or Grover’s search algorithm. The dis￾cussion has been mostly theoretical, while the motivation
+for developing the surface code is of course to find a re￾alistic and practical physical implementation for a quan￾tum computer. There are a number of physical systems
+in which this scheme could in principle be implemented,
+ranging from cold atoms [52, 53] and ions [54–56], to
+semiconductor-based approaches [57], to superconduct￾ing integrated circuits [58–63]. Each of these systems
+has certain advantages and certain disadvantages. For
+any system to be a candidate for a surface code imple￾mentation, it must of course meet the requirements for
+single-qubit and two-qubit gate and measurement fideli￾ties, which is not true for any system to date, although a
+number of systems are close to these requirements. The
+surface code clearly also requires a very large number
+of physical qubits (of order 108
+is probably the smallest
+number needed for a practical factoring computer), so a
+separate requirement is the ability to assemble and inte￾grate a large number of nominally identical qubits. Fur￾thermore, the operation and error detection of the surface
+code assumes classical logic support, with the classical
+logic operating significantly faster than the qubits, in or￾der that state preparation, qubit interactions, and error
+tracking can be maintained with a high level of fidelity.
+Given classical processor clock rates of order 3 GHz, it
+is difficult to imagine performing the surface code classi￾cal processing if the rounds of error detection are applied
+much faster than 106
+to 107 Hz. This implies physical
+quantum gates of duration 10-100 ns, and hence physical
+qubit coherence times of at least 1-10 µs, if the minimum
+physical gate fidelities of 99% are to be achieved. Gates
+operating at these speeds, and physical qubits with these
+coherence times, have already been achieved experimen￾tally in superconducting systems [64, 65]. We believe
+that a surface-code cycle time of 200 nanoseconds is thus
+a reasonable target. Slower surface code operation im￾plies higher qubit overhead or longer factoring times (a
+surface code cycle time of 2 ms would take 30 years to
+factor a 600 digit number, as per the scaling in Table I,
+if no additional qubits were devoted to the task).
+The intimate intermingling of classical and quantum
+logic requires high-speed interconnects to each qubit,
+which makes very dense qubit geometries harder to im￾plement. It will be challenging to integrate qubits with
+spacings of order of or less than 1 µm with classical elec￾tronics, while spacings of tens to hundreds of µm should

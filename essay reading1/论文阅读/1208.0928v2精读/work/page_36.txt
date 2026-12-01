@@ -1,0 +1,122 @@
+36
+AL
+SL TL
+IL
+XLZL
+FIG. 30. Logic circuit for the TˆL gate. The circuit uses the
+ancilla state |ALi = (|gLi + e
+iπ/4
+|eLi)/
+√
+2, which is used to
+control a CNOT on the target state |ψLi, transforming the
+ancilla to the output state |φLi. The CNOT target state is
+measured along ZˆL, resulting in a projective, probabilistic
+outcome. Following this, the CNOT control qubit is pro￾cessed by a conditional SˆL gate: If the ZˆL measurement MZ
+yields a +1 outcome, the output state is the desired one,
+|φLi = TˆL|ψLi, and the SˆL gate is not applied. If how￾ever the measurement yields a −1 outcome, the output is
+|φLi = XˆLTˆ†
+L and the SˆL gate is applied, resulting in the out￾put XˆLZˆLTˆL|ψLi. Note the double lines represent the clas￾sical measurement data with a probabilistic outcome, with
+these data controlling the SˆL gate. The bracketed operators
+in the output correspond to MZ = +1 (IˆL) and MZ = −1
+(XˆLZˆL).
+the circuit output TˆL|ψLi by applying SˆL, as SˆLTˆL =
+ZˆLTˆ†
+L
+; this is done using the SˆL circuit, with the output
+including the byproduct operator ZˆL that is handled by
+the control software.
+A. Commuting XˆL and ZˆL through SˆL and TˆL
+We turn briefly to the issue of commuting the XˆL and
+ZˆL operators through the SˆL and TˆL gates, which is nec￾essary if the classical control hardware is to handle all
+XˆL and ZˆL operations, as discussed in Sect. IX. The
+commutation relations are most easily worked out using
+the circuits that implement SˆL and TˆL, Figs. 29 and 30.
+First we show that ZˆL and SˆL commute, which can be
+seen by applying the SˆL circuit to the input state ZˆL|ψLi.
+We have an implicit ˆIL operation on the CNOT target
+state |YLi, and we can commute the operator pair ZˆL⊗ˆIL
+through the first CNOT, as ZˆL ⊗ ˆIL → ZˆL ⊗ ˆIL. The
+Hadamard and the identity operator commute, and ZˆL ⊗
+ˆIL can then be commuted through the second CNOT.
+The second Hadamard likewise commutes with ˆIL, so
+the operator pair ZˆL ⊗ ˆIL can be commuted through the
+entire circuit. Hence ZˆL and SˆL commute. This result
+should not be surprising, as the SˆL gate represents a form
+of logical rotation about the Zˆ axis, and therefore should
+commute with ZˆL.
+When passing the XˆL operator through the SˆL circuit,
+we have for the first CNOT transformation XˆL ⊗ ˆIL →
+XˆL ⊗XˆL, and commuting through the Hadamard, which
+acts on the second operator, we have XˆL ⊗ XˆL →
+XˆL ⊗ ZˆL. The second CNOT performs the transforma￾tion XˆL ⊗ZˆL → YˆL ⊗YˆL, and the second Hadamard does
+not affect the second YˆL (other than an unimportant sign
+change). Hence XˆL ⊗ ˆIL is transformed to YˆL ⊗ YˆL, and
+the control software must note the byproduct operator
+transformation XˆL → YˆL = ZˆLXˆL on the output state,
+with the two byproduct operators handled in software.
+An additional YˆL also appears on the ancilla |YLi, but as
+YˆL|YLi = i|YLi, this does nothing other than the unim￾portant phase factor i, which can be ignored.
+In summary then, the SˆL gate commutes with ZˆL and
+XˆL as follows:
+(
+SˆLZˆL → ZˆLSˆL,
+SˆLXˆL → ZˆLXˆLSˆL.
+(58)
+To show that ZˆL and TˆL commute, we use similar rea￾soning using the circuit in Fig. 30. As TˆL also represents
+a form of rotation about Zˆ, this makes sense. There is
+a slight wrinkle when we get the measurement outcome
+MZ = −1, which means that a SˆL gate will be applied,
+in this case to the state |φLi = XˆLTˆ†
+L
+(ZˆL|ψLi). Then we
+have
+SˆL|φLi = SˆLXˆLTˆ†
+L
+(ZˆL|ψLi)
+= XˆLSˆ†
+LZˆLTˆ†
+L
+|ψLi
+= XˆLZˆLSˆ†
+L
+Tˆ†
+L
+|ψLi
+= XˆLZˆLZˆLSˆLTˆ†
+L
+|ψLi
+= XˆLTˆL|ψLi,
+(59)
+which is the desired result, with a byproduct operator
+XˆL that is handled by the control software.
+The commutation of XˆL through the TˆL gate is sim￾ilar. We take the input state XˆL|ψLi, and commute
+XˆL through the CNOT with an implicit ˆIL operating on
+the CNOT control qubit. The CNOT takes ˆIL ⊗ XˆL →
+ˆIL ⊗ XˆL. Hence we have an additional XˆL that reverses
+the sign of the terminal MZ measurement. If after ap￾plying this XˆL, the measurement outcome is MZ = −1,
+we have the correct output, TˆL|ψLi.
+However, if after applying XˆL, the measurement gives
+MZ = +1, the circuit will apply SˆL to |φLi = XˆLTˆ†
+L
+|ψLi.
+Using SˆLTˆ†
+L = TˆL, and dropping global phase factors, we
+have
+SˆL|φLi = SˆL(XˆLTˆ†
+L
+|ψLi)
+= XˆLSˆ†
+L
+Tˆ†
+L
+|ψLi
+= XˆLZˆLSˆLTˆ†
+L
+|ψLi
+= XˆLZˆLTˆL|ψLi,
+(60)
+which is as desired, with the appearance of two byproduct
+operators XˆLZˆL.
+We summarize the TˆL logic circuit outcomes, as well
+as the commutation of TˆL with ZˆL and XˆL in Table IV.

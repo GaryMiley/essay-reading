@@ -1,0 +1,131 @@
+trary 2d atomic arrays, Science 354, 1021 (2016).
+[11] M. Endres, H. Bernien, A. Keesling, H. Levine, E. R. An-
+schuetz, A. Krajenbrink, C. Senko, V. Vuletic, M. Greiner,
+and M. D. Lukin, Atom-by-atom assembly of defect-free one-
+dimensional cold atom arrays, Science 354, 1024 (2016).
+[12] D. Barredo, V. Lienhard, S. de Le´se´leuc, T. Lahaye, and
+A. Browaeys, Synthetic three-dimensional atomic structures as-
+sembled atom by atom, arXiv:1712.02727 (2017).
+[13] J. Deiglmayr, M. Reetz-Lamour, T. Amthor, S. Westermann,
+A. de Oliveira, and M. Weidemu¨ller, Coherent excitation of
+Rydberg atoms in an ultracold gas, Optics Comm. 264, 293
+(2006).
+[14] M. Reetz-Lamour, T. Amthor, J. Deiglmayr, and M. Wei-
+demu¨ller, Rabi Oscillations and Excitation Trapping in the Co-
+herent Excitation of a Mesoscopic Frozen Rydberg Gas, Phys.
+Rev. Lett. 100, 253001 (2008).
+[15] T. A. Johnson, E. Urban, T. Henage, L. Isenhower, D. D. Yavuz,
+T. G. Walker, and M. Saffman, Rabi Oscillations between
+Ground and Rydberg States with Dipole-Dipole Atomic Inter-
+actions, Phys. Rev. Lett. 100, 113003 (2008).
+[16] Z. Zuo, M. Fukusen, Y. Tamaki, T. Watanabe, Y. Nakagawa,
+and K. Nakagawa, Single atom Rydberg excitation in a small
+dipole trap, Opt. Express 17, 22898 (2009).
+[17] Y. Miroshnychenko, A. Gae¨tan, C. Evellin, P. Grangier,
+D. Comparat, P. Pillet, T. Wilk, and A. Browaeys, Coherent
+excitation of a single atom to a Rydberg state, Phys. Rev. A 82,
+013405 (2010).
+[18] A. M. Hankin, Y.-Y. Jau, L. P. Parazzoli, C. W. Chou, D. J.
+Armstrong, A. J. Landahl, and G. W. Biedermann, Two-atom
+Rydberg blockade using direct 6S to nP excitation, Phys. Rev.
+A 89, 033416 (2014).
+[19] Y. O. Dudin, L. Li, F. Bariani, and A. Kuzmich, Observa-
+tion of coherent many-body Rabi oscillations, Nat. Phys. 8, 790
+(2012).
+[20] M. Ebert, M. Kwon, T. G. Walker, and M. Saffman, Coherence
+and Rydberg Blockade of Atomic Ensemble Qubits, Phys. Rev.
+Lett. 115, 093601 (2015).
+[21] J. Zeiher, P. Schauß, S. Hild, T. Macr`ı, I. Bloch, and C. Gross,
+Microscopic Characterization of Scalable Coherent Rydberg
+Superatoms, Phys. Rev. X 5, 031015 (2015).
+[22] P. Schauß, M. Cheneau, M. Endres, T. Fukuhara, S. Hild,
+A. Omran, T. Pohl, C. Gross, S. Kuhr, and I. Bloch, Observa-
+tion of mesoscopic crystalline structures in a two-dimensional
+Rydberg gas, Nature 491, 87 (2012).
+[23] P. Schauß, J. Zeiher, T. Fukuhara, S. Hild, M. Cheneau,
+T. Macri, T. Pohl, I. Bloch, and C. Gross, Crystallization in
+Ising quantum magnets, Science 347, 1455 (2015).
+[24] E. Guardado-Sanchez, P. T. Brown, D. Mitra, T. Devakul, D. A.
+Huse, P. Schauss, and W. S. Bakr, Probing quench dynamics
+across a quantum phase transition into a 2D Ising antiferro-
+magnet, arXiv:1711.00887 (2017).
+[25] K. M. Maller, M. T. Lichtman, T. Xia, Y. Sun, M. J. Piotrowicz,
+A. W. Carr, L. Isenhower, and M. Saffman, Rydberg-blockade
+controlled-not gate and entanglement in a two-dimensional ar-
+ray of neutral-atom qubits, Phys. Rev. A 92, 022336 (2015).
+[26] Y.-Y. Jau, A. M. Hankin, T. Keating, I. H. Deutsch, and G. W.
+Biedermann, Entangling atomic spins with a Rydberg-dressed
+spin-flip blockade, Nat. Phys. 12, 71 (2015).
+[27] T. Xia, X. L. Zhang, and M. Saffman, Analysis of a controlled
+phase gate using circular Rydberg states, Phys. Rev. A 88,
+062337 (2013).
+[28] D. Petrosyan, F. Motzoi, M. Saffman, and K. Mølmer, High-
+fidelity Rydberg quantum gate via a two-atom dark state, Phys.
+Rev. A 96, 042306 (2017).
+=== RIGHT ===
+8
+[29] T. Monz, P. Schindler, J. T. Barreiro, M. Chwalla, D. Nigg,
+W. A. Coish, M. Harlander, W. Ha¨nsel, M. Hennrich, and
+R. Blatt, 14-Qubit Entanglement: Creation and Coherence,
+Phys. Rev. Lett. 106, 130506 (2011).
+[30] C. J. Ballance, T. P. Harty, N. M. Linke, M. A. Sepiol,
+and D. M. Lucas, High-Fidelity Quantum Logic Gates Using
+Trapped-Ion Hyperfine Qubits, Phys. Rev. Lett. 117, 060504
+(2016).
+[31] J. M. Chow, J. M. Gambetta, A. D. Co´rcoles, S. T. Merkel, J. A.
+Smolin, C. Rigetti, S. Poletto, G. A. Keefe, M. B. Rothwell,
+J. R. Rozen, M. B. Ketchen, and M. Steffen, Universal Quan-
+tum Gate Set Approaching Fault-Tolerant Thresholds with Su-
+perconducting Qubits, Phys. Rev. Lett. 109, 060501 (2012).
+[32] R. Barends et al., Superconducting quantum circuits at the sur-
+face code threshold for fault tolerance, Nature 508, 500 (2014).
+[33] C. Song et al., 10-Qubit Entanglement and Parallel Logic Op-
+erations with a Superconducting Circuit, Phys. Rev. Lett. 119,
+180511 (2017).
+[34] X. L. Zhang, L. Isenhower, A. T. Gill, T. G. Walker, and
+M. Saffman, Deterministic entanglement of two neutral atoms
+via Rydberg blockade, Phys. Rev. A 82, 030306 (2010).
+[35] Private communications by S. Schwartz, M.J. Martin, and M.
+Saffman.
+[36] C. Tuchendler, A. M. Lance, A. Browaeys, Y. R. P. Sortais, and
+P. Grangier, Energy distribution and cooling of a single atom in
+an optical tweezer, Phys. Rev. A 78, 033425 (2008).
+[37] G. Higgins, F. Pokorny, C. Zhang, Q. Bodart, and M. Hennrich,
+Coherent Control of a Single Trapped Rydberg Ion, Phys. Rev.
+Lett. 119, 220501 (2017).
+[38] C. Shen and L.-M. Duan, Correcting detection errors in quan-
+tum state engineering through data processing, New J. Phys.
+14, 053053 (2012).
+[39] D. Barredo, H. Labuhn, S. Ravets, T. Lahaye, A. Browaeys,
+and C. S. Adams, Coherent Excitation Transfer in a Spin Chain
+of Three Rydberg Atoms, Phys. Rev. Lett. 114, 113002 (2015).
+[40] M. Martinez-Dorantes, W. Alt, J. Gallego, S. Ghosh,
+L. Ratschbacher, and D. Meschede, State-dependent fluores-
+cence of neutral atoms in optical potentials, arXiv:1710.07964
+(2017).
+[41] A laser beam resonant on the |F = 2(cid:105)→|F (cid:48) = 3(cid:105) cycling
+transition at 780 nm is shone during 4 µs (in the presence of a
+repumper beam). Atoms in any hyperfine and Zeeman levels of
+5S are ejected with a probability better than 99.5%, while
+1/2
+atoms in |r(cid:105) are not affected. A similar technique was used for
+the detection of Rydberg states on a dark background in [22].
+[42] S. Zhang, F. Robicheaux, and M. Saffman, Magic-wavelength
+optical traps for Rydberg atoms, Phys. Rev. A 84, 043408
+(2011).
+[43] I. I. Ryabtsev, I. I. Beterov, D. B. Tretyakov, V. M. Entin, and
+E. A. Yakshina, Doppler- and recoil-free laser excitation of
+Rydberg states via three-photon transitions, Phys. Rev. A 84,
+053409 (2011).
+[44] A. M. Kaufman, B. J. Lester, and C. A. Regal, Cooling a Single
+Atom in an Optical Tweezer to Its Quantum Ground State, Phys.
+Rev. X 2, 041014 (2012).
+[45] J. D. Thompson, T. G. Tiecke, A. S. Zibrov, V. Vuletic´, and
+M. D. Lukin, Coherence and Raman Sideband Cooling of a Sin-
+gle Atom in an Optical Tweezer, Phys. Rev. Lett. 110, 133001
+(2013).
+[46] M.G. Tarallo, PhD thesis, Universita` degli studi di Pisa, (2009).
+[47] F. Riehle, Frequency standards, basics and applications, Wiley-
+VCH, Weinheim (2004).
+[48] M.J. Martin, PhD thesis, University of Colorado (2013).
+[49] P. Clade´, PhD thesis, Universite´ Paris 6 (2004).

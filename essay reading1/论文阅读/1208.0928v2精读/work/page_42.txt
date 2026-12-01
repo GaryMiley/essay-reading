@@ -1,0 +1,97 @@
+42
+in a general two-qubit state; using the notation |ψaψbi
+where ψa represents the state of qubit a and ψb that of
+qubit b, we can write the data qubit state in the form
+|ψabi = A|ggi + B|gei + C|egi + D|eei, (B1)
+where the coefficients A, B, C and D are complex, and
+we ignore normalization throughout. The state of the full
+circuit is now
+|ψ1i = |gi ⊗ (A|ggi + B|gei + C|egi + D|eei) ⊗ |gi
+= A|ggggi + B|ggegi + C|geggi + D|geegi.
+(B2)
+Step 2: The identity ˆI leaves the state of the measure￾Z qubit unchanged. The measure-X qubit undergoes a
+Hadamard, which takes |gi → |+i = |gi + |ei and |ei →
+|−i = |gi−|ei (again, ignoring normalization). The state
+of the full circuit is now
+|ψ2i = A|ggggi + A|egggi
++ B|ggegi + B|egegi
++ C|geggi + C|eeggi
++ D|geegi + D|eeegi.
+(B3)
+Step 3: The first CNOT transforms the states of a
+control and target qubit |c ti according to |ggi → |ggi,
+|gei → |gei, |egi → |eei, and |eei → |egi. By applying
+the CNOT between the control measure-X qubit and the
+target data qubit a, the 1st to 2nd element, we obtain
+|ψ3i = A|ggggi + A|eeggi
++ B|ggegi + B|eeegi
++ C|geggi + C|egggi
++ D|geegi + D|egegi.
+(B4)
+Step 4: The second CNOT applies the control (the
+measure-X qubit) to the target (data qubit b), the 1st to
+3rd element, yielding
+|ψ4i = A|ggggi + A|eeegi
++ B|ggegi + B|eeggi
++ C|geggi + C|egegi
++ D|geegi + D|egggi.
+(B5)
+Step 5: The third CNOT applies the control (data
+qubit a) to the target (the measure-Z qubit), the 2nd to
+4th elements,
+|ψ5i = A|ggggi + A|eeeei
++ B|ggegi + B|eegei
++ C|gegei + C|egegi
++ D|geeei + D|egggi.
+(B6)
+Step 6: The fourth and last CNOT applies the control
+(data qubit b) to the target (the measure-Z qubit), the
+3rd to 4th elements,
+|ψ6i = A|ggggi + A|eeegi
++ B|ggeei + B|eegei
++ C|gegei + C|egeei
++ D|geegi + D|egggi.
+(B7)
+Step 7: The measure-X qubit undergoes its second
+Hadamard, giving
+|ψ7i = A|+gggi + A|-eegi
++ B|+geei + B|-egei
++ C|+egei + C|-geei
++ D|+eegi + D|-gggi
+= (A + D)|gi ⊗ (|ggi + |eei) ⊗ |gi
++ (A − D)|ei ⊗ (|ggi − |eei) ⊗ |gi
++ (B + C)|gi ⊗ (|gei + |egi) ⊗ |ei
++ (B − C)|ei ⊗ (|gei − |egi) ⊗ |ei.
+(B8)
+Step 8: The terminal Zˆ measurements are performed
+on both the measure-Z and measure-X qubits. Each
+qubit has two possible outcomes, +1 for the |gi state
+and −1 for the |ei state. The four possible outcomes and
+the corresponding projection to the final state of the data
+qubits are
+{MX, MZ} = {+1, +1}; |ψabi = |ggi + |eei,
+{−1, +1}; |ggi − |eei,
+{+1, −1}; |gei + |egi,
+{−1, −1}; |gei − |egi.
+(B9)
+The probabilities to project to each of these states is
+given by the modulus-squared of each corresponding am￾plitude in Eq. (B8).
+Note that the measurement outcomes, and the corre￾sponding states of the two data qubits, are precisely those
+appearing in Table II for the Bell states. Hence, given an
+arbitrary input state, at the end of the circuit we project
+the two data qubits onto one of the four eigenstates of
+Zˆ
+aZˆ
+b and Xˆ
+aXˆ
+b.
+If we take one of the output states in Eq. (B9), and use
+it as an input to the stabilizer circuit, you can easily check
+that the output will precisely reproduce the input, with
+the same measurement outcomes. For example, if we
+have the measurement outcome {MX, MZ} = {−1, −1},
+the data qubits end up in the state |gei−|egi. This is the
+input state in Eq. (B1) with the coefficients A = D = 0
+and B = −C = 1. Looking at Eq. (B8), the amplitude
+coefficients for A + D, A − D, and B + C will all be
+zero, implying the output state will always project to the

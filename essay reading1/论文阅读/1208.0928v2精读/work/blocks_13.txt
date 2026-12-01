@@ -1,0 +1,240 @@
+
+[S0211 p.13 caption]
+FIG. 6. (Color online) Estimated number of physical qubits nq per logical qubit, versus the single-step error rate p, the latter normalized to the threshold error rate pth, plotted for different target logical error rates PL. Notation on the right axis corresponds to the array distance d for a single logical qubit.
+
+[S0212 p.13 body]
+sufficient to perform Shor’s algorithm with a reasonable chance of success.15
+
+[S0213 p.13 body]
+Similar considerations apply when detecting and identifying errors in time as opposed to the spatiallycorrelated errors discussed above. If the measurement
+
+[S0214 p.13 body]
+process gives errors at the rate pM per surface code cycle, the probability of double errors (the same error twice in a row) is p 2 M, and so on. A particular pattern of errors in time will suffer misidentifications following the same scaling as in Eq. (12), so we find that we need roughly the same distance d in time (measured in complete surface code cycles) as we do in space to maintain the minimum logical error rate, assuming the measurement error rate pM is comparable to the physical qubit error rate p.
+
+[S0215 p.13 body]
+More complete calculations of this type can be found in Ref. [45].
+
+[S0216 p.13 heading]
+B. Logical error rate for different error classes
+
+[S0217 p.13 body]
+The logical error rates calculated from simulations such as in Fig. 4 depend on which types of errors are simulated, as well as the number of opportunities there are for each type of error. Errors that occur on the data qubits, primarily data qubit identity (“idle”) operations that are
+
+[S0218 p.13 body]
+replaced by erroneous Xˆ, Yˆ or Zˆ operations, we term “class-0” errors. There are four opportunities per sur15 The target logical error rate of 10−14 − 10−15 is explained in
+
+[S0219 p.13 body]
+Appendix M, and is mostly due to the need to distill a large number of highly purified |ALi states to complete the modular exponentiation in Shor’s algorithm.
+
+[S0220 p.13 body]
+face code cycle for such errors on each data qubit (there are a total of eight surface code cycle steps in Fig. 1, during four of which each data qubit is undergoing a CNOT, leaving four steps in which the data qubit is idle). Errors that occur on the measure qubits, namely initialization, measurement, and Hadamard operations, we term
+
+[S0221 p.13 body]
+“class-1” errors; note that errors occurring during the two measure-Z identity ˆI (idle) steps have no impact, as they are followed by a ground-state initialization of the measure-Z qubit, so these errors cannot propagate. Each measure-X qubit has four opportunities for class-1 errors per surface code cycle, and each measure-Z two opportunities. There is thus an average of three opportunities per surface code cycle for a class-1 error. Finally, errors in the measure qubit-data qubit CNOT operations we term “class-2” errors. There are four steps per cycle during which class-2 errors can occur, corresponding to the four CNOTs for each measure qubit.
+
+[S0222 p.13 body]
+The logical error rate is least sensitive to class-1 errors, is more sensitive to class-0 errors, and is the most
+
+[S0223 p.13 body]
+sensitive to class-2 errors. This is demonstrated by simulations in which we examine the dependence of the logical error rate PL on the error rate from each error class separately, with the error rate from the other error classes set to zero, shown in Fig. 7. It is readily apparent that the different error classes have very different thresholds, with the class-0 errors in Fig. 7a having a per-step threshold of 4.3% and a per-cycle threshold of 15.5% (the per-cycle value is not quite four times the per-step value, as multiple errors can cancel). The class-1 measure-Z qubit errors shown in Fig. 7b have a per-step threshold of 25%, translating to a per-cycle threshold of 50% as there are two opportunities for class-1 measure-Z errors per surface code cycle; the equivalent plot for measure-X qubits has a per-step threshold of 12.5%, and as there are four opportunities for class-1 errors per cycle in the measure-X qubits, the per-cycle threshold is again 50%. The class-2 errors shown in Fig. 7c have a per-step threshold of 1.25% (per-cycle threshold of ∼ 5%). Clearly the sensitivity to class-2 errors is greatest and to class-1 errors the smallest.
+
+[S0224 p.13 body]
+We can find empirical expressions for the scaling of the logical error rates due to each error class:
+
+[S0225 p.13 body]
+Class-0 : PL0 ∼ p0 pth,0
+
+[S0226 p.13 body]
+de with pth,0 ∼= 0.043,
+
+[S0227 p.13 body]
+Class-1 : PL1 ∼ p1 pth,1
+
+[S0228 p.13 body]
+de with pth,1 ∼= 0.12,
+
+[S0229 p.13 body]
+Class-2 : PL2 ∼ p2 pth,2
+
+[S0230 p.13 body]
+de with pth,2 ∼= 0.0125. (13) Here the rates p0, p1 and p2 and their thresholds are per step in the surface code cycle, while the logical error rates are per surface code cycle. The logical error rates display the same dependence on the error dimension de = (d + 1)/2 (in terms of the array distance d) as the expression for the total logical error rate PL given in Eq. (11), but
+
+[S0231 p.14 caption]
+FIG. 7. (Color online) XˆL error rate PL per surface code cycle as a function of the per-step physical error rate p, considering only (a) class-0 (data qubit) errors, (b) class-1 (measure qubit) errors and (c) class-2 (CNOT) errors (see text for full definition). For the class-1 errors in (b), results are for initialization and measurement errors in measure-Z qubits, with two opportunities per surface code cycle, while the equivalent for measure-X qubits includes Hadamard errors, with four opportunities per cycle.
+
+[S0232 p.14 body]
+with different thresholds for each class of error.
+
+[S0233 p.14 body]
+The dependence of the overall logical error rate on the three classes of errors occurring concurrently is shown in Fig. 8, where we display the contours of error rates (p0, p1, p2) that give a total logical error rate PL = 0.02, approximately the value of PL at threshold. This figure shows that class 0 and 2 errors have roughly equal impact on PL, while PL is roughly five times less sensitive to class 1 errors.
+
+[S0234 p.14 caption]
+FIG. 8. (Color online) Contours of the three error class error rates p0, p1 and p2 that combine to give the error threshold, corresponding to the total logical error rate PL = 0.02. Data are from a distance d = 9 numerical simulation, and lines are guides to the eye. The green dot (upper vertical axis) is the class-2 error rate giving PL = 0.02 with no class-0 or class-1 errors.
+
+[S0235 p.14 body]
+Returning to the general error rate discussion, we see that the surface code is able to handle a per-step physical qubit error rate up to the threshold pth = 0.57%, while still preserving the integrity of logical states in the array. This is achieved by identifying the sources of these errors and accounting for them. The error tolerance improves as the array distance d increases; larger values of d give lower logical error rates than do smaller d, as long as the error rate p is smaller than the threshold pth. We see that the array distance d is an important parameter in the implementation. In fact, as we will see, the critical parameter is not the size of the entire 2D array, but instead the size of the logical qubits that are created within the array. We return to this topic in Section XII.
+
+[S0236 p.14 body]
+At the fundamental level, we have physical qubits which are being projectively measured on every surface code cycle, with errors being continuously detected and accounted for in software. Errors that are not erased through the surface code measurement cycle cause changes in the quiescent state |ψi, as indicated by changes in the stabilizer measurements. These errors do not affect the logical state |qLi, as they are restricted to the directly-stabilized part |Qi of |ψi = |Qi|qLi. When however the matching algorithm makes a mistake, a logical error occurs, in which case typically both |Qi and |qLi are affected; however, for sufficiently small p, these errors are very rare, with the directly-stabilized |Qi and the matching algorithm protecting the logical subspace of |qLi from the vast majority of errors.
+
+[S0237 p.14 body]
+When we build on this platform, we can often ignore the details of this error-accounting apparatus, and instead discuss manipulating the physical qubits without worrying about errors. At this level of abstraction, we are
+
+[S0238 p.15 body]
+thus dealing with “software-corrected” physical qubits. In the next few sections, we will be discussing the creation and operation of logical qubits; we will mostly ignore the error accounting for this discussion, to keep things simple, but we will return to this important issue when necessary.
+
+[S0239 p.15 heading]
+VIII. CREATING LOGICAL QUBITS
+
+[S0240 p.15 body]
+We have described one way to create the logical operators XˆL and ZˆL, by building array-crossing chains of Xˆ
+
+[S0241 p.15 body]
+and Zˆ operators. These logical operators commute with all the stabilizers. However, as the chains of operators must cross the entire array, this becomes cumbersome for large arrays, and for arrays with only two X and two Z boundaries, only gives us a single logical qubit no matter how large the array. We can increase the number
+
+[S0242 p.15 body]
+of logical qubits by creating more varied boundaries in the array; for example, using short alternating X and Z boundaries would allow the creation of multiple logical qubits, increasing the amount of information that can be stored. However, since you cannot deform in any nontrivial manner operators connecting sections of boundary of the same type in different locations as you cannot
+
+[S0243 p.15 body]
+move sections of boundary of different types past one another, performing logical CNOTs between these boundary qubits is not possible, so this approach has limited
+
+[S0244 p.15 body]
+utility. A much more powerful approach is to create holes (known as defects in the published literature) inside the boundaries of the array, which can be done by simply turning off one or more of the internal measure-X and measure-Z qubits (“turning off” means that the measure qubit no longer performs the surface code cycle of CNOTs followed by measurement).
+
+[S0245 p.15 body]
+In Fig. 9 we show how this can be done, by turning off a single measure-Z qubit and creating a hole, which we call a “Z-cut hole”. Turning off the measure-Z qubit means that we no longer measure its stabilizer, which creates two additional degrees of freedom in the surface code array. We can manipulate these degrees of freedom in a similar fashion to the way we manipulate the array qubit, by defining logical operators XˆL and ZˆL that anticommute. We will call this logical qubit a “single Z-cut qubit”.
+
+[S0246 p.15 body]
+We have positioned the Z-cut hole near an X boundary of the array. Turning off the Zˆ stabilizer leaves a
+
+[S0247 p.15 body]
+small hole surrounded by measure-X qubits, i.e. this creates an internal X boundary. We define the operator XˆL = Xˆ 1Xˆ 2Xˆ 3, which connects the array’s outer X boundary with the internal X boundary of the hole. As can be seen, this logical operator comprises a chain of operators that are paired across each Zˆ stabilizer, so it commutes with all the Zˆ stabilizers in the array, and trivially commutes with the Xˆ stabilizers as well. We also define ZˆL = Zˆ 3Zˆ 4Zˆ 5Zˆ 6, a set of data qubit Zˆ operators that form a loop around the Z-cut hole; the Zˆ operators are paired across each Xˆ stabilizer, commuting with each
+
+[S0248 p.15 caption]
+FIG. 9. (Color online) A single Z-cut qubit. The array boundary is indicated by a solid black line (top), while the other three sides of the array continue outwards indefinitely. Two logical operators, XˆL = Xˆ1Xˆ2Xˆ3 from the array’s outer X boundary to the internal X boundary of the Z-cut hole, and ZˆL = Zˆ3Zˆ4Zˆ5Zˆ6 surrounding the Z-cut hole, are shown. Note that the operator chains for XˆL and ZˆL have one physical data qubit in common (data qubit 3).
+
+[S0249 p.15 body]
+of these, and trivially with all the Zˆ stabilizers as well. This operator loop is not constrained by a Zˆ stabilizer as it would be without the Z-cut hole, so it can change the quiescent state |ψi in a non-trivial way.
+
+[S0250 p.15 body]
+The XˆL chain and the ZˆL loop share one data qubit, number 3 in Fig. 9. These two operators therefore anticommute:
+
+[S0251 p.15 body]
+XˆLZˆL = (Xˆ 1Xˆ 2Xˆ 3)(Zˆ 3Zˆ 4Zˆ 5Zˆ 6) = Zˆ 4Zˆ 5Zˆ 6(Xˆ 3Zˆ 3)Xˆ 1Xˆ 2 = −Zˆ 4Zˆ 5Zˆ 6(Zˆ 3Xˆ 3)Xˆ 1Xˆ 2 = −ZˆLXˆL.
+
+[S0252 p.15 body]
+(14)
+
+[S0253 p.15 body]
+You can show that Xˆ 2 L = Zˆ2 L = ˆI, and we can define YˆL = ZˆLXˆL. Just as with the 2D array, we have created a set of anti-commuting operators associated with the Z-cut hole that satisfy all the requirements for a logical qubit, so the Z-cut hole is indeed a logical qubit. We note that if the outer perimeter of the array were a single Z boundary, there would be no way to build an appropriate XˆL chain between the Z-cut hole and the array boundary; furthermore, the product of all the Zˆ stabilizers in the array would fix the value of ZˆL, so creating a Z-cut hole in a Z-boundary array would not create any additional degrees of freedom: At least one X boundary is necessary to create a single Z-cut qubit. Note the distance d of this qubit is d = 3, limited by the length of the XˆL chain; it could be increased to d = 4 by moving the hole one stabilizer cell further away from the array boundary, but d cannot be increased above 4 without creating a larger qubit hole (see Section XII). A single Z-cut qubit is called a smooth defect or a dual defect in the published literature.
+
+[S0254 p.16 body]
+An analogous single X-cut qubit can be formed by turning off a measure-X qubit in an array that has at least one Z boundary; a ZˆL operator is then a chain of Zˆ operators from the array Z boundary to the internal Z boundary created by turning off the measure-X qubit, and an XˆL operator is a loop of Xˆ bit-flips surrounding the X-cut hole. You can show that these logical operators satisfy the requisite anti-commutation relations. A single X-cut qubit is called a rough defect or a primal defect in the published literature.
+
+[S0255 p.16 body]
+This concept can be made even more useful by making qubits that do not rely on operator chains that reach one of the array boundaries, simplifying their logical manipulation and greatly increasing the number of qubits that can be stored and manipulated simultaneously. An example of a “double Z-cut qubit,” achieved by turning off two measure-Z qubits in the array, is shown in Fig. 10. Making these two Z-cut holes adds four additional degrees of freedom to the array. We can manipulate each Z-cut hole separately by defining XˆL1 and ZˆL1 for the upper Z-cut hole, and XˆL2 and ZˆL2 for the lower Z-cut hole, in a way completely analogous to the single Z-cut qubit. These four linearly independent operators manipulate all four degrees of freedom, with each logical operator pair (XˆLj ,ZˆLj ) commuting with the other pair but
+
+[S0256 p.16 body]
+anti-commuting with each other.
+
+[S0257 p.16 body]
+We can manipulate the two qubit holes in a correlated fashion by replacing XˆL1 by the product XˆL1XˆL2; this operator product anti-commutes with both ZˆL1 and ZˆL2, and together with XˆL2 provides the same functionality as XˆL1 and XˆL2 (note that we can recover XˆL1 by multiplying the operator product by XˆL2, using Xˆ 2 L2 = ˆIL). Now, we can define a new XˆL operator linking the two qubit holes, shown in Fig. 10; this operator is the product of three data qubit Xˆ operators, and links the internal Xˆ boundary of the upper qubit to the internal Xˆ boundary of the lower qubit. If you examine the figure, you will see that the product XˆLXˆL1XˆL2 is equal to the product of all the stabilizers enclosed by these operators (these stabilizers have black outlines in Fig. 10). Hence, if we multiply XˆL1XˆL2 by all these stabilizers, we generate XˆL, so in fact XˆL is equivalent to XˆL1XˆL2 to within ±1 (the sign is equal to the product of all the enclosed stabilizers). Hence we can replace XˆL1XˆL2 by XˆL.
+
+[S0258 p.16 body]
+We now have the operator set {XˆL, XˆL2,ZˆL1,ZˆL2}, where the logical Xˆ operators commute with one another, as do the logical Zˆ operators, but XˆL anti-commutes with both ZˆL1 and ZˆL2, as these each have one data qubit in common; XˆL2 only anti-commutes with ZˆL2.
+
+[S0259 p.16 body]
+We are only interested in manipulating two of the four degrees of freedom in this double qubit, as using all four degrees of freedom necessitates using operators that connect to potentially distant boundaries. This is not consistent with a 2-D layout of logical qubits as all of those long-range operators will tangle around one another when attempting to perform gates. It is necessary to make each logical qubit local, which means its opera-Z
+
+[S0260 p.16 caption]
+FIG. 10. (Color online) A double Z-cut qubit, formed by turning off two measure-Z qubits. For each Z-cut hole we can define the logical operators XˆL1 and ZˆL1, XˆL2 and ZˆL2, where XˆL1 and XˆL2 reach from the array X boundary on the right to the internal X boundary of each Z-cut hole, and ZˆL1 and ZˆL2 are loops surrounding each Z-cut hole. We can replace XˆL1 (dashed blue line) by the product XˆL1XˆL2, which performs an XˆL bit flip of both qubit holes, and along with XˆL2 provides equivalent functionality to the two separate Xˆ operators. However, the product XˆL1XˆL2 can be multiplied by all the outlined Xˆ stabilizers, which at most give a sign change to the operator, to yield the equivalent operator XˆL (solid blue line) that links the two qubit holes.
+
+[S0261 p.16 body]
+tors must be local, to be able to perform logical gates in parallel. Consequently, we choose to use XˆL along with either ZˆL1 or ZˆL2. If we choose to use ZˆL2 ≡ ZˆL, and use this pair to define YˆL = ZˆLXˆL, we have a complete set {XˆL,ZˆL, YˆL} of logical qubit operators for this double Z-cut qubit. By restricting ourselves to this set of logical operators, we are changing the two qubit holes in a correlated fashion, so that effectively we are manipulating a single two-level logical qubit; we will write the state of this composite logical qubit in the usual way, as e.g. α|gLi + β|eLi. Note that in more advanced work [46], more general defect and logical operator configurations are permitted.
+
+[S0262 p.16 body]
+We can create a double X-cut qubit in a similar way to the double Z-cut qubit, by turning off two measure-X qubits. Both the double Z-cut and double X-cut qubit types are shown in Fig. 11. The logical operators for the double X-cut qubit are defined in an analogous fashion to the double Z-cut qubit: The ZˆL operator is a chain linking the two X-cut holes, and we choose either XˆL = XˆL1 or XˆL = XˆL2, the operator loops that surround one or the other of the X-cut holes. It is easy to show that these logical operators satisfy the necessary anticommutation relations.
+
+[S0263 p.16 body]
+Double Z-cut (double X-cut) qubits are called smooth (rough) qubits or dual (primal) qubits in the literature. As we will almost exclusively discuss double-cut qubits
+
+[S0264 p.17 caption]
+FIG. 11. (Color online) (a) A double Z-cut and (b) a double X-cut qubit, formed in a large array by turning off two measure-Z and two measure-X qubits, respectively; the array is assumed to extend outwards indefinitely. For the double Z-cut qubit the logical operators comprise an XˆL = Xˆ1Xˆ2Xˆ3 chain that links one Z-cut hole’s internal X boundary to the other, and a ZˆL = Zˆ3Zˆ4Zˆ5Zˆ6 loop that encloses the lower Zcut hole. For the X-cut qubit we have the ZˆL = Zˆ1Zˆ2Zˆ3 chain that links the two internal X-cut holes’ Z boundaries and the XˆL = Xˆ3Xˆ4Xˆ5Xˆ6 loop that encloses the lower X-cut hole. The XˆL and ZˆL operator chains share one data qubit, data qubit 3 for both examples, so the operators anti-commute. Note that the loop operators (ZˆL for the Z-cut qubit and XˆL for the X-cut qubit) can surround either of the two holes in the qubit, as discussed in the text.
+
+[S0265 p.17 body]
+from this point forward, we will simply call these Z-cut and X-cut qubits.
+
+[S0266 p.17 body]
+The two different types of logical qubits, Z-cut and Xcut, are needed to perform the topological braid transformation that provides the logical CNOT operation in
+
+[S0267 p.17 body]
+the surface code: Only braids between mixed qubit types give the needed functionality. However, as we discuss below, a topological CNOT can be performed between two Z-cut qubits, by using an X-cut qubit as an intermediary; similarly, a CNOT between two X-cut qubits can be performed using a Z-cut as an intermediary. An arbitrary quantum computation can therefore be completed using mostly one flavor of logical qubit, with the other qubit type only making appearances in a supporting role.
+
+[S0268 p.17 body]
+The logical qubits we have introduced are “small” in that we only turn off a single measure qubit (removing a single stabilizer) in each of the two holes. For the Z-cut qubit shown in Fig. 11, the ZˆL loop consists of four data qubit Zˆ operators, and the XˆL operator chain linking the two qubit holes has three data qubit Xˆ operators. Hence the distance for this qubit is only d = 3, meaning these logical qubits are relatively fault-intolerant. Moving the two holes further apart would increase the distance to d = 4, limited by the length of the ZˆL loop. In Section
+
+[S0269 p.17 body]
+XII we describe how to create and initialize larger distance d logical qubits, which as discussed in Sect. VII are
+
+[S0270 p.17 body]
+significantly more fault-tolerant.
+
+[S0271 p.17 heading]
+IX. SOFTWARE-IMPLEMENTED ZˆL AND XˆL
+
+[S0272 p.17 body]
+We now must inform the reader of a curious aspect of the surface code: The logical operators XˆL and ZˆL that we have spent so much time discussing are not actually implemented in the surface code hardware! These operations are handled entirely by the classical control software, as we shall describe in a moment. These logical gates could be implemented by performing physical bit-flip and phase-flip operations on the data qubits, as the surface code is fairly tolerant to errors in these types of single-qubit gates; however, a hardware-based solution will always have a higher error rate than one implemented in the control software. Instead, whenever a particular quantum algorithm calls for an XˆL or ZˆL operator, the operator is commuted through each subsequent logical operation in the algorithm until a second identical operation is called for, in which case the two cancel (since Xˆ 2
+
+[S0273 p.17 body]
+L = Zˆ2 L = ˆIL), or until a measurement of the logical qubit is performed, in which case the operator is applied to the measurement outcome (hence an XˆL would be applied by reversing the sign of a ZˆL measurement, while it would have no effect on an XˆL measurement, and similarly for a ZˆL operator combined with an XˆL or a ZˆL
+
+[S0274 p.17 body]
+measurement, respectively).
+
+[S0275 p.17 body]
+We demonstrate the concept with an example, accompanied by the warning that this example uses a number
+
+[S0276 p.17 body]
+of results that we have not introduced; the reader may want to return to this example after reading the discussion of the Heisenberg representation of the CNOT in Sect. XIV C. We represent the two-qubit CNOT operation with the two-qubit operator CˆL, which transforms two-qubit operators such as ˆIL⊗ZˆL according to the rules described there (so e.g. CˆL( ˆIL ⊗ ZˆL) = (ZˆL ⊗ ZˆL)CˆL).
+
+[S0277 p.17 body]
+Consider the circuit fragment shown in Fig. 12a, in which a ZˆL operator on logical qubit 1 and the identity ˆIL operator on qubit 2 is followed by a logical Hadamard on qubit 1, a logical CNOT in which qubit 1 is the control and qubit 2 the target, and a second logical Hadamard on qubit 1, with the circuit terminated by XˆL measurements of both logical qubits.
+
+[S0278 p.17 body]
+Rather than actually applying the ZˆL operator to qubit 1, the ZˆL operator is instead commuted through the Hadamard, which transforms ZˆL to XˆL (using HˆLZˆL = XˆLHˆL; see e.g. [2]). This is shown in Fig. 12b. The XˆL on qubit 1 and ˆIL on qubit 2 are then commuted through the CNOT, using CˆL(XˆL ⊗ ˆIL) = (XˆL ⊗ XˆL)CˆL, leaving XˆL on qubit 1 and XˆL on qubit 2 after the CNOT, as shown in Fig. 12c. Commuting the first qubit XˆL through the second Hadamard, this becomes ZˆL on qubit 1 with XˆL on qubit 2 (Fig. 12d). We have now reached the terminal measurements at the end of the circuit. At this
+
+[S0279 p.18 caption]
+FIG. 12. (Color online) Example of how ZˆL and XˆL operators are handled in the control software. Here we commute a ZˆL logical operator (colored blue (light)) on one qubit with an identity IˆL (colored blue (light)) on a second qubit through a sequence of logical operations (colored black), here including two Hadamards and a CNOT, ending with a measurement of each qubit. (a) We start with ZˆL operating on qubit 1 with the IˆL identity on qubit 2. (b) The two operations are commuted one step to the right, with ZˆL transformed by the Hadamard to an XˆL. (c) The two operations are commuted through the CNOT, with XˆL on qubit 1 remaining unchanged while IˆL on the second qubit transforms to XˆL. (d) XˆL on qubit 1 is transformed by the second Hadamard to ZˆL, and finally (e) the ZˆL on qubit 1 changes the sign of the Xˆ measurement from MX = ±1 to −MX = ∓1, while the XˆL on qubit 2 does nothing to that qubit’s Xˆ measurement.
+
+[S0280 p.18 body]
+point the measurements are carried out, and the classical control software, which has calculated the commutations we have stepped through, corrects the measurements as needed using the pending operations: The XˆL measurement of qubit 1, MX = ±1, has its sign reversed by the pending ZˆL on that qubit to −MX = ∓1, while the XˆL measurement of qubit 2 is unaffected by its pending XˆL. The roles of the ZˆL and XˆL operators are ended by these logical measurements.
+
+[S0281 p.18 body]
+In general, single qubit XˆL and ZˆL operators can be commuted through the various one- and two-qubit operations in any topological quantum circuit, without actually performing these logical operations, until they either
+
+[S0282 p.18 body]
+cancel with another identical single-qubit operator or are
+
+[S0283 p.18 body]
+used to correct a measurement as described above.16 We have shown how this works for a simple circuit involving Hadamards and a logical CNOT. We discuss how this is done for the SˆL phase gate and the TˆL gate in Sect. XVI.
+
+[S0284 p.18 heading]
+X. LOGICAL QUBIT INITIALIZATION AND MEASUREMENT
+
+[S0285 p.18 body]
+While we do not actually perform XˆL or ZˆL operations on the logical qubits, we do have to initialize and measure the qubits. In this section we described two methods to initialize logical qubits and two methods to measure the logical state.
+
+[S0286 p.18 heading]
+A. Initialization.
+
+[S0287 p.18 body]
+There are two ways to initialize a logical qubit state, which we will call “easy” and “difficult”. The easy way is to initialize the qubit in an eigenstate of the qubit cut; for an X-cut qubit, easy initialization is in the |+Li or |−Li eigenstates of XˆL, while for a Z-cut qubit, easy initialization is in the |gLi or |eLi eigenstates. The process is illustrated for an X-cut qubit in Fig. 13, starting
+
+[S0288 p.18 body]
+with a 2D array with no cuts, and stepping immediately to one with a double-X cut qubit, achieved by turning off two measure-X qubits to create two X-cut holes. We know the measurement outcomes of these two measure-X qubits just prior turning them off; if we define XˆL as the loop surrounding the upper qubit hole, the initial state of the qubit corresponds to the measurement outcome of the upper measure-X qubit just before it is turned off, i.e. |+Li if Xabcd = +1 and |−Li if Xabcd = −1. If the initial state is not the desired one, we can apply a ZˆL phase-flip to that logical qubit; as discussed above, this phase-flip would be applied “in software”, meaning it would not actually be applied, but would instead be commuted through the quantum circuit until it is canceled by a second operator or the logical qubit is measured.
+
+[S0289 p.18 body]
+The alternative to initializing the X-cut logical qubit in the XˆL basis is to perform a “difficult” initialization in the ZˆL basis, i.e. in either |gLi or |eLi. This can be done using a logical Hadamard after initializing in the XˆL basis. Logical Hadamards are however somewhat complicated (see Section XV), so it is simpler to initialize in the ZˆL basis directly. This is illustrated for an X-cut qubit in Fig. 14. Briefly, starting with a fully stabilized array, a strip of Xˆ stabilizers is turned off, where each end of
+
+[S0290 p.18 body]
+16 There is an important distinction between what are called “Clifford gates” and “non-Clifford gates”; the set of logical gates we are developing here, XˆL, ZˆL, HˆL, SˆL and Sˆ† L , TˆL and Tˆ† L , and the two-qubit logical CNOT, are all Clifford gates except TˆL and Tˆ† L (see Ref. [47]). We discuss how to commute XˆL and ZˆL through the SˆL and TˆL gates in Sect. XVI.

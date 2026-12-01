@@ -1,0 +1,99 @@
+11
+called error chains.
+The surface code can deal with all these errors as long
+as the errors that occur during each surface code cycle
+can be identified (i.e. decoding which specific error(s)
+occurred on which particular qubit(s)).12 Once iden￾tified, these errors can be tracked and the information
+used to correct any subsequent measurement outcomes
+using the classical control software. Edmonds’ minimum￾weight perfect-matching algorithm [43, 44] provides an
+automated method for doing this, and works perfectly
+for sufficiently sparse errors, but begins to fail as the er￾ror density increases, and as the length of the error chains
+increases. Numerical simulations using this type of algo￾rithm can therefore provide estimates of the tolerance of
+the surface code to different types of errors. An example
+of a set of simulations of this kind is shown in Fig. 4.
+The simulations used to generate Fig. 4 include the fol￾lowing types of errors, occurring during the surface code
+cycle shown in Fig. 1:
+1. Attempting to perform a data qubit identity ˆI, but
+instead performing a single qubit operation Xˆ, Yˆ ,
+or Zˆ, each occurring with probability p/3.
+2. Attempting to initialize a qubit to |gi, but instead
+preparing |ei with probability p.
+3. Attempting to perform a measure qubit Hadamard
+operation Hˆ , but performing in addition one of the
+single qubit operations Xˆ, Yˆ , or Zˆ, each with prob￾ability p/3.
+4. Performing a measure qubit Zˆ measurement, but
+reporting the wrong value and projecting to the
+wrong state with probability p.
+5. Attempting to perform a measure qubit-data qubit
+CNOT, but instead performing one of the two-qubit
+operations ˆI⊗Xˆ,
+ˆI⊗Yˆ ,
+ˆI⊗Zˆ, Xˆ ⊗ ˆI, Xˆ ⊗Xˆ, Xˆ ⊗Yˆ ,
+Xˆ ⊗Zˆ, Yˆ ⊗ ˆI, Yˆ ⊗ Xˆ, Yˆ ⊗Yˆ , Yˆ ⊗Zˆ, Zˆ ⊗ ˆI, Zˆ ⊗ Xˆ,
+Zˆ ⊗ Yˆ or Zˆ ⊗ Zˆ, each with probability p/15.13
+The errors occur randomly during the simulation, with
+no correlation between errors. The probability p is per
+step in the surface code cycle (there are eight steps in
+the cycle used for the simulation (Fig. 1), so the overall
+rate per cycle of the surface code is approximately 8p,
+as discussed in more detail in Sect. VII B). Edmonds’
+matching algorithm maps changes detected in the stabi￾lizer outcomes to physical qubit errors; the rate at which
+12 Actually the surface code does not need to completely identify
+errors; it is sufficient that it identifies errors or chains of errors
+that are topologically equivalent to the actual errors, meaning
+any differences can be written as products of stabilizers.
+13 Here we use the two-qubit outer product notation Aˆ ⊗ Bˆ. When
+Aˆ ⊗ Bˆ operates on the two-qubit state |abi, the Aˆ operator acts
+on qubit a’s part of the state, and Bˆ acts on qubit b’s part of the
+state.
+the algorithm makes mistakes, meaning it misidentifies
+the source of a particular error report, is displayed as
+PL, the number of XˆL errors appearing anywhere in the
+array, per surface code cycle.14 This error rate is plotted
+as a function of the per-step error rate p.
+The relation between PL and p depends very strongly
+on a very important number, the array size d, which we
+will also call the distance of the array: d is the minimum
+number of physical qubit bit-flips or phase-flips needed
+to define an XˆL or ZˆL operator. In Fig. 3, for example,
+we need a minimum of five physical operators to define a
+logical operator, so that array has a distance d = 5. At
+distance d = 55, the largest appearing in the simulations
+in Fig. 4, the equivalent array would have 55 data qubits
+along the horizontal and 55 data qubits along the vertical.
+For small p, PL is small, and gets smaller as d increases.
+For large p, PL is larger, and gets larger as d increases.
+The cross-over between these two regimes occurs when p
+crosses a threshold error rate pth: For p < pth, the logical
+error rate falls exponentially with d, while for p > pth,
+PL increases with d. In Fig. 4, which applies to the sta￾bilizer circuits in Fig. 1 simulated with the error sources
+listed above, the threshold rate is pth = 0.57%. We note
+this threshold is smaller than some of those mentioned
+earlier; this is in part because the threshold depends on
+the particular surface-code implementation, but mostly
+because we include more types of errors than were con￾sidered in earlier publications. As we discuss in more
+detail in Sect. VII B, the logical error rate PL responds
+in a strikingly different way to different types of errors.
+For error rates p < pth, the simulations show that the
+logical error rate scales with p according to the power law
+PL ∼ p
+de
+, where we define the error dimension for odd d
+as
+de = (d + 1)/2. (10)
+For even d, we round down, so de = d/2. Using this, the
+error rate PL shown in Fig. 4 can be approximated more
+specifically by the empirical formula
+PL
+∼= 0.03 (p/pth)
+de
+. (11)
+A. Statistical model for the logical error rate
+We can qualitatively understand the scaling in Eq. (11)
+by looking at the types of errors for which the matching
+algorithm fails. Consider Fig. 5a, in which two measure-Z
+qubits are reporting errors, marked by “E”s in the fig￾ure. Two examples of sets of data qubit errors that would
+14 There are of course also ZˆL errors, occurring at about the same
+rate as XˆL errors; here we are interested in identifying the scal￾ing relation between physical qubit error rate and the resulting
+logical error rate, a scaling that is very similar for XˆL errors and
+ZˆL errors, so we only look at the scaling for XˆL errors.

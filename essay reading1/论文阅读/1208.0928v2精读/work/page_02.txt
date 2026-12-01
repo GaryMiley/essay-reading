@@ -1,0 +1,110 @@
+2
+error threshold of 0.75% per operation.
+The literature on surface codes is somewhat opaque.
+Increasingly accessible descriptions have appeared in
+more recent publications [20, 21], including thorough
+analyses of errors and their propagation [21, 22] and the
+ongoing development of efficient classical control software
+[23]. A number of authors are working on improving the
+classical processing associated with the surface code [24–
+28], as well as other two-dimensional topological codes
+[29–32].
+The tolerance of surface codes to errors, with a per￾operation error rate as high as about 1% [22, 23], is far
+less stringent than that of other quantum computational
+approaches. For example, calculations of error tolerances
+of the Steane and Bacon-Shor codes, implemented on
+two-dimensional lattices with nearest-neighbor coupling,
+find per-step thresholds of about 2 × 10−5
+[33, 34], thus
+requiring three orders of magnitude lower error rate than
+the surface code. The error tolerance of the surface code,
+along with a simple two-dimensional physical layout with
+only nearest-neighbor coupling, makes a surface code ar￾chitecture one of the most realistic approaches to building
+a solid-state quantum computer.
+As the reader will discover, the price paid for the high
+error tolerance is that implementations of the surface
+code involve large numbers of physical qubits — as do
+most other approaches to quantum computing [33, 34].
+It takes a minimum of thirteen physical qubits to imple￾ment a single logical qubit. A reasonably fault-tolerant
+logical qubit that can be used effectively in a surface code
+takes of order 103
+to 104 physical qubits.1 The number
+of physical qubits needed to find a number’s prime fac￾tors, using Shor’s algorithm [3], depends on a tradeoff
+between physical size and time of computation. These
+trade-offs are apparent in Table I, where we display the
+approximate number of computational logical qubits, the
+number of sequential Toffoli gates, and the number of to￾tal Toffoli gates needed to factor an N-bit number, for
+different types of factoring circuits.2
+In general, while
+the computational time gets smaller as one moves down
+the table, the spatial extent of the circuit becomes larger,
+as the number of logical qubits (the circuit “footprint”)
+scales with the ratio of the total number of Toffoli gates
+to the number of sequential Toffoli gates.
+We can make a rough estimate of the time and circuit
+size needed to factor a number with N = 2, 000 bits (600
+1 This number depends strongly on the rate that errors occur on
+the physical qubits.
+2 A Toffoli gate is a three-qubit gate, with two controls deter￾mining the result on one target. The Toffoli can be described
+as a “controlled-controlled NOT”: If both controls are “true”,
+the target is flipped, “false”→“true” or “true”→“false”, while
+otherwise the target is unchanged. This reversible gate can be
+implemented in quantum logic using a combination of two-qubit
+controlled-NOTs and single qubit gates, and can be used to con￾struct any arithmetical operation. The Toffoli is needed to im￾plement Shor’s algorithm; see Ref. [1, 2].
+Number of Sequential Total
+computational Toffoli Toffoli References
+logical qubits gates gates
+2N 40N
+3
+40N
+3
+[35–37]
+5N 600N
+2 O(N
+3
+log N) [38]
+2N
+2
+15N log2 N O(N
+3
+log2 N) [39]
+O(N
+3
+) O(log3 N) O(N
+3
+log3 N) [40]
+TABLE I. Trade-off between number of computational log￾ical qubits and number of sequential and total Toffoli gate
+operations for factoring an N-bit number into its primes us￾ing Shor’s algorithm. Each line in the table corresponds to
+a different quantum circuit implementing the algorithm. The
+physical size of a circuit scales with the ratio of the total num￾ber of Toffoli gates to the number of sequential Toffoli gates.
+decimal digits), using a circuit size scaling as in the first
+line of Table I, and making assumptions about the physi￾cal qubit error rates and gate times; more details on this
+estimate are provided in Appendix M.3 This Shor’s algo￾rithm implementation is constructed from ideas in Ref.
+[35–37], and involves a resource-intensive modular expo￾nentiation that requires approximately 40N3 ≈ 3 × 1011
+sequential Toffoli gates. The modular exponentiation
+thus determines the total execution time for the factoring
+algorithm. A highly optimized version of this circuit [41]
+can complete each Toffoli gate in approximately three
+physical qubit measurement cycles. If we assume a phys￾ical qubit measurement time of 100 ns, it will take about
+26.7 hours to complete the exponentiation.
+The spatial extent of the circuit is determined in part
+by the number of computational logical qubits, which for
+this circuit is about 2N = 4,000. A much larger part
+of the surface code is however needed to generate and
+purify the special ancilla |ALi states that are used in
+the Toffoli gates. Each Toffoli gate consumes seven |ALi
+states [37]. In total, the exponentiation circuit therefore
+requires approximately 280N3 ≈ 2.2 × 1012 |ALi states.
+The surface code must be able to generate these states
+at a rate sufficient to keep pace with the exponentiation
+circuit.
+The number of physical qubits needed to define a log￾ical qubit is strongly dependent on the error rate in the
+physical qubits. Error rates just below the threshold re￾quire larger numbers of physical qubits per logical qubit,
+while error rates substantially smaller than the threshold
+allow smaller numbers of physical qubits. Here we as￾sume an error rate approximately one-tenth the threshold
+rate, which implies that we need about 14,500 physical
+qubits per logical qubit to give a sufficiently low logical
+error rate to successfully execute the algorithm.
+We can now estimate the number of physical qubits
+3 We look at this circuit in detail, as it has the smallest footprint,
+albeit with the longest factoring time.

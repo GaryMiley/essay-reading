@@ -1,0 +1,414 @@
+
+[S0806 p.49 body]
+for any unwanted sign changes in these operators, as determined in the usual way by the outcomes of the various
+
+[S0807 p.49 body]
+stabilizer and single data qubit measurements involved in the braid transformation: If there is (is not) a sign change due to the braid transformation of the ZˆL1 operator, the power pZ1 = 1(0), while if there is (is not) a sign change due to the transformation of the ZˆL2 operator, the power pZ2 = 1(0). In either case, the transformed state wavefunction is modified by the byproduct operators Xˆ pZ1 L1 and Xˆ pZ2 L2 to indicate these sign changes.
+
+[S0808 p.49 body]
+Combined with the byproduct operators ZˆL1 and ZˆL2, the final wavefunction |ψ ′′i following a braid is given by (ZˆL1) pX1 (XˆL1) pZ1 (ZˆL2) pX2 (XˆL2) pZ2 |ψ ′′i. (I8)
+
+[S0809 p.49 heading]
+Appendix J: Logical Hadamard process
+
+[S0810 p.49 body]
+The process for performing a logical Hadamard on a single logical qubit is detailed in Figs. 26, 27 and 28. The detailed sequence is as follows: 1. We turn off a ring of Xˆ stabilizers surrounding both Z-cut holes of the logical qubit to be Hadamardtransformed, and also reduce the Zˆ stabilizers on
+
+[S0811 p.49 body]
+either side of the ring from four- to three- and twoterminal measurements, effectively isolating the target qubit in a patch of the 2D array. The unstabilized data qubits in the gap between the two Z boundaries are measured along Zˆ, maintaining the surface code error tracking. This is shown in Fig. 27a. By comparing this figure to Fig. 26, it is apparent that the ring boundary comes very close to the logical qubits outside the ring, and it may seem that the proximity of these logical qubits reduces the array distance d to a small value; however, the internal Z boundary of the moat does not
+
+[S0812 p.49 body]
+allow short undetectable error chains to reach the internal X boundaries of the Z-cut logical qubits outside the ring, so actually the distance d = 7 is preserved. If any qubits exterior to the ring were X-cut qubits, however, these would have to be kept a distance d from the ring. The same applies to the Z-cut qubit inside the ring; it is also protected by the internal Z boundary of the ring. 2. We deform the ZˆL loop by multiplying it by all the Zˆs L stabilizers shown outline in Fig. 27b; this leaves us with the ZˆL chain of operators going from the left to the right boundary of the isolated 2D patch, shown as the horizontal solid line in Fig. 27b. 3. We turn off, or reduce in terminal number, all the Xˆ and Zˆ stabilizers inside the ring, creating a “moat”, leaving those within the dashed box in Fig. 27c; this leaves us with the smaller 2D patch shown in Fig. 27d, eliminating both qubit holes, with ZˆL still crossing from left to right, and XˆL now crossing
+
+[S0813 p.49 body]
+from top to bottom. Note this 2D patch is now just a larger (d = 7) version of the d = 5 array qubit we discussed earlier (Fig. 3); the two X boundaries on top and bottom, and Z boundaries on left and right, make this a logical qubit with two degrees of freedom. The data qubits just beyond the two internal X boundaries of the moat are measured in Xˆ to preserve error tracking with the adjacent three-terminal Xˆ stabilizers still active on the inside boundary of the moat.
+
+[S0814 p.49 body]
+4. We perform the key to this process, executing physical Hadamards on all the data qubits in the patch. As this changes the eigenbases from Zˆ to Xˆ and vice versa, we change the identity of the measure qubits from Xˆ to Zˆ stabilization and vice versa, as shown in Fig. 27e. Also, the XˆL and ZˆL logical operators swap their identities. This step, and the two that follow, are done in between two cycles of the surface code (so the measure-X and measure-Z qubits do not perform any stabilization on the isolated patch during these three steps). 5. The Xˆ and Zˆ stabilizers in the patch are now misaligned with those in the larger 2D array. To correct this, we perform a data qubit-measure qubit
+
+[S0815 p.49 body]
+swap, between each patch data qubit and the measure qubit directly above it.
+
+[S0816 p.49 body]
+6. We perform a second swap, between each measure qubit and the patch data qubit to its left, as
+
+[S0817 p.49 body]
+shown in Fig. 27f. The data qubits now hold the Hadamard-transformed logical state of the patch. The surface code cycle is re-started, with the measure qubits continuing to measure in X and Z as before the physical Hadamard, in alignment with the larger 2D array; the two swaps ensure that the Hadamard-transformed state in the 2D patch is consistent with this stabilization. 7. Most of the Xˆ and Zˆ stabilizers isolating the 2D patch from the 2D array are turned back on, reducing the width of the moat to a ring one data qubit wide, separating the patch from the 2D array, as we had in Fig. 27a. This is done in a way that creates two logical qubit holes in the patch as shown in Fig. 28g, with the two qubit holes positioned so that the XˆL operator chain terminates on the internal X boundaries of the two qubit holes. 8. The ZˆL chain is deformed so it wraps tightly around the right qubit Z-cut hole, as shown in Fig. 28g. This is done by multiplying ZˆL by all the outlined Zˆ stabilizers. 9. The left and right qubit holes are moved in the usual way around the patch, as shown in Fig. 28h partway through the move transformation, and in Fig. 28i, after the open cells have been re-stabilized, closing the move cut. The holes move must be split
+
+[S0818 p.50 body]
+into two steps to avoid reducing the distance d of logical qubit. We wait d surface code cycles to establish all stabilizer values in time.
+
+[S0819 p.50 body]
+10. Each of the two Z-cut holes is moved one cell to return each to its original start point, as shown in Fig. 28j.
+
+[S0820 p.50 body]
+11. The stabilizers isolating the patch from the 2D array are all turned back on, reunifying the patch
+
+[S0821 p.50 body]
+with the array and completing the Hadamard transformation, after waiting d surface code cycles to establish the stabilizer values in time.
+
+[S0822 p.50 heading]
+Appendix K: Short qubits
+
+[S0823 p.50 body]
+Here we outline how to create and inject a state into a short X-cut qubit (the process for a short Z-cut qubit is completely analogous, simply exchanging the roles of X and Z). Figure 31 is in the main text. 1. We start with a completely stabilized section of the 2D array, as in Fig. 31(a). 2. We turn off the two Xˆ stabilizers Xˆ 1Xˆ 2Xˆ 3Xˆ 5 and Xˆ 5Xˆ 7Xˆ 8Xˆ 9, creating a pair of X-cut holes. These holes are separated by just one data qubit, qubit 5; this is the “short qubit”. During the same surface code cycle, we perform measurements of the two Zˆ stabilizers Zˆ s1 = Zˆ 2Zˆ 4Zˆ 5Zˆ 7 and Zˆ s2 = Zˆ 3Zˆ 5Zˆ 6Zˆ 7, and at the same time measure data qubit 5 along Xˆ, yielding the eigenvalue X5. Note that Xˆ 5 anti-commutes with the two Zˆ stabilizers Zˆ s1 and Zˆ s2, so these three measurements cannot result in a simultaneous eigenstate of all three stabilizers. However, the operator formed by the product Zˆ s1Zˆ s2 = Zˆ 2Zˆ 3Zˆ 4Zˆ 6Zˆ 7Zˆ 8 commutes with Zˆ s1, Zˆ s2 and with Xˆ 5, so the simultaneous measurements will select states that are eigenstates of Zˆ s1Zˆ s2 and Xˆ 5. The measurement outcome Zs1Zs2 will be equal to the product of Zs1 and Zs2 from the previous surface code cycle, with X5 = ±1. 3. We have now created a short qubit that we can manipulate. We prepare the qubit, presently in a known eigenstate of Xˆ 5, by applying the appropriate rotation about the Z axis, using RˆZ(θ) (see Eq. 52)) to put the qubit in |gLi + e iθ|eLi; the specific rotation will depend on whether the logical
+
+[S0824 p.50 body]
+qubit was initialized in |+Li (X5 = +1) or |−Li (X5 = −1). If we are interested in injecting the |YLi state, the angle θ = π/2, while for the |ALi state we would use θ = π/4. 4. The surface code stabilization sequence is now restarted, with the two Xˆ stabilizers left idle. The two holes of the qubit can now be separated and enlarged to better protect against errors. The state
+
+[S0825 p.50 body]
+in the qubit can now be purified in a distillation process, prior to its use in an SˆL or TˆL gate.
+
+[S0826 p.50 heading]
+Appendix L: SˆL and TˆL distillation sub-circuits
+
+[S0827 p.50 body]
+In this Appendix, we look explicitly at some of the operations used in the |YLi and |ALi distillation circuits, focussing on the terminal SˆL and Tˆ† L gates respectively, followed the measurement MX, i.e. the last two steps for each ancilla qubit’s distillation in Figs. 32 and 33. The SˆL gate as shown in Fig. 29 is deterministic, but to provide a parallel discussion to the analysis of the |ALi distillation, we instead use the circuit in Fig. 30, replacing the |ALi ancilla state in that circuit with |YLi. Using |YLi, this circuit will execute SˆL, although only about half the time, as using this non-deterministic circuit the output states need to be corrected the other half of the time, just as for the TˆL gate.
+
+[S0828 p.50 body]
+Figure 35 shows the corresponding sub-circuits, along with equivalent circuits that include the conditional measurements. As all states and operations will be logical in this appendix, we will drop the L subscript for compactness.
+
+[S0829 p.50 body]
+We first consider Fig. 35a, which implements the Sˆ gate. For the state going into the M′ X measurement, the CNOT followed by the M′ Z measurement gives |ψ ′ i = Sˆ|ψi for M′ Z = +1, and |ψ ′ i = XˆZˆSˆ|ψi for M′ Z = −1.
+
+[S0830 p.50 body]
+The result of the subsequent M′ X measurement is then given by M′ X = MX[Sˆ|ψi] (for M′ Z = +1), and M′ X = MX[XˆZˆSˆ|ψi] (for M′ Z = −1) = MX[ZˆSˆ|ψi] = −MX[Sˆ|ψi],
+
+[S0831 p.50 body]
+(L1)
+
+[S0832 p.50 body]
+’
+
+[S0833 p.50 body]
+S
+
+[S0834 p.50 body]
+(a) MX
+
+[S0835 p.50 body]
+MX ’ MZ ’
+
+[S0836 p.50 body]
+Y
+
+[S0837 p.50 caption]
+FIG. 35. (Color online) (a) Left panel shows original portion of the |Yˆ i distillation circuit, involving the Sˆ gate followed by measurement MX, whereas right panel shows the expanded Sˆ circuit displaying the logical CNOT and measurements M′ Z and M′ X. (b) Same as (a) but for a portion of the |Ai distillation circuit, involving the Tˆ† gate. A conditional Sˆ gate is applied to the upper qubit if M′ Z = +1.
+
+[S0838 p.51 caption]
+TABLE VI. Table of measurement outcomes for the Sˆ operation and M′ Z and M′ X measurement. For compactness, the state |ψi has been dropped from inside the M′ X measurement brackets. The second row shows the angle θ for the input state |gi+ exp(iθ)|ei after application of Zˆ, Xˆ, or Yˆ errors to the state |Y i.
+
+[S0839 p.51 body]
+using MX[Xˆ|ψi] = MX[|ψi] and MX[Zˆ|ψi] = −MX[|ψi]. Hence when the circuit fails to generate Sˆ and instead generates XˆZˆSˆ, the final measurement acquires a minus sign. This result is summarized in the |Y i column of Table VI. From these equations, it is easy to see that the net result for the desired MX measurement is equal to the product of the two sub-measurements MX[Sˆ|ψi] = M′ XM′ Z . (L2)
+
+[S0840 p.51 body]
+As the goal of distillation is to reduce errors in |Y i, we next consider the effect of errors on the input |Y i ancilla state, and how these affect the output measurement. These errors can be modeled as probabilistic applications of Xˆ, Yˆ , or Zˆ to the |Y i state, which give Zˆ|Y i = |Y ⋆ i = |gi − i|ei, Xˆ|Y i = i|Y ⋆ i and Yˆ |Y i = −i|Y i, where ±i represents an overall phase factor that can be dropped. With a general input state given by |gi + exp(iθ)|ei, the |Y i (|Y ⋆ i) state corresponds to θ = π/2 (θ = −π/2). When we have the erroneous input |Y ⋆ i state, i.e. θ = −π/2, the M′ Z = +1 measurement outcome feeds the state Sˆ† |ψi = ZˆSˆ|ψi to the measurement M′ X, while M′ Z = −1 feeds the state XˆSˆ|ψi to the measurement. Table VI lists the M′ X measurement results for both M′ Z outcomes and all error types, and shows that the measurement result MX is reversed in sign for Zˆ and Xˆ errors, signalling the error in the distillation process. Although Yˆ errors are undetectable (the overall phase factor cannot be measured), the distillation is not affected since this error produces no significant change to the input state Yˆ |Y i = −i|Y i. All errors are thus described by Xˆ or Zˆ operations and are successfully and directly detected by the circuit.
+
+[S0841 p.51 body]
+For the Tˆ† circuit in Fig. 35b, the measurement outcome M′ Z = +1 indicates the circuit produced Tˆ|ψi, which is corrected by applying Sˆ, using the identity SˆTˆ = ZˆTˆ† , the desired result accompanied by a byproduct ZˆL operator. For M′ Z = −1, the circuit produces
+
+[S0842 p.51 body]
+XˆTˆ† |ψi. The result of the M′ X measurement is thus M′ X = MX[SˆTˆ|ψi] (for M′ Z = +1) = MX[ZˆTˆ† |ψi] = −MX[Tˆ† |ψi], and M′ X = MX[XˆTˆ† |ψi] (for M′ Z = −1) = MX[Tˆ† |ψi].
+
+[S0843 p.51 body]
+(L3)
+
+[S0844 p.51 body]
+Hence we find for the Tˆ† circuit MX[Tˆ† |ψi] = −M′ XM′ Z. (L4)
+
+[S0845 p.51 body]
+For a general ancilla state |gi + e iθ|ei, passing the input state |ψi = α|gi + β|ei to the Tˆ† circuit generates two outcomes depending on the M′ Z measurement. For M′
+
+[S0846 p.51 body]
+Z = +1, Sˆ is applied and the result α|gi+βei(θ−π/2)|ei is passed to the M′ X measurement. For the M′ Z = −1 outcome, the conditional Sˆ is not applied, and instead the result β|gi + αeiθ|ei = e iθXˆ(α|gi + βe−iθ|ei) is passed to the M′ X measurement. In the latter case the phase factor and the Xˆ do not affect the measurement, so the M′
+
+[S0847 p.51 body]
+X measurement is performed on α|gi + βe−iθ|ei. For the |Ai ancilla with θ = π/4, the two states sent to the measurement are identical, as per (L3). Errors on the |Ai ancilla however change the angle. For a Zˆ error the ancilla angle changes to θ = −3π/4, for Xˆ it becomes e iπ/4 |A⋆ i, equivalent to θ = −π/4, and for Yˆ the angle is θ = 3π/4.
+
+[S0848 p.51 body]
+The results for the correct |Ai, as well as for Zˆ, Xˆ, and Yˆ errors to the ancilla, are listed in Table VII. To calculate some of these entries, we used the identity Tˆ = SˆTˆ†
+
+[S0849 p.51 body]
+=
+
+[S0850 p.51 body]
+1 + i √ 2
+
+[S0851 p.51 body]
+ˆI + 1 − i √ 2
+
+[S0852 p.51 body]
+Zˆ Tˆ†
+
+[S0853 p.51 body]
+= e iπ/4Tˆ† + e −iπ/4ZˆTˆ† .
+
+[S0854 p.51 body]
+(L5)
+
+[S0855 p.51 body]
+A measurement M′ X of Tˆ|ψi thus yields the same as M′ X on Tˆ† |ψi about half the time (meaning things worked out), while it yields −M′ X the other half of the time (meaning we throw the result away). We see from Table VII that whenever an error in the |Ai state generates the incorrect output, it is signalled by a sign change in the measurement M′ X, so that state would be thrown away.
+
+[S0856 p.51 body]
+When computing the effect of errors on the input state |Ai, simulations of the (error-free) logic circuit show that the Tˆ† circuit with the expected Reed code stabilizer outcomes produces a perfect output when zero, one or two ancilla states have Xˆ, Zˆ or Yˆ errors, but when three or more ancilla states have errors, the output is purified with a probability scaling as the error rate p 3 ; statistical arguments indicate that the error rate should be 35p 3 as above. The rate at which the distillation circuit fails is 1 − 15p.
+
+[S0857 p.52 heading]
+Appendix M: Estimating the time and size of a factoring circuit
+
+[S0858 p.52 body]
+We provide here a few more details on the surface code quantum computer size and execution time that are needed to factor a N = 2000 bit number into its primes.
+
+[S0859 p.52 body]
+We use the general Shor circuit as described in Ref. [35], using the addition circuit described in Ref. [37]. The most resource-intensive part of Shor’s algorithm is the modular exponentiation circuit, which is the backbone of the factoring algorithm; in this implementation, modular exponentiation involves 40N3 sequential Toffoli gates, where each Toffoli gate uses a total of seven TˆL non-Clifford gates, using three in parallel, then one, then three in parallel again. The TˆL gate sequence is essentially incompressible, and is the most resource-intensive part of the modular exponentiation circuit, because each TˆL gate uses up one highly-distilled |ALi ancilla state.
+
+[S0860 p.52 body]
+A highly time-optimized version of the TˆL circuit from Ref. [41] indicates that each TˆL gate can be completed in one measurement time tM, a fraction of the surface code cycle time, so each Toffoli gate requires a time 3tM to complete. The total time for the exponentiation circuit is thus 120N3 tM. With a target measurement time of tM = 100 ns (see Sect. XVII), this implies 26.7 hours to factor a N = 2000 bit number. The remainder of the surface code must be designed to supply this circuit with sufficient resources to allow execution in this time.
+
+[S0861 p.52 body]
+Each of the TˆL gates consumes one ancilla |ALi state, so in total the exponentiation circuit consumes 7 × 40N3 = 280N3 ≈ 2 × 1012 |ALi states. These states must be generated at a rate sufficient to keep pace with the exponentiation circuit, and generated with a logical error rate sufficiently small that the exponentiation circuit makes a negligible number of errors; we would like the rate of errors in the final |ALi states to be much less than PA = (280N3 ) −1 ≈ 4 × 10−13 to ensure good fidelity.
+
+[S0862 p.52 body]
+With a state injection error rate pI = 0.005 (meaning
+
+[S0863 p.52 caption]
+TABLE VII. Table of measurement outcomes for the Tˆ operation and M′ Z and M′ X measurements. Columns show ideal input state |Ai and after application of Zˆ, Xˆ, or Yˆ errors. Entries with ∨ (“or”) yield one entry or the other, so approximately half the time succeed and the other half fail.
+
+[S0864 p.52 body]
+a 0.5% error rate in the |ALi states injected in short qubits), the first stage of distillation will yield |ALi states with an error rate p1 = 35p 3 I ≈ 4 × 10−6 , assuming the distillation circuit is error-free; the second stage will yield states with an error rate p2 = 35p 3 1 ≈ 3 × 10−15. As this error rate is below the target rate PA for errors in the |ALi state, two stages of distillation are sufficient with this injection error rate.
+
+[S0865 p.52 body]
+The distillation circuits are of course not flawless; given a per-surface code step physical qubit error rate of p = 10−3 , we must find the surface code distance d that yields a sufficiently low logical error rate. The second and last stage of distillation for an |ALi state takes 16 logical qubits (15 ancillae plus one logical qubit for the Bell pair) and is executed in 8 × 1.25 × d2 surface code cycles, including the various CNOTs in a compressed format and sufficient distance d2 in time, as we perform this distillation with a surface code distance d2. The prior (first) stage of distillation requires more logical qubits, using 15×16 logical qubits (15 sets of distillation circuits, each with 16 logical qubits), operated with a surface code distance d1 in 10d1 surface code cycles. We want to reduce the distance d in the first stage of distillation over that in the second stage, as this reduces the required surface code footprint; the distance reduction will concomitantly increase the logical error rate over that of the following stage, but these errors will be distilled out.
+
+[S0866 p.52 body]
+For the second and final stage of distillation, an error rate PL2 per surface code cycle with a distance d2 surface code will yield an |ALi error rate of about 16 × 2 × 3 × 1.25d2 × PL2 = 120d2PL2 (16 logical qubits, 2 types of logical qubits, multiplier of 3 kinds of error chains, and 5d2/4 surface code cycles). We need d2 sufficient to keep this error rate below PA. With an error rate p = 10−3 , a distance d2 = 34 code yields PL2 ≈ 3 × 10−19, with 120d2PL ≈ 1 × 10−15 < PA, just below the target error rate. For the first stage of distillation, a logical error rate PL1 with a distance d1 surface code will generate states with an error rate 15×16×2×3×1.25d1 ×PL1 = 1800d1PL1. This rate can be higher than PA as we distill the output, so we actually only need 35(1800d1PL1) 3 < PA. A distance d1 = 17 code will give PL1 ≈ 1 × 10−10 , so |ALi states will be output with an error rate of about 3×10−6 . The following distillation stage will reduce this to 1 × 10−15, again just below the target rate.
+
+[S0867 p.52 body]
+The first stage of distillation occupies the largest footprint in the surface code, since to generate one final purified |ALi state we need 16×15 = 240 logical qubits. In
+
+[S0868 p.52 body]
+a distance d1 = 17 code, a logical qubit takes 2.5×1.25× (2d1) 2 ≈ 3600 physical qubits. Hence the first stage of distillation will take 240×3600 ≈ 8×105 physical qubits, with the distillation taking 10d1 = 170 surface code cycles. The second and final stage uses a d2 = 34 code, so one logical qubit takes 2.5×1.25×(2d2) 2 ≈ 14500 physical qubits. The distillation then takes 16×14500 ≈ 2.4×105 physical qubits and about 340 surface code cycles. The surface code footprint occupied by the first stage can be re-used in the second stages, so in total about 800,000
+
+[S0869 p.53 body]
+physical qubits are required to generate a sufficiently purified |ALi state, which takes about 500 surface code cycles. The surface code footprint used to generate this
+
+[S0870 p.53 body]
+one state is active in a volume comprising a square pyramid in space-time, with a large base for the first stage of distillation, reduced by a factor of about three in the subsequent stage. The total space-time volume of the two
+
+[S0871 p.53 body]
+stages is 170 × 8 × 105 + 340 × 2.4 × 105 ∼ 2.2 × 108 . The space-time volume available when using the full footprint for the full duration is 500 × 8 × 105 ∼ 4 × 108 . The full footprint can thus be used to generate approximately two |ALi states in the same number of surface code cycles, forming what we call the “AA factory”.
+
+[S0872 p.53 body]
+Each surface code cycle involves single physical qubit resets and gates, physical qubit CNOTs, and readout of the measure qubits; as discussed in Sect. XVII, we believe a 200 ns time for this cycle is not unreasonable, limited mostly by the measurement time tM, which we take as 100 ns, but also in part by microwave technology as well as by classical processing speeds. Hence an AA factory can produce two |ALi states every 500 × 200 ns ≈ 100 µs, and can generate 2×109 states in the 26.7 hour factoring time. The 280N3 ≈ 2.2 × 1012 required |ALi states translates to then needing about 1200 AA factories working in parallel, and thus 1200 × 8 × 105 ≈ 109 physical qubits. The remainder of Shor’s algorithm requires about 2N = 4000 logical qubits, which in a d2 = 34 distance surface code takes about 4000 × 14500 ≈ 5.6 × 107
+
+[S0873 p.53 body]
+additional physical qubits, adding a fairly negligible 6% to the AA factory footprint, for a total of about a billion physical qubits.
+
+[S0874 p.53 body]
+Improving the performance of the surface code can reduce these numbers somewhat. Eliminating the first stage of |ALi distillation (so we only did one round of distillation) would require a state injection error rate pI . (PA/35)1/3 ≈ 2 × 10−5 , which is probably not realizable. Improving the physical qubit error rate by a factor of ten, to p = 10−4 , would reduce the distance d at the top level, allowing a d2 = 16 top-level surface code, with PL2 ≈ 3 × 10−19. The first stage of distillation with 240 logical qubits could be run using a d1 = 8 code with PL1 ≈ 3 × 10−15, with an output error rate of ≈ 4 × 10−11. The total footprint for a AA factory would then be 240 × 2.5 × 1.25 × (2d1) 2 ≈ 2 × 105 physical qubits, and would produce |ALi states at twice the rate due to the reduction in the code distance, so only half the number of factories would be needed, for a total of about 120 million physical qubits. The 2N = 4000 computational qubits in a d2 = 16 surface code would take 4000×3200 ≈ 12 million qubits. The overall surface code could thus be implemented with about 130 million physical qubits, albeit with no change in the overall execution time.
+
+[S0875 p.53 reference]
+[1] N. D. Mermin, Quantum Computer Science: An Introduction (Cambridge University Press, 2007).
+
+[S0876 p.53 reference]
+[2] M. A. Nielsen and I. L. Chuang, Quantum Computation and Quantum Information (Cambridge University Press, 2000).
+
+[S0877 p.53 reference]
+[3] P. W. Shor, in Algorithmic Number Theory: First International Symposium ANTS-I (1994) p. 289.
+
+[S0878 p.53 reference]
+[4] L. K. Grover, Phys. Rev. Lett. 79, 325 (1997).
+
+[S0879 p.53 reference]
+[5] L. K. Grover, in Proc. 28th Annual ACM Symposium on the Theory of Computing (STOC) (1996) pp. 212–219.
+
+[S0880 p.53 reference]
+[6] T. D. Ladd, F. Jelezko, R. Laflamme, Y. Nakamura,
+
+[S0881 p.53 heading]
+C. Monroe, and J. L. O’Brien, Nature 464, 45 (2010), arXiv:1009.2267.
+
+[S0882 p.53 reference]
+[7] I. Buluta, S. Ashhab, and F. Nori, Rep. Prog. Phys. 74, 104401 (2011), arXiv:1002.1871.
+
+[S0883 p.53 reference]
+[8] S. B. Bravyi and A. Y. Kitaev, “Quantum codes on a lattice with boundary,” (1998), arXiv:quant-ph/9811052, http://arxiv.org/abs/quant-ph/9811052.
+
+[S0884 p.53 reference]
+[9] E. Dennis, A. Y. Kitaev, A. Landahl, and J. Preskill, J. Math. Phys. 43, 4452 (2002), http://arxiv.org/abs/ quant-ph/0110143.
+
+[S0885 p.53 reference]
+[10] D. Gottesman, Stabilizer Codes and Quantum Error Correction, Ph.D. thesis, Caltech (May 1997), arXiv:quantph/9705052.
+
+[S0886 p.53 reference]
+[11] A. Y. Kitaev, “Quantum communication, computing and measurement,” (Plenum Publishing Corporation, 1997) Chap. Quantum error correction with imperfect gates.
+
+[S0887 p.53 reference]
+[12] A. Y. Kitaev, Russian Math Surveys 52, 1191 (1997).
+
+[S0888 p.53 reference]
+[13] A. Y. Kitaev, “Fault-tolerant quantum computation by anyons,” (1997), arXiv:quant-ph/9707021.
+
+[S0889 p.53 reference]
+[14] A. Y. Kitaev, Annals of Physics 303, 2 (2003), http: //arxiv.org/abs/quant-ph/9707021.
+
+[S0890 p.53 reference]
+[15] M. H. Freedman and D. A. Meyer, Foundations of Computational Mathematics 1, 325 (2001), http://arxiv. org/abs/quant-ph/9810055.
+
+[S0891 p.53 reference]
+[16] C. Wang, J. Harrington, and J. Preskill, Annals of Physics 303, 31 (2003), http://arxiv.org/abs/ quant-ph/0207088.
+
+[S0892 p.53 reference]
+[17] R. Raussendorf, J. Harrington, and K. Goyal, Annals of Physics 321, 2242 (2006), http://arxiv.org/abs/ quant-ph/0510135.
+
+[S0893 p.53 reference]
+[18] R. Raussendorf and J. Harrington, Phys. Rev. Lett. 98, 190504 (2007), http://arxiv.org/abs/quant-ph/ 0610082.
+
+[S0894 p.53 reference]
+[19] R. Raussendorf, J. Harrington, and K. Goyal, New Journal of Physics 9, 199 (2007), http://arxiv.org/abs/ quant-ph/0703143.
+
+[S0895 p.53 reference]
+[20] A. G. Fowler, A. M. Stephens, and P. Groszkowski, Phys. Rev. A 80, 052312 (2009), http://arxiv.org/ abs/0803.0272.
+
+[S0896 p.53 reference]
+[21] A. G. Fowler, D. S. Wang, and L. C. L. Hollenberg, Quant. Info. Comput. 11, 8 (2011), arXiv:quantph/1004.0255.
+
+[S0897 p.53 reference]
+[22] D. S. Wang, A. G. Fowler, and L. C. L. Hollenberg, Phys. Rev. A 83, 020302(R) (2011), arXiv:quant-ph/1009.3686.
+
+[S0898 p.53 reference]
+[23] A. G. Fowler, A. C. Whiteside, and L. C. L. Hollenberg, Phys. Rev. Lett. 108, 180501 (2012), arXiv:1110.5133.
+
+[S0899 p.53 reference]
+[24] G. Duclos-Cianci and D. Poulin, Physical Review Letters 104, 050504 (Feb. 2010), arXiv:quant-ph/0911.0581.
+
+[S0900 p.53 reference]
+[25] G. Duclos-Cianci and D. Poulin, “A renormalization
+
+[S0901 p.54 body]
+group decoding algorithm for topological quantum codes,” (Jun. 2010), arXiv:quant-ph/1006.1362.
+
+[S0902 p.54 reference]
+[26] H. Bombin, R. S. Andrist, M. Ohzeki, H. G. Katzgraber, and M. A. Martin-Delgado, “Strong resilience of topological codes to depolarization,” (Feb. 2012), arXiv:quantph/1202.1852.
+
+[S0903 p.54 reference]
+[27] J. R. Wootton and D. Loss, “High threshold error correction for the surface code,” (Feb. 2012), arXiv:quantph/1202.4316.
+
+[S0904 p.54 reference]
+[28] A. G. Fowler, A. C. Whiteside, A. L. McInnes, and
+
+[S0905 p.54 heading]
+A. Rabbani, “Topological code Autotune,” (Feb. 2012), arXiv:quant-ph/1202.6111.
+
+[S0906 p.54 reference]
+[29] D. S. Wang, A. G. Fowler, C. D. Hill, and L. C. L. Hollenberg, Quant. Info. Comp. 10, 780 (2010), arXiv:0907.1708.
+
+[S0907 p.54 reference]
+[30] H. Bombin, G. Duclos-Cianci, and D. Poulin, “Universal topological phase of 2D stabilizer codes,” (Mar. 2011), arXiv:quant-ph/1103.4606.
+
+[S0908 p.54 reference]
+[31] A. J. Landahl, J. T. Anderson, and P. R. Rice, “Faulttolerant quantum computing with color codes,” (Aug. 2011), arXiv:quant-ph/1108.5738.
+
+[S0909 p.54 reference]
+[32] P. Sarvepalli and R. Raussendorf, “Efficient Decoding of Topological Color Codes,” (Nov. 2011), arXiv:quantph/1111.0831.
+
+[S0910 p.54 reference]
+[33] K. M. Svore, D. P. DiVincenzo, and B. M. Terhal, Quantum Inf. Comput. 7, 297 (2007).
+
+[S0911 p.54 reference]
+[34] F. M. Spedalieri and V. P. Roychowdhury, Quantum Information & Computation 9, 666 (2009).
+
+[S0912 p.54 reference]
+[35] V. Vedral, A. Barenco, and A. Ekert, Phys. Rev. A 54, 147 (Jul 1996), http://link.aps.org/doi/10.1103/ PhysRevA.54.147.
+
+[S0913 p.54 reference]
+[36] S. Beauregard, “Circuit for Shor’s algorithm using 2n+3 qubits,” (May 2002), arXiv:quant-ph/0205095.
+
+[S0914 p.54 reference]
+[37] S. A. Cuccaro, T. G. Draper, S. A. Kutin, and D. P. Moulton, “A new quantum ripply-carry addition circuit,” (2004), arXiv:quant-ph/0410184.
+
+[S0915 p.54 reference]
+[38] C. Zalka, “Fast versions of Shor’s quantum factoring algorithm,” (Jun. 1998), arXiv:quant-ph/9806084.
+
+[S0916 p.54 reference]
+[39] R. Van Meter, K. M. Itoh, and T. D. Ladd, “Architecture-Dependent Execution Time of Shor’s Algorithm,” (Jul. 2005), arXiv:quant-ph/0507023.
+
+[S0917 p.54 reference]
+[40] A. Y. Kitaev, A. H. Shen, and M. N. Vyalyi, Classical and Quantum Computation (American Mathematical Society, Providence, RI, 2002).
+
+[S0918 p.54 reference]
+[41] A. G. Fowler(2012), unpublished.
+
+[S0919 p.54 reference]
+[42] P. W. Shor, Phys. Rev. A 52, 2493 (1995).
+
+[S0920 p.54 reference]
+[43] J. Edmonds, Canad. J. Math. 17, 449 (1965).
+
+[S0921 p.54 reference]
+[44] J. Edmonds, J. Res. Nat. Bur. Standards 69B, 125 (1965).
+
+[S0922 p.54 reference]
+[45] A. G. Fowler, “Analytic asymptotic performance of topological codes,” (2012), arXiv:quant-ph/1208.1334.
+
+[S0923 p.54 reference]
+[46] A. G. Fowler and S. J. Devitt, arXiv:1209.0510(2012).
+
+[S0924 p.54 reference]
+[47] D. Gottesman, “The Heisenberg representation of quantum computers,” (2008), arXiv:quant-ph/9807006.
+
+[S0925 p.54 reference]
+[48] J. J. Sakurai, Modern Quantum Mechanics (Addison Wesley, 1994).
+
+[S0926 p.54 reference]
+[49] A. G. Fowler, “Low-overhead surface code logical H,” (2012), arXiv:quant-ph/1202.2369.
+
+[S0927 p.54 reference]
+[50] A. M. Steane, Proc. R. Soc. Lond. A 452, 2551 (1996), quant-ph/9601029.
+
+[S0928 p.54 reference]
+[51] S. Bravyi and A. Kitaev, Phys. Rev. A 71, 022316 (Feb 2005), http://link.aps.org/doi/10.1103/PhysRevA. 71.022316.
+
+[S0929 p.54 reference]
+[52] I. Bloch, J. Dalibard, and W. Zwerger, Rev. Mod. Phys. 80, 885 (2008).
+
+[S0930 p.54 reference]
+[53] I. Bloch, J. Dalibard, and S. Nascimbene, Nature Physics 8, 267 (2012).
+
+[S0931 p.54 reference]
+[54] D. Leibfried, R. Blatt, C. Monroe, and D. J. Wineland, Rev. Mod. Phys. 75, 281 (2003).
+
+[S0932 p.54 reference]
+[55] R. Blatt and D. Wineland, Nature 453, 1008 (2008).
+
+[S0933 p.54 reference]
+[56] D. Kielpinski, C. R. Monroe, and D. J. Wineland, Nature 417, 709 (2002).
+
+[S0934 p.54 reference]
+[57] M. A. Eriksson, M. Friesen, S. N. Coppersmith, R. Joynt, L. J. Klein, K. Slinker, C. Tahan, P. M. Mooney, J. O. Chu, and S. J. Koester, Quantum Information Processing 3, 133 (2004).
+
+[S0935 p.54 reference]
+[58] Y. Makhlin, G. Sch¨on, and A. Shnirman, Rev. Mod. Phys. 73, 357 (2001).
+
+[S0936 p.54 reference]
+[59] M. H. Devoret and J. M. Martinis, Quantum Inf. Process. 3, 163 (2004).
+
+[S0937 p.54 reference]
+[60] J. Q. You and F. Nori, Physics Today 58, 42 (2005).
+
+[S0938 p.54 reference]
+[61] J. Clarke and F. K. Wilhelm, Nature 453, 1031 (2008).
+
+[S0939 p.54 reference]
+[62] R. J. Schoelkopf and S. M. Girvin, Nature 451, 664 (2008).
+
+[S0940 p.54 reference]
+[63] D. P. DiVincenzo, Phys. Scr. T137, 014020 (2009).
+
+[S0941 p.54 reference]
+[64] H. Paik, D. I. Schuster, L. S. Bishop, G. Kirchmair, G. Catelani, A. P. Sears, B. R. Johnson, M. J. Reagor, L. Frunzio, L. I. Glazman, S. M. Girvin, M. H. Devoret, and R. J. Schoelkopf, Phys. Rev. Lett. 107, 240501 (Dec 2011), http://link.aps.org/doi/10. 1103/PhysRevLett.107.240501.
+
+[S0942 p.54 reference]
+[65] M. Mariantoni, H. Wang, T. Yamamoto, M. Neeley, R. C. Bialczak, Y. Chen, M. Lenander, E. Lucero, A. D. O’Connell, D. Sank, M. Weides, J. Wenner, Y. Yin, J. Zhao, A. N. Korotkov, A. N. Cleland, and J. M. Martinis, Science 334, 61 (2011).
+
+[S0943 p.54 reference]
+[66] R. Raussendorf, D. E. Browne, and H. J. Briegel, Phys. Rev. A 68, 022312 (Aug 2003), http://link.aps.org/ doi/10.1103/PhysRevA.68.022312.

@@ -1,0 +1,134 @@
+19
+code [88]. In this work we study two-dimensional d = 3 color
+codes, as portrayed in Fig. 3a, which only contain weight-4
+stabilizers given by the products of X and Z on the qubits
+of each colored plaquette. This d = 3 color code is identical
+to the 7-qubit Steane code. However, we emphasize that the
+techniques used here directly apply to larger-distance color
+codes [89].
+Although the color codes are similar to surface codes, an
+important difference is that in the color code, the X and Z
+stabilizers lie directly on top of the same qubits (as opposed
+to being on dual lattices with respect to each other), and sim￾ilarly the XL and ZL operators lie on top of each other (as
+opposed to propagating in the orthogonal directions on the
+surface code). In other words, the operators here are sym￾metric and related by a global basis transformation. This
+has important consequences for the allowed transversal gate
+set [41, 90]. In particular, although the surface code techni￾cally has a transversal H which transforms XL ↔ ZL, it re￾quires a physical 90-degree rotation of the code block. While
+such lattice rotations are possible using atom motion tech￾niques, for many circuits it is inconvenient. Conversely, in the
+color code H is transversal: it directly exchanges XL ↔ ZL
+as well as the X and Z stabilizers. This difference is even
+more important for the transversal S gate which is possible
+for the color code. Here, transversal S exchanges XL ↔ YL
+(where YL is given by the product of XL and ZL which lie
+on top of each other) as intended, and the X stabilizer of a
+given plaquette returns back to itself by multiplying the Z
+stabilizer of that same plaquette. (This is in contrast to the
+surface code, which does not have a transversal S, where the
+YL operator is a product of horizontally propagating XL and
+vertically propagating ZL [24].) Since the color code has the
+entire transversal gate set of {H, S, CNOT} and also does
+not require tracking any lattice rotations, it is well-suited to
+exploration of programmable logical Clifford algorithms.
+For fault-tolerant preparation of the d = 3 color code we
+use a modified version of the scheme summarized in Ref. [38],
+where instead of the 8-gate encoding circuit, we use a 9-gate
+encoding circuit that is more conveniently mapped to specific
+atom movements in our system (corresponding to graph state
+preparation similar to Ref. [7]), followed by a transversal
+CNOT with an ancilla logical flag. The logical SPAM
+fidelity is then calculated as the probability of observing
+|0L⟩ after decoding. We note that in Fig. 3 we could also
+have made a 5-qubit GHZ state but made a 4-qubit GHZ
+state for simplicity of performing full tomography. In Fig. 4,
+when Bell state fidelities with feedforward are reported we
+estimate the logical coherences as the average of ⟨XLXL⟩ and
+−⟨YLYL⟩, which we then average with the ZLZL populations
+(not plotted) for calculating the Bell pair fidelity. Finally, we
+note that the feedforward Bell state in Fig. 4e could also be
+performed with a software ZL rotation on either one of the
+two qubits allowing one to correct to the appropriate Bell
+state, but here we do the feedforward S on both qubits to
+test our feedforward capabilities; this technique is directly
+compatible with performing magic state teleportation [24].
+Clifford and non-Clifford gates, and universality. 2D topolog￾ical codes such as the surface and color codes have transver￾sal implementation of Clifford gates (e.g., {H, S, CNOT}).
+This gate set is not universal, i.e. it cannot alone be used
+to realize an arbitrary quantum computation, and requires a
+non-Clifford gate such as {T, CCZ} for achieving universal
+computation. Moreover, circuits composed solely of stabilizer
+states and Clifford gates can be simulated in polynomial time
+due to the Gottesman-Knill theorem [44]. This can be under￾stood as stabilizer tracking: for example, consider a 3-qubit
+system where a stabilizer of the state is X ⊗ I ⊗ I, where
+X stabilizes the |+⟩ state and I is the identity. Applying
+two CZ entangling gates CZ1,2 ⊗ CZ1,3 transforms this sta￾bilizer to X ⊗ Z ⊗ Z, since an X flip before the CZ simply
+changes whether a Z flip will be applied to the other qubits.
+Even though Clifford circuits create superposition and entan￾glement between qubits, the N initial stabilizers of the state
+can simply be tracked as they propagate through the circuit
+(so-called operator spreading [91]), and thereby simulation of
+the circuit can be easily accomplished.
+The effect of non-Clifford gates, however, is significantly
+more complex. For example, passing the stabilizer X ⊗ I ⊗ I
+through a CCZ maps into a superposition of Pauli strings, i.e.
+X ⊗I⊗I → 1/4(X ⊗I⊗I+X ⊗Z⊗I+X ⊗I⊗Z−X ⊗Z⊗Z),
+as an X flip now changes whether a CZ operator will be
+applied on the other qubits, resulting in 4x more operators
+to track after the single CCZ. (The CZ operator matrix is
+simply equal to 1/4 [I⊗I+Z⊗I+I⊗Z−Z⊗Z]). This causes
+not only operator spreading, but also so-called operator
+entanglement [91]. As we apply additional non-Clifford gates,
+the number of operators to track will grow exponentially,
+and eventually will become computationally intractable. E.g.
+state-of-the-art Clifford + T simulators can handle roughly
+16 CCZ gates [49]. This is the basis behind our complex
+sampling circuits, where the 48 CCZs on the 48 logical
+qubits create a high degree of scrambling and magic (defined
+below), rendering Clifford + T simulation impractical.
+[[8,3,2]] circuit implementation
+Here we provide additional detail about our [[8,3,2]] circuit
+implementations. The [[8,3,2]] code blocks are initialized in
+the |−L, +L, −L⟩ state with the circuit in ED Fig. 6, which
+can be understood as preparing two 4-qubit GHZ states (cor￾responding to [[4,2,2]] codes [92]), i.e.
+GHZ1,3,5,7
+Z
+NGHZ2,4,6,8
+X , and subsequently entangling them
+as illustrated in ED Fig. 6a (as well as applying Z gates). In
+our circuit implementations, for system sizes of 3 to 24 logi￾cal qubits both for sampling and two-copy measurements, we
+prepare 8 blocks encoded over 64 physical qubits. For the 48
+logical qubit circuit (128 physical qubits total) we encode 8
+blocks and entangle them, and then drop them into storage;
+then, we pick up 64 new physical qubits from storage, encode
+them into 8 blocks in the entangling zone and entangle them.
+Finally, we bring the original 8 blocks from storage and entan￾gle them with the second group of 8 blocks in the entangling
+zone (ED Fig. 6) (see Supplementary Movie).
+The transversal gate set of the [[8,3,2]] code is enabled
+as follows (see also Refs. [16, 17, 26, 27]). The transversal
+CNOT between blocks immediately follows from the fact that
+the [[8,3,2]] code is a CSS code. In-block CZ gates between
+two logical qubits Li and Lj (CZLi,Lj ) can be realized by
+S, S
+†
+gates on the face corresponding to logical qubit Lk.
+For example, consider applying the pattern of S, S
+†
+gates
+to the top face in Fig. 5, i.e., S1S
+†
+3S
+†
+5S7, which transforms
+XL1 = X1X2X3X4 to X
+′
+L1 = −Y1X2Y3X4, which is equal to
+X
+′
+L1 = XL1ZL2, and the same applies to give X
+′
+L2 = XL2ZL1;
+i.e., a CZ is realized between logical qubits 1 and 2. This pro￾cedure can also be used to understand why the pattern of T,
+T
+†
+realizes a CCZ between the three encoded qubits. CCZ
+gates should map XL3 to XL3 ⊗ CZL1,L2. By applying the
+pattern of T, T
+†
+in Fig. 5a, each X face maps to itself mul-

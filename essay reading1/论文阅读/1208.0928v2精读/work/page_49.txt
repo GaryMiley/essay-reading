@@ -1,0 +1,103 @@
+49
+for any unwanted sign changes in these operators, as de￾termined in the usual way by the outcomes of the various
+stabilizer and single data qubit measurements involved in
+the braid transformation: If there is (is not) a sign change
+due to the braid transformation of the ZˆL1 operator, the
+power pZ1 = 1(0), while if there is (is not) a sign change
+due to the transformation of the ZˆL2 operator, the power
+pZ2 = 1(0). In either case, the transformed state wave￾function is modified by the byproduct operators Xˆ pZ1
+L1
+and Xˆ pZ2
+L2
+to indicate these sign changes.
+Combined with the byproduct operators ZˆL1 and ZˆL2,
+the final wavefunction |ψ
+′′i following a braid is given by
+(ZˆL1)
+pX1
+(XˆL1)
+pZ1
+(ZˆL2)
+pX2
+(XˆL2)
+pZ2
+|ψ
+′′i. (I8)
+Appendix J: Logical Hadamard process
+The process for performing a logical Hadamard on a
+single logical qubit is detailed in Figs. 26, 27 and 28. The
+detailed sequence is as follows:
+1. We turn off a ring of Xˆ stabilizers surrounding both
+Z-cut holes of the logical qubit to be Hadamard￾transformed, and also reduce the Zˆ stabilizers on
+either side of the ring from four- to three- and two￾terminal measurements, effectively isolating the
+target qubit in a patch of the 2D array. The un￾stabilized data qubits in the gap between the two
+Z boundaries are measured along Zˆ, maintaining
+the surface code error tracking. This is shown in
+Fig. 27a. By comparing this figure to Fig. 26, it is
+apparent that the ring boundary comes very close
+to the logical qubits outside the ring, and it may
+seem that the proximity of these logical qubits re￾duces the array distance d to a small value; how￾ever, the internal Z boundary of the moat does not
+allow short undetectable error chains to reach the
+internal X boundaries of the Z-cut logical qubits
+outside the ring, so actually the distance d = 7 is
+preserved. If any qubits exterior to the ring were
+X-cut qubits, however, these would have to be kept
+a distance d from the ring. The same applies to the
+Z-cut qubit inside the ring; it is also protected by
+the internal Z boundary of the ring.
+2. We deform the ZˆL loop by multiplying it by all the
+Zˆs
+L
+stabilizers shown outline in Fig. 27b; this leaves
+us with the ZˆL chain of operators going from the
+left to the right boundary of the isolated 2D patch,
+shown as the horizontal solid line in Fig. 27b.
+3. We turn off, or reduce in terminal number, all the Xˆ
+and Zˆ stabilizers inside the ring, creating a “moat”,
+leaving those within the dashed box in Fig. 27c;
+this leaves us with the smaller 2D patch shown in
+Fig. 27d, eliminating both qubit holes, with ZˆL still
+crossing from left to right, and XˆL now crossing
+from top to bottom. Note this 2D patch is now just
+a larger (d = 7) version of the d = 5 array qubit
+we discussed earlier (Fig. 3); the two X boundaries
+on top and bottom, and Z boundaries on left and
+right, make this a logical qubit with two degrees
+of freedom. The data qubits just beyond the two
+internal X boundaries of the moat are measured
+in Xˆ to preserve error tracking with the adjacent
+three-terminal Xˆ stabilizers still active on the in￾side boundary of the moat.
+4. We perform the key to this process, executing phys￾ical Hadamards on all the data qubits in the patch.
+As this changes the eigenbases from Zˆ to Xˆ and
+vice versa, we change the identity of the measure
+qubits from Xˆ to Zˆ stabilization and vice versa,
+as shown in Fig. 27e. Also, the XˆL and ZˆL logical
+operators swap their identities. This step, and the
+two that follow, are done in between two cycles of
+the surface code (so the measure-X and measure￾Z qubits do not perform any stabilization on the
+isolated patch during these three steps).
+5. The Xˆ and Zˆ stabilizers in the patch are now mis￾aligned with those in the larger 2D array. To cor￾rect this, we perform a data qubit-measure qubit
+swap, between each patch data qubit and the mea￾sure qubit directly above it.
+6. We perform a second swap, between each mea￾sure qubit and the patch data qubit to its left, as
+shown in Fig. 27f. The data qubits now hold the
+Hadamard-transformed logical state of the patch.
+The surface code cycle is re-started, with the mea￾sure qubits continuing to measure in X and Z as
+before the physical Hadamard, in alignment with
+the larger 2D array; the two swaps ensure that
+the Hadamard-transformed state in the 2D patch
+is consistent with this stabilization.
+7. Most of the Xˆ and Zˆ stabilizers isolating the 2D
+patch from the 2D array are turned back on, re￾ducing the width of the moat to a ring one data
+qubit wide, separating the patch from the 2D ar￾ray, as we had in Fig. 27a. This is done in a way
+that creates two logical qubit holes in the patch
+as shown in Fig. 28g, with the two qubit holes posi￾tioned so that the XˆL operator chain terminates on
+the internal X boundaries of the two qubit holes.
+8. The ZˆL chain is deformed so it wraps tightly around
+the right qubit Z-cut hole, as shown in Fig. 28g.
+This is done by multiplying ZˆL by all the outlined
+Zˆ stabilizers.
+9. The left and right qubit holes are moved in the
+usual way around the patch, as shown in Fig. 28h
+partway through the move transformation, and in
+Fig. 28i, after the open cells have been re-stabilized,
+closing the move cut. The holes move must be split

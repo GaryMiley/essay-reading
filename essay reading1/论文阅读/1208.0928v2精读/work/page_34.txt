@@ -1,0 +1,58 @@
+34
+(j)
+(g) (h)
+(i)
+XL
+ZL
+XL
+ZL
+XL
+ZL
+XL
+ZL
+FIG. 28. (Color online) (continued from Fig. 27) (g) In the next surface code cycle, most of the Xˆ and Zˆ stabilizers are turned
+back on, leaving two Z-cut enlarged holes and a ring, one stabilizer cell wide, isolating the 2D patch from the array, as in (a).
+The Z-cut holes are positioned so that the XˆL chain ends on the internal boundary of each hole. The ZˆL chain (dashed red
+line) is multiplied by all the black outline Zˆ stabilizers, leaving a ZˆL loop (solid red line) that encloses the right Z-cut hole. (h)
+In the subsequent surface code cycle, and the first step of returning the Z-cut holes to original locations, the Z-cut holes are
+expanded and ZˆL and XˆL modified accordingly. This move is split in two steps to preserve the distance d during this process;
+the process pauses here for d surface code cycles to establish all values in time. (i) In the second step of returning the Z-cut
+holes to their original locations, the Z-cuts are expanded to encompass the original positions. The stabilizer measurements are
+performed twice. (j) In the final step, the cuts are reduced to their original size, as in Fig. 26. This stabilizer measurement
+pattern is applied three times (see Ref. [49]). Following this, the isolated patch is reconnected by turning on the appropriate
+stabilizers.
+by application of SˆL, with the result having a byprod￾uct ZˆL operator; in other words, SˆLTˆL|ψLi = ZˆLTˆ†
+L
+|ψLi,
+and the ZˆL byproduct operator is handled in software.
+A high-fidelity logical implementation of SˆL and TˆL
+involves special ancilla states. Implementing SˆL relies on
+the |YLi ancilla state
+|YLi =
+1
+√
+2
+(|gLi + i|eLi), (45)
+while implementing TˆL relies on the |ALi ancilla state
+|ALi =
+1
+√
+2
+
+|gLi + e
+iπ/4
+|eLi
+
+. (46)
+The |YLi and |ALi ancilla states are created in a spe￾cial “short qubit,” which can be put in an arbitrary but
+concomitantly imperfect state, a process known as “state
+injection.” Once the state has been injected, the “short
+qubit” is increased to the standard distance d to make
+it less error-prone, and the imperfect logical state of the
+standard-distance qubit is then purified by a high-fidelity
+process known as “distillation”; we discuss these steps
+below. The SˆL and TˆL gates are then implemented with
+circuits using logical CNOTs and Hadamards involving
+these ancilla states, as shown in Fig. 29 and Fig. 30, re￾spectively.
+The SˆL gate implementation shown in Fig. 29 involves
+two logical CNOTs and two logical Hadamard opera-

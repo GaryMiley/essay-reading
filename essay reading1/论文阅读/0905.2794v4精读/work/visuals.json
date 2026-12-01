@@ -1,0 +1,596 @@
+[
+  {
+    "id": "F001",
+    "page": 7,
+    "bbox": [
+      43,
+      83,
+      286,
+      442
+    ],
+    "caption_bbox": [
+      43,
+      452.5,
+      289,
+      505.35148160000006
+    ],
+    "caption": "FIG. 1 (from Ref. (Ste97b)) Energy level structure for the\n43Ca+ investigated by the Oxford ion-trapping group. The\nstructure of this ion is clearly not a 2-level quantum system.\nHence leakage into non-qubit states is an important factor to\nconsider.",
+    "asset": "assets/F001.png"
+  },
+  {
+    "id": "F002",
+    "page": 8,
+    "bbox": [
+      90,
+      351,
+      239,
+      428
+    ],
+    "caption_bbox": [
+      43,
+      435.4,
+      289,
+      479.95265440000003
+    ],
+    "caption": "FIG. 2 Quantum Circuit to prepare the |0⟩L state for the 3-\nqubit code where an arbitrary single qubit state,|ψ⟩ is coupled\nto two freshly initialized ancilla qubits via CNOT gates to\nprepare|ψ⟩L.",
+    "asset": "assets/F002.png"
+  },
+  {
+    "id": "F003",
+    "page": 8,
+    "bbox": [
+      303,
+      80,
+      562,
+      191
+    ],
+    "caption_bbox": [
+      306,
+      201.9,
+      551,
+      296.98765440000005
+    ],
+    "caption": "FIG. 3 Circuit required to encode and correct for a single\nσx-error. We assume that after encoding a single bit-ﬂip oc-\ncurs on one of the three qubits (or no error occurs). Two\ninitialized ancilla are then coupled to the data block which\nonly checks the parity between qubits. These ancilla are then\nmeasured, with the measurement result indicating where (or\nif) an error has occurred, without directly measuring any of\nthe data qubits. Using this syndrome information, the error\ncan be corrected with a classically controlled σx gate.",
+    "asset": "assets/F003.png"
+  },
+  {
+    "id": "F004",
+    "page": 10,
+    "bbox": [
+      324,
+      198,
+      532,
+      413
+    ],
+    "caption_bbox": [
+      306,
+      420.6,
+      551,
+      442.0734816
+    ],
+    "caption": "FIG. 4 Circuit required to encode a single qubit with Shor’s\nnine qubit code.",
+    "asset": "assets/F004.png"
+  },
+  {
+    "id": "F005",
+    "page": 11,
+    "bbox": [
+      90,
+      79,
+      502,
+      346
+    ],
+    "caption_bbox": [
+      43,
+      356.8,
+      551,
+      367.7674816
+    ],
+    "caption": "FIG. 5 Circuit required to perform Z-error correction for the 9-qubit code.",
+    "asset": "assets/F005.png"
+  },
+  {
+    "id": "F006",
+    "page": 13,
+    "bbox": [
+      90,
+      79,
+      502,
+      272
+    ],
+    "caption_bbox": [
+      43,
+      279.4,
+      551,
+      311.25048159999994
+    ],
+    "caption": "FIG. 6 Circuit required to detect errors in the 4-qubit error detection code. If both ancilla measurements return |0⟩, then the\ncode state is error free. If either measurement returns |1⟩, an error has occurred. Unlike the 9-qubit code, the detection of an\nerror does not give suﬃcient information to correct the state.",
+    "asset": "assets/F006.png"
+  },
+  {
+    "id": "F007",
+    "page": 15,
+    "bbox": [
+      48,
+      79,
+      282,
+      179
+    ],
+    "caption_bbox": [
+      43,
+      186.9,
+      289,
+      251.39848160000008
+    ],
+    "caption": "FIG. 7 Quantum Circuit required to project an arbitrary\nstate,|ψ⟩I into a ±1 eigenstate of the Hermitian operator,\nU = U†. The measurement result of the ancilla determines\nwhich eigenstate|ψ⟩I is projected to and since the operator,\nU is Hermitian and unitary can only have the two eigenvalues\n±1.",
+    "asset": "assets/F007.png"
+  },
+  {
+    "id": "F008",
+    "page": 15,
+    "bbox": [
+      310,
+      237,
+      544,
+      399
+    ],
+    "caption_bbox": [
+      306,
+      404.8,
+      551,
+      478.5344815999998
+    ],
+    "caption": "FIG. 8 Quantum circuit to prepare the [[7 , 1, 3]] logical |0⟩\nstate. The input state |0⟩⊗7 is projected into an eigenstate\nof each of the X stabilizers shown in Eq. (50). After each\nancilla measurement the classical results are used to apply\na single qubit Z gate to qubit i = 1 M2 + 2M3 + 4M1 which\nconverts the state from a −1 eigenstates of ( K 1, K2, K3) to\n+1 eigenstates.",
+    "asset": "assets/F008.png"
+  },
+  {
+    "id": "F009",
+    "page": 17,
+    "bbox": [
+      43,
+      78,
+      551,
+      265
+    ],
+    "caption_bbox": [
+      43,
+      269.4,
+      551,
+      290.8254816
+    ],
+    "caption": "FIG. 9 Quantum circuit to to correct for a single X and/or Z error using the [[7 , 1, 3]] code. Each of the six stabilizers are\nmeasured, with the ﬁrst three detecting and correcting for Z errors, while the last three detect and correct for X errors.",
+    "asset": "assets/F009.png"
+  },
+  {
+    "id": "F010",
+    "page": 20,
+    "bbox": [
+      307,
+      195,
+      552,
+      244
+    ],
+    "caption_bbox": [
+      306,
+      249.1,
+      551,
+      280.9444816
+    ],
+    "caption": "FIG. 10 Error propagation due to measurement error. If the\nmeasurement result for qubit one is faulty, we inadvertently\nintroduce an error to the second qubit.",
+    "asset": "assets/F010.png"
+  },
+  {
+    "id": "F011",
+    "page": 21,
+    "bbox": [
+      43,
+      83,
+      550,
+      309
+    ],
+    "caption_bbox": [
+      43,
+      319.0,
+      551,
+      355.4746544
+    ],
+    "caption": "FIG. 11 Illustration explaining the concept of concatenation with the [[7 , 1, 3]] code. 49 physical qubits are ﬁrst encoded into\nseven level-1 logical qubits (seven blocks of seven qubits). These seven logical qubits are then encoded into a level-2 logical\nqubit. This level-2 qubit can correct unto a maximum of 32−12 = 4 errors on the 49 physical qubits forming the encoded block.",
+    "asset": "assets/F011.png"
+  },
+  {
+    "id": "F012",
+    "page": 22,
+    "bbox": [
+      49,
+      78,
+      545,
+      281
+    ],
+    "caption_bbox": [
+      43,
+      289.4,
+      551,
+      321.2394816
+    ],
+    "caption": "FIG. 12 Two circuits to implement the transformation |111⟩| 000⟩→| 111⟩| 111⟩. Subﬁgure a) shows a version where a single\nX error can cascade into four errors while Subﬁgure b) shows an equivalent circuit where the error only propagates to a second\nqubit.",
+    "asset": "assets/F012.png"
+  },
+  {
+    "id": "F013",
+    "page": 25,
+    "bbox": [
+      104,
+      79,
+      489,
+      432
+    ],
+    "caption_bbox": [
+      43,
+      439.5,
+      551,
+      471.3494816
+    ],
+    "caption": "FIG. 13 Bit-wise application of single qubit gates in the [[7 , 1, 3]] code. Logical X, Z H and P gates can trivially be applied\nby using seven single qubit gates, fault-tolerantly. Note that the application of seven P gates results in the logical ¯P† being\napplied and vice-versa.",
+    "asset": "assets/F013.png"
+  },
+  {
+    "id": "F014",
+    "page": 26,
+    "bbox": [
+      49,
+      221,
+      281,
+      395
+    ],
+    "caption_bbox": [
+      43,
+      402.7,
+      289,
+      445.0354816
+    ],
+    "caption": "FIG. 14 Bit-wise application of a CNOT gate between two\nlogical qubits. Since each CNOT only couples correspond-\ning qubits in each block, this operation is inherently fault-\ntolerant.",
+    "asset": "assets/F014.png"
+  },
+  {
+    "id": "F015",
+    "page": 28,
+    "bbox": [
+      43,
+      78,
+      551,
+      443
+    ],
+    "caption_bbox": [
+      43,
+      449.5,
+      551,
+      491.8914816
+    ],
+    "caption": "FIG. 15 Three circuits which measure the stabilizer K 1. Subﬁgure a) represents a generic operator measurement where a\nmulti-qubit controlled gate is available. Subﬁgure b) decomposes this into single- and two-qubit gates, but in a non-fault-\ntolerant manner. Subﬁgure c) introduces four ancilla such that each CNOT is controlled via a separate qubit. This ensures\nfault-tolerance.",
+    "asset": "assets/F015.png"
+  },
+  {
+    "id": "F016",
+    "page": 29,
+    "bbox": [
+      43,
+      78,
+      551,
+      295
+    ],
+    "caption_bbox": [
+      43,
+      301.3,
+      551,
+      333.2124816
+    ],
+    "caption": "FIG. 16 Circuit required to measure the stabilizer K 1, fault-tolerantly. A four qubit GHZ state is used as ancilla with the\nstate requiring veriﬁcation against multiple X errors. After the state has passed veriﬁcation it is coupled to the data block and\na syndrome is extracted.",
+    "asset": "assets/F016.png"
+  },
+  {
+    "id": "F017",
+    "page": 30,
+    "bbox": [
+      157,
+      78,
+      458,
+      694
+    ],
+    "caption_bbox": [
+      43,
+      699.7,
+      551,
+      731.5484816000001
+    ],
+    "caption": "FIG. 17 Circuit required to prepare the [[7 , 1, 3]] logical|0⟩ state fault-tolerantly. Each of the X stabilizers are sequentially\nmeasured using the circuit in Fig. 16. To maintain fault-tolerance, each stabilizer is measured 2-3 times with a majority vote\ntaken.",
+    "asset": "assets/F017.png"
+  },
+  {
+    "id": "F018",
+    "page": 32,
+    "bbox": [
+      62,
+      80,
+      267,
+      371
+    ],
+    "caption_bbox": [
+      43,
+      377.9,
+      289,
+      441.1684816
+    ],
+    "caption": "FIG. 18 Stabilizer structure for the C(3,3) code. Subﬁgure a)\ngives two of the four stabilizers from the groupS. Subﬁgure b)\nillustrates one of the four encoded sets of Pauli operators from\neach subsystem deﬁned with the Gauge group, T . Subﬁgure\nc) gives the two logical operators from the group L which\nenact valid operations on the encoded qubit.",
+    "asset": "assets/F018.png"
+  },
+  {
+    "id": "F019",
+    "page": 33,
+    "bbox": [
+      51,
+      231,
+      268,
+      307
+    ],
+    "caption_bbox": [
+      43,
+      315.6,
+      289,
+      389.3294816
+    ],
+    "caption": "FIG. 19 (From Ref. (AC07)) Circuits for measuring the\ngauge operators and hence performing error correction for\nsubsystem codes. Subﬁgure a) measures, fault-tolerantly, the\noperator Xj,kXj+1,k with only one ancilla. Subﬁgure b) mea-\nsures Zk,j Zk,j+1. The results of these two qubit parity checks\ncan be used to calculate the parity of the higher dimensional\nstabilizer operators of the code.",
+    "asset": "assets/F019.png"
+  },
+  {
+    "id": "F020",
+    "page": 35,
+    "bbox": [
+      43,
+      78,
+      289,
+      312
+    ],
+    "caption_bbox": [
+      43,
+      315.9,
+      289,
+      389.65748160000004
+    ],
+    "caption": "FIG. 20 General structure of the surface code. The edges\nof the lattice correspond to physical qubits. The four qubits\nsurrounding each face (or plaquette) are +1 eigenstates of the\noperators Ap while the four qubits surrounding each vertex\nare +1 eigenstates of the operators Bv. If all eigenstate con-\nditions are met, a unique multi-qubit state is deﬁned as a\n“clean” surface.",
+    "asset": "assets/F020.png"
+  },
+  {
+    "id": "F021",
+    "page": 36,
+    "bbox": [
+      43,
+      78,
+      551,
+      266
+    ],
+    "caption_bbox": [
+      43,
+      270.4,
+      551,
+      323.22348159999996
+    ],
+    "caption": "FIG. 21 The surface code imbeds two self similar lattices that are interlaced, generally referred to as the primal and dual\nlattice. Subﬁgure a) illustrates one lattice where plaquettes are deﬁned with the stabilizers Ap. Subﬁgure b) illustrates the dual\nstructure where plaquettes are now deﬁned by the stabilizer set Bv. The two lattice structures are interlaced and are related\nby shifting along the diagonal by half a lattice cell. Each of these equivalent lattices are independently responsible for X and\nZ error correction.\nX X X X XX\nb) c)a)",
+    "asset": "assets/F021.png"
+  },
+  {
+    "id": "F022",
+    "page": 36,
+    "bbox": [
+      43,
+      331,
+      551,
+      473
+    ],
+    "caption_bbox": [
+      43,
+      479.2,
+      551,
+      511.13248159999995
+    ],
+    "caption": "FIG. 22 Examples of error chains and their eﬀect on the eigenvalues for each plaquette stabilizer. Subﬁgure a). A single X\nerror causes the parity of two adjacent cells to ﬂip. Subﬁgures b) and c). Longer chains of errors only cause the end cells to\nﬂip eigenvalue as each intermediate cell will have two X errors and hence the eigenvalue for the stabilizer will ﬂip twice.",
+    "asset": "assets/F022.png"
+  },
+  {
+    "id": "F023",
+    "page": 37,
+    "bbox": [
+      82,
+      78,
+      277,
+      306
+    ],
+    "caption_bbox": [
+      43,
+      311.6,
+      289,
+      364.37948159999996
+    ],
+    "caption": "FIG. 23 Subﬁgure a). Lattice structure to check the parity\nof a surface plaquette. An additional ancilla qubit is coupled\nto the four neighboring qubits that comprise each plaquette.\nSubﬁgure b). Quantum circuit to check the parity of the Z⊗4\nstabilizer for each surface plaquette.\nX\nX\nX\nX\nX X\nX\nX\nX X",
+    "asset": "assets/F023.png"
+  },
+  {
+    "id": "F024",
+    "page": 37,
+    "bbox": [
+      42,
+      392,
+      289,
+      521
+    ],
+    "caption_bbox": [
+      43,
+      526.8,
+      289,
+      610.9674816
+    ],
+    "caption": "FIG. 24 Example of a chain of errors which do not cause any\neigenvalue changes in the surface. If errors connect bound-\naries to other boundaries, the error correction protocol will\nnot detect them. In the case of a “clean” surface, these error\nchains are invariants of the surface code. When computa-\ntion is considered, qubit information are artiﬁcial boundaries\nwithin the surface. Hence if error chains connect these infor-\nmation qubits to other boundaries, logical errors occur.",
+    "asset": "assets/F024.png"
+  },
+  {
+    "id": "T001",
+    "page": 8,
+    "bbox": [
+      336,
+      412,
+      519,
+      467
+    ],
+    "caption_bbox": [
+      306,
+      476.1,
+      551,
+      549.8394816
+    ],
+    "caption": "TABLE I Final state of the ﬁve qubit system prior to the\nsyndrome measurement for no error or a single X error on\none of the qubits. The last two qubits represent the state\nof the ancilla. Note that each possible error will result in a\nunique measurement result (syndrome) of the ancilla qubits.\nThis allows for a σx correction gate to be applied to the data\nblock which is classically controlled from the syndrome result.",
+    "asset": "assets/T001.png"
+  },
+  {
+    "id": "T002",
+    "page": 9,
+    "bbox": [
+      43,
+      83,
+      286,
+      140
+    ],
+    "caption_bbox": [
+      43,
+      146.1,
+      289,
+      177.98048159999996
+    ],
+    "caption": "TABLE II Ancilla measurements for a single σx error with\nthe 3-qubit code. Each of the four possible results correspond\nto either no error or a bit ﬂip on one of the three qubits.",
+    "asset": "assets/T002.png"
+  },
+  {
+    "id": "T003",
+    "page": 9,
+    "bbox": [
+      43,
+      244,
+      286,
+      301
+    ],
+    "caption_bbox": [
+      43,
+      307.2,
+      289,
+      328.6144816
+    ],
+    "caption": "TABLE III Ambiguity of syndrome results when multiple er-\nrors occur.",
+    "asset": "assets/T003.png"
+  },
+  {
+    "id": "T004",
+    "page": 9,
+    "bbox": [
+      312,
+      298,
+      551,
+      355
+    ],
+    "caption_bbox": [
+      306,
+      363.8,
+      551,
+      385.1504816
+    ],
+    "caption": "TABLE IV Resulting logical state after a round of error cor-\nrection with the 3-qubit code.",
+    "asset": "assets/T004.png"
+  },
+  {
+    "id": "T005",
+    "page": 12,
+    "bbox": [
+      75,
+      318,
+      256,
+      382
+    ],
+    "caption_bbox": [
+      43,
+      390.9,
+      289,
+      422.80648160000004
+    ],
+    "caption": "TABLE V Qubit and ancilla state, just prior to measurement\nfor the 4-qubit error detection code when a single bit-ﬂip has\noccurred on at most one of the four qubits.",
+    "asset": "assets/T005.png"
+  },
+  {
+    "id": "T006",
+    "page": 14,
+    "bbox": [
+      363,
+      266,
+      493,
+      357
+    ],
+    "caption_bbox": [
+      306,
+      362.9,
+      551,
+      394.8064816
+    ],
+    "caption": "TABLE VI The eight stabilizers for the 9-qubit Shor code,\nencoding nine physical qubits into one logical qubit to correct\nfor a single X and/or Z error.",
+    "asset": "assets/T006.png"
+  },
+  {
+    "id": "T007",
+    "page": 14,
+    "bbox": [
+      388,
+      433,
+      466,
+      479
+    ],
+    "caption_bbox": [
+      306,
+      488.2,
+      551,
+      572.4344816
+    ],
+    "caption": "TABLE VII The four stabilizers for the [[5,1,3]] quantum\ncode, encoding ﬁve physical qubits into one logical qubit to\ncorrect for a single X, Y or Z error. Unlike the 7- and 9-\nqubit codes, the [[5,1,3]] code is a non-CSS code, since the\nstabilizer set does not separate into X and Z sectors. Addi-\ntionally, this code can only correct a single error where as the\n7- and 9-qubit codes can correct for a maximum of 2 errors (a\nsingle X and Z error provided they occur on diﬀerent qubits)",
+    "asset": "assets/T007.png"
+  },
+  {
+    "id": "T008",
+    "page": 24,
+    "bbox": [
+      43,
+      82,
+      551,
+      297
+    ],
+    "caption_bbox": [
+      43,
+      306.4,
+      551,
+      338.2804815999998
+    ],
+    "caption": "TABLE VIII Various threshold estimates, associated geometric constraints and architectural considerations when performing\nthe calculation. We have ordered the table with respect to the level of architectural detail that has been developed compatible\nwith the threshold result. Note that this is not an exhaustive list.",
+    "asset": "assets/T008.png"
+  },
+  {
+    "id": "T009",
+    "page": 26,
+    "bbox": [
+      95,
+      79,
+      499,
+      161
+    ],
+    "caption_bbox": [
+      43,
+      170.0,
+      551,
+      201.91948160000004
+    ],
+    "caption": "TABLE IX Transformations of the [[7 , 1, 3]] stabilizer generators under the gate operation U =CNOT⊗7, whereG→ U†GU.\nNote that the transformation does not take any stabilizer outside the group generated by K i⊗ K j (i, j)∈ [1, .., 6], therefore\nU =CNOT⊗7 represents a valid operation on the codespace.\n7\n7",
+    "asset": "assets/T009.png"
+  }
+]

@@ -1,0 +1,106 @@
+13
+in AOD tweezers, and then transferring atoms between AOD
+and SLM tweezers as appropriate. We perform gates on pairs
+of atoms in both AOD-AOD traps and AOD-SLM traps, with
+no observed difference for gate performance as measured by
+randomized benchmarking [8].
+We find that free-space shuttling of atoms (i.e., no trans￾fers) in AOD tweezers comes essentially with no fidelity cost
+(other than time overhead), consistent with our prior work [7].
+Two additional improvements here are the use of a photodi￾ode to calibrate and homogenize the 2D deflection efficiency of
+our 2D AODs to percent-level homogeneity across our used re￾gion, and engineering atomic trajectories and echo sequences
+to cancel out residual path-dependent inhomogeneities. For
+example, we move an atom 100 µm away to realize a dis￾tant entangling gate, and then before returning the atom, we
+perform a Raman π pulse, so that differential light shifts ac￾cumulated during the return trip cancel with the first trip.
+Motion is realized with a cubic profile as in Ref. [7], the char￾acteristic free-space movement time between gates is roughly
+200 µs, and acoustic lensing effects from the AOD are esti￾mated to be negligible. We pulse the 1013 laser off during
+motion to remove loss effects from the large light shifts. Note
+that the 1013-induced differential light shift on the hyperfine
+qubit is only kHz-scale but we still ensure its effects are prop￾erly echoed out.
+Transferring atoms between tweezers [9] presents addi￾tional challenges. We measure the infidelity of each transfer,
+encompassing both dephasing and loss, to be ≲ 0.1%. To
+achieve this performance, in our transfer from SLM to AOD,
+we ramp up the AOD tones’ intensity (with quadratic inten￾sity profile when possible) corresponding to the appropriate
+sites over a time of 100-200 µs to a trap depth ∼2x larger
+than the SLM trap depth, and then move the AOD trap
+1 − 2 µm away over a time of 50-100 µs. These time scales
+can likely be shortened considerably while suppressing errors
+using optimal control techniques. During subsequent motion
+we leave the AOD trap depth at this 2x value. To transfer an
+atom AOD to SLM we perform the reversed process. During
+these transfer processes, the differential light shifts on the
+transferred atoms are dynamically changing, and can result
+in large unechoed phase shifts. As such, whenever possible
+we engineer circuits such that pairs of transfers will echo
+with appropriately chosen π pulses. When echoing pairs
+of transfers is not possible, we perform 1 cycle of XY4 or
+XY8 dynamical decoupling during the transfer. Finally, we
+note that low-loss transfer is highly sensitive to alignment
+of the AOD and SLM grid. We fix small optical distortions
+between the AOD and SLM tweezer grids by fine adjustment
+of individual SLM grid tweezers, which can be arbitrarily
+positioned, to overlap with the AOD traps as seen on an
+image plane reference camera. It is important to adjust the
+SLM and not the AOD, as small adjustments of individual
+AOD tones deviating from a frequency comb causes beating
+and atom loss.
+Dynamical decoupling and local gates. In our circuit design,
+we engineer our echo sequences in order to cancel out as as
+many deleterious aspects as possible. We ensure that in our
+dynamical decoupling we have an odd number of π pulses
+between CZ gates (whenever possible), as this echoes out
+both systematic and spurious contributions to the single-qubit
+phase [7, 8]. We apply appropriate X(π) and Z(π) rotations
+between local addressing with the local Raman to cancel out
+errors induced by the global π/2 pulses, as well as between
+pulses of the 420-nm laser (when used for entangling zone
+single-qubit rotations [7]) to echo out small crosstalk experi￾enced in the storage zone by the tail of the 420-nm beam. For
+our global decoupling pulses we use both BB1 pulses [66] and
+“SCROFULOUS” pulses [67]. To benchmark and optimize
+coherence during our complex circuits, we perform a Ramsey
+fringe measurement encompassing the entire movement and
+single-qubit gate sequence and optimize the observed con￾trast [7]. When performing properly, our total single-qubit
+error is consistent with SPAM [8], an effective coherence time
+of 1-2 s, and the Raman scattering error of all the Raman
+pulses [7, 62]. We note that these measured coherence time
+include the movement within and between zones; although we
+use fewer pulses (typically 1 per movement) than the XY16-
+128 sequence used to benchmark 1.5s coherence in Ref. [7],
+the coherence times here are naturally longer due to further￾detuned tweezers used (852 nm rather than 830 nm.
+Local single-qubit gates [34, 68] with the Raman AOD are
+realized in arbitrary positions in space on both AOD and SLM
+atoms. Targeted logical qubit blocks are addressed by a grid
+illumination of the logical block. Arbitrary patterns of rota￾tions on the qubit grid (e.g., during color code preparation)
+are realized with row-by-row serializing, with the targeted x
+coordinates in each row simultaneously illuminated. The du￾ration of each row is 5-8 µs (i.e., several 10s of µs for an
+arbitrary pattern of rotations), which can be sped up con￾siderably as discussed in the next section. For simplicity we
+carefully calibrate rotations on 80-160 specific sites across the
+array, but also perform rotations in arbitrary spots utilizing
+the nearest calibrated values.
+With the local single-qubit gates and entangling zone two￾qubit gates calibrated, the entire circuit is simply defined by
+the appropriate trapping SLM phase profile, and waveforms
+for our several AWG channels and TTL pulse generator.
+These several channels then program complex, varied circuits
+on hundreds of physical qubits. Animations of all of our
+programmed circuits are attached as Supplementary Movies.
+Programmable single-qubit gates
+To enable individual single-qubit gates, we use the same Ra￾man laser system as our global rotation scheme and illuminate
+only chosen atoms using a pair of crossed AODs. The focused
+beam waist in the plane of the atoms is 1.9 µm, which is large
+enough to be robust to fluctuations in atomic positions, and
+small enough to prevent cross-talk to neighboring atoms sep￾arated by ≳ 6 µm. For Raman excitation, polarization needs
+to be carefully considered. Unlike the global path, the lo￾cal beam propagation direction is perpendicular to the atom
+quantization axis (set by the external magnetic field). There￾fore the fictitious magnetic field B⃗ fict responsible for driving
+the transitions, as described in Ref. [62], preferentially drives
+σ
+± hyperfine transitions rather than the desired π clock tran￾sition [69]. There exist two possible approaches to single-qubit
+gates, as illustrated in ED Fig. 2a. First, off-resonant σ
+±
+dressing generates differential light shifts between qubit states
+enabling fast local Z(θ) gates. Global π/2 rotations convert
+these to local X(θ) gates. Second, one can directly apply local
+X(θ) gates with direct π transitions by slightly rotating the
+quantization axis towards the local beam direction; this could
+be achieved with an external field but, conveniently, B⃗ fict has
+a DC component that naturally rotates the axis. Note that,
+if the local beam is quickly turned on, this same fictitious DC
+field causes leakage out of the mF = 0 subspace, therefore

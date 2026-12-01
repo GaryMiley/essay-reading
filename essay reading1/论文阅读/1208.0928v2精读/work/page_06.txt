@@ -1,0 +1,265 @@
+6
+a
+b c
+d
+(c) H H
+(b)
+(a)
+- +
+- +
+g
+repeat
+1
+g
+6 7 8
++1: [Z+
+1: [Z-
++1: [X+
+1: [X￾repeat
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+a
+b
+d
+c
+a
+b
+c
+d
+2 3 4 5
+I I
+a
+b
+c
+d
+X
+FIG. 1. (Color online)(a) A two-dimensional array imple￾mentation of the surface code. Data qubits are open circles
+(◦), measurement qubits are filled circles (•), with measure-Z
+qubits colored green (dark) and measure-X qubits colored or￾ange (light). Away from the boundaries, each data qubit con￾tacts four measure qubits, and each measure qubit contacts
+four data qubits; the measure qubits perform four-terminal
+measurements. On the boundaries, the measure qubits con￾tact only three data qubits and perform three-terminal mea￾surements, and the data qubits contact either two or three
+measure qubits. The solid line surrounding the array indi￾cates the array boundary. (b) Geometric sequence of opera￾tions (left), and quantum circuit (right) for one surface code
+cycle for a measure-Z qubit, which stabilizes ZˆaZˆbZˆcZˆd. (c)
+Geometry and quantum circuit for a measure-X qubit, which
+stabilizes XˆaXˆbXˆcXˆd. The two identity Iˆ operators for the
+measure-Z process, which are performed by simply waiting,
+ensure that the timing on the measure-X qubit matches that
+of the measure-Z qubit, the former undergoing two Hadamard
+Hˆ operations. The identity operators come at the beginning
+and end of the sequence, reducing the impact of any errors
+during these steps.
+abcd followed by each of the measure qubits is quite par￾ticular, and cannot be easily modified while preserving
+the stabilizer property (see Appendix B).
+Stabilizer codes have the remarkable property that
+they do not operate from the system ground state, but
+instead from the state |ψi that results from the concur￾rent measurement of all the stabilizers; we call this the
+quiescent state. The quiescent state |ψi is randomly se￾lected by completing one full surface code cycle, which is
+the sequence shown in Fig. 1b and c, starting for exam￾Eigenvalue ZˆaZˆbZˆcZˆd XˆaXˆbXˆcXˆd
++1 |ggggi | + + + +i
+|ggeei | + + − −i
+|geegi | + − − +i
+|eeggi | − − + +i
+|eggei | − + + −i
+|gegei | + − + −i
+|egegi | − + − +i
+|eeeei | − − − −i
+−1 |gggei | + + + −i
+|ggegi | + + − +i
+|geggi | + − + +i
+|egggi | − + + +i
+|geeei | + − − −i
+|egeei | − + − −i
+|eegei | − − + −i
+|eeegi | − − − +i
+TABLE III. Eigenstates for the four-qubit stabilizers
+ZˆaZˆbZˆcZˆd and XˆaXˆbXˆcXˆd.
+ple with all data and measurement qubits in their ground
+states |gi.
+Once selected, in the absence of errors, the same state
+|ψi will be maintained by each subsequent cycle of the
+sequence, with each measure qubit yielding a measure￾ment outcome Xabcd or Zabcd equal to that of the previ￾ous cycle. This occurs because all Xˆ and Zˆ stabilizers
+commute with one another. This is trivial for stabilizers
+that do not have any qubits in common, as Xˆ and Zˆ op￾erators on different qubits always commute. Stabilizers
+that have qubits in common will always share two such
+qubits, so every Xˆ stabilizer shares two data qubits with
+each neighboring Zˆ stabilizer and vice versa.9 Hence we
+have, for an Xˆ and Zˆ stabilizer that measure data qubits
+a and b in common,
+[Xˆ
+aXˆ
+bXˆ
+cXˆ
+d , Zˆ
+aZˆ
+bZˆ
+eZˆ
+f ]
+= (Xˆ
+aZˆ
+a)(Xˆ
+bZˆ
+b)Xˆ
+cXˆ
+dZˆ
+eZˆ
+f
+− (Zˆ
+aXˆ
+a)(Zˆ
+bXˆ
+b)Xˆ
+cXˆ
+dZˆ
+eZˆ
+f
+= 0,
+(3)
+as we get a minus sign from commuting Xˆ
+a through Zˆ
+a
+as well as one from commuting Xˆ
+b through Zˆ
+b. Note the
+similarity of this four-qubit stabilizer commutator with
+the two-qubit stabilizer example in Eq. (2).
+There are an enormous number of quiescent states that
+can be selected by the stabilizer measurements: If there
+are N measure qubits in the array, there are 2N measure￾ment outcomes. The measurements at the end of each
+surface code cycle randomly project the data qubits onto
+one of these quiescent states. For the array in Fig. 1, with
+9 Note this is true both for qubits in the interior of the array as
+well as for qubits on the array boundaries.

@@ -1,0 +1,106 @@
+10
+versal quantum gate operations. Nature 605, 675–680
+(2022).
+[42] Eastin, B. & Knill, E. Restrictions on transversal en￾coded quantum gate sets. Physical Review Letters 102,
+110502 (2009).
+[43] Brown, B. J. A fault-tolerant non-clifford gate for the
+surface code in two dimensions. Science Advances 6
+(2020).
+[44] Aaronson, S. & Gottesman, D. Improved simulation of
+stabilizer circuits. Physical Review A 70, 052328 (2004).
+[45] Mezher, R., Ghalbouni, J., Dgheim, J. & Markham, D.
+Fault-tolerant quantum speedup from constant depth
+quantum circuits. Physical Review Research 2, 033444
+(2020). arXiv:2005.11539.
+[46] Paletta, L., Leverrier, A., Sarlette, A., Mirrahimi, M.
+& Vuillot, C. Robust sparse IQP sampling in constant
+depth (2023). arXiv:2307.10729v1.
+[47] Wu, Y. et al. Strong Quantum Computational Ad￾vantage Using a Superconducting Quantum Processor.
+Physical Review Letters 127, 180501 (2021).
+[48] Bravyi, S., Englbrecht, M., K¨onig, R. & Peard, N. Cor￾recting coherent errors with surface codes. npj Quantum
+Information 4, 55 (2018).
+[49] Bravyi, S. et al. Simulation of quantum circuits by low￾rank stabilizer decompositions. Quantum 3, 181 (2019).
+[50] Sekino, Y. & Susskind, L. Fast scramblers. Journal of
+High Energy Physics 2008 (2008).
+[51] Hangleiter, D. & Gullans, M. J. Bell sampling from
+quantum circuits (2023). arXiv:2306.00083v2.
+[52] Haug, T. & Kim, M. S. Scalable Measures of Magic
+Resource for Quantum Computers. PRX Quantum 4,
+010301 (2023).
+[53] Kim, Y. et al. Evidence for the utility of quantum
+computing before fault tolerance. Nature 618, 500–505
+(2023).
+[54] Bravyi, S. et al. High-threshold and low-overhead fault￾tolerant quantum memory (2023). arXiv:2308.07915v1.
+[55] Xu, Q. et al. Constant-Overhead Fault-Tolerant Quan￾tum Computation with Reconfigurable Atom Arrays
+arXiv:2308.08648v1.
+[56] Wu, Y., Kolkowitz, S., Puri, S. & Thompson, J. D. Era￾sure conversion for fault-tolerant quantum computing in
+alkaline earth Rydberg atom arrays. Nature Communi￾cations 13, 1–7 (2022). arXiv:2201.03540.
+[57] Dordevi´c, T. et al. Entanglement transport and a
+nanophotonic interface for atoms in optical tweezers.
+Science 373, 1511–1514 (2021).
+[58] Tao, R., Ammenwerth, M., Gyger, F., Bloch, I. & Zei￾her, J. High-fidelity detection of large-scale atom arrays
+in an optical lattice (2023). arXiv:2309.04717v2.
+[59] Xu, W. et al. Fast Preparation and Detection of a Ry￾dberg Qubit Using Atomic Ensembles. Physical Review
+Letters 127, 050501 (2021).
+[60] Litinski, D. & Nickerson, N. Active volume: An
+architecture for efficient fault-tolerant quantum com￾puters with limited non-local connections (2022).
+arXiv:2211.15465v1.
+[61] Barredo, D., De L´es´eleuc, S., Lienhard, V., Lahaye, T.
+& Browaeys, A. An atom-by-atom assembler of defect￾free arbitrary two-dimensional atomic arrays. Science
+354, 1021–1023 (2016).
+[62] Levine, H. et al. Dispersive optics for scalable Raman
+driving of hyperfine qubits. Physical Review A 105,
+032618 (2022).
+[63] Jandura, S. & Pupillo, G. Time-Optimal Two- And
+Three-Qubit Gates for Rydberg Atoms. Quantum 6,
+712 (2022).
+[64] Levine, H. et al. Parallel Implementation of High￾Fidelity Multiqubit Gates with Neutral Atoms. Physical
+Review Letters 123, 170503 (2019).
+[65] Tan, D. B., Bluvstein, D., Lukin, M. D. & Cong,
+J. Compiling Quantum Circuits for Dynamically
+Field-Programmable Neutral Atoms Array Processors
+arXiv:2306.03487v3.
+[66] Wimperis, S. Broadband, Narrowband, and Passband
+Composite Pulses for Use in Advanced NMR Experi￾ments. Journal of Magnetic Resonance, Series A 109,
+221–231 (1994).
+[67] Cummins, H. K., Llewellyn, G. & Jones, J. A. Tackling
+systematic errors in quantum logic gates with composite
+rotations. Physical Review A 67, 042308 (2003).
+[68] Barnes, K. et al. Assembly and coherent control of a
+register of nuclear spin qubits. Nature Communications
+13, 2779 (2022).
+[69] Le Kien, F., Schneeweiss, P. & Rauschenbeutel, A. Dy￾namical polarizability of atoms in arbitrary light fields:
+General theory and application to cesium. European
+Physical Journal D 67, 92 (2013).
+[70] Hutzler, N. R., Liu, L. R., Yu, Y. & Ni, K. K. Eliminat￾ing light shifts for single atom trapping. New Journal
+of Physics 19, 023007 (2017).
+[71] Shea, M. E., Baker, P. M., Joseph, J. A., Kim, J. &
+Gauthier, D. J. Submillisecond, nondestructive, time￾resolved quantum-state readout of a single, trapped neu￾tral atom. Physical Review A 102, 053101 (2020).
+[72] Gidney, C. Stim: a fast stabilizer circuit simulator.
+Quantum 5, 497 (2021).
+[73] Higgott, O., Bohdanowicz, T. C., Kubica, A., Flammia,
+S. T. & Campbell, E. T. Improved Decoding of Circuit
+Noise and Fragile Boundaries of Tailored Surface Codes.
+Physical Review X 13, 031007 (2023).
+[74] Gottesman, D. Opportunities and Challenges
+in Fault-Tolerant Quantum Computation (2022).
+arXiv:2210.15844.
+[75] Delfosse, N. & Paetznick, A. Spacetime codes of Clifford
+circuits (2023). arXiv:2304.05943v2.
+[76] Steane, A. M. Active stabilization, quantum compu￾tation, and quantum state synthesis. Physical Review
+Letters 78, 2252 (1997).
+[77] McEwen, M., Bacon, D. & Gidney, C. Relaxing Hard￾ware Requirements for Surface Code Circuits using
+Time-dynamics (2023). arXiv:2302.02192.
+[78] Gurobi Optimization, L. Gurobi Optimizer Reference
+Manual (2023).
+[79] Landahl, A. J., Anderson, J. T. & Rice, P. R. Fault￾tolerant quantum computing with color codes (2011).
+arXiv:1108.5738v1.
+[80] Cain, M. et al. Correlated decoding of logical qubit al￾gorithms with transversal gates, in preparation (2023).
+[81] Monz, T. et al. 14-qubit entanglement: Creation and
+coherence. Physical Review Letters 106, 130506 (2011).
+[82] Gottesman, D. Stabilizer Codes and Quantum Error
+Correction (1997).
+[83] Knill, E. Quantum computing with realistically noisy
+devices. Nature 434, 39–44 (2005).
+[84] Shor, P. W. Scheme for reducing decoherence in quan￾tum computer memory. Physical Review A 52, R2493
+(1995).

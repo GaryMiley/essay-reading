@@ -1,0 +1,192 @@
+15
+thus dealing with “software-corrected” physical qubits.
+In the next few sections, we will be discussing the creation
+and operation of logical qubits; we will mostly ignore
+the error accounting for this discussion, to keep things
+simple, but we will return to this important issue when
+necessary.
+VIII. CREATING LOGICAL QUBITS
+We have described one way to create the logical oper￾ators XˆL and ZˆL, by building array-crossing chains of Xˆ
+and Zˆ operators. These logical operators commute with
+all the stabilizers. However, as the chains of operators
+must cross the entire array, this becomes cumbersome
+for large arrays, and for arrays with only two X and two
+Z boundaries, only gives us a single logical qubit no mat￾ter how large the array. We can increase the number
+of logical qubits by creating more varied boundaries in
+the array; for example, using short alternating X and Z
+boundaries would allow the creation of multiple logical
+qubits, increasing the amount of information that can be
+stored. However, since you cannot deform in any non￾trivial manner operators connecting sections of bound￾ary of the same type in different locations as you cannot
+move sections of boundary of different types past one an￾other, performing logical CNOTs between these bound￾ary qubits is not possible, so this approach has limited
+utility. A much more powerful approach is to create holes
+(known as defects in the published literature) inside the
+boundaries of the array, which can be done by simply
+turning off one or more of the internal measure-X and
+measure-Z qubits (“turning off” means that the measure
+qubit no longer performs the surface code cycle of CNOTs
+followed by measurement).
+In Fig. 9 we show how this can be done, by turning
+off a single measure-Z qubit and creating a hole, which
+we call a “Z-cut hole”. Turning off the measure-Z qubit
+means that we no longer measure its stabilizer, which
+creates two additional degrees of freedom in the surface
+code array. We can manipulate these degrees of freedom
+in a similar fashion to the way we manipulate the array
+qubit, by defining logical operators XˆL and ZˆL that anti￾commute. We will call this logical qubit a “single Z-cut
+qubit”.
+We have positioned the Z-cut hole near an X bound￾ary of the array. Turning off the Zˆ stabilizer leaves a
+small hole surrounded by measure-X qubits, i.e. this
+creates an internal X boundary. We define the opera￾tor XˆL = Xˆ
+1Xˆ
+2Xˆ
+3, which connects the array’s outer X
+boundary with the internal X boundary of the hole. As
+can be seen, this logical operator comprises a chain of
+operators that are paired across each Zˆ stabilizer, so it
+commutes with all the Zˆ stabilizers in the array, and triv￾ially commutes with the Xˆ stabilizers as well. We also
+define ZˆL = Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6, a set of data qubit Zˆ operators
+that form a loop around the Z-cut hole; the Zˆ operators
+are paired across each Xˆ stabilizer, commuting with each
+X X X X
+X X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+Z6
+Z5
+Z3
+Z4
+X1
+X3
+X2 XL
+ZL
+FIG. 9. (Color online) A single Z-cut qubit. The array bound￾ary is indicated by a solid black line (top), while the other
+three sides of the array continue outwards indefinitely. Two
+logical operators, XˆL = Xˆ1Xˆ2Xˆ3 from the array’s outer X
+boundary to the internal X boundary of the Z-cut hole, and
+ZˆL = Zˆ3Zˆ4Zˆ5Zˆ6 surrounding the Z-cut hole, are shown. Note
+that the operator chains for XˆL and ZˆL have one physical data
+qubit in common (data qubit 3).
+of these, and trivially with all the Zˆ stabilizers as well.
+This operator loop is not constrained by a Zˆ stabilizer as
+it would be without the Z-cut hole, so it can change the
+quiescent state |ψi in a non-trivial way.
+The XˆL chain and the ZˆL loop share one data qubit,
+number 3 in Fig. 9. These two operators therefore anti￾commute:
+XˆLZˆL = (Xˆ
+1Xˆ
+2Xˆ
+3)(Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6)
+= Zˆ
+4Zˆ
+5Zˆ
+6(Xˆ
+3Zˆ
+3)Xˆ
+1Xˆ
+2
+= −Zˆ
+4Zˆ
+5Zˆ
+6(Zˆ
+3Xˆ
+3)Xˆ
+1Xˆ
+2
+= −ZˆLXˆL.
+(14)
+You can show that Xˆ 2
+L = Zˆ2
+L = ˆI, and we can define
+YˆL = ZˆLXˆL. Just as with the 2D array, we have created
+a set of anti-commuting operators associated with the
+Z-cut hole that satisfy all the requirements for a logical
+qubit, so the Z-cut hole is indeed a logical qubit. We note
+that if the outer perimeter of the array were a single Z
+boundary, there would be no way to build an appropriate
+XˆL chain between the Z-cut hole and the array boundary;
+furthermore, the product of all the Zˆ stabilizers in the
+array would fix the value of ZˆL, so creating a Z-cut hole
+in a Z-boundary array would not create any additional
+degrees of freedom: At least one X boundary is necessary
+to create a single Z-cut qubit. Note the distance d of
+this qubit is d = 3, limited by the length of the XˆL
+chain; it could be increased to d = 4 by moving the hole
+one stabilizer cell further away from the array boundary,
+but d cannot be increased above 4 without creating a
+larger qubit hole (see Section XII). A single Z-cut qubit
+is called a smooth defect or a dual defect in the published
+literature.

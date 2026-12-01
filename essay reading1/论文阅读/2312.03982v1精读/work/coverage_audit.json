@@ -1,0 +1,97 @@
+[
+  {
+    "page": 2,
+    "words": "fpga camera aod midcircuit measurement a rydberg laser entangling zone storage zone readout zone ancilla qubit reservoir logical q gate logical q gate syndrome extraction logical qubit storage b c logical qubit decoding feedforward local imaging camera counts num events qubit state with local imaging no local imaging ramsey phase time s qubit state addressed site neighbor site index qubit state time s fig a programmable logical processor",
+    "ngrams": 63
+  },
+  {
+    "page": 3,
+    "words": "both codes is used the fia b c d encode logical qubits parallel move interlace pulse global laser transversal cnot cnot l l l l x x x physical error xx zz x z x z surface code distance d logical bell pair error number of physical qubits per bell pair conventional decoding correlated decoding d probability logical bitstring data ancilla x stab z stab control stabilizers target stabilizers x hyperedge zl xl d d four pairs d fig transversal entangling gates",
+    "ngrams": 77
+  },
+  {
+    "page": 4,
+    "words": "l l l l l h encoding circuit fault tolerant ghz circuit c c c c move to storage logical nft physical atom logical ft w cnot state prep infidelity spam real logical imag logical ft max flag errors nft ft edft logical ghz state fidelity physical xl yl zl x z stab accepted fraction ghz fidelity increasing error detection fig fault tolerant logical algorithms",
+    "ngrams": 60
+  },
+  {
+    "page": 5,
+    "words": "l l l l l h s s e c entangling zone storage zone readout zone s s feedforward entangling zone storage zone b access storage move to storage additional encoded groups logical decoherence total number of color codes feedforward no feedforward no mid cirucit physical detection correction measured logical parity xx yy xx yy xx yy fig zoned logical processor scaling",
+    "ngrams": 57
+  },
+  {
+    "page": 6,
+    "words": "a c d increasing error detection theory raw postselection b e f logical bitstring probability logical bitstring index additional cnot layers runtime per bitstring s number of logicals runtime per bitstring s projected logicals measured number of logical qubits logical xeb raw error detection physical upper bound hypercube dimension accepted fraction logical xeb swap logical qubits stabilizers permutation cnotl l logical operations t t t t t t t t cczl l l s czl l s s s transversal cnot zl xl xl zl sz z z z z sz z z z z sz z z z z sz z z z z z z z z sx x x x x x x x x zl xl logicals logicals fig complex logical circuits using",
+    "ngrams": 122
+  },
+  {
+    "page": 7,
+    "words": "to understand and optimize performance c d scrambling circuit scrambling circuit bell basis measurement x z a b logical subsystem size logical entanglement entropy logical purity logical pauli string exp value number of logical ccz gates additive bell magic experiment theory increasing error detection increasing error detection fig logical two copy measurement",
+    "ngrams": 47
+  },
+  {
+    "page": 15,
+    "words": "following mixed integer program maximize pm j log pj ej log pj ej subject to p ej f di ej ki di i n ej j m ki z i n the objective function",
+    "ngrams": 29
+  },
+  {
+    "page": 15,
+    "words": "ziiz iziz zizi zzzz xxxx xy y x y xxy xxy y y y xx y xy x xy xy y y y y we measure the expectation values",
+    "ngrams": 24
+  },
+  {
+    "page": 20,
+    "words": "first is the gate combination cczl l l czl l czl l czl l zl zl zl given by applying t on",
+    "ngrams": 17
+  },
+  {
+    "page": 20,
+    "words": "the xeb defined as xeb nl ip x i l q x i l where nl is the number of logical",
+    "ngrams": 16
+  },
+  {
+    "page": 24,
+    "words": "vacuum chamber trapping objective imaging objective cmos camera fpga d local raman aod d moving aod traps pbs static slm traps dichroic global raman beam local imaging beam nm rydberg beam nm rydberg beam dichroic pbs a atoms rearrangement awg fifo moving awg raman awg rydberg awg ttl generator raman aod awg switch global aom local aom x aod traps slm traps y nm aom nm aom ttl ttl b c x y readout zone storage zone entangling zone um um um um um um ghz signal um um um total parallel gate sites up to qubits in parallel d s p p s raman nm rydberg nm rydberg nm r local imaging nm p ghz hyperfine qubit t s rydberg state extended data fig neutral atom",
+    "ngrams": 122
+  },
+  {
+    "page": 25,
+    "words": "iterate iteration number fitted power scale factor s b mhz mhz raman z raman z f f raman x tone vertical displacement qubit state m c a d number of local gates return probability aod deflection efficiency correction calibrate y position of rows calibrate x position of each site calibrate tone power at each site y z z y y z z global raman local raman aod waveform row row row n row n b c z c z z cf c z c z z cf cn random global clifford z local gate s s s non addressed site addressed site extended data fig single qubit",
+    "ngrams": 102
+  },
+  {
+    "page": 26,
+    "words": "no local beam long ms local illumination data qubit perr x y conditional local raman fpga decoding local pushout camera readout time us camera fpga aod a e local imaging atom detection logical state decoding local raman feedforward conditional ttl l l camera single shot us image f g relative detuning mhz data qubit perr ms exposure exposure time ms data qubit perr h per us error rate characterization after long local imaging exposure d s g p nm e ancilla qubits g e data qubits trap light shift data qubit trap depth local imaging ancilla qubit trap depth x depth x depth b c ns ns ns ns data qubit trap light shift mhz data qubit perr ms exposure camera exposure exposure used us us exposure extended data fig midcircuit readout",
+    "ngrams": 127
+  },
+  {
+    "page": 27,
+    "words": "stabilizer index covariance stabilizer index covariance xx basis zz basis d x basis logical x basis logical z basis logical z basis logical c e l l x z x z a data theory probability stabilizer x x x z z z transversal cnot and physical error",
+    "ngrams": 42
+  },
+  {
+    "page": 27,
+    "words": "cnot and physical error propagation x x x x x stabilizer z z z z z stabilizer x x x x x x x xl zl z z z z z z z b surface code distance d logical bell pair error data theory surface code distance d logical bell pair infidelity upper bound number of physical qubits per bell pair infidelity upper bound correlated decoding conventional decoding stabilizer correlations data logical logical stabilizers in other logical block f d logical logical logical logical logical logical data ancilla x stab z stab extended data fig additional surface",
+    "ngrams": 92
+  },
+  {
+    "page": 28,
+    "words": "x basis logical x basis logical z basis logical z basis logical a data probability stabilizer logical bell pair error surface code distance d no ancilla with ancilla number of physical qubits per bell pair surface code distance d logical bell pair error b c x inter logical x inter logical x inter logical inter logical scaling optimizing decoder extended data fig surface code",
+    "ngrams": 59
+  },
+  {
+    "page": 29,
+    "words": "a ccz czl l czl l czl l zl zl zl b ccz czl l czl l zl b b b b b b b b b b b b b b b b l l l a b b b b a a a a a a a a a a a h h h h h h h h h h h h h h h h local control local control t t global t z z z z a a a a a a a a a a a a a a a a storage zone entangling zone transversal cnot on group swap groups and encode group transversal cnot between groups readout encode group transversal cnot on group transversal cnot on group transversal cnot on group transversal cnot on group transversal cnot on group h h h h ghz ghz z x l l l encoded state z z a b c extended data fig and hypercube",
+    "ngrams": 155
+  },
+  {
+    "page": 31,
+    "words": "a b c hypercube dimension ideal xeb circuits used in experiment random hypercube subsystem subsystem subsystem subsystem non unitary tensor tensor contraction additional cnot layers spoofed xeb extended data fig theoretical exploration",
+    "ngrams": 27
+  },
+  {
+    "page": 32,
+    "words": "threshold frequency tr p subsystem size physical entanglement entropy a b subsystem size physical entanglement entropy c dincreasing error detection noise floor e f subsystem size logical entanglement entropy subsytem size subsystem size x physical qubits x physical qubits logical system size accepted fraction signal to noise ratio snr extended data fig additional bell",
+    "ngrams": 49
+  }
+]

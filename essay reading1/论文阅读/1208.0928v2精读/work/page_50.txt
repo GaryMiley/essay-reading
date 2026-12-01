@@ -1,0 +1,156 @@
+50
+into two steps to avoid reducing the distance d of
+logical qubit. We wait d surface code cycles to es￾tablish all stabilizer values in time.
+10. Each of the two Z-cut holes is moved one cell to
+return each to its original start point, as shown in
+Fig. 28j.
+11. The stabilizers isolating the patch from the 2D ar￾ray are all turned back on, reunifying the patch
+with the array and completing the Hadamard
+transformation, after waiting d surface code cycles
+to establish the stabilizer values in time.
+Appendix K: Short qubits
+Here we outline how to create and inject a state into a
+short X-cut qubit (the process for a short Z-cut qubit is
+completely analogous, simply exchanging the roles of X
+and Z). Figure 31 is in the main text.
+1. We start with a completely stabilized section of the
+2D array, as in Fig. 31(a).
+2. We turn off the two Xˆ stabilizers Xˆ
+1Xˆ
+2Xˆ
+3Xˆ
+5 and
+Xˆ
+5Xˆ
+7Xˆ
+8Xˆ
+9, creating a pair of X-cut holes. These
+holes are separated by just one data qubit, qubit 5;
+this is the “short qubit”.
+During the same surface code cycle, we perform
+measurements of the two Zˆ stabilizers Zˆ
+s1 =
+Zˆ
+2Zˆ
+4Zˆ
+5Zˆ
+7 and Zˆ
+s2 = Zˆ
+3Zˆ
+5Zˆ
+6Zˆ
+7, and at the
+same time measure data qubit 5 along Xˆ, yielding
+the eigenvalue X5. Note that Xˆ
+5 anti-commutes
+with the two Zˆ stabilizers Zˆ
+s1 and Zˆ
+s2, so these
+three measurements cannot result in a simultane￾ous eigenstate of all three stabilizers. However,
+the operator formed by the product Zˆ
+s1Zˆ
+s2 =
+Zˆ
+2Zˆ
+3Zˆ
+4Zˆ
+6Zˆ
+7Zˆ
+8 commutes with Zˆ
+s1, Zˆ
+s2 and with
+Xˆ
+5, so the simultaneous measurements will select
+states that are eigenstates of Zˆ
+s1Zˆ
+s2 and Xˆ
+5. The
+measurement outcome Zs1Zs2 will be equal to the
+product of Zs1 and Zs2 from the previous surface
+code cycle, with X5 = ±1.
+3. We have now created a short qubit that we can
+manipulate. We prepare the qubit, presently in a
+known eigenstate of Xˆ
+5, by applying the appro￾priate rotation about the Z axis, using RˆZ(θ) (see
+Eq. 52)) to put the qubit in |gLi + e
+iθ|eLi; the spe￾cific rotation will depend on whether the logical
+qubit was initialized in |+Li (X5 = +1) or |−Li
+(X5 = −1). If we are interested in injecting the
+|YLi state, the angle θ = π/2, while for the |ALi
+state we would use θ = π/4.
+4. The surface code stabilization sequence is now
+restarted, with the two Xˆ stabilizers left idle. The
+two holes of the qubit can now be separated and en￾larged to better protect against errors. The state
+in the qubit can now be purified in a distillation
+process, prior to its use in an SˆL or TˆL gate.
+Appendix L: SˆL and TˆL distillation sub-circuits
+In this Appendix, we look explicitly at some of the
+operations used in the |YLi and |ALi distillation circuits,
+focussing on the terminal SˆL and Tˆ†
+L
+gates respectively,
+followed the measurement MX, i.e. the last two steps for
+each ancilla qubit’s distillation in Figs. 32 and 33. The SˆL
+gate as shown in Fig. 29 is deterministic, but to provide a
+parallel discussion to the analysis of the |ALi distillation,
+we instead use the circuit in Fig. 30, replacing the |ALi
+ancilla state in that circuit with |YLi. Using |YLi, this
+circuit will execute SˆL, although only about half the time,
+as using this non-deterministic circuit the output states
+need to be corrected the other half of the time, just as
+for the TˆL gate.
+Figure 35 shows the corresponding sub-circuits, along
+with equivalent circuits that include the conditional mea￾surements. As all states and operations will be logical in
+this appendix, we will drop the L subscript for compact￾ness.
+We first consider Fig. 35a, which implements the Sˆ
+gate. For the state going into the M′
+X measurement, the
+CNOT followed by the M′
+Z measurement gives |ψ
+′
+i =
+Sˆ|ψi for M′
+Z = +1, and |ψ
+′
+i = XˆZˆSˆ|ψi for M′
+Z = −1.
+The result of the subsequent M′
+X measurement is then
+given by
+M′
+X = MX[Sˆ|ψi] (for M′
+Z = +1), and
+M′
+X = MX[XˆZˆSˆ|ψi] (for M′
+Z = −1)
+= MX[ZˆSˆ|ψi]
+= −MX[Sˆ|ψi],
+(L1)
+’
+S
+(a)
+MX
+MX
+’
+MZ
+’
+Y
+T
+†
+(b)
+MX
+MX
+’
+MZ
+’
+A S
+FIG. 35. (Color online) (a) Left panel shows original portion
+of the |Yˆ i distillation circuit, involving the Sˆ gate followed by
+measurement MX, whereas right panel shows the expanded
+Sˆ circuit displaying the logical CNOT and measurements M′
+Z
+and M′
+X. (b) Same as (a) but for a portion of the |Ai distil￾lation circuit, involving the Tˆ†
+gate. A conditional Sˆ gate is
+applied to the upper qubit if M′
+Z = +1.

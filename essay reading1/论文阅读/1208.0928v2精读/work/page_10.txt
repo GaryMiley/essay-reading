@@ -1,0 +1,163 @@
+10
+replace this operator product by its eigenvalue:
+Xˆ′
+L
+|ψi = X2,10,11,12XˆL|ψi = ±XˆL|ψi = ±|ψXi, (8)
+where X2,10,11,12 = ±1 is the measurement outcome of
+the stabilizer Xˆ
+2Xˆ
+10Xˆ
+11Xˆ
+12. This holds for any operator
+Xˆ′
+L
+that can be written as a stabilized operator product
+times XˆL, that is Xˆ′
+L
+|ψi = ±XˆL|ψi, where the sign is
+determined by the measurement outcomes of the corre￾sponding stabilizers. In fact, any Xˆ′
+L
+chain that crosses
+the array in Fig. 3 can be written as XˆL multiplied by a
+product of Xˆ stabilizers, as can easily be verified. Hence
+there is only one linearly independent XˆL operator for
+this array.
+This result may seem mysterious; after all, if we oper￾ate on the array with a loop of Xˆ operators correspond￾ing to a stabilizer, e.g. the loop Xˆ
+loop = Xˆ
+2Xˆ
+10Xˆ
+11Xˆ
+12,
+we are bit-flipping four data qubits, so the state |ψ
+′
+i =
+Xˆ
+loop|ψi should be different from |ψi. However, the fact
+that Xˆ
+loop is equal to a stabilizer means that |ψi already
+includes superposition states of the un-bit-flipped and
+the bit-flipped states of the data qubits involved in Xˆ
+loop;
+this holds for any operator that is equal to the product
+of one or more stabilizers.11
+The same argument applies to alternative Zˆ′
+L
+opera￾tors: Any such operator is equal to the original ZˆL mul￾tiplied by a product of Zˆ stabilizers, and thus any Zˆ′
+L
+|ψi
+differs from ZˆL|ψi by ±1. Hence there is also only one
+linearly independent ZˆL operator for this array.
+We now show that the two operators XˆL and ZˆL sat￾isfy the critical anti-commutation relation in Eq. (1). We
+have
+XˆLZˆL =
+
+Xˆ
+1Xˆ
+2Xˆ
+3Xˆ
+4Xˆ
+5
+ Zˆ
+9Zˆ
+10Zˆ
+3Zˆ
+11Zˆ
+12
+= Xˆ
+3Zˆ
+3
+
+Xˆ
+1Xˆ
+2Xˆ
+4Xˆ
+5
+ Zˆ
+9Zˆ
+10Zˆ
+11Zˆ
+12
+= −Zˆ
+3Xˆ
+3
+
+Zˆ
+9Zˆ
+10Zˆ
+11Zˆ
+12 Xˆ
+1Xˆ
+2Xˆ
+4Xˆ
+5
+
+= −ZˆLXˆL,
+(9)
+where all the single qubit operations are on different
+qubits, and thus commute, except for Xˆ
+3 and Zˆ
+3, which
+anti-commute, Xˆ
+3Zˆ
+3 = −Zˆ
+3Xˆ
+3. This makes XˆL and ZˆL
+anti-commute. The logical operators XˆL and ZˆL there￾fore have exactly the same commutation relation as the
+physical qubit operators Xˆ and Zˆ. You can show that
+Xˆ 2
+L = Zˆ2
+L = ˆI. We can also construct the logical op￾erator YˆL = ZˆLXˆL, comprising two chains of Zˆ and Xˆ
+11 In other words, if |ψi includes qubits 2, 10, 11 and 12 in the state
+| . . .+−++ . . .i, then |ψi must also include the state where these
+qubits are in | . . . − + − − . . .i, i.e. |ψi = ±| . . . + − + + . . .i ±
+| . . . − + − − . . .i + . . .. Then operating with Xˆ
+loop on |ψi flips
+the first state to the second and vice versa without changing |ψi,
+Xˆ
+loop|ψi = ∓| . . . − + − − . . .i ∓ | . . . + − + + . . .i + . . . = ∓|ψi.
+operators that each cross the array. The set of logical
+operators XˆL, YˆL and ZˆL satisfy all the commutation
+relations in Eq. (1), thus making this 2D array a logical
+qubit.
+We will be using the logical operators XˆL and ZˆL to
+manipulate the degrees of freedom in the 2D array that
+are not constrained by the stabilizers. The state |ψi de￾scribes the quantum state of all the data qubits; the sur￾face code measurements ensure that |ψi is an eigenstate
+of all the stabilizers, but in the case where we have more
+data qubits than stabilizers, |ψi is not completely con￾strained. We can therefore write |ψi as an outer prod￾uct, |ψi = |Qi|qLi, where |Qi is a vector in the 2N -
+dimensional Hilbert subspace on which the N stabilizers
+operate, with |Qi constrained to a unique state in this
+Hilbert space, as determined by the N stabilizer mea￾surement outcomes. The remaining degrees of freedom
+in |ψi are captured by |qLi. For the array in Fig. 3,
+with two unconstrained degrees of freedom, |qLi is in
+a two-dimensional Hilbert space, i.e. represents a single
+qubit state. The stabilizers have no effect on |qLi, and
+the logical operators XˆL and ZˆL have no effect on |Qi.
+The eigenstates of ZˆL are |qLi = |gLi and |qLi = |eLi,
+such that ZˆL|gLi = +|gLi and ZˆL|eLi = −|eLi, while
+the corresponding eigenstates of XˆL are |qLi = |±Li =
+(|gLi ± |eLi)/
+√
+2, with eigenvalues ±1. Either pair, |gLi
+and |eLi or |+Li and |−Li, can be used as a basis for the
+states |qLi. We can to some extent ignore the presence
+of |Qi when discussing manipulations of the logical state
+|qLi.
+So far we have only shown how to define a single logical
+qubit in our array; later we will show how to make larger
+numbers of logical qubits within an array, which is done
+by creating more degrees of freedom within the array.
+Each logical qubit we create will increase the size of the
+logical Hilbert space of |qLi by two and concomitantly
+reduce the size of the stabilizer Hilbert space of |Qi by
+two. With n logical qubits, the Hilbert space for |qLi has
+dimension 2n.
+VII. ERROR DETECTION
+Now that we can construct surface code logical opera￾tors, we turn again to the consideration of errors in the
+surface code. The errors we consider here are on the
+physical qubits, either the data or the measure qubits.
+Errors occur due to single qubit errors (erroneous Xˆ, Yˆ
+or Zˆ operations), measurement errors (reporting the in￾correct outcome and projecting to the wrong state), ini￾tialization errors (setting a qubit to the wrong state),
+Hadamard errors (performing a Hadamard but in addi￾tion performing an erroneous Xˆ, Yˆ or Zˆ), and CNOT
+errors. Individual errors of these types are of course the
+most likely, but concatenated errors can also occur, for
+example two, three, or more adjacent data qubits suffer￾ing Xˆ errors in one surface code cycle, creating what are

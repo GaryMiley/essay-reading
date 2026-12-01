@@ -1,0 +1,114 @@
+15
+after a two-qubit gate) propagates onto the measured sta￾bilizers [72, 77]. The hypergraph vertices correspond to the
+stabilizer measurement results. Each edge or hyperedge corre￾sponds to a physical error mechanism that affects the stabiliz￾ers it connects, with an edge weight related to the probability
+of that error. Each hyperedge can connect stabilizers both
+within and between logical qubit blocks (see Fig. 2b). We
+then run a decoding algorithm which uses this hypergraph,
+along with each experimental snapshot, to find the most likely
+physical error consistent with the measurements. This correc￾tion is then applied in software (with the exception of Fig. 4e,
+which is decoded real-time).
+Concretely, to construct the hypergraph for a given logical
+circuit, we perform the following procedure. For each logi￾cal algorithm (in this section considering only Clifford gates),
+we identify a set of N detectors (vertices of the hypergraph)
+Di ∈ {0, 1} for i = 1, . . . , N, which are sensitive to physical
+errors occuring during the logical circuit. A detector is either
+on (1) or off (0) to indicate the presence of an error. For
+the general case, we let Di = 0 if the i
+th stabilizer measure￾ment matches the measurement of its backwards-propagated
+Pauli operator at a previous time, and 1 otherwise (the lat￾ter indicates that an error has occured). In particular, for
+our surface code experiments, detectors in the final projective
+measurement are computed by comparing the final projective
+measurement of the stabilizers with the value of the ancilla￾based stabilizer measurement that occured before the CNOT
+(note that due to our state-preparation procedure, the initial
+stabilizer measurement is randomly ±1, but the detector is
+deterministically zero in the absence of noise). For our two￾dimensional color code experiments, the initial stabilizers are
+deterministically +1, so each detector is equal to zero if the
+corresponding stabilizer in the final projective measurement
+is +1. To construct the concrete hypergraph and hyperedge
+weights, we then use Stim [72] to identify the probability pj
+(j = 1, . . . , M) of each error mechanism Ej in the circuit using
+a Pauli-channel noise model with approximate experimental
+error rates, along with the detectors that are affected by Ej .
+To find the most likely physical error, we encode it as
+the optimal solution of a mixed-integer program, a canonical
+problem in optimization with commercial solvers readily avail￾able [78], similar to prior work in Ref. [79]. We associate each
+error mechanism Ej with a binary variable that is equal to one
+if that error occured, and zero otherwise. Our goal is then to
+find the error assignment {0, 1}
+M with maximum total error
+probability (alternatively, the error with the minimum total
+weight, where the weight of error i is wi = log[(1 − pi)/pi]),
+subject to the constraint that the error is consistent with the
+measured detectors. To be consistent with the measured de￾tectors, the parity of the error variables for all the hyperedges
+connected to a given detector should match the parity of that
+detector. Concretely, let f be a map from each detector Di
+to the subset of error mechanisms that flip its parity. The
+most likely error is then the optimal solution to the following
+mixed-integer program:
+maximize PM
+j=1 log(pj )Ej + log(1 − pj )(1 − Ej )
+subject to P
+Ej∈f(Di) Ej − 2Ki = Di ∀i = 1, . . . , N
+Ej ∈ {0, 1} ∀j = 1, . . . , M
+Ki ∈ Z≥0 ∀i = 1, . . . , N
+The objective function evaluates to the logarithm of
+the probability of the assigned error configuration, and
+each variable Ki ensures that the sum of the error vari￾ables in f(Di) matches Di, modulo 2. Finally, we solve
+the mixed-integer program to optimality using Gurobi, a
+state-of-the-art solver [78], and apply the correction string
+associated with the error indices j for which Ej = 1 in the
+optimal assignment. We explore this correlated decoding in
+more detail, including its consequences on error-corrected
+circuits and the asymptotic runtimes of different decoders,
+in Ref. [80]. See Methods sections Surface code and its
+implementation and Correlated decoding in the surface code
+for additional discussion on the surface code in particular.
+Direct fidelity estimation and tomography
+One challenge with logical qubit circuits is that convenient
+probes that are accessible with physical qubits may no longer
+be accessible. The GHZ state studied here provides such an
+example, since conventional parity oscillation measurements
+cannot be performed [81]. Instead, we use a technique known
+as direct fidelity estimation [39], which can be understood as
+follows. The target state ψ is the simultaneous eigenstate
+of the N stabilizer generators {Si}, and so the projector
+onto the target state is |ψ⟩⟨ψ| =
+QN
+i
+(Si + 1)/2 (which is
+1 if Si = 1 ∀i, and 0 otherwise). One can thereby directly
+measure fidelity by measuring the expectation values of
+all terms in this product, which in other words refers to
+measuring the expectation values of all elements of the
+stabilizer group given by the exponentially many products
+of all the Si. The logical GHZ fidelity is defined as the
+average expectation value of all measured elements of the
+stabilizer group. With our 4-qubit GHZ state, with 4
+stabilizer generators {XXXX, ZZII, IZZI, IIZZ}, the
+16-element stabilizer group is given by all possible products:
+{IIII, ZZII, IZZI, IIZZ, ZIIZ, IZIZ, ZIZI, ZZZZ,
+XXXX, XY Y X, Y XXY, XXY Y, Y Y XX, Y XY X,
+XY XY, Y Y Y Y }. We measure the expectation values of all
+16 of these operators; for each element, we simply rotate
+each logical qubit into the appropriate logical basis and then
+calculate the average parity of the four logical qubits in
+this measurement configuration. We then directly average
+all 16 elements equally (with appropriate signs, as as some
+of the stabilizer products should have -1 values), and in
+this way compute the logical GHZ state fidelity. This is an
+exact measurement of the logical state fidelity [39]. Scaling
+to larger states can be achieved by measuring elements
+of the stabilizer group at random [39]. To perform full
+tomography in Fig. 3e, we measure in all 34 = 81 bases,
+thereby measuring the expectation values of all 256 logical
+Pauli strings, and reconstruct the density matrix by solving
+the system of equations with optimization methods.
+Sliding-scale error detection
+Here we provide additional information about the sliding-scale
+error detection protocol applied for Figs. 3,5,6. Typically, er￾ror detection refers to discarding (or postselecting) measure￾ments where any stabilizer errors occured. In the context of
+an algorithm, however, discarding the result of an entire al￾gorithm if just one physical qubit error occurred may be too
+wasteful, and one may want to only discard measurements
+where many physical qubits fail and the probability of al￾gorithm success is greatly reduced. For this reason, for the
+algorithms here we explore error detection on a sliding-scale,
+where one can set a desired “confidence threshold”, where
+based on the syndrome outcomes one determines whether to

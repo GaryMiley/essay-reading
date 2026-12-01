@@ -1,0 +1,98 @@
+3
+needed for our factoring problem. The 4,000 compu￾tational logical qubits require a total of about 4000 ×
+14, 500 = 58 million physical qubits. As discussed in Ap￾pendix M, generating and purifying one |ALi state takes
+a surface code area of about 800,000 physical qubits, and
+takes about 100 µs. Generating the full set of 2.2 × 1012
+|ALi states over the 26.7 hours of execution takes about a
+billion physical qubits. The computational qubits, which
+are separate from those used to generate the |ALi states,
+therefore comprise less than 6% of the quantum computer
+footprint, so in total we see that with the assumed error
+rate, the full quantum computer needs about a billion
+physical qubits, operating for about one day.
+The size of the quantum computer is quite sensitive to
+the error rate in the physical qubits. For example, im￾proving the overall error rate by about a factor of ten, as
+detailed in Appendix M, can reduce the number of phys￾ical qubits by about an order of magnitude, to about 130
+million, although leaving the execution time unchanged.
+Further reduction of the qubit overhead can in princi￾ple be achieved by speeding up the surface code opera￾tion. Faster operation means fewer qubits are needed to
+generate |ALi states at the necessary rate. Note however
+that the algorithm execution time is set by the modular
+exponentiation, and can only be reduced by reducing the
+measurement time. However, as will be clear later, op￾erating a surface-code-based quantum computer requires
+intimate classical monitoring and control of the physi￾cal qubits, with the control circuitry driven by classical
+logic. Reducing the logical gate time will then put severe
+demands on this classical control hardware. Given the
+current speed of digital logic, logical gate times for the
+quantum computer in the range of 0.1-10 microseconds
+are probably realistic. Longer logical gate times can be
+used, however this requires more qubits one keeps the
+overall execution time constant. The number of qubits
+can be reduced by slowing down the modular exponenti￾ation, as then the rate of |ALi consumption is reduced,
+resulting in a smaller footprint for the |ALi production.
+This may, however, lead to unacceptably long factoring
+times. We return to this question, and the issue of phys￾ical implementations, in a brief discussion at the end of
+this article.
+II. INTRODUCTION
+Quantum computation relies on the use of qubits,
+which are two-level quantum systems. The prototypical
+two-level system is an electron spin in a magnetic field,
+from which much of the terminology originates; all of the
+quantum properties of an electron spin are captured by
+the algebra of the Pauli operators ˆσx, ˆσy, ˆσz and the
+identity ˆI. In keeping with the literature on quantum
+computation, we will be using the qubit operators Xˆ, Yˆ
+and Zˆ, defined in terms of the Pauli operators by Xˆ = ˆσx,
+Yˆ = −iσˆy, and Zˆ = ˆσz (see Appendix A). The algebra
+of the qubit operators is almost identical to that of the
+Pauli operators:
+Xˆ 2 = −Yˆ 2 = Zˆ2 = ˆI,
+XˆZˆ = −ZˆX, ˆ
+h
+X, ˆ Yˆ
+i
+≡ XˆYˆ − Yˆ Xˆ = −2Z, ˆ
+(1)
+where the last relation holds for cyclic permutations of
+Xˆ, Yˆ and Zˆ, except for [Z, ˆ Xˆ] = +2Yˆ .
+Any two-level quantum system that satisfies the rela￾tions (1) can in principle be used as a qubit. In fact, any
+system in which one can define Xˆ and Zˆ operators that
+satisfy the relations (1) can be used as a qubit, even if the
+system has more than two degrees of freedom.4 Just hav￾ing Xˆ and Zˆ operators on a qubit is not sufficient, as a
+quantum computer needs a few more single-qubit gates as
+well as an entangling two-qubit gate. The Solovay-Kitaev
+theorem [2, 12] implies that one set of operators sufficient
+to implement an arbitrary quantum algorithm comprises
+the single-qubit operators Xˆ, Zˆ, the Hadamard Hˆ , the
+Sˆ and Sˆ† phase gates, and the Tˆ and Tˆ† gates, as well
+as a two-qubit controlled-NOT (CNOT) gate (any two￾qubit gate from which a CNOT can be constructed is of
+course acceptable).5 The matrix representations of these
+operators are given in Appendix A.
+In the surface code, physical qubits are entangled to￾gether using a sequence of physical qubit CNOT oper￾ations, with subsequent measurements of the entangled
+states providing a means for error correction and error
+detection. A set of physical qubits entangled in this way
+is used to define a logical qubit, which due to the en￾tanglement and measurement has far better performance
+than the underlying physical qubits. We will describe
+how logical qubits are constructed in the surface code,
+and also show how the complete set of single logical qubit
+gates and the two-qubit logical CNOT are constructed,
+allowing us to implement quantum algorithms based on
+these logical qubits.
+The qubit Zˆ eigenstates are called the ground state |gi
+and the excited state |ei. The ground state is the +1
+eigenstate of Zˆ, with Zˆ|gi = + |gi, and the excited state
+is the −1 eigenstate, with Zˆ|ei = − |ei.
+6
+It is tempting
+to think of the qubit as a kind of quantum transistor,
+with the ground state corresponding to “off” and the ex￾cited state to “on”. However, in distinct contrast to a
+classical logic element, a qubit can exist in a superposi￾tion of its eigenstates, |ψi = α|gi + β|ei, so a qubit can
+4 Note that we are defining a qubit to have two real degrees of
+freedom.
+5 Note this is not a minimal set, which would be Tˆ, the Hadamard
+Hˆ and the CNOT, as we have the identities Tˆ2 = Sˆ, Tˆ4 = Zˆ,
+Hˆ ZˆHˆ = Xˆ, ZˆSˆ = Sˆ†
+, and Tˆ7 = Tˆ†
+.
+6 Typically Zˆ serves as the energy quantization axis, from which
+the names originate; the larger eigenvalue for the ground with
+respect to the excited state is because the Hamiltonian is pro￾portional to −Zˆ.

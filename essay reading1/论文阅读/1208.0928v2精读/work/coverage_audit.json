@@ -1,0 +1,829 @@
+{
+  "audit_scope": "独立检查prepare.py的PDFium文本行过滤是否漏掉实质英文，并抽查三个翻译文件的关键公式/数值；只写本报告，不改原文、译文或source_map。",
+  "source_pdf_sha256": "eaeb6b9d1283fc0fe1040aebb8248a6ea2e7f514ed3981cd8bbfa9e1fb4d4000",
+  "method": {
+    "pages": 54,
+    "extraction": "对每页get_text_range().splitlines(keepends=True)逐字符调用get_charbox，复现prepare.py使用首个非空白字符的x与y=792−top的过滤判定；矩形列表由AST只读解析prepare.py。",
+    "filters": "首字形y<45或y>748；或首字形x/y位于visuals矩形向外扩1pt范围。",
+    "long_line_screen": "所有被过滤行中英文词(至少2字母)≥5，或去空白首尾行长>65；额外查看至少3个长度≥3字母的英文词且行长>22的较短行。",
+    "review": "逐项检查筛出的英文行，结合所属figure/table矩形及已有原图资产用途分类。仅p33两行是连续叙述图注；其余是图轴、公式表单元或术语表。",
+    "nonempty_pdf_lines": 7666,
+    "excluded_nonempty_lines": 1904,
+    "long_candidates": 11,
+    "additional_short_candidates": 13,
+    "per_page_excluded_lines": {
+      "1": 0,
+      "2": 23,
+      "3": 1,
+      "4": 1,
+      "5": 14,
+      "6": 185,
+      "7": 1,
+      "8": 128,
+      "9": 154,
+      "10": 1,
+      "11": 1,
+      "12": 78,
+      "13": 17,
+      "14": 65,
+      "15": 79,
+      "16": 209,
+      "17": 225,
+      "18": 22,
+      "19": 4,
+      "20": 27,
+      "21": 1,
+      "22": 17,
+      "23": 37,
+      "24": 39,
+      "25": 1,
+      "26": 1,
+      "27": 117,
+      "28": 72,
+      "29": 23,
+      "30": 1,
+      "31": 48,
+      "32": 3,
+      "33": 21,
+      "34": 12,
+      "35": 2,
+      "36": 5,
+      "37": 22,
+      "38": 101,
+      "39": 1,
+      "40": 1,
+      "41": 44,
+      "42": 1,
+      "43": 1,
+      "44": 1,
+      "45": 1,
+      "46": 1,
+      "47": 1,
+      "48": 1,
+      "49": 1,
+      "50": 10,
+      "51": 27,
+      "52": 53,
+      "53": 1,
+      "54": 1
+    },
+    "excluded_reasons": {
+      "y<45": 53,
+      "T001": 22,
+      "T002": 13,
+      "F001": 168,
+      "T003": 16,
+      "F002": 127,
+      "F003": 153,
+      "F004": 24,
+      "F005": 53,
+      "F006": 16,
+      "F007": 53,
+      "F008": 11,
+      "F009": 78,
+      "F010": 208,
+      "F011": 224,
+      "F012": 21,
+      "F013": 3,
+      "F014": 16,
+      "F015": 10,
+      "F016": 16,
+      "F017": 36,
+      "F018": 38,
+      "F019": 52,
+      "F020": 64,
+      "F021": 56,
+      "F022": 15,
+      "F023": 22,
+      "F024": 43,
+      "F025": 4,
+      "F026": 2,
+      "F027": 18,
+      "y>748": 2,
+      "F028": 11,
+      "F029": 1,
+      "F030": 4,
+      "T004": 7,
+      "F031": 14,
+      "F032": 25,
+      "F033": 75,
+      "T005": 17,
+      "F034": 26,
+      "F035": 9,
+      "T006": 26,
+      "T007": 52
+    }
+  },
+  "coverage_of_existing_block_ids": {
+    "expected": 943,
+    "translated_occurrences": 943,
+    "translated_unique": 943,
+    "missing": [],
+    "unexpected": [],
+    "duplicates": [],
+    "limitation": "ID覆盖完整仅证明已有blocks已被翻译，不能证明prepare.py没有漏原文；原文漏行须由PDF级审计另查。"
+  },
+  "translation_file_snapshots": [
+    {
+      "file": "translations_01_18.json",
+      "entries": 155,
+      "source_ids": 290,
+      "sha256": "98836070fb45dc640cb0d7bcd63cf5fe8bfc92080c0588c7066f5b713be8dcf1"
+    },
+    {
+      "file": "translations_19_36.json",
+      "entries": 163,
+      "source_ids": 295,
+      "sha256": "85c3f1214429337379b7bd5d9bc9d8f4660672db2324af007dcf826bc2dd2678"
+    },
+    {
+      "file": "translations_37_54.json",
+      "entries": 224,
+      "source_ids": 358,
+      "sha256": "28cb0af96e4534c17b021cc71d6e56e575a77fe388c038f9419a10d5f0bb6543"
+    }
+  ],
+  "excluded_long_english_lines_reviewed": [
+    {
+      "page": 13,
+      "first_char_index": 44,
+      "last_char_index": 71,
+      "first_glyph_x": 137.0,
+      "first_glyph_y_from_top": 199.033,
+      "bbox": [
+        137.0,
+        198.839,
+        225.106,
+        206.155
+      ],
+      "reason": "F006",
+      "text": "Single\tstep\terror\trate\tp/pth",
+      "english_word_count": 5,
+      "long_english_word_count": 5,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 33,
+      "first_char_index": 1872,
+      "last_char_index": 1995,
+      "first_glyph_x": 54.171,
+      "first_glyph_y_from_top": 752.576,
+      "bbox": [
+        54.171,
+        751.769,
+        561.736,
+        759.928
+      ],
+      "reason": "y>748",
+      "text": "the array, aligning the measure qubits in the patch with those in the larger array. The dashed box shows the location of the",
+      "english_word_count": 23,
+      "long_english_word_count": 20,
+      "classification": "substantive_caption_omitted",
+      "source_id_to_extend": "S0533"
+    },
+    {
+      "page": 33,
+      "first_char_index": 1998,
+      "last_char_index": 2060,
+      "first_glyph_x": 54.27,
+      "first_glyph_y_from_top": 764.588,
+      "bbox": [
+        54.27,
+        762.328,
+        305.524,
+        770.389
+      ],
+      "reason": "y>748",
+      "text": "patch prior to these swaps. This sequence continues in Fig. 28.",
+      "english_word_count": 10,
+      "long_english_word_count": 8,
+      "classification": "substantive_caption_omitted",
+      "source_id_to_extend": "S0533"
+    },
+    {
+      "page": 37,
+      "first_char_index": 123,
+      "last_char_index": 151,
+      "first_glyph_x": 103.24,
+      "first_glyph_y_from_top": 114.666,
+      "bbox": [
+        103.24,
+        112.308,
+        241.885,
+        123.022
+      ],
+      "reason": "T004",
+      "text": "XˆL|ψLi XˆLZˆLTˆL|ψLi MZ = +1",
+      "english_word_count": 5,
+      "long_english_word_count": 0,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1236,
+      "last_char_index": 1278,
+      "first_glyph_x": 84.773,
+      "first_glyph_y_from_top": 468.096,
+      "bbox": [
+        84.773,
+        467.496,
+        272.105,
+        476.453
+      ],
+      "reason": "T005",
+      "text": "X syndrome (light) measure-X (orange/light)",
+      "english_word_count": 5,
+      "long_english_word_count": 5,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1281,
+      "last_char_index": 1320,
+      "first_glyph_x": 85.681,
+      "first_glyph_y_from_top": 478.566,
+      "bbox": [
+        85.681,
+        477.966,
+        268.902,
+        486.923
+      ],
+      "reason": "T005",
+      "text": "Z syndrome (dark) measure-Z (green/dark)",
+      "english_word_count": 5,
+      "long_english_word_count": 5,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1471,
+      "last_char_index": 1507,
+      "first_glyph_x": 84.309,
+      "first_glyph_y_from_top": 544.657,
+      "bbox": [
+        84.309,
+        541.895,
+        257.611,
+        550.853
+      ],
+      "reason": "T005",
+      "text": "rough/primal qubit single X-cut qubit",
+      "english_word_count": 6,
+      "long_english_word_count": 6,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1510,
+      "last_char_index": 1545,
+      "first_glyph_x": 85.495,
+      "first_glyph_y_from_top": 555.063,
+      "bbox": [
+        85.495,
+        552.355,
+        256.969,
+        561.313
+      ],
+      "reason": "T005",
+      "text": "smooth/dual qubit single Z-cut qubit",
+      "english_word_count": 6,
+      "long_english_word_count": 6,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1548,
+      "last_char_index": 1587,
+      "first_glyph_x": 83.585,
+      "first_glyph_y_from_top": 563.318,
+      "bbox": [
+        83.585,
+        562.815,
+        263.228,
+        571.764
+      ],
+      "reason": "T005",
+      "text": "double rough defect (double) X-cut qubit",
+      "english_word_count": 6,
+      "long_english_word_count": 6,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1590,
+      "last_char_index": 1630,
+      "first_glyph_x": 80.375,
+      "first_glyph_y_from_top": 573.778,
+      "bbox": [
+        80.375,
+        573.275,
+        262.586,
+        582.224
+      ],
+      "reason": "T005",
+      "text": "double smooth defect (double) Z-cut qubit",
+      "english_word_count": 6,
+      "long_english_word_count": 6,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 52,
+      "first_char_index": 2060,
+      "last_char_index": 2087,
+      "first_glyph_x": 57.846,
+      "first_glyph_y_from_top": 525.776,
+      "bbox": [
+        57.846,
+        523.408,
+        280.914,
+        534.133
+      ],
+      "reason": "T007",
+      "text": "Input |Ai Zˆ|Ai Xˆ|Ai Yˆ |Ai",
+      "english_word_count": 5,
+      "long_english_word_count": 1,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    }
+  ],
+  "excluded_additional_short_lines_reviewed": [
+    {
+      "page": 2,
+      "first_char_index": 3177,
+      "last_char_index": 3202,
+      "first_glyph_x": 340.731,
+      "first_glyph_y_from_top": 53.676,
+      "bbox": [
+        340.731,
+        53.479,
+        482.364,
+        61.53
+      ],
+      "reason": "T001",
+      "text": "Number of Sequential Total",
+      "english_word_count": 4,
+      "long_english_word_count": 3,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 2,
+      "first_char_index": 3205,
+      "last_char_index": 3244,
+      "first_glyph_x": 333.285,
+      "first_glyph_y_from_top": 66.243,
+      "bbox": [
+        333.285,
+        63.939,
+        545.802,
+        71.99
+      ],
+      "reason": "T001",
+      "text": "computational Toffoli Toffoli References",
+      "english_word_count": 4,
+      "long_english_word_count": 4,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 2,
+      "first_char_index": 3247,
+      "last_char_index": 3272,
+      "first_glyph_x": 335.453,
+      "first_glyph_y_from_top": 74.498,
+      "bbox": [
+        335.453,
+        74.498,
+        481.908,
+        82.558
+      ],
+      "reason": "T001",
+      "text": "logical qubits gates gates",
+      "english_word_count": 4,
+      "long_english_word_count": 4,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 12,
+      "first_char_index": 115,
+      "last_char_index": 137,
+      "first_glyph_x": 76.27,
+      "first_glyph_y_from_top": 273.117,
+      "bbox": [
+        76.041,
+        209.652,
+        83.168,
+        276.334
+      ],
+      "reason": "F004",
+      "text": "Logical\tX\terror\trate PL",
+      "english_word_count": 4,
+      "long_english_word_count": 3,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 12,
+      "first_char_index": 173,
+      "last_char_index": 195,
+      "first_glyph_x": 73.669,
+      "first_glyph_y_from_top": 135.987,
+      "bbox": [
+        73.439,
+        72.522,
+        80.567,
+        139.204
+      ],
+      "reason": "F004",
+      "text": "Logical\tX\terror\trate PL",
+      "english_word_count": 4,
+      "long_english_word_count": 3,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 14,
+      "first_char_index": 56,
+      "last_char_index": 79,
+      "first_glyph_x": 73.562,
+      "first_glyph_y_from_top": 76.475,
+      "bbox": [
+        73.479,
+        76.475,
+        81.185,
+        293.508
+      ],
+      "reason": "F007",
+      "text": ") Logical\tZ\terror\trate\t(",
+      "english_word_count": 3,
+      "long_english_word_count": 3,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 14,
+      "first_char_index": 144,
+      "last_char_index": 172,
+      "first_glyph_x": 145.785,
+      "first_glyph_y_from_top": 455.314,
+      "bbox": [
+        145.785,
+        455.032,
+        243.238,
+        462.705
+      ],
+      "reason": "F007",
+      "text": "Physical\tqubit\terror\trate\t(p)",
+      "english_word_count": 4,
+      "long_english_word_count": 4,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 37,
+      "first_char_index": 4,
+      "last_char_index": 27,
+      "first_glyph_x": 105.746,
+      "first_glyph_y_from_top": 53.676,
+      "bbox": [
+        105.746,
+        53.479,
+        249.582,
+        61.53
+      ],
+      "reason": "T004",
+      "text": "Input Output Measurement",
+      "english_word_count": 3,
+      "long_english_word_count": 3,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1208,
+      "last_char_index": 1233,
+      "first_glyph_x": 103.025,
+      "first_glyph_y_from_top": 459.743,
+      "bbox": [
+        103.025,
+        457.538,
+        251.231,
+        465.49
+      ],
+      "reason": "T005",
+      "text": "code state quiescent state",
+      "english_word_count": 4,
+      "long_english_word_count": 4,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1323,
+      "last_char_index": 1356,
+      "first_glyph_x": 83.155,
+      "first_glyph_y_from_top": 491.133,
+      "bbox": [
+        83.155,
+        488.78,
+        258.28,
+        496.979
+      ],
+      "reason": "T005",
+      "text": "syndrome symbol • measure symbol •",
+      "english_word_count": 4,
+      "long_english_word_count": 4,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1359,
+      "last_char_index": 1385,
+      "first_glyph_x": 93.555,
+      "first_glyph_y_from_top": 499.388,
+      "bbox": [
+        93.555,
+        499.24,
+        250.82,
+        507.439
+      ],
+      "reason": "T005",
+      "text": "data symbol ◦ data symbol ◦",
+      "english_word_count": 4,
+      "long_english_word_count": 4,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1416,
+      "last_char_index": 1441,
+      "first_glyph_x": 87.915,
+      "first_glyph_y_from_top": 523.683,
+      "bbox": [
+        87.915,
+        521.478,
+        245.762,
+        529.529
+      ],
+      "reason": "T005",
+      "text": "smooth boundary X boundary",
+      "english_word_count": 3,
+      "long_english_word_count": 3,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    },
+    {
+      "page": 41,
+      "first_char_index": 1444,
+      "last_char_index": 1468,
+      "first_glyph_x": 91.099,
+      "first_glyph_y_from_top": 534.197,
+      "bbox": [
+        91.099,
+        531.938,
+        245.12,
+        539.998
+      ],
+      "reason": "T005",
+      "text": "rough boundary Z boundary",
+      "english_word_count": 3,
+      "long_english_word_count": 3,
+      "classification": "intentional_figure_or_table_content_preserved_in_asset"
+    }
+  ],
+  "spot_checks": [
+    {
+      "file": "translations_01_18.json",
+      "source_ids": [
+        "S0040",
+        "S0041",
+        "S0042",
+        "S0043",
+        "S0054",
+        "S0055"
+      ],
+      "topic": "Y约定",
+      "result": "译文保留−iσ_y与ZX两种原文写法；解读已明确标准σ_y下ZX=+iσ_y，原文二者相差负号，后续依ZX。未发现该抽查点的重大误译。",
+      "evidence": "ZX=[[0,1],[-1,0]]=iσ_y；[X,ZX]=−2Z，[Z,X]=2ZX。"
+    },
+    {
+      "file": "translations_01_18.json",
+      "source_ids": [
+        "S0195",
+        "S0196",
+        "S0197",
+        "S0198",
+        "S0203",
+        "S0208",
+        "S0209",
+        "S0224",
+        "S0225",
+        "S0226",
+        "S0227",
+        "S0228",
+        "S0229",
+        "S0230"
+      ],
+      "topic": "P_L、码距、阈值与组合公式",
+      "result": "抽查的指数、系数、阈值与每步/每周期口径均忠实；P_L≈.03(p/.0057)^d_e、奇数d_e=(d+1)/2、偶数d_e=d/2；式(12)译为d·d!/[(d_e−1)!d_e!]·p_e^d_e，p_e≈8p。未发现重大误译。",
+      "evidence": "原文p_th=.57%/step，图4约4%/cycle；三类阈值.043、.12、.0125/step均保留。"
+    },
+    {
+      "file": "translations_19_36.json",
+      "source_ids": [
+        "S0379",
+        "S0380",
+        "S0382",
+        "S0383",
+        "S0384",
+        "S0385",
+        "S0386",
+        "S0387",
+        "S0390"
+      ],
+      "topic": "S038x多单元移动公式与时间",
+      "result": "S038x尚是移动而非双比特编织；X链延长、Z环移到末孔、等待d−1附加轮及总1+d轮均按原文保留。未发现重大误译。",
+      "evidence": "式(24)内部Z_s项成对消去，Z_L=Z_s1后仅余Z_s,n。"
+    },
+    {
+      "file": "translations_19_36.json",
+      "source_ids": [
+        "S0421",
+        "S0425",
+        "S0426",
+        "S0448",
+        "S0449",
+        "S0450",
+        "S0451",
+        "S0452",
+        "S0479",
+        "S0493",
+        "S0496",
+        "S0498",
+        "S0500",
+        "S0511"
+      ],
+      "topic": "编织的CNOT控制方向",
+      "result": "Z-cut控制、X-cut目标的方向正确；XI→XX，IX→IX，IZ→ZZ，ZI→ZI符合CNOT共轭规则。S0498已将原文在M_Z=−1分支误印+1注明，未静默改动。未发现重大方向误译。",
+      "evidence": "X控制向目标传播，Z目标向控制传播；S0496正文明确Z-cut control/X-cut target。"
+    },
+    {
+      "file": "translations_37_54.json",
+      "source_ids": [
+        "S0646",
+        "S0647"
+      ],
+      "topic": "附录A的Y矩阵",
+      "result": "译文与原矩阵[[0,1],[-1,0]]及对易关系一致；对−iσ_y的原文符号矛盾已有明确警示。",
+      "evidence": "按标准Pauli基的直接矩阵乘法。"
+    },
+    {
+      "file": "translations_37_54.json",
+      "source_ids": [
+        "S0859",
+        "S0860",
+        "S0861",
+        "S0864",
+        "S0865",
+        "S0866",
+        "S0867",
+        "S0868",
+        "S0869",
+        "S0870",
+        "S0871",
+        "S0872",
+        "S0873",
+        "S0874"
+      ],
+      "topic": "附录M门数、时间、蒸馏和整机资源",
+      "result": "抽查40N³、7个T/Toffoli、三层T、120N³t_M、280N³、两轮35p³、d₁17/d₂34、240逻辑比特、AA每100μs两态、1200工厂及约10⁹物理比特均忠实。数值内部不一致见独立发现，不能据忠实翻译宣称原估算全部自洽。",
+      "evidence": {
+        "N": 2000,
+        "t_M_ns": 100,
+        "time_seconds": 96000.0,
+        "time_hours": 26.666666666666668,
+        "A_states": 2240000000000,
+        "p1_exact": 4.3750000000000005e-06,
+        "p2_exact": 2.9309082031250007e-15,
+        "single_factory_states_26_7h": 1922400000.0,
+        "factory_count_unrounded": 1165.2101539741989,
+        "register_physical_qubits_exact": 58000000
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "COV-001",
+      "severity": "high",
+      "category": "source_extraction_omission",
+      "page": 33,
+      "source_ids": [
+        "S0533"
+      ],
+      "evidence": [
+        {
+          "page": 33,
+          "first_char_index": 1872,
+          "last_char_index": 1995,
+          "first_glyph_x": 54.171,
+          "first_glyph_y_from_top": 752.576,
+          "bbox": [
+            54.171,
+            751.769,
+            561.736,
+            759.928
+          ],
+          "reason": "y>748",
+          "text": "the array, aligning the measure qubits in the patch with those in the larger array. The dashed box shows the location of the",
+          "english_word_count": 23,
+          "long_english_word_count": 20,
+          "classification": "substantive_caption_omitted",
+          "source_id_to_extend": "S0533"
+        },
+        {
+          "page": 33,
+          "first_char_index": 1998,
+          "last_char_index": 2060,
+          "first_glyph_x": 54.27,
+          "first_glyph_y_from_top": 764.588,
+          "bbox": [
+            54.27,
+            762.328,
+            305.524,
+            770.389
+          ],
+          "reason": "y>748",
+          "text": "patch prior to these swaps. This sequence continues in Fig. 28.",
+          "english_word_count": 10,
+          "long_english_word_count": 8,
+          "classification": "substantive_caption_omitted",
+          "source_id_to_extend": "S0533"
+        }
+      ],
+      "status_at_audit": "blocks_base.json中的S0533仍以“This shifts the patch by one stabilizer cell in”截断；主agent已告知将补全。",
+      "correction_suggestion": "把两行依原顺序接入S0533原文、对应完整中文图注及source_map；原文最终续句为“the array, aligning the measure qubits in the patch with those in the larger array. The dashed box shows the location of the patch prior to these swaps. This sequence continues in Fig. 28.”。此次审计不修改这些内容。"
+    },
+    {
+      "id": "NUM-001",
+      "severity": "high",
+      "category": "source_internal_numerical_inconsistency_and_unsupported_explanation",
+      "source_ids": [
+        "S0198",
+        "S0866",
+        "S0874"
+      ],
+      "evidence": {
+        "formula": "P_L=.03*(p/.0057)^d_e, d_e=ceil(d/2) for odd d and d/2 for even d as Eq(10-11)",
+        "comparisons": [
+          {
+            "p": 0.001,
+            "d": 34,
+            "eq11_result": 4.238856439928159e-15,
+            "appendix_printed": 3e-19
+          },
+          {
+            "p": 0.001,
+            "d": 17,
+            "eq11_result": 4.723322002199722e-09,
+            "appendix_printed": 1e-10
+          },
+          {
+            "p": 0.0001,
+            "d": 16,
+            "eq11_result": 2.6922935412538415e-16,
+            "appendix_printed": 3e-19
+          },
+          {
+            "p": 0.0001,
+            "d": 8,
+            "eq11_result": 2.8419853313769097e-09,
+            "appendix_printed": 3e-15
+          }
+        ]
+      },
+      "assessment": "译文没有改错数字，忠实于附录。但附录M的P_L数值无法直接由正文式(11)及其阈值推出，部分差距超过四至五个数量级。当前S0866解读用“似采用特定错误链类别的估算口径”解释，未有原文明确推导支持，不能作为消除不一致的证据。",
+      "correction_suggestion": "保留附录原数值；把解读改为明确列出与式(11)不一致的算例，并说附录未交代可复现的替代噪声/拟合参数，因此所列码距与整机资源不能视为由正文拟合直接验证。"
+    },
+    {
+      "id": "NUM-002",
+      "severity": "medium",
+      "category": "source_internal_error_budget_ambiguity",
+      "source_ids": [
+        "S0864",
+        "S0874"
+      ],
+      "evidence": "p_I=.005时第一轮35p_I³=4.375e−6；即使降低物理门错误率，其注入蒸馏残余也不会仅因p变小自动消失。S0874原文的4e−11约为1800×8×3e−15，只计电路错误项。",
+      "assessment": "译文解读已指出此问题；并非新发现的误译。",
+      "correction_suggestion": "保持已有提醒，勿在汇总中把4e−11称为包含固定注入错误p_I=.005在内的完整第一层输出误差。"
+    },
+    {
+      "id": "NUM-003",
+      "severity": "low",
+      "category": "source_arithmetic_rounding_or_typo",
+      "source_ids": [
+        "S0872",
+        "S0873"
+      ],
+      "evidence": "4000×14500=5.8e7，而附录原文印5.6e7；开头正文S0033写58million。",
+      "assessment": "译文保留原文并已给精确值；影响约3.6%，不改变十亿量级结论。",
+      "correction_suggestion": "继续保留原文并加注精确乘积，不能在不同段落中静默混成相同精确数字。"
+    }
+  ],
+  "limits": [
+    "这是指定过滤机制的行级覆盖审计，不是对54页全部译文逐词重译。",
+    "PDFium可选文本层之外的不可选文字、图片内文字正确性未由此步骤OCR验证；图表资产按原图保存。",
+    "未全面审计公式碎片的视觉排版与所有上下标重建；抽查集中于Y、P_L阈值、移动/编织控制方向和附录M。",
+    "除已知p33图注两行之外，筛查未发现其他被visual rectangles或y>748过滤掉的长英文正文/脚注/图注句；这不等于对所有短标签和边缘符号无遗漏的无条件认证。"
+  ],
+  "summary": "发现1处已知实质原文遗漏（p33图27图注末两行）；未发现新的长英文正文漏句，也未在指定抽查点发现重大方向/指数误译。附录M的P_L与正文拟合存在尚未解释的数量级差异，应明确报告原文不自洽与解读证据不足。"
+}

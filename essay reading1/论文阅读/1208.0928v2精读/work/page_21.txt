@@ -1,0 +1,94 @@
+21
+Consider first the isolated data qubits: Zˆ errors on
+these data qubits will have no effect, as these data qubits
+are measured along Zˆ in panel b of Fig. 15, a measure￾ment that is not affected by Zˆ errors, and are then re-set
+to |gi in panel c, a process that is also immune to Zˆ er￾rors. These data qubits are then re-joined with the array
+and fully stabilized in panel d, with Zˆ errors taken care of
+in the usual way. An Xˆ error on one of these data qubits
+will however have an effect: If this occurs between panel
+a and b, the Xˆ error will reverse the measurement MZ
+of the affected data qubit, but by computing the prod￾uct of this Zˆ measurement with the two three-terminal Zˆ
+measurements adjacent to that data qubit, and compar￾ing these products with the corresponding four-terminal
+measurements that occurred prior to panel b, this error
+can be detected and localized, and we can correct the
+data qubit Zˆ measurement outcome. An Xˆ error be￾tween panel b and c will be erased by the ground-state
+re-set of the data qubit, and an Xˆ error between panels c
+and d will be detected by the usual stabilizer cycle, given
+that we know the data qubit state prior to the stabilizers
+being turned on.
+Now consider the data qubits bordering the cut: Xˆ
+errors will be detected in the usual way, as each of these
+data qubits is stabilized by two Zˆ stabilizers, which is
+sufficient to detect and locate these kinds of errors. A Zˆ
+error on one of these qubits will generate a change of sign
+in the one Xˆ stabilizer that monitors that data qubit; this
+could then be interpreted either as a measurement error
+on that stabilizer (as it is an isolated error), or as a data
+qubit error. A measurement error would however disap￾pear as the surface code cycle continues, so by comparing
+results in time, the error can be identified as a data qubit
+error, and any measurements then corrected.
+In summary, maintaining the surface code error de￾tection is done by careful combinations of measurements
+before and after a stabilizer manipulation, sometimes in￾volving measurements of individual isolated qubits that
+are combined with three-terminal stabilizers, sometimes
+by slightly modifying the error locating algorithms when
+errors occur on only partly-stabilized data qubits (such
+as those on the edge of a cut). This can however be
+done with the same fault tolerance as in the rest of the
+surface code array, and this means that these manipu￾lations, as long as they respect the distances needed for
+fault tolerance, both in space and in time, do not affect
+the stabilization required for proper operation.
+XII. LARGER LOGICAL QUBITS
+We can create logical qubits by turning off e.g. two Zˆ
+stabilizers some distance apart, creating two small holes
+with X boundaries. As shown in Fig. 11a, ZˆL is a chain
+of Zˆ operators surrounding one of the holes, involving
+only four physical qubit Zˆ operators, equal to the num￾ber of data qubits on the boundary of the hole. Similarly
+the XˆL operator is a chain of three Xˆ operators link￾ing the two Z-cut holes. We could put the holes further
+apart, increasing the distance for XˆL, but this would of
+course not increase the length of the ZˆL loop. An error
+chain with the same length as ZˆL or XˆL can emulate
+these logical operators, corrupting the logical qubit in an
+undetectable manner; this therefore sets the distance d
+that determines the relation between the physical qubit
+error rate p and the resulting logical error rate PL emerg￾ing from the matching algorithm, as discussed in Section
+VII. For the logical qubits in Fig. 11 we have d = 3,
+and if we separate the holes further, d = 4 is the limit,
+determined by number of data qubits bordering a qubit
+hole.
+The error-handling ability is significantly improved if
+we increase the size and spacing of the two holes, as this
+will increase the number of physical qubits involved in ZˆL
+and XˆL. Here we describe how to create a five-stabilizer
+Z-cut hole, increasing the number of physical qubit op￾erators in the ZˆL loop from four to eight, significantly
+improving the error tolerance. The two larger holes that
+now make up the logical qubit can also be moved further
+apart, lengthening the operator chain for XˆL, and im￾proving its stability as well; if the XˆL chain is increased
+to eight physical qubit operators, then we have a distance
+d = 8 logical qubit. This distance must be preserved in
+all logical qubit operations, and operations that involve
+turning stabilizers on or off must also be spaced in time
+by at least d = 8 surface code cycles, in order to preserve
+the temporal spacing needed for error matching of e.g.
+measurement errors. Even larger qubits can of course be
+created; turning off sixteen Zˆ stabilizers and nine Xˆ sta￾bilizers in a square pattern would create a d = 16 Z-cut
+logical qubit (the identity of the qubit is determined by
+whether it is a loop of Zˆ operators that encloses the qubit
+holes or a loop of XˆL operators, the former corresponding
+to a Z-cut qubit and the latter an X-cut).
+The process to make a larger Z-cut qubit is outlined in
+Fig. 16; a completely analogous process is used to make
+larger X-cut qubits. Details are given in the figure cap￾tion and in Appendix E.
+The process shown in Fig. 16 initializes the qubit in an
+eigenstate of ZˆL, with an eigenvalue equal to the prod￾uct of the stable measurement outcomes of the four Zˆ
+stabilizers in the cut. Initializing the qubit instead in an
+XˆL eigenstate can be done using a procedure analogous
+to that described in Section X.
+Measuring a larger qubit is also similar to the proce￾dure for measuring small qubits. If we want to measure
+the logical qubit in Fig. 16 along ZˆL, an “easy” measure￾ment, we turn on the four Zˆ and the one Xˆ stabilizer in
+the hole; the ZˆL eigenvalue is equal to the stable product
+of the four Zˆ stabilizers, Zs1Zs2Zs3Zs4 = ±1 (where e.g.
+Zs1 = Z1,abcd is the measurement outcome of the stabi￾lizer Zˆ
+s1). If we want instead to measure the logical qubit
+along XˆL, a “difficult” measurement, we follow a proce￾dure analogous to that for the difficult measurement of
+a small qubit, shown in Fig. 15: We open the strip of Zˆ
+stabilizers through which the XˆL chain passes, turn the

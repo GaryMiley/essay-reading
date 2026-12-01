@@ -1,0 +1,67 @@
+11
+[85] Krinner, S. et al. Realizing repeated quantum error
+correction in a distance-three surface code. Nature 605,
+669–674 (2022).
+[86] Horsman, C., Fowler, A. G., Devitt, S. & Meter, R. V.
+Surface code quantum computing by lattice surgery.
+New Journal of Physics 14, 123011 (2012).
+[87] T´oth, G. & G¨uhne, O. Entanglement detection in the
+stabilizer formalism. Physical Review A 72, 022340
+(2005).
+[88] Kubica, A., Yoshida, B. & Pastawski, F. Unfolding the
+color code. New Journal of Physics 17, 083026 (2015).
+[89] Chamberland, C., Kubica, A., Yoder, T. J. & Zhu,
+G. Triangular color codes on trivalent graphs with flag
+qubits. New Journal of Physics 22, 023019 (2020).
+[90] Kubica, A. & Beverland, M. E. Universal transversal
+gates with color codes: A simplified approach. Physical
+Review A 91, 032330 (2015).
+[91] Mi, X. et al. Information scrambling in quantum cir￾cuits. Science 374, 1479–1483 (2021).
+[92] Linke, N. M. et al. Fault-tolerant quantum error detec￾tion. Science Advances 3 (2017).
+[93] Hashizume, T., Bentsen, G. S., Weber, S. & Daley, A. J.
+Deterministic Fast Scrambling with Neutral Atom Ar￾rays. Physical Review Letters 126, 200603 (2021).
+[94] Jia, Y. & Verbaarschot, J. J. Chaos on the hypercube.
+Journal of High Energy Physics 2020, 1–46 (2020).
+[95] Bremner, M. J., Jozsa, R. & Shepherd, D. J. Clas￾sical simulation of commuting quantum computations
+implies collapse of the polynomial hierarchy. In Pro￾ceedings of the Royal Society A: Mathematical, Physical
+and Engineering Sciences, vol. 467 (2011).
+[96] Hangleiter, D., Bermejo-Vega, J., Schwarz, M. & Eisert,
+J. Anticoncentration theorems for schemes showing a
+quantum speedup. Quantum 2, 65 (2018).
+[97] Bouland, A., Fefferman, B., Nirkhe, C. & Vazirani, U.
+On the complexity and verification of quantum random
+circuit sampling. Nature Physics 15, 159–163 (2019).
+[98] Bremner, M. J., Montanaro, A. & Shepherd, D. J.
+Achieving quantum supremacy with sparse and noisy
+commuting quantum computations. Quantum 1, 8
+(2017).
+[99] Kalinowski, M. et al. Quantum Advantage of Logi￾cal Qubits in Random Transversal Circuit Sampling, in
+preparation (2023).
+[100] Gao, X. et al. Limitations of Linear Cross-Entropy as a
+Measure for Quantum Advantage arXiv:2112.01657v1.
+[101] Morvan, A. et al. Phase transition in Random Circuit
+Sampling (2023). arXiv:2304.11119.
+[102] Ware, B. et al. A sharp phase transition in linear cross￾entropy benchmarking arXiv:2305.04954v1.
+[103] Shepherd, D. & Bremner, M. J. Temporally unstruc￾tured quantum computation. Proceedings of the Royal
+Society A: Mathematical, Physical and Engineering Sci￾ences 465 (2009).
+[104] Pan, F. & Zhang, P. Simulation of Quantum Circuits
+Using the Big-Batch Tensor Network Method. Physical
+Review Letters 128, 030501 (2022).
+[105] Boixo, S. et al. Characterizing quantum supremacy in
+near-term devices. Nature Physics 14, 595–600 (2018).
+[106] Zhong, H.-S. et al. Quantum computational advantage
+using photons. Science 370, 1460–1463 (2020).
+[107] Madsen, L. S. et al. Quantum computational advantage
+with a programmable photonic processor. Nature 606,
+75–81 (2022).
+[108] Iverson, J. K. & Preskill, J. Coherence in logical quan￾tum channels. New Journal of Physics 22, 073066
+(2020).
+[109] Iyer, P. & Poulin, D. A Small Quantum Computer is
+Needed to Optimize Fault-Tolerant Protocols. Quantum
+Science and Technology 3, 030504 (2017).
+[110] Kaufman, A. M. et al. Quantum thermalization through
+entanglement in an isolated many-body system. Science
+353, 794–800 (2016).
+[111] Brydges, T. et al. Probing R´enyi entanglement entropy
+via randomized measurements. Science 364, 260–263
+(2019).

@@ -1,0 +1,182 @@
+51
+Input |Y i Zˆ|Y i = |Y
+⋆
+i Xˆ|Y i = i|Y
+⋆
+i Yˆ |Y i = −i|Y i
+θ π/2 −π/2 −π/2 π/2
+M′
+Z = M′
+X[Sˆ] M′
+X[ZˆSˆ] M′
+X[ZˆSˆ] M′
+X[Sˆ]
++1 = −M′
+X[Sˆ] = −M′
+X[Sˆ]
+M′
+Z = M′
+X[XˆZˆSˆ] M′
+X[XˆSˆ] M′
+X[XˆSˆ] M′
+X[XˆZˆSˆ]
+−1 = −M′
+X[Sˆ] = +M′
+X[Sˆ] = +M′
+X[Sˆ] = −M′
+X[Sˆ]
+TABLE VI. Table of measurement outcomes for the Sˆ oper￾ation and M′
+Z and M′
+X measurement. For compactness, the
+state |ψi has been dropped from inside the M′
+X measurement
+brackets. The second row shows the angle θ for the input
+state |gi+ exp(iθ)|ei after application of Zˆ, Xˆ, or Yˆ errors to
+the state |Y i.
+using MX[Xˆ|ψi] = MX[|ψi] and MX[Zˆ|ψi] = −MX[|ψi].
+Hence when the circuit fails to generate Sˆ and instead
+generates XˆZˆSˆ, the final measurement acquires a minus
+sign. This result is summarized in the |Y i column of
+Table VI. From these equations, it is easy to see that the
+net result for the desired MX measurement is equal to
+the product of the two sub-measurements
+MX[Sˆ|ψi] = M′
+XM′
+Z . (L2)
+As the goal of distillation is to reduce errors in |Y i,
+we next consider the effect of errors on the input |Y i
+ancilla state, and how these affect the output measure￾ment. These errors can be modeled as probabilistic
+applications of Xˆ, Yˆ , or Zˆ to the |Y i state, which
+give Zˆ|Y i = |Y
+⋆
+i = |gi − i|ei, Xˆ|Y i = i|Y
+⋆
+i and
+Yˆ |Y i = −i|Y i, where ±i represents an overall phase fac￾tor that can be dropped. With a general input state given
+by |gi + exp(iθ)|ei, the |Y i (|Y
+⋆
+i) state corresponds to
+θ = π/2 (θ = −π/2). When we have the erroneous input
+|Y
+⋆
+i state, i.e. θ = −π/2, the M′
+Z = +1 measurement
+outcome feeds the state Sˆ†
+|ψi = ZˆSˆ|ψi to the measure￾ment M′
+X, while M′
+Z = −1 feeds the state XˆSˆ|ψi to
+the measurement. Table VI lists the M′
+X measurement
+results for both M′
+Z
+outcomes and all error types, and
+shows that the measurement result MX is reversed in sign
+for Zˆ and Xˆ errors, signalling the error in the distillation
+process. Although Yˆ errors are undetectable (the overall
+phase factor cannot be measured), the distillation is not
+affected since this error produces no significant change
+to the input state Yˆ |Y i = −i|Y i. All errors are thus
+described by Xˆ or Zˆ operations and are successfully and
+directly detected by the circuit.
+For the Tˆ†
+circuit in Fig. 35b, the measurement out￾come M′
+Z = +1 indicates the circuit produced Tˆ|ψi,
+which is corrected by applying Sˆ, using the identity
+SˆTˆ = ZˆTˆ†
+, the desired result accompanied by a byprod￾uct ZˆL operator. For M′
+Z = −1, the circuit produces
+XˆTˆ†
+|ψi. The result of the M′
+X measurement is thus
+M′
+X = MX[SˆTˆ|ψi] (for M′
+Z = +1)
+= MX[ZˆTˆ†
+|ψi]
+= −MX[Tˆ†
+|ψi], and
+M′
+X = MX[XˆTˆ†
+|ψi] (for M′
+Z = −1)
+= MX[Tˆ†
+|ψi].
+(L3)
+Hence we find for the Tˆ†
+circuit
+MX[Tˆ†
+|ψi] = −M′
+XM′
+Z. (L4)
+For a general ancilla state |gi + e
+iθ|ei, passing the in￾put state |ψi = α|gi + β|ei to the Tˆ†
+circuit generates
+two outcomes depending on the M′
+Z measurement. For
+M′
+Z = +1, Sˆ is applied and the result α|gi+βei(θ−π/2)|ei
+is passed to the M′
+X measurement. For the M′
+Z = −1 out￾come, the conditional Sˆ is not applied, and instead the
+result β|gi + αeiθ|ei = e
+iθXˆ(α|gi + βe−iθ|ei) is passed
+to the M′
+X measurement. In the latter case the phase
+factor and the Xˆ do not affect the measurement, so the
+M′
+X measurement is performed on α|gi + βe−iθ|ei. For
+the |Ai ancilla with θ = π/4, the two states sent to the
+measurement are identical, as per (L3). Errors on the
+|Ai ancilla however change the angle. For a Zˆ error the
+ancilla angle changes to θ = −3π/4, for Xˆ it becomes
+e
+iπ/4
+|A⋆
+i, equivalent to θ = −π/4, and for Yˆ the angle
+is θ = 3π/4.
+The results for the correct |Ai, as well as for Zˆ, Xˆ,
+and Yˆ errors to the ancilla, are listed in Table VII. To
+calculate some of these entries, we used the identity
+Tˆ = SˆTˆ†
+=
+
+1 + i
+√
+2
+ˆI +
+1 − i
+√
+2
+Zˆ
+
+Tˆ†
+= e
+iπ/4Tˆ† + e
+−iπ/4ZˆTˆ†
+.
+(L5)
+A measurement M′
+X of Tˆ|ψi thus yields the same as M′
+X
+on Tˆ†
+|ψi about half the time (meaning things worked
+out), while it yields −M′
+X the other half of the time
+(meaning we throw the result away). We see from Ta￾ble VII that whenever an error in the |Ai state generates
+the incorrect output, it is signalled by a sign change in
+the measurement M′
+X, so that state would be thrown
+away.
+When computing the effect of errors on the input state
+|Ai, simulations of the (error-free) logic circuit show that
+the Tˆ†
+circuit with the expected Reed code stabilizer out￾comes produces a perfect output when zero, one or two
+ancilla states have Xˆ, Zˆ or Yˆ errors, but when three
+or more ancilla states have errors, the output is purified
+with a probability scaling as the error rate p
+3
+; statistical
+arguments indicate that the error rate should be 35p
+3 as
+above. The rate at which the distillation circuit fails is
+1 − 15p.

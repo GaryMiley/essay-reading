@@ -1,0 +1,85 @@
+54
+group decoding algorithm for topological quantum
+codes,” (Jun. 2010), arXiv:quant-ph/1006.1362.
+[26] H. Bombin, R. S. Andrist, M. Ohzeki, H. G. Katzgraber,
+and M. A. Martin-Delgado, “Strong resilience of topolog￾ical codes to depolarization,” (Feb. 2012), arXiv:quant￾ph/1202.1852.
+[27] J. R. Wootton and D. Loss, “High threshold error cor￾rection for the surface code,” (Feb. 2012), arXiv:quant￾ph/1202.4316.
+[28] A. G. Fowler, A. C. Whiteside, A. L. McInnes, and
+A. Rabbani, “Topological code Autotune,” (Feb. 2012),
+arXiv:quant-ph/1202.6111.
+[29] D. S. Wang, A. G. Fowler, C. D. Hill, and L. C. L.
+Hollenberg, Quant. Info. Comp. 10, 780 (2010),
+arXiv:0907.1708.
+[30] H. Bombin, G. Duclos-Cianci, and D. Poulin, “Universal
+topological phase of 2D stabilizer codes,” (Mar. 2011),
+arXiv:quant-ph/1103.4606.
+[31] A. J. Landahl, J. T. Anderson, and P. R. Rice, “Fault￾tolerant quantum computing with color codes,” (Aug.
+2011), arXiv:quant-ph/1108.5738.
+[32] P. Sarvepalli and R. Raussendorf, “Efficient Decoding
+of Topological Color Codes,” (Nov. 2011), arXiv:quant￾ph/1111.0831.
+[33] K. M. Svore, D. P. DiVincenzo, and B. M. Terhal, Quan￾tum Inf. Comput. 7, 297 (2007).
+[34] F. M. Spedalieri and V. P. Roychowdhury, Quantum In￾formation & Computation 9, 666 (2009).
+[35] V. Vedral, A. Barenco, and A. Ekert, Phys. Rev. A
+54, 147 (Jul 1996), http://link.aps.org/doi/10.1103/
+PhysRevA.54.147.
+[36] S. Beauregard, “Circuit for Shor’s algorithm using 2n+3
+qubits,” (May 2002), arXiv:quant-ph/0205095.
+[37] S. A. Cuccaro, T. G. Draper, S. A. Kutin, and D. P.
+Moulton, “A new quantum ripply-carry addition circuit,”
+(2004), arXiv:quant-ph/0410184.
+[38] C. Zalka, “Fast versions of Shor’s quantum factoring al￾gorithm,” (Jun. 1998), arXiv:quant-ph/9806084.
+[39] R. Van Meter, K. M. Itoh, and T. D. Ladd,
+“Architecture-Dependent Execution Time of Shor’s Al￾gorithm,” (Jul. 2005), arXiv:quant-ph/0507023.
+[40] A. Y. Kitaev, A. H. Shen, and M. N. Vyalyi, Classical
+and Quantum Computation (American Mathematical So￾ciety, Providence, RI, 2002).
+[41] A. G. Fowler(2012), unpublished.
+[42] P. W. Shor, Phys. Rev. A 52, 2493 (1995).
+[43] J. Edmonds, Canad. J. Math. 17, 449 (1965).
+[44] J. Edmonds, J. Res. Nat. Bur. Standards 69B, 125
+(1965).
+[45] A. G. Fowler, “Analytic asymptotic performance of topo￾logical codes,” (2012), arXiv:quant-ph/1208.1334.
+[46] A. G. Fowler and S. J. Devitt, arXiv:1209.0510(2012).
+[47] D. Gottesman, “The Heisenberg representation of quan￾tum computers,” (2008), arXiv:quant-ph/9807006.
+[48] J. J. Sakurai, Modern Quantum Mechanics (Addison
+Wesley, 1994).
+[49] A. G. Fowler, “Low-overhead surface code logical H,”
+(2012), arXiv:quant-ph/1202.2369.
+[50] A. M. Steane, Proc. R. Soc. Lond. A 452, 2551 (1996),
+quant-ph/9601029.
+[51] S. Bravyi and A. Kitaev, Phys. Rev. A 71, 022316 (Feb
+2005), http://link.aps.org/doi/10.1103/PhysRevA.
+71.022316.
+[52] I. Bloch, J. Dalibard, and W. Zwerger, Rev. Mod. Phys.
+80, 885 (2008).
+[53] I. Bloch, J. Dalibard, and S. Nascimbene, Nature Physics
+8, 267 (2012).
+[54] D. Leibfried, R. Blatt, C. Monroe, and D. J. Wineland,
+Rev. Mod. Phys. 75, 281 (2003).
+[55] R. Blatt and D. Wineland, Nature 453, 1008 (2008).
+[56] D. Kielpinski, C. R. Monroe, and D. J. Wineland, Nature
+417, 709 (2002).
+[57] M. A. Eriksson, M. Friesen, S. N. Coppersmith, R. Joynt,
+L. J. Klein, K. Slinker, C. Tahan, P. M. Mooney, J. O.
+Chu, and S. J. Koester, Quantum Information Processing
+3, 133 (2004).
+[58] Y. Makhlin, G. Sch¨on, and A. Shnirman, Rev. Mod.
+Phys. 73, 357 (2001).
+[59] M. H. Devoret and J. M. Martinis, Quantum Inf. Process.
+3, 163 (2004).
+[60] J. Q. You and F. Nori, Physics Today 58, 42 (2005).
+[61] J. Clarke and F. K. Wilhelm, Nature 453, 1031 (2008).
+[62] R. J. Schoelkopf and S. M. Girvin, Nature 451, 664
+(2008).
+[63] D. P. DiVincenzo, Phys. Scr. T137, 014020 (2009).
+[64] H. Paik, D. I. Schuster, L. S. Bishop, G. Kirch￾mair, G. Catelani, A. P. Sears, B. R. Johnson, M. J.
+Reagor, L. Frunzio, L. I. Glazman, S. M. Girvin,
+M. H. Devoret, and R. J. Schoelkopf, Phys. Rev. Lett.
+107, 240501 (Dec 2011), http://link.aps.org/doi/10.
+1103/PhysRevLett.107.240501.
+[65] M. Mariantoni, H. Wang, T. Yamamoto, M. Neeley,
+R. C. Bialczak, Y. Chen, M. Lenander, E. Lucero, A. D.
+O’Connell, D. Sank, M. Weides, J. Wenner, Y. Yin,
+J. Zhao, A. N. Korotkov, A. N. Cleland, and J. M. Mar￾tinis, Science 334, 61 (2011).
+[66] R. Raussendorf, D. E. Browne, and H. J. Briegel, Phys.
+Rev. A 68, 022312 (Aug 2003), http://link.aps.org/
+doi/10.1103/PhysRevA.68.022312.

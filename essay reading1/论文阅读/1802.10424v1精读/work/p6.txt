@@ -1,0 +1,94 @@
+FIG. 8. Including all effects in the simulation. (a) Rabi oscillation
+(with n = 61) at Ω/(2π) = 4.8 MHz with the red solid line show-
+ing the result of a parameter-free simulation. The gray-shaded area
+shows the time window used in panel (b) to quantify the damping
+(see text). (b) Influence of the Rabi frequency Ω (varied by changing
+only Ω , with Ω /(2π) = 35 MHz and ∆ = 740 MHz) on the Rabi
+r b
+oscillation damping. Simulations are done with typical experimental
+parameters (see text) for each individual source of damping: Doppler
+effect (dash-dotted line), spontaneous emission (dashed line), laser
+phase noise (dotted line) and combining all of them (solid black line)
+and by adding the SPAM errors (solid red line). The shading on the
+latter curve corresponds to s.e.m. of the Monte-Carlo simulation with
+600 runs.
+now include them all in a global simulation. All parame-
+ters (Rabi frequencies of the red and blue lasers, detuning ∆,
+SPAM errors (η, ε, ε(cid:48)), atomic temperature T , spectral den-
+sity of the phase noise of lasers. . . ) are given their indepen-
+dently measured values. We draw fluctuating parameters ac-
+cording to their respective distributions, integrate the OBEs
+with these parameters, and then average over typically 600 re-
+alizations. Figure 8(a) shows a comparison between an exper-
+imental Rabi oscillation (for Ω/(2π) = 4.8 MHz, disks) and a
+parameter-free simulation (solid line) including all effects de-
+tailed in this work. The fair agreement between data and sim-
+ulation allows us to explore, using our numerical simulation,
+how varying experimental parameters affects the coherence of
+the Rabi oscillation.
+As an example, we show in Fig. 8(b) how the different
+effects depend on the Rabi frequency Ω. The simulations
+are performed for a fixed Rabi frequency of the blue laser
+Ω /(2π) = 35 MHz (typical for n ∼ 60) and a varying
+b
+red laser Rabi frequency Ω . To characterize the damping
+r
+of the Rabi oscillation, we extract from the simulations the
+oscillation amplitude during the fifth half-period [gray shad-
+=== RIGHT ===
+6
+ing in Fig. 8(a)]. When including all effects in the simulation
+(red solid line), we observe that the damping is minimized for
+Ω/(2π) ≈ 2 MHz. For Ω/(2π) < 0.7 MHz, the Doppler ef-
+fect (dash-dotted line) is the dominant source of damping. The
+phase noise influence (dotted line) peaks at Ω/(2π) = 1 MHz
+as predicted from its broad maximum seen in Fig. 7(a). The
+detrimental effect of spontaneous emission (dashed line) is
+minimized when Ω = Ω , giving Ω/(2π) = 0.8 MHz for
+r b
+our current parameters.
+One could possibly improve the coherence by increasing
+the power or decreasing the size of the blue beam, thus in-
+creasing Ω , which would allow, for a fixed Ω, to increase
+blue
+∆ and thus reduce spontaneous emission. However, too small
+a beam waist will increase sensitivity to beam pointing insta-
+bility, and, more importantly, will limit the size of the tweez-
+ers arrays that can be excited homogeneously [54], so ideally
+higher powers for the 475 nm laser would be needed. Another
+solution is to use the inverted excitation scheme, with inter-
+mediate state |6P (cid:105), which has the combined advantage of
+3/2
+having a longer lifetime (∼ 120 ns) and better coupling to
+Rydberg states (at 1013 nm). Using this scheme, the Harvard
+group obtained promising coherence times [3, 55].
+So far we have discussed only experimental situations in
+which the coherent laser drive is continuously on, which is rel-
+evant e.g. for the quantum simulation of Ising models [2, 3].
+However, for implementing quantum gates [6], or for the
+quantum simulation of XY quantum magnets [39], one is in-
+terested in exciting or de-exciting selected atoms quickly and
+efficiently. This can be accomplished with π-pulses, in which
+case we are back to the problem of minimizing the decoher-
+ence of Rabi oscillations, but other schemes can be used, such
+as STIRAP [13, 37, 56, 57], which has the advantage of being
+more forgiving in terms of fine tuning of parameters. We be-
+lieve that the modeling of experimental imperfections devel-
+oped in this work will be useful for finding realistic optimum
+parameters in those scenarios.
+ACKNOWLEDGMENTS
+We thank M. Saffman and G. Biedermann for discussions
+and thoughtful comments on the manuscript, M.J. Martin for
+insightful suggestions during a stay in our group, and M.D.
+Lukin and his group for organizing a workshop at ITAMP
+(Cambridge, MA, USA) with a session dedicated to the issues
+discussed in this article. This work benefited from financial
+support by the EU [H2020 FET-PROACT Project RySQ], by
+the PALM Labex (projects QUANTICA and XYLOS) and by
+the Re´gion ˆIle-de-France in the framework of DIM Nano-K.
+Appendix A: A simple model for ε(cid:48)
+In this appendix, we derive, using a simple model, the value
+of the probability ε(cid:48) for false negatives. Let us assume that, at
+t = 0, just at the end of the excitation sequence, the atom is in
+|r(cid:105). We then switch on the tweezers again, and after a delay
+of about 10 ms (due to the time it takes to open mechanical

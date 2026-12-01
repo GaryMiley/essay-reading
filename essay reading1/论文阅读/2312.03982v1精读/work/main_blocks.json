@@ -1,0 +1,488 @@
+[
+  {
+    "id": "M001",
+    "type": "metadata",
+    "pages": [
+      1
+    ],
+    "section": "题名",
+    "original": "Logical quantum processor based on reconfigurable atom arrays",
+    "translation": "基于可重构原子阵列的逻辑量子处理器",
+    "explanation": "解读（非作者原文）：题名中的“逻辑”指由多个物理量子比特编码而成的信息自由度；“可重构”主要指在计算中搬运原子、改变连接关系。"
+  },
+  {
+    "id": "M002",
+    "type": "metadata",
+    "pages": [
+      1
+    ],
+    "section": "作者",
+    "original": "Dolev Bluvstein¹, Simon J. Evered¹, Alexandra A. Geim¹, Sophie H. Li¹, Hengyun Zhou¹˒², Tom Manovitz¹, Sepehr Ebadi¹, Madelyn Cain¹, Marcin Kalinowski¹, Dominik Hangleiter³, J. Pablo Bonilla Ataides¹, Nishad Maskara¹, Iris Cong¹, Xun Gao¹, Pedro Sales Rodriguez², Thomas Karolyshyn², Giulia Semeghini⁴, Michael J. Gullans³, Markus Greiner¹, Vladan Vuletić⁵, and Mikhail D. Lukin¹",
+    "translation": "Dolev Bluvstein¹、Simon J. Evered¹、Alexandra A. Geim¹、Sophie H. Li¹、Hengyun Zhou¹˒²、Tom Manovitz¹、Sepehr Ebadi¹、Madelyn Cain¹、Marcin Kalinowski¹、Dominik Hangleiter³、J. Pablo Bonilla Ataides¹、Nishad Maskara¹、Iris Cong¹、Xun Gao¹、Pedro Sales Rodriguez²、Thomas Karolyshyn²、Giulia Semeghini⁴、Michael J. Gullans³、Markus Greiner¹、Vladan Vuletić⁵、Mikhail D. Lukin¹。",
+    "explanation": "解读（非作者原文）：上标对应下列机构。保留作者姓名原文，便于检索。"
+  },
+  {
+    "id": "M003",
+    "type": "metadata",
+    "pages": [
+      1
+    ],
+    "section": "作者单位",
+    "original": "¹ Department of Physics, Harvard University, Cambridge, MA 02138, USA. ² QuEra Computing Inc., Boston, MA 02135, USA. ³ Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, Maryland 20742, USA. ⁴ John A. Paulson School of Engineering and Applied Sciences, Harvard University, Cambridge, MA 02138, USA. ⁵ Department of Physics and Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.",
+    "translation": "¹ 美国哈佛大学物理系，马萨诸塞州剑桥，02138。² 美国 QuEra Computing 公司，马萨诸塞州波士顿，02135。³ 美国国家标准与技术研究院（NIST）/马里兰大学量子信息与计算机科学联合中心，马里兰州大学公园市，20742。⁴ 美国哈佛大学 John A. Paulson 工程与应用科学学院，马萨诸塞州剑桥，02138。⁵ 美国麻省理工学院物理系及电子学研究实验室，马萨诸塞州剑桥，02139。",
+    "explanation": "解读（非作者原文）：机构编号对应作者署名；这是源文元数据，不是实验合作关系的额外推断。"
+  },
+  {
+    "id": "M004",
+    "type": "metadata",
+    "pages": [
+      1
+    ],
+    "section": "版本",
+    "original": "arXiv:2312.03982v1 [quant-ph] 7 Dec 2023",
+    "translation": "arXiv:2312.03982v1 [quant-ph]，2023 年 12 月 7 日。",
+    "explanation": "解读（非作者原文）：本阅读稿对应 v1 预印本；后续正式发表版本的文字和数据可能有所不同。"
+  },
+  {
+    "id": "M005",
+    "type": "paragraph",
+    "pages": [
+      1
+    ],
+    "section": "摘要",
+    "original": "Suppressing errors is the central challenge for useful quantum computing [1], requiring quantum error correction [2–6] for large-scale processing. However, the overhead in the realization of error-corrected “logical” qubits, where information is encoded across many physical qubits for redundancy [2–4], poses significant challenges to large-scale logical quantum computing. Here we report the realization of a programmable quantum processor based on encoded logical qubits operating with up to 280 physical qubits. Utilizing logical-level control and a zoned architecture in reconfigurable neutral atom arrays [7], our system combines high two-qubit gate fidelities [8], arbitrary connectivity [7, 9], as well as fully programmable single-qubit rotations and mid-circuit readout [10–15]. Operating this logical processor with various types of encodings, we demonstrate improvement of a two-qubit logic gate by scaling surface code [6] distance from d = 3 to d = 7, preparation of color code qubits with break-even fidelities [5], fault-tolerant creation of logical GHZ states and feedforward entanglement teleportation, as well as operation of 40 color code qubits. Finally, using three-dimensional [[8,3,2]] code blocks [16, 17], we realize computationally complex sampling circuits [18] with up to 48 logical qubits entangled with hypercube connectivity [19] with 228 logical two-qubit gates and 48 logical CCZ gates [20]. We find that this logical encoding substantially improves algorithmic performance with error detection, outperforming physical qubit fidelities at both cross-entropy benchmarking and quantum simulations of fast scrambling [21, 22]. These results herald the advent of early error-corrected quantum computation and chart a path toward large-scale logical processors.",
+    "translation": "抑制错误是实现实用量子计算的核心挑战 [1]，大规模处理需要量子纠错 [2–6]。然而，实现经过纠错的“逻辑”量子比特需要将信息冗余编码到许多物理量子比特上 [2–4]，由此产生的开销给大规模逻辑量子计算带来了重大挑战。本文报告了一种基于编码逻辑量子比特的可编程量子处理器，其运行使用多达 280 个物理量子比特。通过在可重构中性原子阵列 [7] 中采用逻辑层面的控制和分区架构，我们的系统将高双量子比特门保真度 [8]、任意连接能力 [7, 9]、完全可编程的单量子比特旋转以及电路中途读出 [10–15] 结合起来。利用不同类型的编码运行这一逻辑处理器，我们展示了：将表面码 [6] 的码距从 d = 3 增加到 d = 7 可改善双量子比特逻辑门；制备达到物理基准（收支平衡）保真度的色码量子比特 [5]；以容错方式产生逻辑 GHZ 态并进行带前馈的纠缠隐形传态；以及对 40 个色码量子比特的操作。最后，使用三维 [[8,3,2]] 码块 [16, 17]，我们实现了计算上复杂的采样电路 [18]：多达 48 个逻辑量子比特通过超立方体连接结构 [19] 实现纠缠，包含 228 个逻辑双量子比特门和 48 个逻辑 CCZ 门 [20]。我们发现，借助错误检测，这种逻辑编码显著改善了算法性能，在交叉熵基准测试和快速扰乱的量子模拟 [21, 22] 中，均取得了超越物理量子比特保真度的表现。这些结果预示着早期纠错量子计算的到来，并勾勒了通往大规模逻辑处理器的道路。",
+    "explanation": "解读（非作者原文）：摘要并列概括了不同编码、不同规模的实验；不能把“280 个物理量子比特”“48 个逻辑量子比特”和“40 个色码量子比特”当作同一个电路的同时配置。后文的大型采样主要借助错误检测与后选择，并未实现运行全过程中的反复纠错。"
+  },
+  {
+    "id": "M006",
+    "type": "paragraph",
+    "pages": [
+      1
+    ],
+    "section": "引言",
+    "original": "Quantum computers have the potential to significantly outperform their classical counterparts for solving certain problems [1]. However, executing large-scale, useful algorithms on quantum processors requires very low gate error rates (generally below ∼ 10⁻¹⁰) [23], far below those that will likely ever be achievable with any physical device [2]. The landmark development of quantum error correction (QEC) theory provides a conceptual solution to this challenge [2–4]. The key idea is to use entanglement to delocalize a logical qubit degree of freedom across many redundant physical qubits, such that if any given physical qubit fails, it does not corrupt the underlying logical information. In principle, with sufficiently low physical error rates and sufficiently many qubits, a logical qubit can be made to operate with extremely high fidelity, providing a path to realizing large-scale algorithms [4]. However, in practice useful QEC poses many challenges, ranging from significant overhead in physical qubit numbers [23] to highly complex gate operations between the delocalized logical degrees of freedom [24]. Recent experiments have achieved milestone demonstrations of two logical qubits and one entangling gate [5, 6], and explorations of novel encodings [25–28].",
+    "translation": "对于某些问题，量子计算机有望显著超越经典计算机 [1]。然而，在量子处理器上执行大规模且实用的算法，需要极低的门错误率（通常低于约 10⁻¹⁰）[23]，这远低于任何物理器件可能达到的水平 [2]。量子纠错（QEC）理论这一里程碑式的发展，为应对该挑战提供了概念上的解决方案 [2–4]。其核心思想是利用纠缠，将一个逻辑量子比特的自由度非局域地分布在许多冗余物理量子比特上，使任何一个物理量子比特发生故障时，都不会破坏底层的逻辑信息。原则上，只要物理错误率足够低、量子比特数量足够多，就能让逻辑量子比特以极高保真度运行，从而为实现大规模算法提供途径 [4]。但在实践中，实用的 QEC 面临诸多挑战，既包括物理量子比特数量上的显著开销 [23]，也包括非局域分布的逻辑自由度之间高度复杂的门操作 [24]。近期实验已经完成了两个逻辑量子比特和一个纠缠门的里程碑式演示 [5, 6]，并探索了新的编码方案 [25–28]。",
+    "explanation": "解读（非作者原文）：约 10⁻¹⁰ 是作者对大规模实用算法需求的背景性估计，并非本文实验的物理门错误率。“任一物理比特故障不破坏信息”需在具体码的可纠正错误范围内理解。"
+  },
+  {
+    "id": "M007",
+    "type": "paragraph",
+    "pages": [
+      1
+    ],
+    "section": "引言",
+    "original": "One specific challenge for realizing large-scale logical processors involves efficient control. Unlike modern classical processors that can efficiently access and manipulate many bits of information [29], quantum devices are typically built such that each physical qubit requires multiple classical control lines. While suitable to the implementation of physical qubit processors, this approach poses a significant obstacle to the control of logical qubits redundantly encoded over many physical qubits.",
+    "translation": "实现大规模逻辑处理器的一个具体挑战是高效控制。现代经典处理器能够高效访问和操纵大量信息位 [29]，而量子器件通常采用每个物理量子比特需要多条经典控制线的构建方式。尽管这种方式适用于物理量子比特处理器，但对于冗余编码在许多物理量子比特上的逻辑量子比特而言，它会成为控制方面的重大障碍。",
+    "explanation": "解读（非作者原文）：这里讨论的是随物理量子比特数增长的经典控制负担，而不只是量子门数量。后文的光学频分复用将同一逻辑操作并行送达整个码块。"
+  },
+  {
+    "id": "M008",
+    "type": "paragraph",
+    "pages": [
+      1
+    ],
+    "section": "引言",
+    "original": "Here, we describe the realization of a programmable quantum processor based on hardware-efficient control over logical qubits in reconfigurable neutral atom arrays [7]. We use this logical processor to demonstrate key building blocks of QEC and realize programmable logical algorithms. In particular, we explore important features of logical operations and circuits, including scaling to large codes, fault-tolerance, and complex non-Clifford circuits.",
+    "translation": "本文介绍了一种可编程量子处理器的实现，它在可重构中性原子阵列 [7] 中以硬件高效的方式控制逻辑量子比特。我们使用这一逻辑处理器展示 QEC 的关键构件，并实现可编程逻辑算法。具体而言，我们考察逻辑操作和电路的重要特性，包括扩展到更大的码、容错性以及复杂的非 Clifford 电路。",
+    "explanation": "解读（非作者原文）：这段界定了三条证据线：码距扩展、容错构件、含非 Clifford 门的复杂电路；三者分别由后面的表面码、二维色码和三维码实验展开。"
+  },
+  {
+    "id": "M009",
+    "type": "heading",
+    "pages": [
+      1
+    ],
+    "section": "Logical processor based on atom arrays",
+    "original": "Logical processor based on atom arrays",
+    "translation": "基于原子阵列的逻辑处理器",
+    "explanation": "解读（非作者原文）：本节介绍支撑后续各类编码实验的共同硬件与控制结构。"
+  },
+  {
+    "id": "M010",
+    "type": "paragraph",
+    "pages": [
+      1,
+      2
+    ],
+    "section": "Logical processor based on atom arrays",
+    "original": "Our logical processor architecture, illustrated in Fig. 1a, is segmented into three zones. The storage zone is used for dense qubit storage, free from entangling gate errors and featuring long coherence times. The entangling zone is used for parallel logical qubit encoding, stabilizer measurements, and logical gate operations. Finally, the readout zone enables mid-circuit readout of desired logical or physical qubits, without disturbing the coherence of the computation qubits still in operation. This architecture is implemented using arrays of individual ⁸⁷Rb atoms trapped in optical tweezers, which can be dynamically reconfigured in the middle of the computation while preserving qubit coherence [7, 9].",
+    "translation": "如图 1a 所示，我们的逻辑处理器架构分为三个区域。存储区用于密集存储量子比特，不受纠缠门错误影响，并具有较长相干时间。纠缠区用于并行进行逻辑量子比特编码、稳定子测量以及逻辑门操作。最后，读出区支持在电路中途读出指定的逻辑或物理量子比特，同时不扰动仍在运行的计算量子比特的相干性。该架构通过囚禁在光镊中的单个 ⁸⁷Rb 原子阵列实现；这些阵列可在计算过程中动态重构，同时保持量子比特相干性 [7, 9]。",
+    "explanation": "解读（非作者原文）：分区使“正在读出”“正在做门”“等待使用”的原子在空间上分离。“不受纠缠门错误影响”描述的是存储区避开纠缠脉冲，并不表示存储区完全没有任何退相干。"
+  },
+  {
+    "id": "M011",
+    "type": "caption",
+    "pages": [
+      2
+    ],
+    "section": "Figure 1",
+    "original": "FIG. 1. A programmable logical processor based on reconfigurable atom arrays. a, Schematic of the logical processor, segmented into three zones: storage, entangling, and readout (see ED Fig. 1 for detailed layout). Logical single-qubit and two-qubit operations are realized transversally with efficient, parallel operations. Transversal CNOTs are realized by interlacing two logical qubit grids and performing a single global entangling pulse that excites atoms to Rydberg states. Physical qubits are encoded in hyperfine ground states of ⁸⁷Rb atoms trapped in optical tweezers. b, Fully programmable single-qubit rotations are implemented using Raman excitation through a 2D AOD; parallel grid illumination delivers the same instruction to multiple atomic qubits. c, Mid-circuit readout and feedforward. The imaging histogram shows high-fidelity state discrimination (500 µs imaging time, readout fidelity ≈ 99.8%, Methods), and the Ramsey fringe shows that qubit coherence is unaffected by measuring other qubits in the readout zone (error probability p ∼ 10⁻³, Methods). The FPGA performs real-time image processing, state decoding, and feedforward (Fig. 4).",
+    "translation": "图 1｜基于可重构原子阵列的可编程逻辑处理器。a，逻辑处理器示意图，分为存储、纠缠和读出三个区域（详细布局见扩展数据图 1）。通过高效的并行操作，以横向方式实现逻辑单量子比特和双量子比特操作。将两个逻辑量子比特网格交错排列，再施加一次将原子激发到里德伯态的全局纠缠脉冲，即可实现横向 CNOT。物理量子比特编码在光镊所囚禁的 ⁸⁷Rb 原子的超精细基态中。b，通过二维声光偏转器（AOD）进行拉曼激发，实现完全可编程的单量子比特旋转；并行网格照明将同一指令传送给多个原子量子比特。c，电路中途读出和前馈。成像直方图显示出高保真度的状态区分能力（成像时间 500 µs，读出保真度约 99.8%，见方法）；拉姆齐条纹表明，测量读出区的其他量子比特不会影响目标量子比特的相干性（错误概率 p ∼ 10⁻³，见方法）。FPGA 执行实时图像处理、状态解码和前馈（图 4）。",
+    "explanation": "解读（非作者原文）：读图时将 a 的三区架构、b 的并行单比特控制和 c 的读出隔离串起来。99.8% 是读出保真度，p ∼ 10⁻³ 则刻画对其他量子比特的影响，两者不是同一个误差指标。",
+    "figure": "fig1"
+  },
+  {
+    "id": "M012",
+    "type": "paragraph",
+    "pages": [
+      2
+    ],
+    "section": "Logical processor based on atom arrays",
+    "original": "Our experiments make use of the apparatus described previously in Refs. [7, 8, 30], with key upgrades enabling universal digital operation. Physical qubits are encoded in clock states within the ground-state hyperfine manifold (T₂ > 1 s [7]), and stored in optical tweezer arrays created by a spatial light modulator (SLM) [30, 31]. We utilize systems of up to 280 atomic qubits, combining high-fidelity two-qubit gates [8], enabled by fast excitation into atomic Rydberg states interacting through robust Rydberg blockade [32], with arbitrary connectivity enabled by atom transport via 2D acousto-optic deflectors (AODs) [7]. Central to our approach of scalable control, AODs [10–15, 31, 33] use frequency multiplexing to take in just two voltage waveforms (one for each axis) to create large, dynamically programmable grids of light. Fully programmable local single-qubit rotations are realized via qubit-specific, parallel Raman excitation through an additional 2D AOD (Fig. 1b) [34]. Mid-circuit readout is enabled by moving selected qubits ∼ 100 µm away to a readout zone and illuminating with a focused imaging beam [7, 35], resulting in high-fidelity imaging as well as negligible decoherence on stored qubits (Fig. 1c). The mid-circuit [10–15] image is collected with a CMOS camera and sent to an FPGA for real-time decoding and feedforward.",
+    "translation": "我们的实验使用文献 [7, 8, 30] 此前描述的装置，并进行了使通用数字操作成为可能的关键升级。物理量子比特编码在基态超精细能级流形内的钟态中（T₂ > 1 s [7]），并存储于空间光调制器（SLM）产生的光镊阵列中 [30, 31]。我们使用多达 280 个原子量子比特的系统：通过快速激发到由稳健里德伯阻塞机制 [32] 相互作用的原子里德伯态，实现高保真度双量子比特门 [8]；同时利用二维声光偏转器（AOD）搬运原子，实现任意连接 [7]。AOD [10–15, 31, 33] 是我们可扩展控制方案的核心，它利用频分复用，仅接收两路电压波形（每个轴一路），就能产生大规模、可动态编程的光束网格。通过另一个二维 AOD，对指定量子比特实施并行拉曼激发，即可实现完全可编程的局域单量子比特旋转（图 1b）[34]。将选定量子比特移到约 100 µm 之外的读出区，并用聚焦成像光束照明 [7, 35]，即可实现电路中途读出，既获得高保真度成像，又使存储量子比特上的退相干可忽略（图 1c）。电路中途的图像 [10–15] 由 CMOS 相机采集，并发送至 FPGA，供其实时解码和前馈。",
+    "explanation": "解读（非作者原文）：相干存储、两比特相互作用、可重构连接和反馈分别依赖不同硬件环节。AOD 的“两路波形”通过多频成分编码光束阵列，不能理解成只用两个频率就能寻址任意多个原子。"
+  },
+  {
+    "id": "M013",
+    "type": "paragraph",
+    "pages": [
+      2,
+      3
+    ],
+    "section": "Logical processor based on atom arrays",
+    "original": "The central aspect of our logical processor is the control of individual logical qubits as the fundamental units, instead of individual physical qubits. To this end, we observe that during a vast majority of error-corrected operations, the physical qubits of a logical block are supposed to realize the same operation, and this instruction can be delivered in parallel with only a few control lines. This approach naturally multiplexes with optical techniques. For example, to realize a logical single-qubit gate [2], we use the Raman 2D AOD (Fig. 1b) to create a grid of light beams and simultaneously illuminate the physical qubits of the logical block with the same instruction. Such a gate is transversal [2], meaning that operations act on physical qubits of the code block independently. This transversal property further implies the gate is inherently fault-tolerant [2], meaning that errors cannot spread within the code block (see Methods), thereby preventing a physical error from spreading into a logical fault. Crucially, a similar approach can realize logical entangling gates [2, 4]. Specifically, we use the grids generated by our moving 2D AOD to pick up two logical qubits, interlace them in the entangling zone, and then pulse our single global Rydberg excitation laser to realize a physical entangling gate on each twin pair of the blocks (Figs. 1a,2a). This process realizes a high-fidelity, fault-tolerant transversal CNOT in a single parallel step.",
+    "translation": "我们逻辑处理器的核心，是将单个逻辑量子比特作为基本单元进行控制，而不是将单个物理量子比特作为基本单元。为此，我们注意到，在绝大多数经过纠错的操作中，一个逻辑码块内的物理量子比特都应执行相同的操作，而这一指令只需少量控制线即可并行传送。这种方式天然适合光学复用技术。例如，为实现一个逻辑单量子比特门 [2]，我们利用拉曼二维 AOD（图 1b）产生光束网格，并同时照射逻辑码块内的物理量子比特，使其接受相同指令。这样的门是横向的 [2]，即各操作独立地作用于码块内的物理量子比特。这种横向性质进一步意味着，该门天然具有容错性 [2]：错误不能在同一码块内部传播（见方法），因而避免一个物理错误扩散为逻辑故障。关键在于，类似方式也可实现逻辑纠缠门 [2, 4]。具体来说，我们利用移动原子的二维 AOD 所生成的网格，提取两个逻辑量子比特，将它们在纠缠区交错排列，然后对单束全局里德伯激发激光施加脉冲，从而对两个码块的每一对对应物理量子比特实施纠缠门（图 1a、2a）。该过程在一个并行步骤中实现高保真度、容错的横向 CNOT。",
+    "explanation": "解读（非作者原文）：“横向”限制的是错误在同一码块内扩散；两个码块之间仍会有由 CNOT 传播引起的误差关联，因此后文需要关联解码。容错结构也不等于门完全无噪声。"
+  },
+  {
+    "id": "M014",
+    "type": "heading",
+    "pages": [
+      3
+    ],
+    "section": "Improving entangling gates with code distance",
+    "original": "Improving entangling gates with code distance",
+    "translation": "通过增加码距改善纠缠门",
+    "explanation": "解读（非作者原文）：本节的关键验证是纠缠操作随码距增加而改善，而不只是静置存储性能改善。"
+  },
+  {
+    "id": "M015",
+    "type": "paragraph",
+    "pages": [
+      3
+    ],
+    "section": "Improving entangling gates with code distance",
+    "original": "A key property of QEC codes is that, for error rates below some threshold, the performance should improve with system size, associated with a so-called code distance [4, 24]. Recently, this property has been experimentally verified by reducing idling errors of a code [6]. Neutral atom qubits can be idly stored for long times with low errors, and the central challenge is to improve entangling operations with code distance. Thus motivated, we realize a transversal CNOT gate using logical qubits encoded in two surface codes (Fig. 2). Surface codes have stabilizers that are used for detecting and correcting errors without disrupting the logical state [4, 24]. The stabilizers form a 2D lattice of 4-body plaquettes of X and Z operators, which commute with the X_L (Z_L) logical operators that run horizontally (vertically) along the lattice (Fig. 2d). By measuring stabilizers one can detect the presence of physical qubit errors, decode (infer what error occured), and correct the error simply by applying a software Z_L/X_L correction [24]. Such a code can detect and correct a certain number of errors determined by the linear dimension of the system (the code distance d).",
+    "translation": "QEC 码的一个关键性质是：当错误率低于某一阈值时，性能应随系统规模——由所谓的码距表征——增大而改善 [4, 24]。近期实验通过降低码在静置期间的错误，验证了这一性质 [6]。中性原子量子比特可以长时间、低错误地静置存储，因此核心挑战是让纠缠操作随码距增加而改善。基于这一动机，我们使用分别编码在两个表面码中的逻辑量子比特，实现横向 CNOT 门（图 2）。表面码具有稳定子，可在不破坏逻辑态的情况下检测和纠正错误 [4, 24]。稳定子由 X 和 Z 算符的四体面元构成二维晶格，并与沿晶格水平方向（竖直方向）延伸的逻辑算符 X_L（Z_L）对易（图 2d）。通过测量稳定子，可以检测物理量子比特错误是否存在，进行解码（推断发生了什么错误），再只需在软件中施加 Z_L/X_L 修正即可纠正错误 [24]。这类码能检测和纠正一定数量的错误，该数量由系统的线性尺寸（码距 d）决定。",
+    "explanation": "解读（非作者原文）：稳定子测量读取的是错误综合征，而不是直接读取受保护的逻辑信息。软件修正通常表示更新对测量结果的解释或 Pauli 框架，未必需要立即施加物理修正脉冲。"
+  },
+  {
+    "id": "M016",
+    "type": "paragraph",
+    "pages": [
+      3
+    ],
+    "section": "Improving entangling gates with code distance",
+    "original": "To test the performance of our logical entangling gate, we first initialize the logical qubits by preparing physical qubits of two blocks in |+⟩ and |0⟩ states, respectively, and performing a single round of stabilizer measurements with parallel operations [7]. While this state preparation is non-fault-tolerant (nFT) beyond d = 3, we are still able to probe error suppression of the transversal CNOT (Methods). Specifically, we prepare the two logicals in state |+_L⟩ and |0_L⟩, perform the transversal CNOT, and then projectively measure to evaluate the logical Bell state stabilizers X_L¹X_L² and Z_L¹Z_L² (Fig. 2c). For decoding and correcting the logical state, we observe there are strong correlations between the stabilizers of the two blocks (ED Fig. 4) due to propagation of physical errors between the codes during the transversal CNOT (Fig. 2b) [36]. We utilize these correlations to improve performance by decoding the logical qubits jointly, realized by a joint decoding graph that includes edges and hyperedges connecting the stabilizers of the two logical qubits (Fig. 2b). Using this correlated decoding procedure, we measure ≈ 0.95 populations in the X_LX_L and Z_LZ_L bases (Fig. 2c), showing entanglement between the d = 7 logical qubits.",
+    "translation": "为测试逻辑纠缠门的性能，我们先将两个码块的物理量子比特分别制备在 |+⟩ 和 |0⟩ 态，并通过并行操作执行一轮稳定子测量 [7]，以初始化逻辑量子比特。尽管当 d > 3 时，这种态制备不具备容错性（nFT），我们仍能检验横向 CNOT 的错误抑制效果（见方法）。具体而言，我们将两个逻辑量子比特制备在 |+_L⟩ 和 |0_L⟩ 态，执行横向 CNOT，再通过投影测量评估逻辑贝尔态稳定子 X_L¹X_L² 和 Z_L¹Z_L²（图 2c）。在对逻辑态进行解码和纠正时，我们观察到两个码块的稳定子之间存在强关联（扩展数据图 4），其原因是横向 CNOT 期间物理错误在两个码之间传播（图 2b）[36]。我们利用这些关联，对两个逻辑量子比特进行联合解码来改善性能；具体通过一个联合解码图实现，其中包含连接两个逻辑量子比特稳定子的边和超边（图 2b）。采用这一关联解码流程，我们在 X_LX_L 和 Z_LZ_L 基下测得约 0.95 的布居（图 2c），表明两个 d = 7 逻辑量子比特之间存在纠缠。",
+    "explanation": "解读（非作者原文）：单轮制备在较大码距下并非容错，是解读码距标度的重要前提。联合图中的“超边”可同时关联多个稳定子响应；约 0.95 的两个基下布居不能直接各自等同于完整贝尔态保真度。"
+  },
+  {
+    "id": "M017",
+    "type": "paragraph",
+    "pages": [
+      3
+    ],
+    "section": "Improving entangling gates with code distance",
+    "original": "Studying the performance as a function of code size (Fig. 2d) reveals that the logical Bell pair improves with larger code distance, demonstrating improvement of the entangling operation. In contrast, we note that when conventional decoding, i.e. independent minimum-weight perfect matching within both codes [4], is used, the fidelity decreases with code distance. This is in part due to the nFT state preparation, whose effect is partially mitigated by the correlated decoding (Methods).",
+    "translation": "研究性能随码大小的变化（图 2d）发现，逻辑贝尔对随码距增大而改善，这证明纠缠操作得到了改善。相反，我们注意到，若采用常规解码，即在两个码内分别独立进行最小权完美匹配 [4]，保真度反而会随码距增大而下降。这部分源于非容错态制备；关联解码能够部分减轻其影响（见方法）。",
+    "explanation": "解读（非作者原文）：码距增大并不自动保证这组实验数据改善：能否利用跨码块的错误传播结构，是图 2 正反两条标度曲线分离的关键。"
+  },
+  {
+    "id": "M018",
+    "type": "caption",
+    "pages": [
+      3
+    ],
+    "section": "Figure 2",
+    "original": "FIG. 2. Transversal entangling gates between two surface codes. a, Illustration of transversal CNOT between two d = 7 surface codes based on parallel atom transport. b, The concept of correlated decoding. Physical errors propagate between physical qubit pairs during transversal CNOT gates, creating correlations that can be utilized for improved decoding. We account for these correlations, arising from deterministic error propagation (as opposed to correlated error events), by adding edges and hyperedges that connect the decoding graphs of the two logical qubits. c, Populations of entangled d = 7 surface codes measured in the XX and ZZ basis. d, Measured Bell pair error as a function of code distance, for both conventional (top) and correlated (bottom) decoding. We estimate Bell error with the average of the ZZ populations and the XX parities (Methods). To reduce code distance we simply remove selected atoms the grid, as shown on the right, ensuring unchanged experimental conditions (for d = 3, four logical Bell pairs are generated in parallel). Error bars represent standard error of the mean. See ED Figs. 4, 5 for additional surface code data.",
+    "translation": "图 2｜两个表面码之间的横向纠缠门。a，利用并行原子搬运，在两个 d = 7 表面码之间实施横向 CNOT 的示意图。b，关联解码的概念。横向 CNOT 门期间，物理错误会在成对的物理量子比特之间传播，产生可用于改善解码的关联。我们通过添加连接两个逻辑量子比特解码图的边和超边，将这些关联纳入考虑；这些关联来自确定性的错误传播，而不是来自关联错误事件。c，在 XX 和 ZZ 基下测得的、处于纠缠态的 d = 7 表面码的布居。d，常规解码（上）和关联解码（下）得到的贝尔对错误随码距的变化。我们使用 ZZ 布居与 XX 宇称的平均值估计贝尔错误（见方法）。为减小码距，我们只从网格中移除选定原子，如右图所示，以保证实验条件不变（当 d = 3 时，并行产生四对逻辑贝尔对）。误差棒表示均值的标准误。更多表面码数据见扩展数据图 4、5。",
+    "explanation": "解读（非作者原文）：“确定性的错误传播”是指一个已有错误经门共轭后如何扩散，不要求底层噪声源本身同时造成多个关联故障。源图注的“remove selected atoms the grid”缺少介词；中文按明显句意译为“从网格中移除”，未改变技术内容。",
+    "figure": "fig2"
+  },
+  {
+    "id": "M019",
+    "type": "paragraph",
+    "pages": [
+      3,
+      4
+    ],
+    "section": "Improving entangling gates with code distance",
+    "original": "We emphasize that while these results demonstrate surpassing an effective threshold for the entire circuit (implying we surpass the threshold of the transversal CNOT), such a threshold is higher due to projective readout after the transversal CNOT. In practice, the transversal CNOT should be used in combination with many repeated rounds of noisy syndrome extraction [6], which is expected to have a somewhat lower threshold and is an important goal for future research.",
+    "translation": "我们强调，尽管这些结果表明整个电路超过了一个有效阈值（意味着我们也超过了横向 CNOT 的阈值），但由于在横向 CNOT 之后进行了投影读出，这一阈值较高。在实际应用中，横向 CNOT 应与许多轮带噪声的综合征提取结合使用 [6]；预计这种情况下的阈值会略低一些，这也是未来研究的重要目标。",
+    "explanation": "解读（非作者原文）：这是关键适用范围：终端投影读出使当前电路的有效阈值比反复带噪综合征提取的情形更宽松；不能据此宣称已经验证了长算法中反复纠错的阈值。作者“超过阈值”在这里意指性能进入随码距改善的工作区。"
+  },
+  {
+    "id": "M020",
+    "type": "heading",
+    "pages": [
+      4
+    ],
+    "section": "Fault-tolerant logical algorithms",
+    "original": "Fault-tolerant logical algorithms",
+    "translation": "容错逻辑算法",
+    "explanation": "解读（非作者原文）：本节改用二维 d = 3 色码，使全套 Clifford 门均可横向实现。"
+  },
+  {
+    "id": "M021",
+    "type": "paragraph",
+    "pages": [
+      4
+    ],
+    "section": "Fault-tolerant logical algorithms",
+    "original": "All logical algorithms we perform in this work are built from transversal gates which are intrinsically fault-tolerant [2]. We now also use fault-tolerant state preparation to explore programmable logical algorithms. We use two-dimensional d = 3 color codes [3, 37], which are topological codes akin to the surface code, but with the useful capability of transversal operations of the full Clifford group: Hadamard (H), π/2 phase (S) gate, and CNOT [37]. This transversal gate set can realize any Clifford circuit fault-tolerantly. As a test case, here we create a logical GHZ state. Figure 3a shows the implementation of a 10-logical-qubit algorithm, in which all ten qubits are first encoded by a nFT encoding circuit (Methods). Then, five of the codes are used as ancilla logicals, performing parallel transversal CNOTs in order to fault-tolerantly detect errors on the computation logicals [38], and are then moved into the storage zone where they are safely kept. Subsequently four computation logicals are used to prepare the GHZ state, and logical Clifford rotations are used at the end of the circuit for direct fidelity estimation [39] and full logical state tomography.",
+    "translation": "本文执行的所有逻辑算法都由天然具有容错性的横向门构建 [2]。现在，我们还采用容错态制备，探索可编程逻辑算法。我们使用二维 d = 3 色码 [3, 37]；它与表面码类似，也是一种拓扑码，但具有一项有用能力：可以横向实现完整 Clifford 群中的操作，包括 Hadamard（H）、π/2 相位（S）门以及 CNOT [37]。这套横向门集可以以容错方式实现任意 Clifford 电路。作为测试实例，我们在这里产生一个逻辑 GHZ 态。图 3a 展示了一个 10 逻辑量子比特算法的实现：首先用非容错编码电路对全部十个量子比特编码（见方法）；随后，将其中五个码作为辅助逻辑量子比特，通过并行横向 CNOT，以容错方式检测计算逻辑量子比特上的错误 [38]，再将它们移入存储区安全保存。接着，使用四个计算逻辑量子比特制备 GHZ 态，并在电路末端使用逻辑 Clifford 旋转，进行直接保真度估计 [39] 和完整逻辑态层析。",
+    "explanation": "解读（非作者原文）：先进行非容错编码，再借助辅助逻辑码块标记并筛除不合格制备，是这里的容错初始化流程。十个编码块不等于十比特 GHZ：最终 GHZ 涉及四个计算逻辑量子比特。"
+  },
+  {
+    "id": "M022",
+    "type": "paragraph",
+    "pages": [
+      4
+    ],
+    "section": "Fault-tolerant logical algorithms",
+    "original": "We first benchmark our state initialization (Fig. 3b) [5, 40, 41]. Averaged over the five computation logicals, we find that by using the fault-tolerant initialization (postselecting on the ancilla logical flag not detecting errors) our |0_L⟩ initialization fidelity is 99.91^{+0.04}_{−0.09}%, exceeding both our physical qubit |0⟩ initialization fidelity (99.32(4)% [8]) and physical two-qubit gate fidelity (99.5% [8]). Then, Fig. 3c shows the resulting GHZ state fidelity obtained using the fault-tolerant algorithm is 72(2)% (again using correlated decoding), demonstrating genuine multipartite entanglement. Additionally, one can postselect on all stabilizers of our computation logicals being correct; using this error detection approach, the GHZ fidelity increases to 99.85^{+0.1}_{−1.0}% at the cost of postselection overhead.",
+    "translation": "我们首先对态初始化进行基准测试（图 3b）[5, 40, 41]。对五个计算逻辑量子比特取平均后发现，采用容错初始化（仅后选择辅助逻辑标志未检测到错误的实验）时，|0_L⟩ 初始化保真度为 99.91%（+0.04/−0.09 个百分点），超过了物理量子比特的 |0⟩ 初始化保真度（99.32(4)% [8]）和物理双量子比特门保真度（99.5% [8]）。随后，图 3c 显示，使用容错算法所得的 GHZ 态保真度为 72(2)%（同样采用关联解码），证明存在真正的多体纠缠。此外，还可以后选择计算逻辑量子比特的所有稳定子均正确的实验；采用这种错误检测方式，GHZ 保真度提高到 99.85%（+0.1/−1.0 个百分点），代价是后选择开销。",
+    "explanation": "解读（非作者原文）：99.91% 是经辅助标志后选择后的逻辑 |0⟩ 初始化保真度；72(2)% 与 99.85% 分别对应不同后选择强度的 GHZ 结果。更高的条件保真度需同时结合样本接受率判断，不代表所有实验运行都达到该值。括号误差沿用论文记法。"
+  },
+  {
+    "id": "M023",
+    "type": "paragraph",
+    "pages": [
+      4,
+      5
+    ],
+    "section": "Fault-tolerant logical algorithms",
+    "original": "Since not all nontrivial syndromes are equally likely to cause algorithmic failure, one can perform a partial postselection where syndrome events most likely to have caused algorithmic failure are discarded, given by the weight of the correlated matching in the whole algorithm. Figure 3d shows the measured GHZ fidelity as a function of this sliding threshold converted into a fraction of accepted experimental repetitions, continuously tuning the tradeoff between the success probability of the algorithm and its fidelity; e.g., discarding just 50% of the data improves GHZ fidelity to ≈ 90%. (As discussed below, for certain applications purifying samples can be advantageous in improving algorithmic performance.) Finally, fault-tolerantly measuring all 256 logical Pauli strings, we perform full GHZ state tomography (Fig. 3e).",
+    "translation": "由于不同的非平凡综合征导致算法失败的可能性并不相同，可以进行部分后选择：依据整个算法中关联匹配的权重，丢弃最有可能导致算法失败的综合征事件。图 3d 将这一连续可调的阈值换算成被接受的实验重复所占比例，展示测得的 GHZ 保真度如何随其变化，从而连续调节算法成功概率与保真度之间的权衡；例如，仅丢弃 50% 的数据，就能将 GHZ 保真度提高到约 90%。（如下文所讨论，对于某些应用，提纯样本有助于改善算法性能。）最后，我们通过以容错方式测量全部 256 个逻辑 Pauli 串，完成了 GHZ 态的完整层析（图 3e）。",
+    "explanation": "解读（非作者原文）：后选择并非只能“全收”或“全丢”：关联匹配权重提供连续筛选标准。四个逻辑量子比特有 4⁴ = 256 个 Pauli 串，因而这里的层析数量与四比特 GHZ 一致。"
+  },
+  {
+    "id": "M024",
+    "type": "caption",
+    "pages": [
+      4
+    ],
+    "section": "Figure 3",
+    "original": "FIG. 3. Fault-tolerant logical algorithms. a, Circuit for preparation of logical GHZ state. Ten color codes are encoded non-fault-tolerantly (nFT), and then parallel transversal CNOTs between computation and ancilla logical qubits perform FT initialization. The ancilla logical qubits are moved to storage, and a 4-logical-qubit GHZ state is created between the computation qubits. Logical Clifford operations are applied before readout to probe the GHZ state. b, State-preparation-and-measurement (SPAM) infidelity of the logical qubits without (nFT) and with (FT) the transversal-CNOT-based flagged preparation, compared to physical qubit SPAM. c, Logical GHZ fidelity without postselecting on flags (nFT), postselecting on flags (FT), and postselecting on flags and stabilizers of the computation logical qubits, corresponding to error detection (EDFT). d, GHZ fidelity as a function of sliding-scale error detection threshold (converted into the probability of accepted repetitions) and of number of successful flags in the circuit. e, Density matrix of the 4-logical-qubit GHZ state (with at most 3 flag errors) measured via full state tomography involving all 256 logical Pauli strings.",
+    "translation": "图 3｜容错逻辑算法。a，逻辑 GHZ 态制备电路。首先以非容错（nFT）方式编码十个色码，再通过计算逻辑量子比特与辅助逻辑量子比特之间的并行横向 CNOT，执行容错（FT）初始化。将辅助逻辑量子比特移到存储区后，在计算量子比特之间产生一个四逻辑量子比特 GHZ 态。在读出前施加逻辑 Clifford 操作，以探测 GHZ 态。b，未采用（nFT）和采用（FT）基于横向 CNOT 的标志制备时，逻辑量子比特的态制备与测量（SPAM）不保真度，并与物理量子比特 SPAM 比较。c，不对标志后选择（nFT）、对标志后选择（FT），以及同时对标志和计算逻辑量子比特稳定子后选择时的逻辑 GHZ 保真度；最后一种情况对应错误检测（EDFT）。d，GHZ 保真度随连续可调错误检测阈值（换算为实验重复被接受的概率），以及电路中成功标志的数量而变化。e，通过完整态层析测得的四逻辑量子比特 GHZ 态密度矩阵（至多允许 3 个标志错误）；层析涉及全部 256 个逻辑 Pauli 串。",
+    "explanation": "解读（非作者原文）：b 的指标为不保真度，越低越好；c、d 则为保真度，越高越好。区分仅对辅助标志筛选与额外对计算块稳定子筛选，才能正确比较各柱状条。e 明确采用了允许至多 3 个标志错误的筛选条件。",
+    "figure": "fig3"
+  },
+  {
+    "id": "M025",
+    "type": "paragraph",
+    "pages": [
+      5
+    ],
+    "section": "Fault-tolerant logical algorithms",
+    "original": "The use of the zoned architecture directly allows scaling circuits to larger numbers, without increasing the number of controls, by encoding and operating on logical qubits, moving them to storage, and then accessing storage as appropriate. This process is illustrated in Figs. 4a,b, where ten color codes are made and operated on with parallel transversal CNOTs, moved to storage, and then more qubits are accessed from storage. Repeating this process four times, we create 40 color codes with 280 physical qubits, at the cost of slow idling errors of ∼ 1% logical decoherence per additional encoding step (Fig. 4c). These storage idling errors primarily originate from global Raman π pulses applied for dynamical decoupling of atoms in the entangling zone, which could be significantly reduced with zone-specific Raman controls.",
+    "translation": "采用分区架构可以直接将电路扩展到更多量子比特，而不增加控制通道数量：先对逻辑量子比特编码并实施操作，将其移入存储区，再按需访问存储区。图 4a、b 展示了这一过程：先生成十个色码，通过并行横向 CNOT 对其操作，再移入存储区，随后从存储区取用更多量子比特。将该过程重复四次，我们用 280 个物理量子比特产生了 40 个色码，代价是缓慢累积的静置错误——每增加一个编码步骤，约产生 1% 的逻辑退相干（图 4c）。这些存储静置错误主要来自为纠缠区原子进行动力学解耦而施加的全局拉曼 π 脉冲；若采用分区专用的拉曼控制，可显著减少这类错误。",
+    "explanation": "解读（非作者原文）：40 个色码由分批编码和存储获得，展示的是控制资源复用能力；等待期间仍会累积退相干。每增加一步约 1% 是本文配置下的实验量级，不是普适的存储误差常数。"
+  },
+  {
+    "id": "M026",
+    "type": "paragraph",
+    "pages": [
+      5
+    ],
+    "section": "Fault-tolerant logical algorithms",
+    "original": "Since mid-circuit readout [10–15] is an important component of logical algorithms, we next demonstrate a fault-tolerant entanglement teleportation circuit. We first create a three-logical-qubit GHZ state |0_L0_L0_L⟩ + |1_L1_L1_L⟩ (Figs. 4d,e) from fault-tolerantly prepared color codes. Mid-circuit X-basis measurement of the middle logical creates |0_L0_L⟩ + |1_L1_L⟩ if measured as |+_L⟩, and |0_L0_L⟩ − |1_L1_L⟩ if measured as |−_L⟩. One recovers |0_L0_L⟩ + |1_L1_L⟩ by applying a logical S gate to the first and third logicals conditioned real-time on the state of the middle logical, akin to the magic state teleportation circuit [24]. Measurements in Fig. 4e indicate that while ⟨X_LX_L⟩ and ⟨Y_LY_L⟩ indeed vanish without the feedforward step, applying the feedforward correction we recover a Bell state fidelity of 77(2)%, limited by imperfections in the original underlying GHZ state. By repeating this experiment without mid-circuit readout and instead postselecting on the middle logical being in |+_L⟩, we find a similar Bell fidelity of 75(2)%, indicating high-fidelity performance of the readout and feedforward operations.",
+    "translation": "由于电路中途读出 [10–15] 是逻辑算法的重要组成部分，接下来我们演示一个容错纠缠隐形传态电路。首先，使用经容错制备的色码产生三逻辑量子比特 GHZ 态 |0_L0_L0_L⟩ + |1_L1_L1_L⟩（图 4d、e）。在电路中途对中间的逻辑量子比特进行 X 基测量：若结果为 |+_L⟩，则得到 |0_L0_L⟩ + |1_L1_L⟩；若结果为 |−_L⟩，则得到 |0_L0_L⟩ − |1_L1_L⟩。依据中间逻辑量子比特的状态，实时、有条件地对第一个和第三个逻辑量子比特施加逻辑 S 门，即可恢复 |0_L0_L⟩ + |1_L1_L⟩，这与魔术态隐形传态电路类似 [24]。图 4e 的测量表明，不进行前馈步骤时，⟨X_LX_L⟩ 和 ⟨Y_LY_L⟩ 的确消失；而施加前馈修正后，恢复的贝尔态保真度为 77(2)%，其限制来自原始 GHZ 态的不完美。若重复实验时关闭电路中途读出，改为后选择中间逻辑量子比特处于 |+_L⟩ 的实验，则得到相近的贝尔保真度 75(2)%，表明读出和前馈操作具有高保真度表现。",
+    "explanation": "解读（非作者原文）：实时前馈利用中间测量结果修正剩余两比特的相位；未前馈时把两种结果混合会使相关相干信号消失。态矢按源文省略归一化因子。75(2)% 对照支持反馈附加损失较小，但最终保真度仍受初始 GHZ 制备限制。"
+  },
+  {
+    "id": "M027",
+    "type": "caption",
+    "pages": [
+      5
+    ],
+    "section": "Figure 4",
+    "original": "FIG. 4. Zoned logical processor: scaling and mid-circuit feedforward. a, Atoms in storage and entangling zones, and approach for creating and entangling 40 color codes with 280 physical qubits. b,c, 40 color codes are prepared with an nFT circuit, and then 20 transversal CNOTs are used to fault-tolerantly prepare 20 of the 40 codes, whose fidelity is plotted. Logical decoherence is smaller than the physical idling decoherence experienced during the encoding steps. d, Mid-circuit measurement and feedforward for logical entanglement teleportation. The middle of three logical qubits is measured in the X-basis, and by applying a mid-circuit conditional, locally pulsed logical S rotation on the other two logical qubits, the state |0_L0_L⟩ + |1_L1_L⟩ is prepared. e, Measured logical qubit parity with and without feedforward, showing that feedforward recovers the intended state with Bell fidelity of 77(2)% (ZZ parities of 83(4)% not plotted, Methods). No mid-circuit refers to turning off the mid-circuit readout, and postselecting on the middle logical being in state |+_L⟩ in the final readout. By postselecting on perfect stabilizers of only the two computation logicals (error detection in the final measurement) the feedforward Bell fidelity is 92(2)% (not plotted). In d three of the additional blocks are flag qubits and the other four are prepared but unused for this circuit.",
+    "translation": "图 4｜分区逻辑处理器：规模扩展与电路中途前馈。a，存储区和纠缠区中的原子，以及利用 280 个物理量子比特产生 40 个色码并使其纠缠的方案。b、c，先通过非容错电路制备 40 个色码，再使用 20 个横向 CNOT，以容错方式制备其中 20 个码；图中绘制的是这些码的保真度。逻辑退相干小于编码步骤中经历的物理静置退相干。d，用于逻辑纠缠隐形传态的电路中途测量和前馈。在 X 基下测量三个逻辑量子比特中位于中间的一个，再在电路中途对另外两个逻辑量子比特施加有条件的局域脉冲逻辑 S 旋转，从而制备 |0_L0_L⟩ + |1_L1_L⟩ 态。e，有、无前馈时测得的逻辑量子比特宇称，表明前馈以 77(2)% 的贝尔保真度恢复了目标态（ZZ 宇称为 83(4)%，未绘出，见方法）。“No mid-circuit”表示关闭电路中途读出，改为在最终读出时后选择中间逻辑量子比特处于 |+_L⟩ 的实验。若只后选择两个计算逻辑量子比特的稳定子全部正确（最终测量中的错误检测），前馈贝尔保真度为 92(2)%（未绘出）。d 中额外码块的三个是标志量子比特，另外四个虽已制备，但未用于这一电路。",
+    "explanation": "解读（非作者原文）：“40 个码”与“20 个经容错制备的码”是不同计数；图 b、c 评估后者。92(2)% 额外使用了最终稳定子后选择，比较前馈性能时应与没有这一额外筛选的 77(2)% 区分。",
+    "figure": "fig4"
+  },
+  {
+    "id": "M028",
+    "type": "heading",
+    "pages": [
+      5
+    ],
+    "section": "Complex logical circuits using 3D codes",
+    "original": "Complex logical circuits using 3D codes",
+    "translation": "使用三维码的复杂逻辑电路",
+    "explanation": "解读（非作者原文）：本节以编码与算法协同设计，取得横向非 Clifford 门的效率优势。"
+  },
+  {
+    "id": "M029",
+    "type": "paragraph",
+    "pages": [
+      5
+    ],
+    "section": "Complex logical circuits using 3D codes",
+    "original": "One important challenge in realizing complex algorithms with logical qubits is that universal computation cannot be implemented transversally [42]. For instance, when using 2D codes such as the surface code, non-Clifford operations cannot be easily performed [37], and relatively expensive techniques are required for nontrivial computation [24, 43] as Clifford circuits can be easily simulated [44]. In contrast, 3D codes can transversally realize non-Clifford operations, but lose the transversal H [37]. However, these constraints do not imply that classically hard or useful quantum circuits cannot be realized transversally or efficiently. Motivated by these considerations, we explore efficient realization of classically hard algorithms that are co-designed with a particular error-correcting code. Specifically, we implement fast scrambling circuits using small 3D codes, which are used for native non-Clifford operations (CCZ).",
+    "translation": "用逻辑量子比特实现复杂算法的一个重要挑战是，通用计算无法完全以横向方式实现 [42]。例如，使用表面码等二维码时，非 Clifford 操作不易实现 [37]；由于 Clifford 电路可以高效模拟 [44]，要进行非平凡计算，就需要使用相对昂贵的技术 [24, 43]。相比之下，三维码可以横向实现非 Clifford 操作，却失去了横向 H 门 [37]。不过，这些约束并不意味着经典计算困难或具有实用价值的量子电路不能以横向方式或高效方式实现。受这些考虑启发，我们探索将算法与特定纠错码协同设计，以高效实现经典计算困难的算法。具体而言，我们使用小型三维码实现快速扰乱电路，并利用这些码原生实现非 Clifford 操作（CCZ）。",
+    "explanation": "解读（非作者原文）：横向门的限制针对通用门集；特定任务仍可能只需某个可横向实现的门子集。这里的策略是选择适合该码的采样电路，而不是获得任意算法的通用横向执行能力。"
+  },
+  {
+    "id": "M030",
+    "type": "paragraph",
+    "pages": [
+      5,
+      6
+    ],
+    "section": "Complex logical circuits using 3D codes",
+    "original": "We focus on small 3-dimensional [[8,3,2]] codes (Fig. 5a) [16, 17, 26, 27], which have various appealing features. They encode three logicals per block, feature d = 2 (d = 4) in the Z basis (X basis), implying error detection (correction) capabilites for Z (X) errors, and can realize a transversal CNOT between blocks. Most importantly, by using physical {T, S} rotations (T is π/4 phase gate) one can realize transversal {CCZ, CZ, Z} gates on the logical qubits encoded within each block, as well as intrablock CNOTs by physical permutation [26, 27] (Methods). This gate set allows us to transversally realize the circuits illustrated in Fig. 5a,c, alternating between layers of {CCZ, CZ, Z} within blocks and layers of CNOTs between blocks. Although transversal H is forbidden, initialization and measurement in either the X or Z basis effectively allows H at the beginning and end of the circuit.",
+    "translation": "我们重点研究小型三维 [[8,3,2]] 码（图 5a）[16, 17, 26, 27]，它具有多项有吸引力的特性。每个码块编码三个逻辑量子比特；在 Z 基（X 基）中的码距为 d = 2（d = 4），意味着具有检测 Z 错误（纠正 X 错误）的能力；并且能在码块之间实现横向 CNOT。最重要的是，使用物理 {T, S} 旋转（T 是 π/4 相位门），可在每个码块内部编码的逻辑量子比特上实现横向 {CCZ, CZ, Z} 门，并通过物理量子比特置换实现块内 CNOT [26, 27]（见方法）。这套门集使我们能够以横向方式实现图 5a、c 所示电路，在码块内的 {CCZ, CZ, Z} 门层和码块间的 CNOT 门层之间交替。尽管不能实现横向 H，但在 X 或 Z 基中初始化和测量，实际上允许在电路开头和末尾实现 H 的作用。",
+    "explanation": "解读（非作者原文）：[[8,3,2]] 表示八个物理比特编码三个逻辑比特、最小码距为二；正文进一步指出对 X、Z 错误保护能力不对称。非 Clifford CCZ 是三逻辑比特门；这里通过同一码块八个物理比特上的单比特相位操作实现。"
+  },
+  {
+    "id": "M031",
+    "type": "paragraph",
+    "pages": [
+      6
+    ],
+    "section": "Complex logical circuits using 3D codes",
+    "original": "We use these transversal operations to realize logical algorithms that are difficult to simulate classically [45, 46]. More specifically, these circuits can be mapped to Instantaneous Quantum Polynomial (IQP) circuits [20, 45, 46]. Sampling from the output distribution of such circuits is known to be classically hard in certain instances [20], implying a quantum device can be exponentially faster than a classical computer for this task.",
+    "translation": "我们使用这些横向操作，实现难以用经典计算机模拟的逻辑算法 [45, 46]。更具体地说，这些电路可以映射为瞬时量子多项式（IQP）电路 [20, 45, 46]。已知在某些实例中，从这类电路的输出分布采样对经典计算而言是困难的 [20]，这意味着在这一任务上，量子器件可能比经典计算机快指数倍。",
+    "explanation": "解读（非作者原文）：保留“某些实例”和“可能”的限定：电路属于有经典困难性依据的族，不等于本文每个有限规模实例都已证明超越所有经典方法。后文仍使用专门经典算法计算理想概率来做基准测试。"
+  },
+  {
+    "id": "M032",
+    "type": "paragraph",
+    "pages": [
+      6,
+      7
+    ],
+    "section": "Complex logical circuits using 3D codes",
+    "original": "Figure 5b shows an example implementation of a 12-logical-qubit sampling circuit. Here, we prepare all logical blocks in |+⟩_L, implement a scrambling circuit with 28 logical entangling gates, and then measure all logicals in the X-basis. Figure 5b shows the probability of observing each of the 2¹² = 4096 possible logical bitstring outcomes, showing that as we progressively apply more error detection (i.e. postselection) in postprocessing, the distribution more closely reproduces the ideal theoretical distribution. To characterize the distribution overlap, we use the cross-entropy benchmark (XEB) [18], which is a weighted sum between the measured probability distribution and the ideal calculated distribution, normalized such that XEB=1 corresponds to perfectly reproducing the ideal distribution, and XEB=0 corresponds to the uniform distribution which occurs when circuits are overwhelmed by noise. Consistent with Fig. 5b, the 12-logical-qubit circuit XEB increases from 0.156(2) to 0.616(7) upon applying error detection (Fig. 5e). We note that XEB should be a good fidelity benchmark for IQP circuits (Methods).",
+    "translation": "图 5b 展示了一个 12 逻辑量子比特采样电路的实现实例。我们先将全部逻辑码块制备在 |+⟩_L 态，执行一个包含 28 个逻辑纠缠门的扰乱电路，再在 X 基下测量所有逻辑量子比特。图 5b 给出了 2¹² = 4096 种可能逻辑比特串结果中每一种的观测概率；随着我们在后处理中逐步加强错误检测（即后选择），测得分布与理想理论分布越来越接近。为表征分布的重叠程度，我们使用交叉熵基准（XEB）[18]；它是测得概率分布与理想计算分布之间的加权和，并经过归一化，使 XEB=1 对应完美复现理想分布，XEB=0 对应电路被噪声淹没时出现的均匀分布。与图 5b 一致，施加错误检测后，12 逻辑量子比特电路的 XEB 从 0.156(2) 提高到 0.616(7)（图 5e）。我们指出，XEB 应能作为 IQP 电路良好的保真度基准（见方法）。",
+    "explanation": "解读（非作者原文）：XEB 衡量采样结果对理想分布的偏好，与量子态保真度并非无条件恒等；作者对 IQP 情形的联系在方法中论证。28 个纠缠门包括图注的 8 个 CZ、12 个 CNOT 和 8 个 CCZ。"
+  },
+  {
+    "id": "M033",
+    "type": "caption",
+    "pages": [
+      6
+    ],
+    "section": "Figure 5",
+    "original": "FIG. 5. Complex logical circuits using 3D codes. a, [[8,3,2]] block codes can transversally realize {CCZ, CZ, Z, CNOT} gates within each block, and transversal CNOTs between blocks. By preparing logical qubits in |+_L⟩, performing layers of {CCZ, CZ, Z} alternated with interblock CNOTs, and measuring in the X-basis, we realize classically hard sampling circuits with logical qubits. b, Measured sampling outcomes for a circuit with 12 logical qubits, 8 logical CZs, 12 logical CNOTs, and 8 logical CCZs. By increasing error detection, the measured distribution converges toward the ideal distribution. c, Circuit involving 48 logical qubits with 228 logical CZ / CNOT gates and 48 logical CCZs. d, Classical simulation runtime for calculating an individual bitstring probability; bottom plot is estimated based on matrix multiplication complexity. e, Measured normalized XEB as a function of sliding-scale error-detection for 3, 6, 12, 24, and 48 logical qubits. For all sizes we observe a finite XEB score which improves with increased error detection. Diagram shows 48-logical connectivity, with logical triplets entangled on a 4D hypercube. f, Scaling of raw (red) and fully error-detected (black) XEB from e. Physical upper-bound fidelity (blue) is calculated using best measured physical gate fidelities (see Methods and ED Fig. 7 for scaling discussion). Diagrams show physical connectivity. [[8,3,2]] cubes are entangled on 4D hypercubes, realizing physical connectivity of 7D hypercubes.",
+    "translation": "图 5｜使用三维码的复杂逻辑电路。a，[[8,3,2]] 块码可在每个码块内横向实现 {CCZ, CZ, Z, CNOT} 门，并在码块间实现横向 CNOT。将逻辑量子比特制备在 |+_L⟩ 态，交替执行 {CCZ, CZ, Z} 门层和块间 CNOT，最后在 X 基下测量，即可用逻辑量子比特实现经典计算困难的采样电路。b，一个含 12 个逻辑量子比特、8 个逻辑 CZ、12 个逻辑 CNOT 和 8 个逻辑 CCZ 的电路，其测得的采样结果。随着错误检测加强，测得分布逐渐趋向理想分布。c，含 48 个逻辑量子比特、228 个逻辑 CZ/CNOT 门和 48 个逻辑 CCZ 的电路。d，计算单个比特串概率所需的经典模拟运行时间；下图基于矩阵乘法复杂度估计。e，对于 3、6、12、24 和 48 个逻辑量子比特，测得的归一化 XEB 随连续可调错误检测程度的变化。所有规模都观察到非零 XEB 得分，且随错误检测加强而提高。示意图显示了 48 个逻辑量子比特的连接结构，其中逻辑三元组在四维超立方体上纠缠。f，e 中原始 XEB（红）和完全错误检测后的 XEB（黑）的规模变化。物理实现的保真度上界（蓝）由测得的最佳物理门保真度计算得到（规模变化的讨论见方法及扩展数据图 7）。示意图显示物理连接结构：[[8,3,2]] 立方体在四维超立方体上纠缠，从而实现七维超立方体的物理连接结构。",
+    "explanation": "解读（非作者原文）：e 同时给出样本接受率与 XEB，是判断后选择收益和代价的核心；f 中蓝线是基于最佳物理门参数的估算上界，并非同等规模物理电路的直接实验曲线。四维逻辑块连接与块内三维结构合成七维物理连接。",
+    "figure": "fig5"
+  },
+  {
+    "id": "M034",
+    "type": "paragraph",
+    "pages": [
+      7
+    ],
+    "section": "Complex logical circuits using 3D codes",
+    "original": "We next explore scaling to larger systems and circuit depths. To ensure high complexity of our logical circuits, we use nonlocal connections to entangle the logical triplets on up to 4D hypercube graphs (see supplementary movie), which results in fast scrambling [19]. Exploring entangled systems of 3, 6, 12, 24, and 48 logical qubits, in all cases we find a finite XEB score which improves with increased error detection (Figs. 5e,f). The finite XEB indicates successful sampling, and the improvement with error detection shows the benefit of using logical qubits. While this improvement comes at the cost of measurement time due to error detection, improving the sample quality cannot be replaced by simply generating more samples. Thus, improving the XEB score yields significant practical gains. We obtain an XEB of ≈ 0.1 for 48 logical qubits and hundreds of nonlocal logical entangling gates, up to roughly an order of magnitude higher than previous physical qubit implementations of similar complexity [18, 47], showing the benefits of a logical encoding for this application.",
+    "translation": "接下来，我们探索向更大系统和更深电路扩展。为确保逻辑电路具有较高复杂性，我们利用非局域连接，将逻辑三元组在最高四维的超立方体图上纠缠起来（见补充视频），从而实现快速扰乱 [19]。在研究包含 3、6、12、24 和 48 个逻辑量子比特的纠缠系统时，我们发现，所有情况下 XEB 都非零，并且随错误检测加强而提高（图 5e、f）。非零 XEB 表明采样成功，而错误检测带来的改善则显示出使用逻辑量子比特的益处。尽管这一改善因错误检测而增加了测量时间，但样本质量的提升不能简单地用产生更多样本来替代。因此，提高 XEB 得分能带来显著的实际收益。对于 48 个逻辑量子比特、数百个非局域逻辑纠缠门，我们获得了约 0.1 的 XEB，相较于此前复杂度相近的物理量子比特实现 [18, 47]，最高约高出一个数量级，展示出逻辑编码在这一应用中的优势。",
+    "explanation": "解读（非作者原文）：作者强调的是采样质量提升，而不是总运行时间的全面领先。XEB 约 0.1 是最大规模电路的关键结果；“最高约一个数量级”比较的是此前相近复杂度实验，需保留比较条件。"
+  },
+  {
+    "id": "M035",
+    "type": "paragraph",
+    "pages": [
+      7
+    ],
+    "section": "Complex logical circuits using 3D codes",
+    "original": "Assuming our best measured physical fidelities, the estimated upper-bound for an optimized physical qubit implementation in our system is also significantly below the measured logical XEB (blue line in Fig. 5f, Methods). In attempting to run these complex physical circuits, in practice we find that realising non-vanishing XEB is significantly more challenging; we confirm with small physical instances that we measure values well below this upper-bound (Methods). In addition to the error-detecting benefits, it appears the logical circuit is significantly more tolerant to coherent errors, exhibiting operation that is inherently digital, just with imperfect fidelity (see e.g. ED Fig. 7a), consistent with theoretical predictions [48]. We also note that for the logical algorithms we optimize performance by optimizing the stabilizer expectation values (rather than the complex sampling output), providing further advantage for logical implementations.",
+    "translation": "即使假设采用我们测得的最佳物理保真度，对本系统中优化物理量子比特实现所估计的上界，也显著低于测得的逻辑 XEB（图 5f 蓝线，见方法）。尝试运行这些复杂物理电路时，我们在实践中发现，获得非零 XEB 要困难得多；小规模物理实例证实，测得数值远低于这一上界（见方法）。除错误检测的益处外，逻辑电路似乎也对相干错误有显著更强的容忍度，表现出本质上数字化、只是保真度不完美的操作（例如见扩展数据图 7a），这与理论预测一致 [48]。我们还指出，对于逻辑算法，我们通过优化稳定子的期望值来优化性能，而不是优化复杂的采样输出；这为逻辑实现提供了进一步优势。",
+    "explanation": "解读（非作者原文）：保留“似乎”这一审慎表述：相干误差容忍性的机制并未在此被表述为普适定理。稳定子可直接观测且有已知目标值，因此能作为调参反馈信号，避免直接优化难算的完整采样分布。"
+  },
+  {
+    "id": "M036",
+    "type": "paragraph",
+    "pages": [
+      7
+    ],
+    "section": "Complex logical circuits using 3D codes",
+    "original": "Our 48-logical circuit, corresponding to a physical qubit connectivity of a 7D hypercube, contains up to 228 logical two-qubit gates and 48 logical CCZ gates. Simulation of such logical circuits is challenging due to the high connectivity (rendering tensor networks inefficient) and large numbers of non-Cliffords [49]. To benchmark our circuits, we structure them such that we can leverage an efficient simulation method (Methods) which takes ≈ 2 seconds to calculate the probability of each bitstring (Fig. 5d). Modeling noise in our logical circuits is even more complicated, as they are composed from 128 physical qubits and 384 T gates, thereby making experimentation with logical algorithms necessary to understand and optimize performance.",
+    "translation": "我们的 48 逻辑量子比特电路对应七维超立方体的物理量子比特连接结构，包含多达 228 个逻辑双量子比特门和 48 个逻辑 CCZ 门。由于连接度高（使张量网络方法效率不高），且含有大量非 Clifford 操作 [49]，模拟这类逻辑电路颇具挑战。为进行电路基准测试，我们对电路结构作了安排，使其可以利用一种高效模拟方法（见方法），计算每个比特串的概率约需 2 秒（图 5d）。对这些逻辑电路中的噪声建模更为复杂，因为它们由 128 个物理量子比特和 384 个 T 门构成；因此，要理解并优化性能，就有必要对逻辑算法进行实验。",
+    "explanation": "解读（非作者原文）：约 2 秒是计算一个指定输出比特串的理想概率，不是生成整个 2⁴⁸ 分布的时间。作者有意选择可用特殊方法验证的电路结构；逻辑电路的可验证性与含物理噪声的完整模拟难度需要分开理解。"
+  },
+  {
+    "id": "M037",
+    "type": "heading",
+    "pages": [
+      7
+    ],
+    "section": "Quantum simulations with logical qubits",
+    "original": "Quantum simulations with logical qubits",
+    "translation": "使用逻辑量子比特的量子模拟",
+    "explanation": "解读（非作者原文）：本节使用两个同态副本的联合测量，从采样质量转向纠缠、纯度和非 Clifford 资源的表征。"
+  },
+  {
+    "id": "M038",
+    "type": "paragraph",
+    "pages": [
+      7,
+      8
+    ],
+    "section": "Quantum simulations with logical qubits",
+    "original": "Finally, we explore the use of logical qubits as a tool in quantum simulation, probing entanglement properties of our fast scrambling circuits, potentially related to complex systems such as black holes [19, 50]. In particular, we utilize a Bell-basis measurement made on two copies of the quantum state (Fig. 6a), which is a powerful tool that can efficiently extract many properties of an unknown state [21, 22, 51]. With this two-copy technique, in Fig. 6b we plot the measured entanglement entropy in the scrambled system. We observe a characteristic Page curve [50] associated with a maximally entangled, highly scrambled, but globally pure state. These measurements also reveal a final state purity of 0.74(3), compared to the measured XEB of 0.616(7) in Fig. 5f, consistent with XEB being a good proxy for the final state fidelity. Despite postselection overhead, we find error detection significantly improves signal-to-noise here, as near-zero entropies are exponentially faster to measure (ED Fig. 9).",
+    "translation": "最后，我们探索将逻辑量子比特用作量子模拟工具，考察快速扰乱电路的纠缠性质；这些性质可能与黑洞等复杂系统有关 [19, 50]。具体而言，我们对量子态的两个副本实施贝尔基测量（图 6a），这一强大工具能够高效提取未知量子态的多种性质 [21, 22, 51]。利用这种双副本技术，我们在图 6b 中绘出了扰乱系统中测得的纠缠熵。我们观察到特征性的 Page 曲线 [50]，它与最大纠缠、高度扰乱但整体纯净的量子态相联系。这些测量还显示，最终态纯度为 0.74(3)；与图 5f 测得的 XEB 0.616(7) 相比较，这与 XEB 可作为最终态保真度的良好替代指标相一致。尽管存在后选择开销，我们发现，错误检测在这里仍显著改善了信噪比，因为接近零的熵测量起来会快指数倍（扩展数据图 9）。",
+    "explanation": "解读（非作者原文）：Page 曲线描述子系统规模增加时纠缠熵先升后降的特征；与黑洞的联系是动力学结构上的潜在关联，不是本文直接模拟了实际黑洞。纯度 0.74(3) 与 XEB 0.616(7) 是不同指标，作者用其一致趋势支持 XEB 的保真度代理作用。"
+  },
+  {
+    "id": "M039",
+    "type": "caption",
+    "pages": [
+      7
+    ],
+    "section": "Figure 6",
+    "original": "FIG. 6. Logical two-copy measurement. a, Identical scrambling circuits are performed on two copies of 12 logical qubits, and then measured in the Bell basis to extract information about the state. Z basis measurements are corrected with an [[8,3,2]] decoder (when full error detection is not applied). b, Measured entanglement entropy as a function of subsystem size, showing expected Page-curve behavior [19] for the highly scrambled state, improving with increased error detection. c, Measured and simulated magic (associated with non-Clifford operations) as a function of number of CCZ gates applied, performed on two copies of scrambled 6-logical-qubit systems. d, Pauli string measurement and zero-noise extrapolation using logical qubits. Plot shows the absolute values of all 4¹² Pauli string expectation values, which only have five discrete values for our digital circuit; Pauli strings with the same theory value are grouped. By analyzing with sliding-scale error detection we improve toward the theoretical expectation values (squares) while also improving toward a purity of 1. By extrapolating to perfect purity, we extrapolate the expectation values and better-approximate the ideal values (shaded regions are statistical fit uncertainty).",
+    "translation": "图 6｜逻辑双副本测量。a，在两个各含 12 个逻辑量子比特的副本上执行相同的扰乱电路，再进行贝尔基测量，提取量子态信息。未采用完全错误检测时，Z 基测量结果用 [[8,3,2]] 解码器修正。b，测得的纠缠熵随子系统大小的变化，呈现高度扰乱态所预期的 Page 曲线行为 [19]，并随错误检测加强而改善。c，在两个经过扰乱、各含 6 个逻辑量子比特的系统副本上，测量并模拟魔性（与非 Clifford 操作相关）随所施加 CCZ 门数量的变化。d，使用逻辑量子比特进行 Pauli 串测量和零噪声外推。图中显示全部 4¹² 个 Pauli 串期望值的绝对值；对于我们的数字电路，它们只有五个离散取值；理论值相同的 Pauli 串被归为一组。通过连续可调错误检测进行分析，结果逐渐接近理论期望值（方形标记），同时纯度也逐渐接近 1。通过向完全纯度外推，我们对期望值进行外推，更好地逼近理想值（阴影区域表示统计拟合不确定性）。",
+    "explanation": "解读（非作者原文）：两副本之间的贝尔测量允许同一次实验数据用于多种态性质估计。d 将相同理论值的串分组，画的是分组后的绝对期望值；“外推到纯度 1”还涉及拟合，而不表示实验实际制得了纯度恰为 1 的态。",
+    "figure": "fig6"
+  },
+  {
+    "id": "M040",
+    "type": "paragraph",
+    "pages": [
+      8
+    ],
+    "section": "Quantum simulations with logical qubits",
+    "original": "Two-copy measurements can also be used to simultaneously extract information about all 4ᴺ Pauli strings [22]. Using this property and an analysis technique known as Bell difference sampling [52] we experimentally evaluate and directly verify the amount of additive Bell magic [52] in our circuits as a function of number of applied logical CCZs (Fig. 6c). This measurement of magic, associated with non-Clifford operations, quantifies the number of T gates (assuming decomposition into T) required to realize the quantum state by observing the probability that sampled Pauli strings commute with each other (see Methods). Moreover, combining encoded qubits and two-copy measurement allows for additional error mitigation techniques. As an example, Fig. 6d shows the measured absolute expectation values of all 4¹² logical Pauli strings with sliding-scale error detection. Since in the two-copy measurements, for each error detection threshold we also measure the overall system purity, we can extrapolate our expectation values to the case of unit-purity (zero-noise) [53]. This procedure evaluates the averaged Pauli expectation values to ≈ 10% relative precision of the ideal theoretical values spanning several orders of magnitude (Methods).",
+    "translation": "双副本测量也可以同时提取全部 4ᴺ 个 Pauli 串的信息 [22]。利用这一性质和一种称为贝尔差分采样的分析技术 [52]，我们在实验中评估并直接验证了电路中加性贝尔魔性 [52] 随所施加逻辑 CCZ 门数量的变化（图 6c）。这种与非 Clifford 操作相关的魔性测量，通过观察采样得到的 Pauli 串彼此对易的概率，量化实现该量子态所需的 T 门数量（假设将操作分解为 T 门；见方法）。此外，将编码量子比特与双副本测量结合，还能实现额外的误差缓解技术。例如，图 6d 给出了采用连续可调错误检测时，测得的全部 4¹² 个逻辑 Pauli 串期望值的绝对值。由于在双副本测量中，我们还会在每个错误检测阈值下测量整个系统的纯度，因此可以将期望值外推到纯度为 1（零噪声）的情况 [53]。对于跨越数个数量级的理想理论值，这一流程将平均 Pauli 期望值评估到了约 10% 的相对精度（见方法）。",
+    "explanation": "解读（非作者原文）：“魔性”刻画非稳定子资源，与普通纠缠量不同。原文将其与实现状态所需 T 门资源联系起来；具体界和定义应依方法理解，不宜把此测量当作任意电路精确最小 T 门数的直接计数。这里的误差缓解是统计外推，区别于在线纠错。"
+  },
+  {
+    "id": "M041",
+    "type": "heading",
+    "pages": [
+      8
+    ],
+    "section": "Outlook",
+    "original": "Outlook",
+    "translation": "展望",
+    "explanation": "解读（非作者原文）：展望中提及的反复纠错、万比特扩展和进一步降错都是未来方向。"
+  },
+  {
+    "id": "M042",
+    "type": "paragraph",
+    "pages": [
+      8
+    ],
+    "section": "Outlook",
+    "original": "These experiments demonstrate key ingredients of scalable error correction and quantum information processing with logical qubits. In addition to implementing the key elements of logical processing, our approach demonstrates practical utility of encoding methods for improving sampling and quantum simulations of complex scrambling circuits. Future work can explore if these methods can be generalized e.g. to more robust, higher-distance codes and if such highly entangled, non-Clifford states could be utilized in practical algorithms. We note the demonstrated logical circuits are approaching the edge of exact simulation methods (Fig. 5d), and can readily be used for exploring error-corrected quantum advantage. These examples demonstrate that the use of novel encoding schemes, co-designed with efficient implementations, can allow one to implement particular logical algorithms at reduced cost.",
+    "translation": "这些实验展示了可扩展纠错和基于逻辑量子比特的量子信息处理的关键要素。除了实现逻辑处理的关键组成部分，我们的方法还展示了编码方法在改善复杂扰乱电路的采样和量子模拟方面的实际效用。未来可以探索，这些方法能否推广到例如更稳健、更大码距的码，以及这种高度纠缠的非 Clifford 态能否用于实用算法。我们指出，所演示的逻辑电路正接近精确模拟方法的能力边界（图 5d），并可直接用于探索纠错量子优势。这些实例表明，使用与高效实现协同设计的新型编码方案，可以降低特定逻辑算法的实现成本。",
+    "explanation": "解读（非作者原文）：“接近精确模拟边界”和“可用于探索量子优势”是对下一步能力的判断，不能改写为已经实现无条件、端到端的实用量子优势。本文的成本降低针对特定算法与特定编码的匹配。"
+  },
+  {
+    "id": "M043",
+    "type": "paragraph",
+    "pages": [
+      8
+    ],
+    "section": "Outlook",
+    "original": "Our observations open the door for exploration of large-scale logical qubit devices. A key future milestone would be to perform repetitive error correction [6] during a logical quantum algorithm to greatly extend its accessible depth. This repetitive correction can be directly realized using the tools demonstrated here by repeating the stabilizer measurement (Fig. 2) in combination with mid-circuit readout (Fig. 4). The use of the zoned architecture and logical-level control should allow our techniques to be readily scaled to over 10000 physical qubits by increasing laser power and optimizing control methods, while QEC efficiency can be improved by reducing two-qubit gate errors to 0.1% [8]. Deep computation will further require continuous reloading of atoms from a reservoir source [11, 15]. Continued scaling will benefit from improving encoding efficiency, e.g. by using quantum low-density-parity-check (qLDPC) codes [54, 55], utilizing erasure conversion [13, 33, 56] or noise bias [35], and optimizing the choice of (possibly multiple) atomic species [11, 14], as well as advanced optical controls [34]. Further advances could be enabled by connecting processors together in a modular fashion using photonic links or transport [10, 57], or more power-efficient trapping schemes such as optical lattices [58]. Although we do not expect clock speed to limit medium-scale logical systems, approaches to speed up processing in hardware [59] or with nonlocal connectivity [60] should also be explored. We expect that such experiments with early-generation logical devices will enable experimental and theoretical advances that dramatically reduce anticipated costs of large-scale error-corrected systems, accelerating development of practical applications of quantum computers.",
+    "translation": "我们的观测为探索大规模逻辑量子比特器件打开了大门。一个关键的未来里程碑，是在逻辑量子算法执行期间实施反复纠错 [6]，从而大幅增加其可达到的电路深度。利用本文展示的工具，将稳定子测量（图 2）与电路中途读出（图 4）结合并反复执行，即可直接实现这种重复纠错。通过提高激光功率并优化控制方法，分区架构和逻辑层面控制应能使我们的技术容易扩展到超过 10000 个物理量子比特；同时，将双量子比特门错误降至 0.1% [8]，可提高 QEC 效率。深电路计算还需要从储备源持续补充装载原子 [11, 15]。进一步扩展将受益于提高编码效率，例如采用量子低密度奇偶校验（qLDPC）码 [54, 55]，利用擦除转换 [13, 33, 56] 或噪声偏置 [35]，优化原子种类的选择（可能使用多种原子）[11, 14]，以及采用先进光学控制 [34]。利用光子链路或搬运 [10, 57] 将处理器模块化连接，或采用光晶格 [58] 等功率效率更高的囚禁方案，也可能带来进一步进展。尽管我们预计时钟速度不会限制中等规模逻辑系统，仍应探索通过硬件 [59] 或非局域连接 [60] 加快处理的途径。我们预计，对这类早期逻辑器件的实验将推动实验和理论进展，大幅降低预期的大规模纠错系统成本，加速量子计算机实用应用的发展。",
+    "explanation": "解读（非作者原文）：超过 10000 个物理量子比特、0.1% 双比特门错误和连续补充装载均属于路线图，不是本文已完成的指标。反复纠错被明确列为未来里程碑，说明现有结果主要证明了必要构件和特定任务中的编码收益。"
+  }
+]

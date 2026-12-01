@@ -1,0 +1,636 @@
+{
+  "audit_scope": "独立视觉裁切QA；35张图、7张表，共42项。只写审计报告与授权的qa_*.jpg检查图，不修改visuals.json或assets。",
+  "coordinate_system": "bbox=[left, top, right, bottom]，单位为原PDF点（1/72英寸），原点在页面左上；页码从1起。",
+  "method": [
+    "读取work/visuals.json，检查assets/F001–F035与T001–T007的5张当前版本接触表。",
+    "对F006、F020、F022、F035、T006、T007另从original.pdf以3倍比例渲染周围区域，叠加当前bbox，比较实际边界。",
+    "用pdfplumber读取T006/T007原PDF表格线端点，核实右侧边界；另检查F017底部红色帽号在原PDF中已存在。",
+    "单独渲染T006建议bbox的预览并目视确认完整、无邻栏或图注混入。"
+  ],
+  "summary": {
+    "checked": 42,
+    "required_adjustments": 1,
+    "optional_padding_adjustments": 1,
+    "passed_without_change": 40,
+    "caption_or_body_contamination_found": false
+  },
+  "required_adjustments": [
+    {
+      "id": "T006",
+      "page": 51,
+      "current_bbox": [
+        54,
+        51,
+        299,
+        136
+      ],
+      "minimum_bbox": [
+        54,
+        51,
+        313,
+        136
+      ],
+      "recommended_bbox": [
+        52,
+        51,
+        313,
+        136
+      ],
+      "reason": "右侧表格内容和边框被裁；表格真实右端x=310.09，right=313留约2.9点空白。left=52仅为可选2点边距改善。",
+      "confidence": "high",
+      "evidence": [
+        "work/qa_focus_T006.jpg",
+        "work/qa_focus_T006_proposed.jpg"
+      ]
+    }
+  ],
+  "optional_adjustments": [
+    {
+      "id": "T007",
+      "page": 52,
+      "current_bbox": [
+        54,
+        518,
+        299,
+        652
+      ],
+      "recommended_bbox": [
+        52,
+        518,
+        302,
+        652
+      ],
+      "reason": "无重要内容缺失；表格右端x=299.07与当前边界接触，增大左右留白可避免抗锯齿边框轻微截边。",
+      "confidence": "high",
+      "evidence": [
+        "work/qa_focus_T007.jpg"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "T001",
+      "page": 2,
+      "asset": "assets/T001.png",
+      "current_bbox": [
+        317,
+        51,
+        563,
+        138
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "T002",
+      "page": 5,
+      "asset": "assets/T002.png",
+      "current_bbox": [
+        100,
+        51,
+        254,
+        121
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F001",
+      "page": 6,
+      "asset": "assets/F001.png",
+      "current_bbox": [
+        65,
+        50,
+        294,
+        313
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "T003",
+      "page": 6,
+      "asset": "assets/T003.png",
+      "current_bbox": [
+        364,
+        50,
+        514,
+        235
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F002",
+      "page": 8,
+      "asset": "assets/F002.png",
+      "current_bbox": [
+        66,
+        52,
+        289,
+        280
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F003",
+      "page": 9,
+      "asset": "assets/F003.png",
+      "current_bbox": [
+        335,
+        51,
+        553,
+        235
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F004",
+      "page": 12,
+      "asset": "assets/F004.png",
+      "current_bbox": [
+        56,
+        51,
+        297,
+        350
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F005",
+      "page": 12,
+      "asset": "assets/F005.png",
+      "current_bbox": [
+        333,
+        52,
+        551,
+        174
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F006",
+      "page": 13,
+      "asset": "assets/F006.png",
+      "current_bbox": [
+        55,
+        51,
+        298,
+        236
+      ],
+      "status": "pass",
+      "note": "与原PDF扩展区域逐项对照：右侧d=以及40、20、10、5和四支箭头均完整，未截字，无需扩大。"
+    },
+    {
+      "id": "F007",
+      "page": 14,
+      "asset": "assets/F007.png",
+      "current_bbox": [
+        58,
+        51,
+        298,
+        494
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F008",
+      "page": 14,
+      "asset": "assets/F008.png",
+      "current_bbox": [
+        322,
+        51,
+        561,
+        233
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F009",
+      "page": 15,
+      "asset": "assets/F009.png",
+      "current_bbox": [
+        364,
+        51,
+        516,
+        210
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F010",
+      "page": 16,
+      "asset": "assets/F010.png",
+      "current_bbox": [
+        325,
+        51,
+        554,
+        234
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F011",
+      "page": 17,
+      "asset": "assets/F011.png",
+      "current_bbox": [
+        66,
+        52,
+        289,
+        257
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F012",
+      "page": 18,
+      "asset": "assets/F012.png",
+      "current_bbox": [
+        55,
+        51,
+        294,
+        345
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F013",
+      "page": 19,
+      "asset": "assets/F013.png",
+      "current_bbox": [
+        64,
+        51,
+        290,
+        215
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F014",
+      "page": 20,
+      "asset": "assets/F014.png",
+      "current_bbox": [
+        60,
+        51,
+        296,
+        375
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F015",
+      "page": 20,
+      "asset": "assets/F015.png",
+      "current_bbox": [
+        323,
+        51,
+        559,
+        376
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F016",
+      "page": 22,
+      "asset": "assets/F016.png",
+      "current_bbox": [
+        71,
+        51,
+        285,
+        208
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F017",
+      "page": 23,
+      "asset": "assets/F017.png",
+      "current_bbox": [
+        324,
+        51,
+        554,
+        254
+      ],
+      "status": "pass",
+      "note": "图内逻辑算符和三个面板完整。下边缘留白中的小红色帽号在原PDF同一位置就存在，不是被裁断的图注或新生成伪影。"
+    },
+    {
+      "id": "F018",
+      "page": 24,
+      "asset": "assets/F018.png",
+      "current_bbox": [
+        341,
+        51,
+        536,
+        252
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F019",
+      "page": 27,
+      "asset": "assets/F019.png",
+      "current_bbox": [
+        54,
+        51,
+        563,
+        165
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F020",
+      "page": 27,
+      "asset": "assets/F020.png",
+      "current_bbox": [
+        54,
+        310,
+        563,
+        427
+      ],
+      "status": "pass",
+      "note": "修复后的top=310已复查：(a)–(e)标号、上方灰孔及下方全部稳定子标注完整；上方正文与下方图注均未混入。"
+    },
+    {
+      "id": "F021",
+      "page": 28,
+      "asset": "assets/F021.png",
+      "current_bbox": [
+        54,
+        51,
+        563,
+        174
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F022",
+      "page": 28,
+      "asset": "assets/F022.png",
+      "current_bbox": [
+        54,
+        296,
+        563,
+        422
+      ],
+      "status": "pass",
+      "note": "修复后的top=296已复查：四个面板标号、灰/白孔、Z-cut/X-cut括号、算符标注均完整；上下正文/图注未混入。"
+    },
+    {
+      "id": "F023",
+      "page": 29,
+      "asset": "assets/F023.png",
+      "current_bbox": [
+        57,
+        51,
+        295,
+        316
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F024",
+      "page": 31,
+      "asset": "assets/F024.png",
+      "current_bbox": [
+        54,
+        51,
+        563,
+        281
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F025",
+      "page": 31,
+      "asset": "assets/F025.png",
+      "current_bbox": [
+        60,
+        413,
+        295,
+        514
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F026",
+      "page": 32,
+      "asset": "assets/F026.png",
+      "current_bbox": [
+        66,
+        51,
+        289,
+        372
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F027",
+      "page": 33,
+      "asset": "assets/F027.png",
+      "current_bbox": [
+        54,
+        51,
+        563,
+        584
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F028",
+      "page": 34,
+      "asset": "assets/F028.png",
+      "current_bbox": [
+        54,
+        51,
+        563,
+        412
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F029",
+      "page": 35,
+      "asset": "assets/F029.png",
+      "current_bbox": [
+        65,
+        51,
+        289,
+        121
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F030",
+      "page": 36,
+      "asset": "assets/F030.png",
+      "current_bbox": [
+        66,
+        51,
+        289,
+        103
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "T004",
+      "page": 37,
+      "asset": "assets/T004.png",
+      "current_bbox": [
+        54,
+        51,
+        299,
+        146
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F031",
+      "page": 37,
+      "asset": "assets/F031.png",
+      "current_bbox": [
+        334,
+        51,
+        545,
+        267
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F032",
+      "page": 38,
+      "asset": "assets/F032.png",
+      "current_bbox": [
+        55,
+        51,
+        296,
+        215
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F033",
+      "page": 38,
+      "asset": "assets/F033.png",
+      "current_bbox": [
+        319,
+        51,
+        561,
+        412
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "T005",
+      "page": 41,
+      "asset": "assets/T005.png",
+      "current_bbox": [
+        54,
+        415,
+        300,
+        613
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F034",
+      "page": 41,
+      "asset": "assets/F034.png",
+      "current_bbox": [
+        343,
+        51,
+        540,
+        187
+      ],
+      "status": "pass",
+      "note": "已检查当前资产接触表：图内主要元素、标签或表格内容完整，未发现混入图注正文。"
+    },
+    {
+      "id": "F035",
+      "page": 50,
+      "asset": "assets/F035.png",
+      "current_bbox": [
+        317,
+        501,
+        562,
+        625
+      ],
+      "status": "pass",
+      "note": "修复后的top=501已复查：上方|ψ′⟩与箭头完整，(a)/(b)及两组电路、读出和经典线完整；无图注正文混入。"
+    },
+    {
+      "id": "T006",
+      "page": 51,
+      "asset": "assets/T006.png",
+      "current_bbox": [
+        54,
+        51,
+        299,
+        136
+      ],
+      "status": "needs_adjustment",
+      "note": "当前right=299把最右列截断：表头−i|Y⟩末端、下两行算符末尾以及整个右边框不完整。原PDF表格水平线右端为x=310.09。必须扩大右边界。"
+    },
+    {
+      "id": "T007",
+      "page": 52,
+      "asset": "assets/T007.png",
+      "current_bbox": [
+        54,
+        518,
+        299,
+        652
+      ],
+      "status": "pass_optional_padding",
+      "note": "全部数学内容与边框肉眼完整；原PDF最右水平线端点x=299.07略超当前right=299，属于约0.07 PDF点的边框触边。可选加2–3点留白，非内容缺失。"
+    }
+  ],
+  "contact_sheets": [
+    "work/qa_current_00.jpg",
+    "work/qa_current_09.jpg",
+    "work/qa_current_18.jpg",
+    "work/qa_current_27.jpg",
+    "work/qa_current_36.jpg"
+  ],
+  "focus_previews": [
+    "work/qa_focus_F006.jpg",
+    "work/qa_focus_F020.jpg",
+    "work/qa_focus_F022.jpg",
+    "work/qa_focus_F035.jpg",
+    "work/qa_focus_T006.jpg",
+    "work/qa_focus_T007.jpg",
+    "work/qa_focus_F017_bottom.jpg",
+    "work/qa_focus_T006_proposed.jpg"
+  ],
+  "limitations": "所有42项均逐图检查当前资产；重点7项有原页局部对照。未把原PDF自身的图内符号排版问题判作裁切错误。"
+}

@@ -1,0 +1,62 @@
+31
+a b c
+1 2 3 4 5
+Hypercube dimension
+2
+4
+6
+8
+Ideal XEB
+Circuits used
+in experiment
+Random 
+hypercube
+Subsystem 1 Subsystem 2
+1
+0
+1
+0
+0
+1
+0
+0
+=
+Subsystem 1
+Subsystem 2
+1 0
+0 0
+0 1
+1 0
+Non-unitary tensor
+Tensor contraction
+0 1 2
+Additional CNOT layers
+10−1
+100
+Spoofed XEB
+Extended Data Fig. 8. Theoretical exploration of hypercube IQP circuits. a, Anti-concentration property of our
+circuits. The circuit is said to be anti-concentrated if its output distribution is spread almost uniformly amongst all outcomes,
+without the probability being concentrated on a subset of bitstrings. This property is crucial for many proofs of classical
+hardness [20, 97] and, thus, it is desired for our sampling circuits to anti-conconcentrate. The plot shows that the output
+distribution of random hypercube circuits (randomized in-block operations and randomized control/target in out-block CNOT
+layers) anti-concentrates as the dimension of the hypercube is increased and the XEB (which captures the output collision
+probability) converges to the uniform-IQP value of 2 (here using Clifford circuits; i.e., circuits comprised of random CZ and Z
+only) [20]. This suggests that sampling from the ideal output distribution can be classically hard. In general, the hypercube IQP
+circuit ensemble converges to the uniform IQP ensemble in total variation distance as the depth and hypercube dimension are
+increased [99]. The specific circuit instances implemented in experiment also anticoncentrate quickly with increasing hypercube
+dimension. b, A single layer of the hypercube circuit admits an efficient tensor-network contraction scheme, which allows us to
+evaluate the ideal and experimental XEB values. The final out-block CNOT layer is immediately followed by the measurement,
+which can be incorporated into a non-unitary tensor that is contracted between the two halves of the system (controls and
+targets of the final CNOT layer). This contraction scheme reduces the memory requirements to half the system size, which
+enables bitstring amplitude evaluation for the 48-qubit experiment. This simulation approach can be made significantly more
+expensive by applying additional out-block operations within the two subsystems, forcing the blocking of the intra-partition
+tensors, which increases the memory and runtime requirements (Fig. 5d). c, To understand the effects of finite XEB on required
+classical simulation time, we explore if our circuit families can be “spoofed” with cheaper, approximate simulation that achieves
+moderately high XEB scores [100], studied here for a 24-qubit system with full state-vector simulation. The spoofing algorithm
+works by independently sampling from the two halves of the system (two groups of 12 qubits), effectively removing the final
+layer of CNOTs. This further reduces the simulation complexity, as each of the halves can, in principle, be independently
+simulated with the efficient approach from b. The plot shows that the spoofed XEB for the 24-qubit non-Clifford circuit can
+be exponentially reduced by extending the circuit with additional gate layers (similarly to the approach used to decrease the
+performance of the efficient hypercube contraction), for a particular extension of our circuit. This result shows that future work
+can consider adding additional CNOT layers into these circuits to demonstrate quantum advantage (in the presence of finite
+experimental noise).

@@ -1,0 +1,297 @@
+16
+An analogous single X-cut qubit can be formed by
+turning off a measure-X qubit in an array that has at
+least one Z boundary; a ZˆL operator is then a chain of
+Zˆ operators from the array Z boundary to the internal
+Z boundary created by turning off the measure-X qubit,
+and an XˆL operator is a loop of Xˆ bit-flips surrounding
+the X-cut hole. You can show that these logical operators
+satisfy the requisite anti-commutation relations. A single
+X-cut qubit is called a rough defect or a primal defect in
+the published literature.
+This concept can be made even more useful by making
+qubits that do not rely on operator chains that reach one
+of the array boundaries, simplifying their logical manip￾ulation and greatly increasing the number of qubits that
+can be stored and manipulated simultaneously. An ex￾ample of a “double Z-cut qubit,” achieved by turning off
+two measure-Z qubits in the array, is shown in Fig. 10.
+Making these two Z-cut holes adds four additional de￾grees of freedom to the array. We can manipulate each
+Z-cut hole separately by defining XˆL1 and ZˆL1 for the
+upper Z-cut hole, and XˆL2 and ZˆL2 for the lower Z-cut
+hole, in a way completely analogous to the single Z-cut
+qubit. These four linearly independent operators manip￾ulate all four degrees of freedom, with each logical oper￾ator pair (XˆLj ,ZˆLj ) commuting with the other pair but
+anti-commuting with each other.
+We can manipulate the two qubit holes in a correlated
+fashion by replacing XˆL1 by the product XˆL1XˆL2; this
+operator product anti-commutes with both ZˆL1 and ZˆL2,
+and together with XˆL2 provides the same functionality
+as XˆL1 and XˆL2 (note that we can recover XˆL1 by mul￾tiplying the operator product by XˆL2, using Xˆ 2
+L2 = ˆIL).
+Now, we can define a new XˆL operator linking the two
+qubit holes, shown in Fig. 10; this operator is the product
+of three data qubit Xˆ operators, and links the internal Xˆ
+boundary of the upper qubit to the internal Xˆ boundary
+of the lower qubit. If you examine the figure, you will see
+that the product XˆLXˆL1XˆL2 is equal to the product of all
+the stabilizers enclosed by these operators (these stabiliz￾ers have black outlines in Fig. 10). Hence, if we multiply
+XˆL1XˆL2 by all these stabilizers, we generate XˆL, so in
+fact XˆL is equivalent to XˆL1XˆL2 to within ±1 (the sign
+is equal to the product of all the enclosed stabilizers).
+Hence we can replace XˆL1XˆL2 by XˆL.
+We now have the operator set {XˆL, XˆL2,ZˆL1,ZˆL2},
+where the logical Xˆ operators commute with one another,
+as do the logical Zˆ operators, but XˆL anti-commutes with
+both ZˆL1 and ZˆL2, as these each have one data qubit in
+common; XˆL2 only anti-commutes with ZˆL2.
+We are only interested in manipulating two of the
+four degrees of freedom in this double qubit, as using
+all four degrees of freedom necessitates using operators
+that connect to potentially distant boundaries. This is
+not consistent with a 2-D layout of logical qubits as all
+of those long-range operators will tangle around one an￾other when attempting to perform gates. It is necessary
+to make each logical qubit local, which means its opera￾Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+XL1 ZL1
+X
+X
+XL2
+ZL2
+XL
+FIG. 10. (Color online) A double Z-cut qubit, formed by
+turning off two measure-Z qubits. For each Z-cut hole we
+can define the logical operators XˆL1 and ZˆL1, XˆL2 and ZˆL2,
+where XˆL1 and XˆL2 reach from the array X boundary on
+the right to the internal X boundary of each Z-cut hole, and
+ZˆL1 and ZˆL2 are loops surrounding each Z-cut hole. We can
+replace XˆL1 (dashed blue line) by the product XˆL1XˆL2, which
+performs an XˆL bit flip of both qubit holes, and along with
+XˆL2 provides equivalent functionality to the two separate Xˆ
+operators. However, the product XˆL1XˆL2 can be multiplied
+by all the outlined Xˆ stabilizers, which at most give a sign
+change to the operator, to yield the equivalent operator XˆL
+(solid blue line) that links the two qubit holes.
+tors must be local, to be able to perform logical gates in
+parallel. Consequently, we choose to use XˆL along with
+either ZˆL1 or ZˆL2. If we choose to use ZˆL2 ≡ ZˆL, and use
+this pair to define YˆL = ZˆLXˆL, we have a complete set
+{XˆL,ZˆL, YˆL} of logical qubit operators for this double
+Z-cut qubit. By restricting ourselves to this set of logical
+operators, we are changing the two qubit holes in a cor￾related fashion, so that effectively we are manipulating
+a single two-level logical qubit; we will write the state
+of this composite logical qubit in the usual way, as e.g.
+α|gLi + β|eLi. Note that in more advanced work [46],
+more general defect and logical operator configurations
+are permitted.
+We can create a double X-cut qubit in a similar way
+to the double Z-cut qubit, by turning off two measure-X
+qubits. Both the double Z-cut and double X-cut qubit
+types are shown in Fig. 11. The logical operators for the
+double X-cut qubit are defined in an analogous fashion
+to the double Z-cut qubit: The ZˆL operator is a chain
+linking the two X-cut holes, and we choose either XˆL =
+XˆL1 or XˆL = XˆL2, the operator loops that surround
+one or the other of the X-cut holes. It is easy to show
+that these logical operators satisfy the necessary anti￾commutation relations.
+Double Z-cut (double X-cut) qubits are called smooth
+(rough) qubits or dual (primal) qubits in the literature.
+As we will almost exclusively discuss double-cut qubits

@@ -1,0 +1,200 @@
+8
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Y
+time
+- Z
+-
++ +
+-
+M
+-
+-
+-
++
++
++
+-
+-
+-
+-
+-
+-
+-
+- -
+-
+-
+-
+-
+-
+-
+-
+-
+- -
+-
+-
++
++
++
++
++ +
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+X
++
+FIG. 2. (Color online) Schematic evolution of measurement
+outcomes (filled circles with ± signs), over a segment of the
+2D array. Time progresses moving up from the array at the
+bottom of the figure, with measurement steps occurring in
+each horizontal plane. Vertical heavy red (gray) lines connect
+time steps in which a measurement outcome has changed,
+with the spatial correlation indicating an Xˆ bit-flip error, a
+Zˆ phase-flip error, a Yˆ = ZˆXˆ error, and temporal correlation
+a measurement (M) error, which is sequential in time.
+measurements separated in space. Other types of errors,
+such as CNOT errors, are discussed in [22], and also gen￾erate distinct patterns of sign changes in the measure-X
+and measure-Z qubits.
+If the errors are sufficiently rare, the error signals will
+be well-isolated on the 2D array, i.e. in space as well as
+in time. The error signals can then be matched up to de￾duce which specific qubit error occurred, with very high
+probability of correctly identifying the error. Given the
+linearity of a quantum computer, if all the qubit errors
+that occur are correctly identified, it is possible to cor￾rect for all these errors in the classical control software, by
+applying corrective phase- and bit-flips to the qubit mea￾surements, as discussed above. However, if the errors in
+the array are not so sparse, error identification becomes
+less straightforward. The inverse problem, determining
+which qubit errors actually occurred to generate a given
+set of error signals, does not have a unique solution, and
+alternative sets of qubit errors become likely as the error
+density increases. If mistakes are made in backing out
+the qubit errors, these mistakes will result in erroneous
+conclusions about the computational result. Ultimately
+this limits the surface code’s ability to handle errors.
+We will return to this discussion after introducing the
+surface code logical operators.
+VI. LOGICAL OPERATORS
+How does one perform quantum logic in the surface
+code? It may appear that the surface code completely
+stabilizes the 2D array, and that it therefore locks the
+quantum system in a particular state, as in our earlier
+two-qubit example. However, the set of surface code sta￾bilizers is actually not always complete, so the array can
+have additional degrees of freedom. These additional de￾grees of freedom can be used to define logical operators,
+the first step in defining a logical qubit. We can see
+this by considering the small 2D array shown in Fig. 3.
+This array has been drawn with two types of bound￾aries, terminating with measure-X qubits on the right
+and left, which we call X boundaries, and terminating
+with measure-Z qubits on the top and bottom, which we
+call Z boundaries. The X boundaries are called smooth
+boundaries in the surface code literature, while Z bound￾aries are called rough boundaries [20].
+If we count the number of data and measure qubits in
+the array, we find there are 41 data qubits and 40 measure
+qubits, so there are 2×41 degrees of freedom in the data
+qubits with 2×40 constraints from the stabilizer measure￾ments (each measurement is real-valued, thus the factor
+of two). The stabilizers in this array are all linearly in￾dependent, and no stabilizer can be written as a product
+of the other stabilizers, so these 2×40 constraints are all
+linearly independent.10 The two unconstrained degrees
+of freedom indicate that this small array might serve as
+a (single) logical qubit; we still need to define the logical
+operators that manipulate these degrees of freedom.
+How do we find the operators that will allow us to ma￾nipulate the additional degrees of freedom in the array,
+without affecting the stabilizers? A clue is provided by
+the fact that the stabilizer measurements commute be￾cause the stabilizers share pairs of data qubits. If we
+pair up operations on pairs of data qubits, we can cre￾ate multi-qubit operator products that commute with the
+stabilizers; this is how we will build the logical operators,
+which we will term XˆL and ZˆL.
+We remind the reader that a single data qubit Xˆ op￾eration changes the measure-Z outcomes on either side
+of the data qubit. Consider however two simultaneous Xˆ
+operations on two data qubits a and b that both neighbor
+10 This is true for almost all arrays: With N measure qubits, there
+are 2N linearly independent constraints on the array wavefunc￾tion |ψi. The two exceptions to this are arrays with uniquely X
+or uniquely Z boundaries. In these cases one of the Xˆ(Zˆ) stabiliz￾ers can be written as a product of all the other Xˆ(Zˆ) stabilizers.
+As the stabilizers all commute, this in turn means that this one
+stabilizer does not impose an additional constraint, so with N
+measure qubits you only have 2N − 2 constraints. However, in
+these arrays there are only N −1 data qubits, so in this situation
+the quiescent state is completely determined by the stabilizers,
+with no additional degrees of freedom.

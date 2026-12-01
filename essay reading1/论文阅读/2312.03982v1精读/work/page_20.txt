@@ -1,0 +1,141 @@
+20
+tiplied by a pattern of S, S
+†
+, e.g. XL3 = X1X3X5X7 maps
+to X
+′
+L3 = XL3S1S
+†
+3S
+†
+5S7, or then X
+′
+L3 = XL3 ⊗ CZL2,L3.
+This happens for all three XL faces, thereby realizing a CCZ
+gate. Finally we detail the permutation CNOT, which was
+also developed in Ref. [27]. Physically permuting atoms to
+swap qubits 4 ↔ 8 and 3 ↔ 7 takes XL1 = X1X2X3X4 to
+X
+′
+L1 = X1X2X7X8 or instead X
+′
+L1 = XL1XL2 (also by mul￾tiplying the global X stabilizer), and similarly it can be seen
+by tracking the qubit permutations that Z
+′
+L2 = ZL2ZL1, i.e.
+realizing a CNOT. Finally, although these 3D codes do not
+have a transversal H, as they are CSS codes they can be ini￾tialized and measured in either the X or Z basis, effectively
+allowing H gates at the beginning or end of the circuit.
+In-block logical entangling gates are applied block-by￾block, and any in-block gate combination can be realized.
+For conceptual simplicity we apply only two particular local
+Raman patterns in layers. The first is the gate combination
+CCZL1,L2,L3 · CZL1,L2 · CZL1,L3 · CZL2,L3 · ZL1 · ZL2 · ZL3
+, given by applying T
+†
+on the entire physical qubit
+block, and the second gate combination we apply is
+CCZL1,L2,L3 · CZL2,L3 · CZL1,L3 · ZL3, given by applying T
+on the top row and T
+†
+on the bottom row. In our circuits we
+alternate layers of in-block transversal entangling gates and
+out-block transversal CNOTs, entangling logical blocks on
+up to 4D hypercubes (see ED Fig. 6) [19, 93, 94]. We keep
+the control and target qubits the same throughout the circuit
+for conceptual simplicity, allowing the local physical H gates
+on the target qubits to be compiled with the in-block gate
+layers, but the control-target direction can also be chosen
+arbitrarily. We ensure that in-block logical entangling gates
+are applied such that they do not trivially commute through
+and cancel with earlier entangling gate applications. As
+an experimental note, we note that for the Clifford states
+realized in the other parts of this work, stabilizers take on
+values of either +1 or -1 (due to, e.g., use of physical π/2
+rotations instead of H), which is then simply re-defined
+in software. Since for our [[8,3,2]] circuits we implement
+non-Cliffords on the physical level, it is important to ensure
+all stabilizers are initialized and maintained as +1; e.g., if
+a Z stabilizer is -1, then the logical CCZ implementation
+sends the X stabilizer expectation value to 0. This can be
+understood as a physical X on a single site transforming to
+a superposition (X + Y )/
+√
+2 by physical T’s, going into an
+equal superposition of X stabilizer being +1 and -1.
+Classically hard circuits with [[8,3,2]] codes
+Our implemented circuits are equivalent to Instantaneous
+Quantum Polynomial (IQP) circuits [95], which gives a theo￾retical basis for understanding why our circuits could in prin￾ciple be classically hard to simulate, for which we also pro￾vide numerical evidence of so-called anticoncentration [96, 97].
+IQP circuits are defined as initializing |+⟩
+⊗n
+on n qubits, ap￾plying a diagonal entangling unitary such as those composed
+by {CCZ, CZ, Z}, and then measuring in the X-basis [20, 95].
+A uniform superposition of 2n bitstrings is created, the diago￾nal gates apply -1 signs in a complicated fashion to the expo￾nentially many bit strings, and then “undoing the superposi￾tion” with the final H before measurement now results in an
+intricate “speckle” interference pattern [18]. Sampling from
+the output distribution of this speckle pattern can be done ef￾ficiently on a quantum device that implements the circuit, but
+is exponentially costly on a classical device for certain choices
+of IQP circuits [20]. The transversal gate-set of the [[8, 3, 2]]
+code, as described above, contains diagonal gates {CCZ, CZ,
+Z} that apply -1 signs to the bitstrings, but is made non￾diagonal by the application of CNOTs, which permute bit￾strings. Since this bitstring permutation does not break the
+IQP framework, these circuits are equivalent to an effective
+IQP circuit, but which is significantly more complex: e.g.,
+circuits with 48 CCZs and 96 CNOTs map to effective IQP
+circuits with roughly 1000 CCZ gates. Nevertheless, since
+IQP circuits are a well-understood framework we can discuss
+our circuit properties with this toolset.
+We experimentally probe these circuits with the XEB [18],
+defined as XEB = 2NL Σip(x
+i
+L)q(x
+i
+L) − 1, where NL is the
+number of logical qubits, q(x
+i
+L) is the measured probability
+distribution for our logical qubits and p(x
+i
+L) is the calculated
+probability distribution; here, we normalize the XEB by its
+ideal value such that the XEB for the noiseless circuit is 1.
+In typical cases, if noise overwhelms the circuit, the measured
+distribution will be uniform [18], and the measured XEB will
+be 0.
+The IQP circuits are a good setting for quantum￾advantage-type experiments, as the bitstring distribution of
+IQP circuits with randomly applied {CCZ, CZ, Z} gates (ran￾dom degree-3 polynomials) is known to be classically hard to
+simulate [20, 98]. In Ref. [99], we show that the ensemble of
+random hypercube IQP circuits (hIQP), whose instances are
+experimentally explored here, converges to the uniform IQP
+ensemble as the depth and size of the hypercube is increased.
+In ED Fig. 8a, we show that hIQP circuits with random in￾block operations and randomized control-targets on the out￾block CNOT layers (realizing the hypercube) anti-concentrate
+quickly as the dimension of the hypercube is increased, with
+XEB eventually reaching the uniform-IQP value of 2. We also
+find that the presence of non-Clifford CCZ gates, which are
+critical for the computational hardness here, further improves
+anti-concentration properties, as we observe the ideal XEB of
+experimental circuits approach 2 as well, even without much
+randomization.
+Moreover, XEB turns out to be a better benchmark
+for IQP circuits than for generic random circuit sampling
+settings (such as Haar-random circuits) [100–102]. For IQP,
+XEB is close to the many-body fidelity and the difference
+can be theoretically bounded under reasonable noise assump￾tions [99]. Intuitively, this fact is related to the diagonal
+structure of the IQP circuits, which allows XEB to capture
+errors in a manner closer to fidelity, despite being defined
+only in the computational basis. In other words, a Z error
+will always corrupt the X basis measurement, and an X error
+(except one immediately before measurement) will create
+new Z errors that also corrupt the X basis measurement.
+Thus, in the fully postselected regime, where errors at the
+end of the circuit are well-described by logical errors, we
+expect the XEB to be a good measure of fidelity. We further
+note that, in addition to the efficient generation of complex
+IQP circuits here, the [[8,3,2]] gate set presented here can
+realize arbitrary IQP circuits composed of {CCZ, CZ, Z}
+gates [103]. The in-block {CCZ, CZ, Z} operations can be
+applied to any groupings of qubits by noting that combining
+the in-block and out-block CNOTs allow us to compose
+arbitrary transversal SWAP operations of targeted individual
+logical qubits between different blocks.
+Simulation of bitstring probabilities
+To calculate the logical bitstring probabilities necessary for
+evaluating XEB and benchmarking our circuits, we employ
+a hybrid simulation approach combining wavefunction and

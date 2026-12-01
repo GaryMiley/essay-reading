@@ -1,0 +1,312 @@
+
+[S0107 p.7 body]
+N = 38 measure qubits, there are 238 ≈ 3×1011 possible quiescent states. We also note that the rapid, single-cycle projection onto a quiescent state implies that the quiescent state is not a fully entangled state of the entire array, but instead comprises local collections of highly entangled data qubits, with a smaller degree of entanglement between more distant groups of qubits. This is in some way analogous to the ground state of a superconductor, with Cooper-paired electrons strongly correlated over size scales small compared to the superconducting correlation length, less strongly correlated over larger length scales, yet still described by a single macroscopic order parameter.
+
+[S0108 p.7 heading]
+V. SINGLE QUBIT ERRORS
+
+[S0109 p.7 body]
+Once selected, a quiescent state remains unchanged except when disturbed by errors, for example erroneous
+
+[S0110 p.7 body]
+single-qubit Xˆ bit-flip or Zˆ phase-flip operations. These errors will be indicated by changes in the measurement outcomes. Consider for example a single data qubit error, represented by the erroneous ˆIa + ǫZˆ a operating on data qubit a; |ǫ| ≪ 1 is a small number equal to the probability amplitude for the Zˆ phase-flip, and we neglect normalization. This error transforms the wavefunction |ψi → |ψ ′ i = (ˆIa + ǫZˆ a)|ψi. Following this error, when the next surface code measurement cycle is completed, the state |ψ ′ i will be projected to an eigenstate of all the Xˆ aXˆ bXˆ cXˆ d and Zˆ aZˆ bZˆ cZˆ d operator products. This projects |ψ ′ i either back to the original state |ψi, which occurs with near unit probability and erases the error, or projects it to Zˆ a|ψi, with probability |ǫ| 2 ; the latter state is an eigenstate of all the stabilizers, as we will see in a moment. In the first case the measurement outcomes are the same as before the error, while in the second case the signs of the two measure-X qubits adjacent to data qubit a will change. This is apparent from the following: Xˆ aXˆ bXˆ cXˆ d
+
+[S0111 p.7 body]
+Zˆ a|ψi
+
+[S0112 p.7 body]
+= −Zˆ a
+
+[S0113 p.7 body]
+Xˆ aXˆ bXˆ cXˆ d|ψi
+
+[S0114 p.7 body]
+= −Xabcd Zˆ a|ψi
+
+[S0115 p.7 body]
+(4)
+
+[S0116 p.7 body]
+(recall that Xabcd is the measurement outcome of the measure-X qubit). This shows that Zˆ a|ψi is an eigenstate of this Xˆ stabilizer, but with the opposite sign from |ψi. The same result applies to the other measure-X qubit adjacent to a: Zˆ a|ψi is an eigenstate of that stabilizer, with opposite sign compared to |ψi. The data qubit error will not change the outcomes of the two neighboring measure-Z qubits, as the Zˆ operators all commute:
+
+[S0117 p.7 body]
+[Zˆ aZˆ bZˆ cZˆ d,Zˆ a] = 0. In terms of the quiescent state, Zˆ aZˆ bZˆ cZˆ d
+
+[S0118 p.7 body]
+Zˆ a|ψi
+
+[S0119 p.7 body]
+= Zˆ a
+
+[S0120 p.7 body]
+Zˆ aZˆ bZˆ cZˆ d|ψi
+
+[S0121 p.7 body]
+= Zabcd Zˆ a|ψi
+
+[S0122 p.7 body]
+,
+
+[S0123 p.7 body]
+(5)
+
+[S0124 p.7 body]
+clearly again an eigenstate but with unchanged sign. Hence, in this second case, the state |ψ ′ i = (ˆIa +ǫZˆ a)|ψi is projected to Zˆ a|ψi, which is a different eigenstate of all the stabilizers in the array.
+
+[S0125 p.7 body]
+The erroneous phase-flip Zˆ a causes sign changes in the measurement outcomes of the two measure-X qubits adjacent to qubit a, allowing us to detect and localize the phase-flip error. We could then apply a second Zˆ a operator to this qubit, correcting the error (using the fact that Zˆ2 a = ˆIa); however this phase-flip cannot be applied with 100% fidelity, so this could introduce more errors into the surface code state. It is safer to instead handle this phase-flip error in software, by recording on which qubit the phase-flip error occurred. The classical control software simply changes the sign of every subsequent measurement of that data qubit’s two adjacent measure-X qubits, thus correcting for the effects of the error. The two neighboring measure-Z qubits are not affected by the error, so their measurement outcomes do not need to be corrected. Both bit- and phase-flip errors are handled in this way, with bit-flip errors corrected by changing the sign of the affected qubit’s neighboring measure-Z qubits, leaving the measure-X outcomes unchanged. A second bit-flip error would cancel the first bit-flip error, and a second phase-flip error would cancel the first phase-flip, and any measurement corrections would then end.
+
+[S0126 p.7 body]
+Error detection requires that we locate and identify errors. A single data qubit Zˆ a error is signaled by changes in the measurement outcomes of the two measure-X qubits adjacent to the affected data qubit, with the changes occurring in one surface code cycle. Single qubit Xˆ a errors, projecting to the state Xˆ a|ψi, will generate sign changes in the two measure-Z outcomes neighboring the data qubit, while the two neighboring measure-X outcomes will be unchanged. A Yˆ a = Zˆ aXˆ a error, projecting to the eigenstate Zˆ aXˆ a|ψi, will be signalled by sign changes in both of the neighboring measure-X and measure-Z qubits. These types of errors with their correlated signals are shown in Fig. 2. Once such an error has occurred, the state resulting from the projective measurements is again a quiescent state, with the difference from the original |ψi reported by the measurement outcomes.
+
+[S0127 p.7 body]
+Errors occurring in the measurement process itself must also be considered; one such error will yield a sign change for that measure qubit only. On the next cycle, this measurement error will likely vanish, so this error will typically be signaled by a pair of sequential measurement changes occurring on a single measure qubit. Note that a measurement error could of course recur on the subsequent measurement, with a lower probability, and on the measurement following that, with an even lower probability, and so on. Establishing the value of a particular measurement therefore requires several surface code cycles, in order to catch single as well as sequential measurement errors.
+
+[S0128 p.7 body]
+The signal from a measurement error, as it is typically isolated on a single measure qubit, is distinct from that of a data qubit error, which is reported by two or more
+
+[S0129 p.8 caption]
+FIG. 2. (Color online) Schematic evolution of measurement outcomes (filled circles with ± signs), over a segment of the 2D array. Time progresses moving up from the array at the bottom of the figure, with measurement steps occurring in each horizontal plane. Vertical heavy red (gray) lines connect time steps in which a measurement outcome has changed, with the spatial correlation indicating an Xˆ bit-flip error, a Zˆ phase-flip error, a Yˆ = ZˆXˆ error, and temporal correlation a measurement (M) error, which is sequential in time.
+
+[S0130 p.8 body]
+measurements separated in space. Other types of errors, such as CNOT errors, are discussed in [22], and also generate distinct patterns of sign changes in the measure-X and measure-Z qubits.
+
+[S0131 p.8 body]
+If the errors are sufficiently rare, the error signals will be well-isolated on the 2D array, i.e. in space as well as in time. The error signals can then be matched up to deduce which specific qubit error occurred, with very high
+
+[S0132 p.8 body]
+probability of correctly identifying the error. Given the linearity of a quantum computer, if all the qubit errors that occur are correctly identified, it is possible to correct for all these errors in the classical control software, by applying corrective phase- and bit-flips to the qubit measurements, as discussed above. However, if the errors in the array are not so sparse, error identification becomes less straightforward. The inverse problem, determining which qubit errors actually occurred to generate a given set of error signals, does not have a unique solution, and alternative sets of qubit errors become likely as the error density increases. If mistakes are made in backing out the qubit errors, these mistakes will result in erroneous conclusions about the computational result. Ultimately this limits the surface code’s ability to handle errors.
+
+[S0133 p.8 body]
+We will return to this discussion after introducing the surface code logical operators.
+
+[S0134 p.8 heading]
+VI. LOGICAL OPERATORS
+
+[S0135 p.8 body]
+How does one perform quantum logic in the surface code? It may appear that the surface code completely stabilizes the 2D array, and that it therefore locks the quantum system in a particular state, as in our earlier two-qubit example. However, the set of surface code stabilizers is actually not always complete, so the array can have additional degrees of freedom. These additional degrees of freedom can be used to define logical operators, the first step in defining a logical qubit. We can see this by considering the small 2D array shown in Fig. 3. This array has been drawn with two types of boundaries, terminating with measure-X qubits on the right
+
+[S0136 p.8 body]
+and left, which we call X boundaries, and terminating with measure-Z qubits on the top and bottom, which we call Z boundaries. The X boundaries are called smooth boundaries in the surface code literature, while Z boundaries are called rough boundaries [20].
+
+[S0137 p.8 body]
+If we count the number of data and measure qubits in the array, we find there are 41 data qubits and 40 measure qubits, so there are 2×41 degrees of freedom in the data qubits with 2×40 constraints from the stabilizer measurements (each measurement is real-valued, thus the factor of two). The stabilizers in this array are all linearly independent, and no stabilizer can be written as a product of the other stabilizers, so these 2×40 constraints are all linearly independent.10 The two unconstrained degrees of freedom indicate that this small array might serve as a (single) logical qubit; we still need to define the logical operators that manipulate these degrees of freedom.
+
+[S0138 p.8 body]
+How do we find the operators that will allow us to manipulate the additional degrees of freedom in the array,
+
+[S0139 p.8 body]
+without affecting the stabilizers? A clue is provided by the fact that the stabilizer measurements commute because the stabilizers share pairs of data qubits. If we pair up operations on pairs of data qubits, we can create multi-qubit operator products that commute with the stabilizers; this is how we will build the logical operators, which we will term XˆL and ZˆL.
+
+[S0140 p.8 body]
+We remind the reader that a single data qubit Xˆ operation changes the measure-Z outcomes on either side
+
+[S0141 p.8 body]
+of the data qubit. Consider however two simultaneous Xˆ operations on two data qubits a and b that both neighbor
+
+[S0142 p.8 body]
+10 This is true for almost all arrays: With N measure qubits, there are 2N linearly independent constraints on the array wavefunction |ψi. The two exceptions to this are arrays with uniquely X or uniquely Z boundaries. In these cases one of the Xˆ(Zˆ) stabilizers can be written as a product of all the other Xˆ(Zˆ) stabilizers.
+
+[S0143 p.8 body]
+As the stabilizers all commute, this in turn means that this one stabilizer does not impose an additional constraint, so with N measure qubits you only have 2N − 2 constraints. However, in these arrays there are only N −1 data qubits, so in this situation the quiescent state is completely determined by the stabilizers, with no additional degrees of freedom.
+
+[S0144 p.9 body]
+one measure-Z qubit. Then we have Zˆ aZˆ bZˆ cZˆ d
+
+[S0145 p.9 body]
+Xˆ aXˆ b|ψi
+
+[S0146 p.9 body]
+= (−1)2Xˆ aXˆ b
+
+[S0147 p.9 body]
+Zˆ aZˆ bZˆ cZˆ d|ψi
+
+[S0148 p.9 body]
+= Zabcd Xˆ aXˆ b|ψi
+
+[S0149 p.9 body]
+. (6) In other words, the product of two Xˆ operations commutes with a single Zˆ stabilizer: [Zˆ aZˆ bZˆ cZˆ d, Xˆ aXˆ b] = 0.
+
+[S0150 p.9 body]
+Consider now Fig. 3, in particular the operation Xˆ 1 on the left boundary. This operation is detected by the measure-Z qubit just to the right of the flipped data qubit, but we can at the same time perform an Xˆ 2 operation on the data qubit on the other side of that measure-Z. The first Zˆ stabilizer now commutes with the product of these two operations, but the measure-Z qubit to the right of Xˆ 2 still reports a change; hence we add a third operation Xˆ 3 to the set, and so on, until we have created a product of concurrent Xˆ operations XˆL = Xˆ 1Xˆ 2Xˆ 3Xˆ 4Xˆ 5, which connects the two X boundaries on the left and right sides of the array. Every measure-Z qubit now interacts with pairs of data qubits appearing in the XˆL operator, so by construction the product chain XˆL commutes with all the Zˆ stabilizers in the array (note XˆL trivially commutes with the Xˆ stabilizers). Hence, if the XˆL operator is applied to a quiescent state |ψi, generating the state |ψXi = XˆL|ψi, the new state |ψXi will be a quiescent state with identical measurement outcomes to |ψi. Note that |ψXi is not equal to |ψi, as we have bit-flipped five data qubits in going from |ψi to |ψXi, and as XˆL cannot be written as a product of stabilizers, |ψXi is not trivially related to |ψi (unless |ψi is an eigenstate of XL, namely |+Li or |−Li). The XˆL operator thus manipulates one of the two degrees of freedom of the array in Fig. 3.
+
+[S0151 p.9 body]
+The other degree of freedom in the array can be manipulated by constructing a ZˆL operator using a completely
+
+[S0152 p.9 body]
+analogous product of Zˆ data qubit operations: We again build a chain of operations using Zˆ operators that are paired across each measure-X qubit that would otherwise report a measurement change. The chain of paired Zˆ operators must cross the entire array, and further must start and end on a Z-boundary (rather than the X-boundaries on either end of the XˆL chain). An example of such a chain is ZˆL = Zˆ 6Zˆ 7Zˆ 3Zˆ 8Zˆ 9 in Fig. 3. This ZˆL operator chain commutes with all the stabilizers in the array, and thus when operating on a quiescent state, generates a new quiescent state |ψZi = ZˆL|ψi with the same measurement outcomes as |ψi. The state |ψZi clearly differs from |ψi, as we have phase-flipped five data qubits, and as ZˆL cannot be written as a product of stabilizers, |ψZi is not trivially related to |ψi; ZˆL thus manipulates a second degree of freedom in the array. We show below that XˆL and ZˆL do not commute, so they manipulate two independent degrees of freedom just as for a physical qubit.
+
+[S0153 p.9 body]
+It may seem that we could choose other chains of single qubit operator products to define different XˆL or ZˆL operators. Consider for example the chain Xˆ′ L =
+
+[S0154 p.9 caption]
+FIG. 3. (Color online) A square 2D array of data qubits, with X boundaries on the left and right, and Z boundaries on the top and bottom. The array has 41 data qubits, but only 40 Xˆ and Zˆ stabilizers. A product chain XˆL = Xˆ1Xˆ2Xˆ3Xˆ4Xˆ5 of Xˆ operators connects the two X boundaries, commutes with all the array stabilizers and changes the array state from the quiescent state |ψi to |ψXi = XˆL|ψi with the same measurement outcomes as |ψi. A second product chain ZˆL = Zˆ6Zˆ7Zˆ3Zˆ8Zˆ9 connects the two Z boundaries and commutes with the array stabilizers; it changes the array state from |ψi to |ψZ i = ZˆL|ψi. The operator chains XˆL and ZˆL anti-commute. A modification of the XˆL chain to the chain Xˆ′ L = Xˆ1Xˆ10Xˆ11Xˆ12Xˆ3Xˆ4Xˆ5 generates a quiescent state |ψX′ i = X2,10,11,12|ψXi, related to |ψXi by the result of the measurement X2,10,11,12 = ±1 of the encircled measure-X qubit (outlined in black).
+
+[S0155 p.9 body]
+Xˆ
+
+[S0156 p.9 body]
+1Xˆ 10Xˆ 11Xˆ 12Xˆ 3Xˆ 4Xˆ 5, also shown in Fig. 3. This chain of Xˆ operators satisfies the same conditions as XˆL, as the Xˆ data qubit operators are paired so as to bracket each measure-Z qubit. Hence Xˆ′ L commutes with all the stabilizers, and will generate a quiescent state |ψX′ i = Xˆ′ L |ψi with the same measurement outcomes as |ψi and |ψXi. However the state |ψX′ i is actually linearly related to |ψXi: First, note that we can manipulate the set of operators appearing in Xˆ′ L , as Xˆ′ L = Xˆ 1Xˆ 10Xˆ 11Xˆ 12Xˆ 3Xˆ 4Xˆ 5 = Xˆ 2Xˆ 10Xˆ 11Xˆ 12 Xˆ 1Xˆ 2Xˆ 3Xˆ 4Xˆ 5
+
+[S0157 p.9 body]
+= Xˆ 2Xˆ 10Xˆ 11Xˆ 12 XˆL,
+
+[S0158 p.9 body]
+(7)
+
+[S0159 p.9 body]
+where we have used Xˆ 2 2 = ˆI in going from the first to the second line in Eq. (7). Now, the operator product in parentheses in the third line of Eq. (7) is just the stabilizer outlined in black in Fig. 3: In other words, we have simply multiplied XˆL by an operator product that is stabilized to a ±1 eigenvalue by the surface code. If we operate on a quiescent state |ψi with Xˆ′ L , we can simply
+
+[S0160 p.10 body]
+replace this operator product by its eigenvalue: Xˆ′ L |ψi = X2,10,11,12XˆL|ψi = ±XˆL|ψi = ±|ψXi, (8) where X2,10,11,12 = ±1 is the measurement outcome of the stabilizer Xˆ 2Xˆ 10Xˆ 11Xˆ 12. This holds for any operator Xˆ′
+
+[S0161 p.10 body]
+L that can be written as a stabilized operator product times XˆL, that is Xˆ′ L |ψi = ±XˆL|ψi, where the sign is determined by the measurement outcomes of the corresponding stabilizers. In fact, any Xˆ′ L chain that crosses the array in Fig. 3 can be written as XˆL multiplied by a product of Xˆ stabilizers, as can easily be verified. Hence there is only one linearly independent XˆL operator for this array.
+
+[S0162 p.10 body]
+This result may seem mysterious; after all, if we operate on the array with a loop of Xˆ operators corresponding to a stabilizer, e.g. the loop Xˆ
+
+[S0163 p.10 body]
+loop = Xˆ 2Xˆ 10Xˆ 11Xˆ 12, we are bit-flipping four data qubits, so the state |ψ ′ i = Xˆ loop|ψi should be different from |ψi. However, the fact that Xˆ loop is equal to a stabilizer means that |ψi already includes superposition states of the un-bit-flipped and the bit-flipped states of the data qubits involved in Xˆ loop; this holds for any operator that is equal to the product of one or more stabilizers.11
+
+[S0164 p.10 body]
+The same argument applies to alternative Zˆ′ L operators: Any such operator is equal to the original ZˆL multiplied by a product of Zˆ stabilizers, and thus any Zˆ′
+
+[S0165 p.10 body]
+L |ψi differs from ZˆL|ψi by ±1. Hence there is also only one linearly independent ZˆL operator for this array.
+
+[S0166 p.10 body]
+We now show that the two operators XˆL and ZˆL satisfy the critical anti-commutation relation in Eq. (1). We have
+
+[S0167 p.10 body]
+XˆLZˆL = Xˆ 1Xˆ 2Xˆ 3Xˆ 4Xˆ 5
+
+[S0168 p.10 body]
+Zˆ 9Zˆ 10Zˆ 3Zˆ 11Zˆ 12 = Xˆ 3Zˆ 3
+
+[S0169 p.10 body]
+Xˆ 1Xˆ 2Xˆ 4Xˆ 5
+
+[S0170 p.10 body]
+Zˆ 9Zˆ 10Zˆ 11Zˆ 12 = −Zˆ 3Xˆ 3
+
+[S0171 p.10 body]
+Zˆ 9Zˆ 10Zˆ 11Zˆ 12 Xˆ 1Xˆ 2Xˆ 4Xˆ 5
+
+[S0172 p.10 body]
+= −ZˆLXˆL,
+
+[S0173 p.10 body]
+(9)
+
+[S0174 p.10 body]
+where all the single qubit operations are on different qubits, and thus commute, except for Xˆ 3 and Zˆ 3, which anti-commute, Xˆ 3Zˆ 3 = −Zˆ 3Xˆ 3. This makes XˆL and ZˆL anti-commute. The logical operators XˆL and ZˆL therefore have exactly the same commutation relation as the physical qubit operators Xˆ and Zˆ. You can show that Xˆ 2
+
+[S0175 p.10 body]
+L = Zˆ2 L = ˆI. We can also construct the logical operator YˆL = ZˆLXˆL, comprising two chains of Zˆ and Xˆ
+
+[S0176 p.10 body]
+11 In other words, if |ψi includes qubits 2, 10, 11 and 12 in the state | . . .+−++ . . .i, then |ψi must also include the state where these qubits are in | . . . − + − − . . .i, i.e. |ψi = ±| . . . + − + + . . .i ± | . . . − + − − . . .i + . . .. Then operating with Xˆ loop on |ψi flips the first state to the second and vice versa without changing |ψi,
+
+[S0177 p.10 body]
+Xˆ loop|ψi = ∓| . . . − + − − . . .i ∓ | . . . + − + + . . .i + . . . = ∓|ψi.
+
+[S0178 p.10 body]
+operators that each cross the array. The set of logical operators XˆL, YˆL and ZˆL satisfy all the commutation relations in Eq. (1), thus making this 2D array a logical qubit.
+
+[S0179 p.10 body]
+We will be using the logical operators XˆL and ZˆL to manipulate the degrees of freedom in the 2D array that are not constrained by the stabilizers. The state |ψi describes the quantum state of all the data qubits; the surface code measurements ensure that |ψi is an eigenstate
+
+[S0180 p.10 body]
+of all the stabilizers, but in the case where we have more data qubits than stabilizers, |ψi is not completely constrained. We can therefore write |ψi as an outer product, |ψi = |Qi|qLi, where |Qi is a vector in the 2N -
+
+[S0181 p.10 body]
+dimensional Hilbert subspace on which the N stabilizers operate, with |Qi constrained to a unique state in this Hilbert space, as determined by the N stabilizer measurement outcomes. The remaining degrees of freedom in |ψi are captured by |qLi. For the array in Fig. 3, with two unconstrained degrees of freedom, |qLi is in a two-dimensional Hilbert space, i.e. represents a single qubit state. The stabilizers have no effect on |qLi, and the logical operators XˆL and ZˆL have no effect on |Qi. The eigenstates of ZˆL are |qLi = |gLi and |qLi = |eLi, such that ZˆL|gLi = +|gLi and ZˆL|eLi = −|eLi, while the corresponding eigenstates of XˆL are |qLi = |±Li = (|gLi ± |eLi)/ √ 2, with eigenvalues ±1. Either pair, |gLi and |eLi or |+Li and |−Li, can be used as a basis for the states |qLi. We can to some extent ignore the presence of |Qi when discussing manipulations of the logical state |qLi.
+
+[S0182 p.10 body]
+So far we have only shown how to define a single logical qubit in our array; later we will show how to make larger numbers of logical qubits within an array, which is done by creating more degrees of freedom within the array. Each logical qubit we create will increase the size of the logical Hilbert space of |qLi by two and concomitantly reduce the size of the stabilizer Hilbert space of |Qi by two. With n logical qubits, the Hilbert space for |qLi has dimension 2n.
+
+[S0183 p.10 heading]
+VII. ERROR DETECTION
+
+[S0184 p.10 body]
+Now that we can construct surface code logical operators, we turn again to the consideration of errors in the
+
+[S0185 p.10 body]
+surface code. The errors we consider here are on the physical qubits, either the data or the measure qubits. Errors occur due to single qubit errors (erroneous Xˆ, Yˆ or Zˆ operations), measurement errors (reporting the incorrect outcome and projecting to the wrong state), initialization errors (setting a qubit to the wrong state),
+
+[S0186 p.10 body]
+Hadamard errors (performing a Hadamard but in addition performing an erroneous Xˆ, Yˆ or Zˆ), and CNOT
+
+[S0187 p.10 body]
+errors. Individual errors of these types are of course the most likely, but concatenated errors can also occur, for example two, three, or more adjacent data qubits suffering Xˆ errors in one surface code cycle, creating what are
+
+[S0188 p.11 body]
+called error chains.
+
+[S0189 p.11 body]
+The surface code can deal with all these errors as long as the errors that occur during each surface code cycle can be identified (i.e. decoding which specific error(s) occurred on which particular qubit(s)).12 Once identified, these errors can be tracked and the information used to correct any subsequent measurement outcomes using the classical control software. Edmonds’ minimumweight perfect-matching algorithm [43, 44] provides an automated method for doing this, and works perfectly for sufficiently sparse errors, but begins to fail as the error density increases, and as the length of the error chains increases. Numerical simulations using this type of algorithm can therefore provide estimates of the tolerance of the surface code to different types of errors. An example of a set of simulations of this kind is shown in Fig. 4.
+
+[S0190 p.11 body]
+The simulations used to generate Fig. 4 include the following types of errors, occurring during the surface code
+
+[S0191 p.11 body]
+cycle shown in Fig. 1: 1. Attempting to perform a data qubit identity ˆI, but instead performing a single qubit operation Xˆ, Yˆ , or Zˆ, each occurring with probability p/3. 2. Attempting to initialize a qubit to |gi, but instead preparing |ei with probability p. 3. Attempting to perform a measure qubit Hadamard operation Hˆ , but performing in addition one of the single qubit operations Xˆ, Yˆ , or Zˆ, each with probability p/3.
+
+[S0192 p.11 body]
+4. Performing a measure qubit Zˆ measurement, but reporting the wrong value and projecting to the wrong state with probability p. 5. Attempting to perform a measure qubit-data qubit CNOT, but instead performing one of the two-qubit operations ˆI⊗Xˆ, ˆI⊗Yˆ , ˆI⊗Zˆ, Xˆ ⊗ ˆI, Xˆ ⊗Xˆ, Xˆ ⊗Yˆ , Xˆ ⊗Zˆ, Yˆ ⊗ ˆI, Yˆ ⊗ Xˆ, Yˆ ⊗Yˆ , Yˆ ⊗Zˆ, Zˆ ⊗ ˆI, Zˆ ⊗ Xˆ, Zˆ ⊗ Yˆ or Zˆ ⊗ Zˆ, each with probability p/15.13 The errors occur randomly during the simulation, with no correlation between errors. The probability p is per step in the surface code cycle (there are eight steps in the cycle used for the simulation (Fig. 1), so the overall rate per cycle of the surface code is approximately 8p, as discussed in more detail in Sect. VII B). Edmonds’ matching algorithm maps changes detected in the stabilizer outcomes to physical qubit errors; the rate at which
+
+[S0193 p.11 body]
+12 Actually the surface code does not need to completely identify errors; it is sufficient that it identifies errors or chains of errors that are topologically equivalent to the actual errors, meaning any differences can be written as products of stabilizers. 13 Here we use the two-qubit outer product notation Aˆ ⊗ Bˆ. When
+
+[S0194 p.11 body]
+Aˆ ⊗ Bˆ operates on the two-qubit state |abi, the Aˆ operator acts on qubit a’s part of the state, and Bˆ acts on qubit b’s part of the state.
+
+[S0195 p.11 body]
+the algorithm makes mistakes, meaning it misidentifies the source of a particular error report, is displayed as PL, the number of XˆL errors appearing anywhere in the array, per surface code cycle.14 This error rate is plotted as a function of the per-step error rate p.
+
+[S0196 p.11 body]
+The relation between PL and p depends very strongly on a very important number, the array size d, which we will also call the distance of the array: d is the minimum number of physical qubit bit-flips or phase-flips needed to define an XˆL or ZˆL operator. In Fig. 3, for example, we need a minimum of five physical operators to define a logical operator, so that array has a distance d = 5. At distance d = 55, the largest appearing in the simulations in Fig. 4, the equivalent array would have 55 data qubits along the horizontal and 55 data qubits along the vertical.
+
+[S0197 p.11 body]
+For small p, PL is small, and gets smaller as d increases. For large p, PL is larger, and gets larger as d increases. The cross-over between these two regimes occurs when p crosses a threshold error rate pth: For p < pth, the logical error rate falls exponentially with d, while for p > pth, PL increases with d. In Fig. 4, which applies to the stabilizer circuits in Fig. 1 simulated with the error sources listed above, the threshold rate is pth = 0.57%. We note this threshold is smaller than some of those mentioned earlier; this is in part because the threshold depends on the particular surface-code implementation, but mostly because we include more types of errors than were considered in earlier publications. As we discuss in more detail in Sect. VII B, the logical error rate PL responds in a strikingly different way to different types of errors.
+
+[S0198 p.11 body]
+For error rates p < pth, the simulations show that the logical error rate scales with p according to the power law PL ∼ p de , where we define the error dimension for odd d as de = (d + 1)/2. (10) For even d, we round down, so de = d/2. Using this, the error rate PL shown in Fig. 4 can be approximated more specifically by the empirical formula PL ∼= 0.03 (p/pth) de . (11)
+
+[S0199 p.11 heading]
+A. Statistical model for the logical error rate
+
+[S0200 p.11 body]
+We can qualitatively understand the scaling in Eq. (11) by looking at the types of errors for which the matching algorithm fails. Consider Fig. 5a, in which two measure-Z qubits are reporting errors, marked by “E”s in the figure. Two examples of sets of data qubit errors that would
+
+[S0201 p.11 body]
+14 There are of course also ZˆL errors, occurring at about the same rate as XˆL errors; here we are interested in identifying the scaling relation between physical qubit error rate and the resulting logical error rate, a scaling that is very similar for XˆL errors and
+
+[S0202 p.11 body]
+ZˆL errors, so we only look at the scaling for XˆL errors.
+
+[S0203 p.12 caption]
+FIG. 4. (Color online) (a) Numerical simulations of surface code error rates, and how these error rates scale with the distance d of the array. Per-step error rates p less than the per-step threshold error rate of pth = 0.57% (dashed line) yield surface code logical error rates PL that vanish rapidly with increasing d. This threshold corresponds to roughly a 4% error rate for the entire surface code measurement cycle. (b) Estimated error rates, using statistical arguments given in main text, for array distances d = 3, 7, 11, 25 and 55. Note the estimate gives a logical error rate PL and a per-step threshold that are qualitatively similar to those from the more precise simulations.
+
+[S0204 p.12 body]
+generate this error report are shown in Fig. 5b and c: In b, two of the five data qubits had Xˆ errors, while in c, the other three data qubits had Xˆ errors. These two events look identical in terms of measurement outcomes. A natural conclusion would be to assume that just two data qubit errors have occurred; this is of course more likely, as this will occur with probability proportional to p 2 , while the triple error shown in Fig. 5c will occur at a rate scaling as p 3 . More generally, for arrays with distance d, the most misidentifications will occur when (d + 1)/2-fold qubit errors are misidentified as (d − 1)/2- fold errors, where the rate these misidentifications occur scales as p de . This explains the general scaling seen in Fig. 4 and in Eq. (11), and underlines the primary result that misidentification of qubit errors causes logical errors, and that large arrays are less error-prone than small arrays.
+
+[S0205 p.12 body]
+The magnitude of the logical error rate can be es-Z
+
+[S0206 p.12 caption]
+FIG. 5. (Color online) (a) An example where two measure-Z qubits report errors in a single row of a 2D array, marked by “E”s. This error report could be generated by (b) two Xˆ errors appearing in the same surface code cycle on the 2nd and 3rd data qubit from the left, or (c) three Xˆ errors appearing in the other three data qubits in the row.
+
+[S0207 p.12 body]
+timated using simple statistical arguments, considering only errors on the data qubits (and ignoring e.g. errors in the CNOTs between measure qubits and data qubits [22]). Chains of errors will give the same measurement outcomes if they are complementary in the way shown in Fig. 5; more formally, two chains of errors are complementary if their product is an array-crossing chain that commutes with all the stabilizers. Since the shortest error chains are the most likely, we need only consider minimum-length array-crossing chains, which have d operators and can cross the array in any one of the d data qubit rows. The most likely misidentifications occur between error chains with length de−1 = (d−1)/2 that are complementary to error chains of length de = (d + 1)/2. For a chain of errors in a given row, the number of possible de-fold errors is d(d − 1). . . de/de!, where the denominator appears because error order does not matter.
+
+[S0208 p.12 body]
+Given a per-step error rate p, the per-cycle individual error rate is pe ∼= 8p, as there are eight steps per cycle. The total XˆL error rate P s L from these statistical arguments is then P s L = d
+
+[S0209 p.12 body]
+d! (de − 1)!de! p de e , (12) where the factor of d accounts for the d independent rows in the array. A plot of this prediction is shown in Fig. 4b, and is seen to scale in a way similar to the simulations in Fig. 4a.
+
+[S0210 p.12 body]
+We can use these scaling relations to estimate the number of qubits needed to obtain a desired logical error rate. Using Eq. (11) for the error probability, we plot in Fig. 6 the total number nq of data and measurement qubits, nq = (2d−1)2 , versus error rate normalized to the threshold p/pth < 1, for three values of the logical error rate PL. We find that nq increases rapidly as p approaches the threshold pth, so that a good target for the gate fidelity is above about 99.9% (p . 10−3 ). In this case, a logical qubit will need to contain 103 − 104 physical qubits in order to achieve logical error rates below 10−14 − 10−15 ,

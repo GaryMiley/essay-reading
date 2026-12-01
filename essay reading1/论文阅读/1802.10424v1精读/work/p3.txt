@@ -1,0 +1,92 @@
+FIG. 4. Detection errors ε(cid:48) caused by the finite Rydberg state life-
+time. Black solid line: Γ t . Red solid line: Eq. (A1). The
+R recap
+red dashed line takes into account the 4 µs push-out time to remove
+atoms in |g(cid:105), see Appendix A.
+to an error rate of 0.3 %. During the fluorescence imaging,
+when the molasses beam are let on, the single atom lifetime is
+reduced to 8 s while the atom temperature does not increase.
+This could be due to the trapped atom dynamics under illu-
+mination with cooling light [40] or to residual loading from
+background Rb vapor. The atom can thus leave the trap dur-
+ing the 50 ms fluorescence images and we estimate that this
+second cause of detection errors amount to 0.6 %. A third rea-
+son for losing the atom comes from its displacement, due to its
+finite temperature T , when the optical tweezers is switched off
+during the experimental time τ , as explained in Appendix A.
+We calculate that the probability for this event remains below
+1 % for T = 30 µK and τ < 6 µs, such that by adding all
+three contributions we predict a false positive rate ε < 2 %.
+When measuring it by repeating the experimental sequence
+described in Sec. I with the traps switched off during a time
+τ (cid:39) 1 − 6 µs but without shining the excitation beam, we in-
+deed obtain a typical loss rate ε (cid:39) 1 − 2%, in good agreement
+with the above estimate.
+c. Detection errors: false negatives. Conversely, an
+atom that has been excited to |r(cid:105) has a small but nonzero prob-
+ability to be recaptured as it can decay back to the trapped
+ground state before having been expelled from the trapping
+region. An atom in |r(cid:105) is repelled by the optical tweezers due
+to the ponderomotive force (see Appendix A). The effect is
+well captured by a measured characteristic time t = 10 µs
+recap
+during which a Rydberg atom stays in the trapping region.
+The probability of false negative ε(cid:48) = P (g|r) is then directly
+linked to the rate Γ at which a Rydberg state decays to the
+R
+ground-state (via low-lying excited states), which scales with
+the principal quantum number as n−3. For n > 50, t is
+recap
+much shorter than the inverse decay rate Γ−1 > 100 µs and
+R
+we can approximate ε(cid:48) by Γ t (Fig. 4, solid black curve).
+R recap
+For lower n, the approximation is not valid anymore and ε(cid:48) is
+given by Eq. (A1) (solid red curve). We measure the detec-
+tion error by (i) exciting the atom to |r(cid:105) with probability P˜ ,
+r
+(ii) pushing out, with unit efficiency, atoms still in |g(cid:105) [41],
+=== RIGHT ===
+3
+FIG. 5. Influence of the Doppler effect on the Rabi oscillations, for
+a temperature T = 30 µK and Rabi frequencies Ω/(2π) of 250 kHz
+(a), 500 kHz (b), 1 MHz (c), and 2 MHz (d).
+and (iii) observing the presence or absence of the atom, which
+effectively measures ε(cid:48)P˜ . Together with the measurement of
+r
+P and Eq. (2), we extract the real Rydberg fraction P˜ and the
+r r
+false detection error rate ε(cid:48). The results obtained for Rydberg
+states ranging from n = 20 to 90 (disks) show the expected
+n−3-scaling and are in quantitative agreement with our model.
+In our experiments, we use n > 50 Rydberg state and the false
+negative rate is limited to ε(cid:48) < 0.05. This error becomes more
+severe with tweezers schemes also trapping Rydberg states as
+proposed in [42]. To improve this detection method, one could
+consider, e.g, ionizing the Rydberg atoms by applying a strong
+electric field.
+III. DAMPING OF THE RABI OSCILLATIONS
+We now turn to effects that lead to a decreasing amplitude
+of the Rabi oscillation when the excitation time τ increases.
+A. Doppler effect
+The first contribution to damping is the Doppler effect. In
+our setup (Fig. 2(a)), the two excitation lasers with wavevec-
+tors k and k are orthogonal to each other, resulting in an
+r b
+effective wavevector of magnitude k (cid:39) 1.5 × 107 m−1. A
+eff
+temperature T = 30 µK corresponds to a one-dimensional
+(cid:112)
+r.m.s. velocity spread ∆v = k T /m (cid:39) 50 mm/s. This
+B
+means that for each realization of the experiment, the detuning
+of the excitation laser seen by the atom is a random variable
+with a centered Gaussian probability distribution of standard
+deviation k ∆v ∼ 2π × 120 kHz. Figure 5 shows the calcu-
+eff
+lated influence of the Doppler effect for various Rabi frequen-
+cies Ω/(2π). One can see that below 1 MHz, the Doppler
+effect is a very significant source of dephasing, while from
+1 MHz up the effect is hardly noticeable.
+If we exclude more technically demanding ways to substan-
+tially decrease the Doppler effect, e.g. by using three-photon

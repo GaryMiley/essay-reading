@@ -1,0 +1,105 @@
+25
+to the strip switched to three-terminal measurements.
+The un-stabilized data qubits in the strip are all mea￾sured along Xˆ, and XˆL is extended by multiplying it by
+all the Xˆ operators on these data qubits,
+Xˆ′
+L = (Xˆ
+1 . . . Xˆ
+n−1)XˆL. (23)
+We complete the move for ZˆL by then multiplying Zˆe
+L
+by all the stabilizers except the one that is in the new
+shifted qubit hole,
+Zˆ′
+L = (Zˆ
+s1Zˆ
+s2 . . .Zˆ
+s,n−1)Zˆe
+L
+= (Zˆ
+s1 . . .Zˆ
+s,n−1)(Zˆ
+s2 . . .Zˆ
+s,n)ZˆL
+= Zˆ
+s1Zˆ
+s,nZˆL
+= Zˆ
+s,n
+(24)
+where we use the fact that Zˆ2
+sj = ˆI and that ZˆL = Zˆ
+s1,
+i.e. the original ZˆL is just the set of four Zˆ data qubit
+operators that define Zˆ
+s1. After the move, we wait an ad￾ditional d−1 surface code cycles to establish all stabilizer
+values in time.
+Byproduct operators may be appear due to any sign
+changes that occur to the logical operators Xˆ′
+L
+and Zˆ′
+L
+during this move; see Appendix G for details.
+A completely analogous process is used to move X-cut
+logical qubit holes, exchanging the roles of the Xˆ and Zˆ
+stabilizers and measurements.
+We note that multi-cell moves can be done very quickly,
+as a very long cut can be made in just one step of the
+surface code cycle, and the qubit holes moved in 1 + d
+surface code cycles, the same as for a one-cell move. This
+therefore enables long-distance interaction and communi￾cation between logical qubits, a very powerful capability.
+D. Errors during move transformations
+In Sect. XI we discussed the handling of errors when
+the surface code stabilizers are being manipulated, where
+we focussed on errors occurring when an X-cut logical
+qubit is initialized in a ZˆL eigenstate. A very simi￾lar discussion applies to errors that occur during the
+move transformations, with some differences in the de￾tails. The data qubits that are left isolated during the
+move can suffer from both Zˆ and Xˆ errors; Xˆ errors have
+no impact, as they are erased by the single data qubit Xˆ
+measurements during the move. Zˆ errors will be detected
+by computing the product of each data qubit Xˆ measure￾ment with its corresponding three-terminal Xˆ stabilizer
+measurement, and comparing this product with that sta￾bilizer’s prior four-terminal Xˆ measurement (this is how
+Xˆ errors were handled in Sect. XI). Zˆ errors on the data
+qubits bordering the cut are detected and localized by the
+two Xˆ stabilizers that monitor each of these data qubits.
+An Xˆ error on one of these data qubits changes the sign
+of the solitary Zˆ stabilizer that monitors that data qubit,
+but this error will persist in time, and can thus be distin￾guished from a stabilizer measurement error by waiting
+d surface code cycles.
+XIV. THE BRAIDING TRANSFORMATION
+AND THE LOGICAL CNOT
+A braiding transformation is a particularly important
+type of move. A braid comprises a pair of multi-cell
+moves involving one of the two holes in a double-cut logi￾cal qubit. The shifted hole travels over a path that forms
+a closed loop in the 2D array, starting and ending in the
+same location, with the first move taking the hole part￾way around the loop, and the second move completing
+the loop. As with the move transformations, braids are
+described in terms of their effect on the logical qubit op￾erators.
+Most importantly, as we shall see, the braid transfor￾mation can entangle two logical qubits, in a way that
+makes the braid transformation equivalent to a logical
+CNOT.
+A. Braid transformation of one logical qubit
+We begin by describing the braid transformation of a
+single logical qubit, using as an example the Z-cut logi￾cal qubit. In Fig. 19 we show the transformation of the
+XˆL operator and in Fig. 20 that of the ZˆL operator. The
+braid shifts the qubit hole along a path that, in this ex￾ample, encloses an area containing only fully stabilized
+cells; we will discuss below what happens when the braid
+path encloses another logical qubit hole. The braid’s first
+move shifts the qubit hole eight cells along the path (for
+a general braid transformation, this can be any number
+of cells between one and the array distance d less than
+the total number of cells in the braid path).21 This move
+is completed before the second move is started, meaning
+that all the stabilizers that were switched off during the
+move have been turned back on (except for the last cell).
+After waiting d surface code cycles, to catch measure￾ment errors during the first move, the second multi-cell
+move is then performed, shifting the qubit hole the re￾maining four cells in the path, and returning the hole to
+where it started. The braid cannot be completed in a
+single multi-cell move, as this would isolate the part of
+the surface code array enclosed by the braid.
+As can be seen in Figs. 19 and 20, the braid trans￾forms the two logical operators XˆL and ZˆL in somewhat
+different ways. The XˆL operator for this qubit is a chain
+21 Moving the hole so that after this move it ends up less than
+d cells from the start point would effectively reduce the array
+distance, and thus reduce the fault tolerance during the braid
+transformation.

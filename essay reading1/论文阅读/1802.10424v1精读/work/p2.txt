@@ -1,0 +1,112 @@
+FIG. 2. (a): The excitation setup. The tweezers has a 1/e2 ra-
+dius of 1.1 µm, and the blue and red beams have elliptical cross-
+sections, with waists (w , w ) = 24 × 50 µm2 and (w , w ) =
+x y x z
+50 × 200 µm2, respectively. (b): Relevant levels involved in the
+Rydberg excitation (see text).
+ground state |g(cid:105) = |5S , F = 2, m = 2(cid:105).
+1/2 F
+We then switch off the tweezers, and illuminate the atom
+with our Rydberg excitation lasers for a time τ . As shown in
+Fig. 2(b), we use a two-photon scheme (wavelengths 795 nm
+and 475 nm, Rabi frequencies Ω and Ω , polarizations π and
+r b
+σ+) with a single-photon detuning ∆ = 2π × 740 MHz from
+the intermediate state |p(cid:105) = |5P , F (cid:48) = 2, m = 2(cid:105). This
+1/2 F (cid:48)
+results in a coherent coupling with an effective Rabi frequency
+Ω = Ω Ω /(2∆) between |g(cid:105) and a single Rydberg Zeeman
+r b
+state |r(cid:105) = |nD , m = 3/2(cid:105). With this choice of lasers po-
+3/2 J
+larizations, we avoid the off-resonant coupling to other Zee-
+man states, which would lead to dephasing. To vary Ω, we
+tune Ω (by varying the 795 nm laser power) and keep Ω
+r b
+maximized. The latter depends on the principal quantum num-
+ber and, using Autler-Townes spectroscopy [37], we measured
+Ω /(2π) = 34.8(5) × (n(cid:63)/60)−3/2 MHz, with the effective
+b
+principal quantum number n(cid:63) = n − δ , where δ (cid:39) 1.35 is
+0 0
+the quantum defect of 87Rb D states.
+3/2
+Finally, after this excitation time τ , which takes up to a few
+microseconds, we switch on the tweezers again. An atom in
+|g(cid:105) is recaptured with high efficiency (see below), while an
+atom in |r(cid:105) is repelled by the tweezers and thus lost. We then
+take a second fluorescence image to check for the presence
+of the atom. Repeating this sequence (typically 100 to 200
+times) allows us to reconstruct the recapture probability, that
+we denote P as, to a first approximation, it gives the popu-
+g
+lation of |g(cid:105). The inferred Rydberg excitation probability is
+denoted as P = 1 − P .
+r g
+II. STATE PREPARATION AND DETECTION ERRORS
+Even if the excitation process of an atom in |g(cid:105) to the Ryd-
+berg state |r(cid:105) were perfect, the measured recapture probability
+would not show perfectly contrasted oscillations due to state
+preparation and measurement errors (‘SPAM’ errors). We
+identify three different components: (a) the finite efficiency of
+the optical pumping leading to a preparation error with prob-
+ability η, (b) the “false positive” errors in the Rydberg detec-
+tion, as we have a probability ε = P (r|g) to incorrectly infer
+that a ground-state atom was in |r(cid:105) because it was lost, e.g.
+=== RIGHT ===
+2
+FIG. 3. Effect of small but finite values of (ε, ε(cid:48), η) on the measured
+probability P (solid line) assuming a perfect Rabi oscillation P˜
+r r
+(dashed line).
+due to background-gas collisions, and (c) the “false negative”
+errors, with a probability ε(cid:48) = P (g|r) to recapture a Rydberg
+atom which has quickly decayed back to the ground-state.
+We denote by P˜ and P˜ the actual population of the states
+g r
+|g(cid:105) and |r(cid:105) due to the evolution of the system under the excita-
+tion laser, possibly in the presence of the damping and dephas-
+ing mechanisms to be discussed in Sec. III. Due to the nonzero
+values of (η, ε, ε(cid:48)), the measured probabilities of recapture P
+g
+and of loss P are slightly altered and become:
+r
+(cid:104) (cid:105)
+P = η(1 − ε) + (1 − η)(1 − ε) P˜ + ε(cid:48)P˜ , (1)
+g g r
+(cid:104) (cid:105)
+P = ηε + (1 − η) εP˜ + (1 − ε(cid:48) + εε(cid:48))P˜ . (2)
+r g r
+It implies that, even if the “real” population P˜ undergoes a
+r
+perfect Rabi oscillation P˜ (t) = sin2(Ωτ /2), the measured
+r
+one P (t) has a finite contrast. Figure 3 illustrates the effect
+r
+to lowest order in (ε, ε(cid:48), η). In principle, one can invert the
+above equations [38], e.g. using a maximum likelihood pro-
+cedure, to correct the measured populations for these errors
+and recover the “real” populations, even for many qubits [3].
+In our publications we however include these SPAM errors
+on the theoretically calculated populations when comparing
+with data [2, 39]. In the following, we investigate in detail the
+causes of those ‘SPAM’ errors.
+a. Efficiency of optical pumping. The optical pumping
+into |g(cid:105) is not entirely perfect, and we denote by η the proba-
+bility that after optical pumping, the atom is not in |g(cid:105) but in
+another Zeeman or hyperfine state of 5S . Measurements
+1/2
+using microwave transitions between the two hyperfine levels
+of 5S allow us to estimate an upper-bound on the prepara-
+1/2
+tion error η < 0.005.
+b. Detection errors: false positives. The detection of the
+final state of the atom relies on its recapture, which ideally al-
+ways occurs if the atom is in |g(cid:105), and never occurs if it is in |r(cid:105).
+However, there is a finite probability ε to lose a ground-state
+atom during the sequence. A first source of errors are colli-
+sions of the single atom with the background gas, which gives
+a vacuum-limited lifetime of 20 s for an atom in the 1 mK
+deep tweezers without any cooling light. Integrated over the
+(cid:39) 50 ms required to perform the experiment (limited by eddy
+currents when switching off the external B-field), it amounts

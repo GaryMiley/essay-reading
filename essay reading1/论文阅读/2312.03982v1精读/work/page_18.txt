@@ -1,0 +1,132 @@
+18
+the stabilizers are copied onto the other code as well, and is
+tracked in software.
+Since we only perform a single round of stabilizer mea￾surement, our state preparation scheme is non-fault-tolerant
+(nFT) for the d = 5, 7 codes. Consider, for instance, the
+case when all stabilizers are defined as +1, and no errors are
+present in the system, but an ancilla measurement error in the
+middle of the surface code lattice yields a stabilizer measure￾ment = -1. Correction then causes a large-weight pairing of
+this apparent stabilizer violation to the boundary [4]. Hence
+this single ancilla measurement error can lead to several data
+qubit errors, resulting in nFT operation. The d = 3 code
+initialization is a special case which does not suffer from this
+issue [38]. Higher-order considerations about fault-tolerance
+given by gate ordering during stabilizer measurement can also
+be considered [6].
+The effect of these nFT errors from noisy syndrome extrac￾tion is to cause X physical errors on the |+L⟩ state, and Z
+physical errors on the |0L⟩ state. Thus in performing just
+state preparation and measurement, the presence of these er￾rors would not be directly apparent, as these errors commute
+with measuring the |+L⟩ in the X-basis and |0L⟩ in the Z
+basis. As such this circuit would not be a good benchmark
+of surface code state preparation. Conversely, the transver￾sal CNOT experiment is sensitive to the various aspects of
+the circuit and a good probe of performance. Since we mea￾sure the Bell state in both the X
+1
+LX
+2
+L and Z
+1
+LZ
+2
+L bases, the
+nFT errors in both bases will propagate through the logical
+CNOT and cause errors on both logical qubits in both the X
+and Z bases. For these reasons, unlike a surface code SPAM
+measurement, this experiment is a good probe of logical per￾formance. In fact, the effect of these nFT errors is such that if
+we just apply conventional decoding within each logical block,
+then we find that the Bell state degrades substantially with
+increased code distance (Fig. 2d).
+The effects of this nFT preparation are suppressed (but
+are not entirely removed) by using the correlated decoding
+technique. For example, consider a nFT-induced apparent
+stabilizer violation to the left of the middle line in the lattice
+of the d = 7 |+L⟩ state, corresponding to a chain of 3 phys￾ical X errors to the boundary. These errors will propagate
+through the logical CNOT onto the second logical qubit, and
+affect the independent measurement of both logical qubits in
+the Z basis when probing the Z
+1
+LZ
+2
+L stabilizer. When de￾coded independently, if another single X error occurs on the
+first block after the CNOT moving the stabilizer violation to
+the right of the middle line, becoming a chain of 4 X phys￾ical errors, this will cause an incorrect pairing and lead to
+an independent X
+1
+L error on this code only and thereby cor￾rupt the Z
+1
+LZ
+2
+L stabilizer, and would correspond to a total
+weight-6 correction between the two codes. However, when
+decoded jointly with correlated decoding, these errors can be
+effectively decoded since they will appear on the stabilizers of
+both logical qubits. In this example, the lowest weight pairing
+would remove this chain of 3 X errors from both codes, and
+leave only the 1 remaining X error on the first block, which
+can also successfully be decoded (total pairing weight here is
+only 2). Our correlated decoding technique is thus essential
+to our observation of improved Bell performance with code
+distance.
+Finally, we elaborate on our evaluation of Bell pair
+error. Bell state fidelity is given by the average of the
+populations and the coherences, which for physical qubits
+can be measured as the ZZ populations and the amplitude of
+parity oscillations. In the language of stabilizers, the parity
+oscillation amplitude is given by the average of ⟨XX⟩ and
+−⟨Y Y ⟩ [87]. With the surface code we cannot conveniently
+measure the YL operators fault-tolerantly (and is why we use
+color codes for programmable Clifford algorithms and full
+tomography, see next section). For this reason, we estimate
+the logical coherences as ⟨XLXL⟩, which we then average
+with the populations for calculating the Bell pair error. To
+support the validity of this analysis, we can instead calculate
+a lower bound on the Bell state fidelity [87], which also shows
+the same improvement in performance as we increase code
+distance (ED Fig. 4d).
+Correlated decoding in the surface code. Following the above
+discussion, we provide additional insights related to the cor￾related decoding in the case of the surface code transversal
+CNOT. Consider a circuit where perfect (noiseless) surface
+codes are initialized, a transversal CNOT is executed, and
+then projective readout is performed. If errors occur before
+the transversal CNOT, then these errors can propagate; e.g.,
+an X physical error on the control logical qubit will propagate
+onto the target logical qubit, and thereby double the density
+of errors on the target logical qubit. By multiplying the
+projectively measured Z stabilizers of the target logical qubit
+with those of the control logical qubit, the propagation is
+undone. Now the target logical qubit only has to decode its
+original density of X errors. The same considerations can be
+made for Z errors originating on the target logical qubit that
+propagate onto the control logical qubit. However, if there
+are errors after the transversal CNOT, then multiplying
+the stabilizers instead doubles the density of such errors.
+Thus, the optimal decoding strategy if errors are only after
+the transversal CNOT is to perform independent matching
+within both codes. The general case where errors are present
+both before and after the transversal CNOT corresponds to
+neither case, and is modeled by our decoding hypergraph
+that has edges and hyperedges connecting the two logical
+qubits, with edgeweights informed by our experimental error
+model. Fig. 5 explores decoding performance with different
+values of the scaled weights of the edges and hyperedges
+that connect the stabilizers of the two logical qubits. These
+results illustrate that the correlated decoding is robust (but
+not completely insensitive) to the nFT errors associated
+with ancilla measurement errors. This feature would also be
+recovered by the simpler multiplication decoder, which would
+be entirely insensitive to errors from ancilla measurement,
+but however is more sensitive to errors after the CNOT.
+Specifically, ED Fig. 5c shows that our optimized decoder
+is not simply a “multiplication decoder” as the ancilla
+measurement values indeed contribute to the correction
+procedure and make the correlated decoding more robust
+to decoder parameters. For a given logical circuit, our
+correlated decoding procedure generates a decoding hyper￾graph which we then solve using most likely error methods,
+which is done here for both surface code and color code
+experiments, and can generically be applied to any stabilizer
+codes and Clifford circuits [75]. More theoretical details and
+discussion of correlated decoding will be presented in Ref. [80].
+2D color codes. Two-dimensional color codes are topological
+codes, which are similar to surface codes [88]. Often portrayed
+in a triangular geometry, the color codes used here are a tiling
+of three colors of weight-4 and weight-6 stabilizers, with XL
+and ZL operator strings running along the boundary of the

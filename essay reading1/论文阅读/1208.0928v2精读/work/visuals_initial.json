@@ -1,0 +1,464 @@
+[
+  {
+    "id": "T001",
+    "page": 2,
+    "bbox": [
+      317,
+      51,
+      563,
+      138
+    ],
+    "asset": "assets/T001.png"
+  },
+  {
+    "id": "T002",
+    "page": 5,
+    "bbox": [
+      100,
+      51,
+      254,
+      121
+    ],
+    "asset": "assets/T002.png"
+  },
+  {
+    "id": "F001",
+    "page": 6,
+    "bbox": [
+      65,
+      50,
+      294,
+      313
+    ],
+    "asset": "assets/F001.png"
+  },
+  {
+    "id": "T003",
+    "page": 6,
+    "bbox": [
+      364,
+      50,
+      514,
+      235
+    ],
+    "asset": "assets/T003.png"
+  },
+  {
+    "id": "F002",
+    "page": 8,
+    "bbox": [
+      66,
+      52,
+      289,
+      280
+    ],
+    "asset": "assets/F002.png"
+  },
+  {
+    "id": "F003",
+    "page": 9,
+    "bbox": [
+      335,
+      51,
+      553,
+      235
+    ],
+    "asset": "assets/F003.png"
+  },
+  {
+    "id": "F004",
+    "page": 12,
+    "bbox": [
+      56,
+      51,
+      297,
+      350
+    ],
+    "asset": "assets/F004.png"
+  },
+  {
+    "id": "F005",
+    "page": 12,
+    "bbox": [
+      333,
+      52,
+      551,
+      174
+    ],
+    "asset": "assets/F005.png"
+  },
+  {
+    "id": "F006",
+    "page": 13,
+    "bbox": [
+      55,
+      51,
+      298,
+      236
+    ],
+    "asset": "assets/F006.png"
+  },
+  {
+    "id": "F007",
+    "page": 14,
+    "bbox": [
+      58,
+      51,
+      298,
+      494
+    ],
+    "asset": "assets/F007.png"
+  },
+  {
+    "id": "F008",
+    "page": 14,
+    "bbox": [
+      322,
+      51,
+      561,
+      233
+    ],
+    "asset": "assets/F008.png"
+  },
+  {
+    "id": "F009",
+    "page": 15,
+    "bbox": [
+      364,
+      51,
+      516,
+      210
+    ],
+    "asset": "assets/F009.png"
+  },
+  {
+    "id": "F010",
+    "page": 16,
+    "bbox": [
+      325,
+      51,
+      554,
+      234
+    ],
+    "asset": "assets/F010.png"
+  },
+  {
+    "id": "F011",
+    "page": 17,
+    "bbox": [
+      66,
+      52,
+      289,
+      257
+    ],
+    "asset": "assets/F011.png"
+  },
+  {
+    "id": "F012",
+    "page": 18,
+    "bbox": [
+      55,
+      51,
+      294,
+      345
+    ],
+    "asset": "assets/F012.png"
+  },
+  {
+    "id": "F013",
+    "page": 19,
+    "bbox": [
+      64,
+      51,
+      290,
+      215
+    ],
+    "asset": "assets/F013.png"
+  },
+  {
+    "id": "F014",
+    "page": 20,
+    "bbox": [
+      60,
+      51,
+      296,
+      375
+    ],
+    "asset": "assets/F014.png"
+  },
+  {
+    "id": "F015",
+    "page": 20,
+    "bbox": [
+      323,
+      51,
+      559,
+      376
+    ],
+    "asset": "assets/F015.png"
+  },
+  {
+    "id": "F016",
+    "page": 22,
+    "bbox": [
+      71,
+      51,
+      285,
+      208
+    ],
+    "asset": "assets/F016.png"
+  },
+  {
+    "id": "F017",
+    "page": 23,
+    "bbox": [
+      324,
+      51,
+      554,
+      254
+    ],
+    "asset": "assets/F017.png"
+  },
+  {
+    "id": "F018",
+    "page": 24,
+    "bbox": [
+      341,
+      51,
+      536,
+      252
+    ],
+    "asset": "assets/F018.png"
+  },
+  {
+    "id": "F019",
+    "page": 27,
+    "bbox": [
+      54,
+      51,
+      563,
+      165
+    ],
+    "asset": "assets/F019.png"
+  },
+  {
+    "id": "F020",
+    "page": 27,
+    "bbox": [
+      54,
+      324,
+      563,
+      427
+    ],
+    "asset": "assets/F020.png"
+  },
+  {
+    "id": "F021",
+    "page": 28,
+    "bbox": [
+      54,
+      51,
+      563,
+      174
+    ],
+    "asset": "assets/F021.png"
+  },
+  {
+    "id": "F022",
+    "page": 28,
+    "bbox": [
+      54,
+      329,
+      563,
+      422
+    ],
+    "asset": "assets/F022.png"
+  },
+  {
+    "id": "F023",
+    "page": 29,
+    "bbox": [
+      57,
+      51,
+      295,
+      316
+    ],
+    "asset": "assets/F023.png"
+  },
+  {
+    "id": "F024",
+    "page": 31,
+    "bbox": [
+      54,
+      51,
+      563,
+      281
+    ],
+    "asset": "assets/F024.png"
+  },
+  {
+    "id": "F025",
+    "page": 31,
+    "bbox": [
+      60,
+      413,
+      295,
+      514
+    ],
+    "asset": "assets/F025.png"
+  },
+  {
+    "id": "F026",
+    "page": 32,
+    "bbox": [
+      66,
+      51,
+      289,
+      372
+    ],
+    "asset": "assets/F026.png"
+  },
+  {
+    "id": "F027",
+    "page": 33,
+    "bbox": [
+      54,
+      51,
+      563,
+      584
+    ],
+    "asset": "assets/F027.png"
+  },
+  {
+    "id": "F028",
+    "page": 34,
+    "bbox": [
+      54,
+      51,
+      563,
+      412
+    ],
+    "asset": "assets/F028.png"
+  },
+  {
+    "id": "F029",
+    "page": 35,
+    "bbox": [
+      65,
+      51,
+      289,
+      121
+    ],
+    "asset": "assets/F029.png"
+  },
+  {
+    "id": "F030",
+    "page": 36,
+    "bbox": [
+      66,
+      51,
+      289,
+      103
+    ],
+    "asset": "assets/F030.png"
+  },
+  {
+    "id": "T004",
+    "page": 37,
+    "bbox": [
+      54,
+      51,
+      299,
+      146
+    ],
+    "asset": "assets/T004.png"
+  },
+  {
+    "id": "F031",
+    "page": 37,
+    "bbox": [
+      334,
+      51,
+      545,
+      267
+    ],
+    "asset": "assets/F031.png"
+  },
+  {
+    "id": "F032",
+    "page": 38,
+    "bbox": [
+      55,
+      51,
+      296,
+      215
+    ],
+    "asset": "assets/F032.png"
+  },
+  {
+    "id": "F033",
+    "page": 38,
+    "bbox": [
+      319,
+      51,
+      561,
+      412
+    ],
+    "asset": "assets/F033.png"
+  },
+  {
+    "id": "T005",
+    "page": 41,
+    "bbox": [
+      54,
+      415,
+      300,
+      613
+    ],
+    "asset": "assets/T005.png"
+  },
+  {
+    "id": "F034",
+    "page": 41,
+    "bbox": [
+      343,
+      51,
+      540,
+      187
+    ],
+    "asset": "assets/F034.png"
+  },
+  {
+    "id": "F035",
+    "page": 50,
+    "bbox": [
+      320,
+      548,
+      562,
+      625
+    ],
+    "asset": "assets/F035.png"
+  },
+  {
+    "id": "T006",
+    "page": 51,
+    "bbox": [
+      54,
+      51,
+      299,
+      136
+    ],
+    "asset": "assets/T006.png"
+  },
+  {
+    "id": "T007",
+    "page": 52,
+    "bbox": [
+      54,
+      518,
+      299,
+      652
+    ],
+    "asset": "assets/T007.png"
+  }
+]

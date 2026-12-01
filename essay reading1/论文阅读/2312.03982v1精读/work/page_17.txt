@@ -1,0 +1,118 @@
+17
+rate regime), physical errors of probability p lead to logical
+errors with probability ∝ p
+2
+. We emphasize that the notion
+of fault-tolerance refers to circuit structuring to control prop￾agation of errors, but a circuit can be fault-tolerant with low
+fidelity, or non-fault-tolerant with high fidelity. For example,
+even if a weight-1 error can lead to a weight-2 error, but the
+code has high distance, or if this error propagation sequence
+is possible but highly unlikely, then this property may not be
+of practical importance (for this reason definitions of fault￾tolerance may vary). In practice, the goal of QEC is to exe￾cute specific algorithms with high fidelity, and fault-tolerant
+structuring of a circuit is one of many tools in the design and
+execution of high-fidelity logical algorithms.
+Transversal gates, defined here as being composed of inde￾pendent gates on the qubits within the code block (i.e., en￾tangling gates are not performed between qubits within the
+same code block) [42], constitute a direct approach to en￾sure fault-tolerant structuring of a logical algorithm. Since
+transversal gates imply performing independent operations
+on the physical constituents of a code block, errors cannot
+spread within the block, and fault-tolerance is guaranteed. In
+the present work, all logical circuits we realize (following the
+logical state preparation) are fault-tolerant, as all logical op￾erations we perform are transversal. Note, in particular, that
+even though the transversal CNOT allows errors to propagate
+between code blocks, this is still fault-tolerant as it does not
+lead to a higher weight error within the block, and thereby a
+single physical error can neither lead to a logical failure nor
+an algorithmic failure. Importantly, the large family of codes
+referred to as Calderbank-Shor-Steane (CSS) codes all have a
+transversal CNOT [2], all of which can be implemented with
+the single-step, parallel-transport approach here.
+Although all the logical circuits we implement are fault￾tolerant, the logical qubit state preparation is fault-tolerant
+for our d = 3 color code (Figs. 3,4) and d = 3 surface code
+(part of Fig. 2), but is non-fault-tolerant for the state prepa￾ration of our d = 5, 7 surface codes and [[8,3,2]] codes. Thus,
+all of our experiments with the d = 3 color codes are fault￾tolerant from beginning to end, and so the entire algorithm is
+fault-tolerant and theoretically has a failure probability that
+scales as p
+2
+. However, we note that having a fault-tolerant
+algorithm also does not imply that errors do not build up
+during execution of the circuit. For this reason deep circuits
+require repetitive error correction [6, 85] to constantly remove
+errors and continuously benefit from the, e.g., p
+2
+suppression.
+Our logical GHZ state theoretically has a failure probabil￾ity scaling as p
+2
+. Nevertheless, the error build-up (increasing
+p) during the operations of the circuit and the spreading
+of errors through transversal gates, limits our logical GHZ
+fidelity to 72%. This is consistent with numerical modeling.
+Similar to the surface code modeling (ED Fig. 4) we use
+empirical error rates consistent with 99.4% two-qubit gate
+fidelity as well as roughly 4% data qubit decoherence error
+(including SPAM) over the entire circuit. We simulate the
+experimental circuit (including the FT state preparation with
+the ancilla logical flag) and measurements of all 16 elements
+of the stabilizer group (see direct fidelity estimation section),
+and extract a simulated logical GHZ fidelity of 79%. This is
+slightly higher than our measured 72% logical GHZ fidelity,
+possibly originating from imperfect experimental calibration.
+This modeling indicates that our logical GHZ fidelity is
+limited by residual physical errors, which will be reduced
+quadratically as p
+2 with reduction in physical error rate p,
+in particular by reducing residual single-qubit errors which
+were larger during this measurement and are dominating the
+error budget here.
+Surface code and its implementation. In 2D planar ar￾chitectures, such as those associated with superconducting
+qubits [6, 85], stabilizer measurement is the most important
+building block of error-corrected circuits [24]. In such systems,
+stabilizers need to be constantly measured in order to correct
+qubit dephasing and increase coherence time, as demonstrated
+recently [6]. Logic operations are implemented by changing
+stabilizer measurement patterns, enabling realization of tech￾niques such as braiding [24] and lattice surgery [86]. Similar
+techniques can be used to move logical degrees of freedom
+in order to implement nonlocal logical gates [23]. Due to
+this gate execution strategy, d rounds of stabilizer measure￾ment are required for each entangling gate for ensuring fault￾tolerance [24].
+Neutral atom quantum computers feature different chal￾lenges and opportunities. Specifically, they feature long qubit
+coherence times (T2 > 1s), which can be further increased to
+the scale of 10 - 100s with well-established techniques [68].
+By using the storage zone, qubits can be idly, safely stored
+for long periods without repeated stabilizer measurements.
+Hence, from a practical perspective increasing qubit coherence
+by using a logical encoding does not provide immediate gains
+in improving quantum algorithms, and the gains will be from
+improving the fidelity of entangling operations. Moreover,
+logic gates and qubit movement do not have to be performed
+with stabilizer measurements. Instead, they can be executed
+with nonlocal atom transport and transversal gates. Since
+such transveral gates are intrinsically fault-tolerant, they do
+not necessarily require d rounds of correction after each oper￾ation. Even syndrome measurement may be better executed
+in certain cases by techniques such as Steane error correc￾tion [76] (similar to our ancilla logical flag with color codes as
+used in Fig. 3) as opposed to repeated stabilizer measurement.
+For these reasons, the transversal CNOT is among the most
+important building blocks in error-corrected circuits. Hence,
+we here focus on improving the transversal CNOT by scaling
+code distance.
+Specifically, we use the so-called rotated surface code [6],
+which has code parameters [[d
+2
+, 1, d]]. Our distance-7 surface
+codes (as drawn in Fig. 2d) are composed of 49 physical data
+qubits, with 24 X stabilizers (light blue squares) and 24 Z
+stabilizers (dark blue squares), and 1 encoded logical qubit
+described by anticommuting weight-7 operators, the horizon￾tally oriented XL and the vertically oriented ZL. The X and
+Z stabilizers commute with the XL and ZL logical operators,
+allowing one to measure the stabilizers without disturbing the
+underlying logical degrees of freedom. In our experiments, we
+prepare one surface code in |+L⟩ and one surface code in
+|0L⟩. In the first code, this is realized by preparing all phys￾ical data qubits in |+⟩, thereby preparing an eigenstate of
+XL and the 24 X stabilizers, and then projectively measuring
+the 24 Z stabilizers with 24 ancilla qubits (Fig. 2d red dots)
+using four entangling gate pulses [24]. The second code is
+prepared similarly, but with all physical qubits initialized in
+|0⟩, thus preparing an eigenstate of ZL and the 24 Z stabiliz￾ers, and then projectively measuring the 24 X stabilizers with
+24 ancillas. The CNOT is directly transversal because these
+two surface code blocks have the same orientation, and does
+not require rotation of the lattice to implement a H. The
+projective measurement of the ancillas defines the values of
+the stabilizers. During the transversal CNOT, the values of

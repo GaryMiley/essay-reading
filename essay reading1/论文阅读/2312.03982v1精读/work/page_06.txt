@@ -1,0 +1,152 @@
+6
+a c d
+Increasing
+error detection
+Theory
+Raw
+Postselection
+b e f Logical bitstring probability
+Logical bitstring index 0 4096
+0
+0.01
+0 1 2 3 Additional CNOT layers
+100
+102
+104
+106
+Runtime per bitstring (s)
+6 12 24 48 Number of logicals
+10-4
+10-2
+100
+Runtime per bitstring (s)
+Projected
+48 logicals
+Measured
+3 6 12 24 48
+Number of logical qubits
+0.01
+0.1
+1
+Logical XEB
+Raw
+Error detection
+Physical upper bound
+3 4 5 6 7
+Hypercube dimension
+0.001 0.01 0.1 1
+Accepted fraction
+0.01
+0.1
+1
+Logical XEB
+3
+6
+12
+24
+48
+Swap
+Logical qubits Stabilizers
+Permutation CNOTL1,L2
+Logical operations
+T†
+T† T†
+T†
+T
+T
+T
+T
+CCZL1,L2,L3
+S†
+CZL1,L2
+S
+S
+S†
+Transversal CNOT
+1 5
+2 6
+3 7
+4 8
+1 5
+2 6
+3 7
+4 8
+ZL2 XL2
+XL3
+ZL3
+SZ1=Z1
+Z2
+Z3
+Z4
+SZ3=Z1
+Z2
+Z5
+Z6
+SZ2=Z1
+Z3
+Z5
+Z7
+SZ4=Z1
+Z2
+Z3
+Z4
+Z5
+Z6
+Z7
+Z8
+SX1=X1
+X2
+X3
+X4
+X5
+X6
+X7
+X8
+ZL1
+XL1
+1
+2
+3
+7 5
+6
+4
+8
+12 logicals 48 logicals
+FIG. 5. Complex logical circuits using 3D codes. a, [[8,3,2]] block codes can transversally realize {CCZ, CZ, Z, CNOT}
+gates within each block, and transversal CNOTs between blocks. By preparing logical qubits in |+L⟩, performing layers of
+{CCZ, CZ, Z} alternated with interblock CNOTs, and measuring in the X-basis, we realize classically hard sampling circuits
+with logical qubits. b, Measured sampling outcomes for a circuit with 12 logical qubits, 8 logical CZs, 12 logical CNOTs,
+and 8 logical CCZs. By increasing error detection, the measured distribution converges toward the ideal distribution. c,
+Circuit involving 48 logical qubits with 228 logical CZ / CNOT gates and 48 logical CCZs. d, Classical simulation runtime for
+calculating an individual bitstring probability; bottom plot is estimated based on matrix multiplication complexity. e, Measured
+normalized XEB as a function of sliding-scale error-detection for 3, 6, 12, 24, and 48 logical qubits. For all sizes we observe
+a finite XEB score which improves with increased error detection. Diagram shows 48-logical connectivity, with logical triplets
+entangled on a 4D hypercube. f, Scaling of raw (red) and fully error-detected (black) XEB from e. Physical upper-bound
+fidelity (blue) is calculated using best measured physical gate fidelities (see Methods and ED Fig. 7 for scaling discussion).
+Diagrams show physical connectivity. [[8,3,2]] cubes are entangled on 4D hypercubes, realizing physical connectivity of 7D
+hypercubes.
+tantly, by using physical {T, S} rotations (T is π/4 phase
+gate) one can realize transversal {CCZ, CZ, Z} gates on
+the logical qubits encoded within each block, as well as in￾trablock CNOTs by physical permutation [26, 27] (Meth￾ods). This gate set allows us to transversally realize the
+circuits illustrated in Fig. 5a,c, alternating between lay￾ers of {CCZ, CZ, Z} within blocks and layers of CNOTs
+between blocks. Although transversal H is forbidden,
+initialization and measurement in either the X or Z ba￾sis effectively allows H at the beginning and end of the
+circuit.
+We use these transversal operations to realize log￾ical algorithms that are difficult to simulate classi￾cally [45, 46]. More specifically, these circuits can be
+mapped to Instantaneous Quantum Polynomial (IQP)
+circuits [20, 45, 46]. Sampling from the output distri￾bution of such circuits is known to be classically hard
+in certain instances [20], implying a quantum device can
+be exponentially faster than a classical computer for this
+task.
+Figure 5b shows an example implementation of a 12-
+logical-qubit sampling circuit. Here, we prepare all logi￾cal blocks in |+⟩L
+, implement a scrambling circuit with
+28 logical entangling gates, and then measure all logicals
+in the X-basis. Figure 5b shows the probability of ob￾serving each of the 212 = 4096 possible logical bitstring
+outcomes, showing that as we progressively apply more
+error detection (i.e. postselection) in postprocessing, the
+distribution more closely reproduces the ideal theoretical
+distribution. To characterize the distribution overlap,
+we use the cross-entropy benchmark (XEB) [18], which
+is a weighted sum between the measured probability dis￾tribution and the ideal calculated distribution, normal￾ized such that XEB=1 corresponds to perfectly repro￾ducing the ideal distribution, and XEB=0 corresponds
+to the uniform distribution which occurs when circuits

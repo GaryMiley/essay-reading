@@ -1,0 +1,119 @@
+26
+No local
+beam
+Long (10.5 ms)
+local illumination
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+Data qubit Perr (X
+Y8)
+Conditional
+local Raman
+FPGA 
+decoding
+Local
+pushout
+Camera readout
+Time (us)
+Camera FPGA
+AOD
+a
+e
+Local imaging
+0 100 600 900
+Atom detection Logical state
+decoding
+Local Raman
+feedforward
+Conditional
+TTL
+L
+1L
+Camera
+Single-shot 500us image
+f g
+-50 0 50 100
+Relative detuning (MHz)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Data qubit Perr
+20-ms 
+exposure
+0 5 10 15 20
+Exposure time (ms)
+0.0
+0.2
+0.4
+0.6
+0.8
+Data qubit Perr
+h
+0.034(5)% per 500us 
+error rate Characterization after long local imaging exposure
+d
+5S g 1/2
+5P3/2
+780 nm
+e 
+Ancilla qubits
+g 
+e 
+Data qubits
+Trap light
+shift
+Data qubit
+trap depth
+Local imaging
+Ancilla qubit
+trap depth
+2x depth
+5x depth
+b c
+200 ns 400 ns
+300 ns 300 ns
+10 20 30
+Data qubit trap light shift (MHz)
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+Data qubit Perr
+20-ms 
+exposure
+Camera
+exposure
+Exposure
+used = 500 us
+500-us exposure
+Extended Data Fig. 3. Midcircuit readout and feedforward. a, Single-shot 500 µs local image in the readout zone, where
+the peak corresponds to roughly 50 photons collected by the CMOS camera. b, Atomic transition and pulse sequence used for
+local imaging of ancilla qubits. The data qubit trap light shift suppresses data qubit errors, in addition to the large spatial
+separation between entangling and readout zones. We avoid quickly losing the readout zone atoms during local imaging by
+using a 5x higher trap depth, and we pulse the ancilla qubit traps and local imaging light to image directly on resonance while
+avoiding negative effects of large trap light shifts. c, Diagram of components involved in midcircuit readout and feedforward
+steps. Atom detection and logical state decoding occur using the FPGA, which then outputs a conditional TTL to gate
+local Raman pulses performed on logical qubits in the entangling zone. d, Diagram of approximate timings for a midcircuit
+feedforward cycle. First, F = 2 population is pushed out (in 10 µs), and then the remaining F = 1 population is imaged
+locally for 500 µs. The 24 rows of pixels covering the readout zone are read out to the FPGA in 200 µs, after which processing
+is performed. Finally, a conditional TTL output based on the decoded state gates on or off local Raman pulses. The whole
+readout and feedforward cycle takes less than 1 ms, and can be sped up in the future by optimizing local imaging and camera
+readout. e-g, Characterization of error probability of data qubits during local imaging. e, Data qubit error probability (fraction
+of population depumped from F = 2 to F = 1) as a function of local imaging duration out to 20 ms to quantify the effect of
+the local imaging beam on data qubit coherence for very long illumination. f, Data qubit error probability after 20 ms of local
+imaging, as a function of detuning of the local imaging beam, showing suppression of error both red- or blue-detuned from the
+data qubit transition. g, Equivalently, increasing the trap depth of the data qubits enables suppression of decoherence due to
+the local imaging beam. Since qubits in the readout zone are imaged while their traps are pulsed off, any light shift of the data
+qubit transition from the traps contributes directly to the relative detuning. h, For a long 10.5 ms local beam illumination
+with optimal local imaging parameters, we observe a 0.7(1)% increase in data qubit error during an XY8 dynamical decoupling
+sequence. This suggests a roughly 0.034(5)% error probability for the data qubits during the 500 µs midcircuit readout image
+employed in this work.

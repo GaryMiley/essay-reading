@@ -1,0 +1,103 @@
+19
+(a) (b)
+ZL
+XL
+FIG. 13. (Color online) Easy initialization of an X-cut log￾ical qubit. Using the logical qubit’s upper hole, the stable
+measure-X outcome just prior to creating the qubit hole by
+turning off the measure-X qubit is equal to the initial logical
+eigenvalue of the qubit.
+the strip will serve as one of the qubit holes. In addition,
+the Zˆ stabilizers that border the strip are switched from
+measuring four adjacent data qubits to measuring just
+three (by simply excluding one data qubit from the sur￾face code CNOT cycle in Fig. 1). There are six Zˆ stabiliz￾ers that are switched from four- to three-terminal opera￾tion in Fig. 14b.17 The three isolated data qubits (num￾bered 1, 2 and 3 in Fig. 14) are measured once along Zˆ to
+maintain error correction, and then set to the ground |gi
+state as in Fig. 14c.18 Setting these three qubits to their
+ground state ensures that the quiescent state |ψi will be
+in the logical ground state of the ZˆL = Zˆ
+1Zˆ
+2Zˆ
+3 opera￾tor. Finally the two Xˆ stabilizers internal to the strip
+are turned back on, and the three-terminal Zˆ stabilizers
+switched back to four-terminal measurements, complet￾ing the process.19 Details are given in Appendix C.
+Note that the projective measurements of the two Xˆ
+stabilizers that were turned back on at the end of the
+initialization will leave the three data qubits in a +1
+eigenstate of ZˆL, in other words a |gLi eigenstate, even
+17 Note that even though these stabilizers only measure three data
+qubits, the geometry of the array ensures that two pairs of the
+three data qubits are also measured by Xˆ stabilizers, so the sta￾bilizer measurements still all commute: If e.g. the Zˆ stabilizer
+measures data qubits a, b and c, one adjacent measure-X qubit
+will measure a and b, and the other will measure b and c.
+18 It might seem that the isolated data qubits need to be measured
+d times along Zˆ to maintain error detection in time, but the sin￾gle measurements in this step are combined with the concurrent
+three-terminal measurements of the adjacent Zˆ stabilizers, and
+compared to the prior four-terminal Zˆ stabilizer measurements,
+to provide sufficient distance (continuity) in time.
+19 It turns out that easy initialization is never used in practice, as
+X-cut (Z-cut) logical qubits always need to be initialized in the
+ZˆL (XˆL) basis; see for example the discussion of logical CNOTs
+between logical qubits of the same type in Sect. XIV D.
+though the data qubits themselves will no longer be in
+their individual ground states |gi. We can see this as fol￾lows: After the ground state re-set, the quiescent state
+|ψi is transformed to |ψ
+′
+i = |gggi|φi, where |gggi is the
+state of the three data qubits, and |φi the state of all the
+other data qubits in the array. The state |ψ
+′
+i is a +1
+eigenstate of ZˆL, but is not an eigenstate of all the Xˆ
+stabilizers, as you can easily verify. However, we know
+that ZˆL commutes with all the Xˆ stabilizers, so there
+are common eigenstates of both ZˆL and these stabilizers.
+The state |ψ
+′
+i can be written as a superposition of Xˆ
+stabilizer eigenstates, where all these eigenstates are still
++1 eigenstates of ZˆL, so the logical qubit remains in |gLi.
+The Xˆ stabilizer measurements will project |ψ
+′
+i onto one
+of these eigenstates, leaving us with a state |ψ
+′′i that is
+still a +1 eigenstate of ZˆL but is also an eigenstate of all
+the Xˆ (and Zˆ) stabilizers in the array.
+Initializing a Z-cut qubit is completely analogous to
+the X-cut qubit initialization. Initializing in a ZˆL eigen￾state is easy, because the Zˆ stabilizers that are turned
+off to create the qubit holes ensure the logical qubit is
+in a ZˆL eigenstate. Initializing in an XˆL eigenstate is
+“difficult:” A strip of Zˆ stabilizers is turned off, and the
+isolated data qubits then initialized to the Xˆ eigenstates
+|+i or |−i, so that the state |ψi is then in an eigenstate
+of XˆL = Xˆ
+1Xˆ
+2Xˆ
+3. The stabilizers are then turned back
+on, projecting the data qubits to an eigenstate of all the
+stabilizers, while maintaining it in an eigenstate of XˆL.
+B. Measurement
+Measuring a logical qubit uses a procedure nearly the
+reverse of that used for initialization. As with initializa￾tion, measurement can be classified as “easy” or “diffi￾cult”. For an easy measurement, the measure qubits in
+the qubit holes are simply turned on, with the stabilizer
+measurement projecting the logical qubit onto a stabi￾lizer eigenstate, with the stabilizer eigenvalue equal to
+the logical qubit measurement outcome (determined in a
+fault-tolerant manner by completing d surface code cy￾cles). If this is done for the X-cut qubit shown in Fig. 15a,
+we turn on the two measure-X qubits in the holes, whose
+measurement projects the data qubits adjacent to them
+into an Xˆ
+aXˆ
+bXˆ
+cXˆ
+d product eigenstate. This constitutes
+an XˆL measurement of the logical qubit, with the XˆL
+eigenvalue equal to the stable value of Xabcd. If there is
+a pending XˆL operator on that qubit, nothing happens,
+while if there is a pending ZˆL operator, the sign of the
+measurement outcome is reversed. Note that this process
+destroys the logical qubit, which must be re-initialized to
+be used again.
+For a difficult measurement, which would be used to
+e.g. measure the X-cut qubit in the ZˆL basis, we use the
+measurement process illustrated in Fig. 15. Details are
+given in Appendix D.
+A completely analogous process is used to perform an

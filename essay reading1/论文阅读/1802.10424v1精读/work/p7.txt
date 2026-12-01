@@ -1,0 +1,114 @@
+FIG. 9. Recapture probability p (t) including anti-trapping by
+recap
+the optical tweezers (solid line, red squares) and neglecting the anti-
+trapping (dashed line, red circles). The simulations take parameters
+T = 20 µK, U = 1 mK, and α = 0.17 and the experiment is
+0
+detailed in the text.
+shutters, for instance), the molasses light, in order to excite
+fluorescence of the atom if it is in |g(cid:105). For the atom to emit
+fluorescence at the end, and thus give a false negative, it needs
+(i) to decay to |g(cid:105) at some time t, and (ii) to be recaptured in
+the tweezers after having spent a time t in |r(cid:105) in the presence
+of the tweezers. This means that ε(cid:48) is given by
+(cid:90) ∞
+ε(cid:48) = p (t) p˙ (t) dt. (A1)
+recap g
+0
+In this expression, the quantity p (t) is the probability for
+recap
+an atom in |g(cid:105) to be recaptured by the (attractive) trapping po-
+tential U (r) of the tweezers after having experienced, for a
+duration t, the anti-trapping potential −αU (r), p˙ (t) is the
+g
+time derivative of the population of |g(cid:105) when the atom is ini-
+tially in |r(cid:105), and, finally, the upper limit of the integral can
+safely be replaced by +∞ because the time it takes to switch
+on the molasses light is long compared to the timescales over
+which the integrand is non zero (tens of µs). The ratio α of
+the anti-trapping of |r(cid:105) and trapping potentials of |g(cid:105) depends
+[1] A. Browaeys, D. Barredo, and T. Lahaye, Experimental inves-
+tigations of dipole-dipole interactions between a few Rydberg
+atoms, J. Phys. B 49, 152001 (2016).
+[2] H. Labuhn, D. Barredo, S. Ravets, S. de Le´se´leuc, T. Macr`ı,
+T. Lahaye, and A. Browaeys, Tunable two-dimensional arrays
+of single Rydberg atoms for realizing quantum Ising models,
+Nature 534, 667 (2016).
+[3] H. Bernien, S. Schwartz, A. Keesling, H. Levine, A. Omran,
+H. Pichler, S. Choi, A. S. Zibrov, M. Endres, M. Greiner,
+V. Vuletic´, and M. D. Lukin, Probing many-body dynamics on
+a 51-atom quantum simulator, Nature 551, 579 (2017).
+[4] V. Lienhard, S. de Le´se´leuc, D. Barredo, T. Lahaye,
+A. Browaeys, M. Schuler, L.-P. Henry, and A. M. Luchli,
+Observing the space- and time-dependent growth of correla-
+tions in dynamically tuned synthetic Ising antiferromagnets,
+arXiv:1711.01185 (2017).
+[5] H. Kim, Y. Park, K. Kim, H.-S. Sim, and J. Ahn, Detailed
+=== RIGHT ===
+7
+on the trap laser frequency ν. Assuming that the potential
+experienced by the Rydberg atom is essentially the pondero-
+motive potential exerted by the tweezers on the nearly-free va-
+lence electron, we obtain α = (ν + ν )(ν − ν )/ν2 (cid:39) 0.17
+0 0
+(the trap laser at 852 nm corresponds to ν = 352 THz, and
+ν (cid:39) 382 THz is the average frequency of the D lines of Rb).
+0
+To evaluate (A1), we first focus on p (t). We show
+recap
+in Fig. 9 the effect of the anti-trapping potential on a Ryd-
+berg state |r(cid:105) compared to a free flying atom. The theoreti-
+cal curves are obtained with a Monte-Carlo simulation of the
+classical dynamics of a particle at temperature T = 20 µK
+either in a repulsive potential −αU (r) (solid line), either in
+free flight (dashed line). In a first experiment (squares), we
+excite an atom to |r(cid:105) with a π-pulse, switch on the trap for a
+variable time t and de-excite it back with a second π-pulse.
+The reduced contrast of the experimental data with respect
+to the simulation is due to the finite efficiency of Rydberg
+(de-)excitation. In a second experiment (circles), we simply
+measure the recapture probability of an atom in free flight by
+switching off the trap during a time t. Our models are in ex-
+cellent agreement with the experimental data. We observe that
+the release and recapture measurement [36] of a Rydberg atom
+|r(cid:105) is strongly affected by the slight anti-trapping and drops
+quickly to zero after ∼ 10 µs. This anti-trapping thus plays
+an important role in our detection scheme, where we need the
+Rydberg atom to leave the trapping region as fast as possible
+before it decays back to the ground state.
+Concerning p˙ (t), we can write it as Γ exp(−tΓ ), where
+g R R
+Γ is the rate at which a Rydberg state decays back to the
+R
+ground state [51]. At finite temperature black-body radiation
+does increase the depopulation rate of |r(cid:105), but by transferring
+population to neighboring long-lived Rydberg states, and thus
+it hardly affects the rate at which |g(cid:105) gets populated.
+For values of n > 50, the zero-temperature lifetimes
+1/Γ ∝ n3 of |r(cid:105) are in excess of 100 µs, while the vari-
+R
+ations of p (t) occur on just a few microseconds. One
+recap
+can thus approximate (A1) by ε(cid:48) = Γ t , where t =
+R recap recap
+(cid:82) ∞
+p (t) dt (cid:39) 10 µs is extracted from Fig. 9 and varies
+0 recap
+only logarithmically with the atomic temperature.
+Balance of Thermalization dynamics in Rydberg atom quantum
+simulators, arXiv:1712.02065 (2018).
+[6] M. Saffman, Quantum computing with atomic qubits and Ry-
+dberg interactions: progress and challenges, J. Phys. B 49,
+202001 (2016).
+[7] Y. Wang, X. Zhang, T. A. Corcovilos, A. Kumar, and D. S.
+Weiss, Coherent Addressing of Individual Neutral Atoms in a
+3D Optical Lattice, Phys. Rev. Lett. 115, 043003 (2015).
+[8] T. Xia, M. Lichtman, K. Maller, A. W. Carr, M. J. Piotrow-
+icz, L. Isenhower, and M. Saffman, Randomized Benchmarking
+of Single-Qubit Gates in a 2D Array of Neutral-Atom Qubits,
+Phys. Rev. Lett. 114, 100503 (2015).
+[9] Y. Wang, A. Kumar, T.-Y. Wu, and D. S. Weiss, Single-qubit
+gates based on targeted phase shifts in a 3D neutral atom array,
+Science 352, 1562 (2016).
+[10] D. Barredo, S. de Le´se´leuc, V. Lienhard, T. Lahaye, and
+A. Browaeys, An atom-by-atom assembler of defect-free arbi-

@@ -1,0 +1,72 @@
+20
+(a) (b)
+(c) (d)
+MZ
+MZ
+MZ
+g
+g
+g
+XL
+ZL
+1
+2
+3
+1
+2
+3
+FIG. 14. (Color online) Zˆ eigenstate (“difficult”) initialization
+of an X-cut logical qubit. The process steps are as follows:
+(a) Starting with a fully stabilized array, we (b) turn off a col￾umn of four measure-X qubits, switch the adjacent measure￾Z qubits from 4- to 3-terminal measurements, and perform
+Zˆ measurements of the data qubits numbered 1, 2 and 3, to
+maintain error tracking. (c) We reset (re-initialize) the data
+qubits 1, 2 and 3 to |gi, and (d) turn two of the measure-X
+qubits back on, switch the adjacent measure-Z qubits back
+to 4-terminal measurements, leaving us with a logical qubit
+initialized in |gLi due to step (c).
+“easy” measurement of ZˆL or a “difficult” measurement
+of XˆL for a Z-cut qubit.
+XI. ERRORS DURING STABILIZER
+MANIPULATIONS
+Our initialization and measurement procedures, es￾pecially the “difficult” ones, involve turning stabilizers
+on and off, switching stabilizers from four- to three￾terminal measurements and back, measuring individual
+data qubits, and re-setting (re-initializing) data qubits
+to eigenstates of Xˆ or Zˆ. These processes are not used
+just for initialization and measurement, but also form the
+heart of the topologically-implemented CNOT operation
+as well as the logical Hadamard. These manipulations
+would seem to allow errors to occur in some undetectable
+(a) (b)
+(c) (d)
+MZ
+MZ
+MZ
+g
+g
+g
+XL
+ZL
+FIG. 15. (Color online) Z-axis (“difficult”) measurement pro￾cess for an X-cut logical qubit. We start (a) with an X-cut
+qubit, for which we display the logical operators XˆL and ZˆL,
+and begin the measurement (b) by turning off the measure-X
+qubits between the two qubit cuts while also switching the
+neighboring measure-Z qubits from four- to three-terminal
+measurements. We measure the un-stabilized data qubits
+along Zˆ. The product of the measurement outcomes is the
+measurement of ZˆL. A pending ZˆL operator would have no
+effect, while a pending XˆL would be used to reverse the sign
+of this measurement outcome. We then (c) reset the qubits
+to their ground states |gi and (d) destroy the logical qubit by
+turning on all the stabilizers.
+fashion, as we are manipulating the very structure that
+stabilizes the quiescent states. However, as long as this
+kind of manipulation is done in the appropriate way, it
+turns out the quiescent state is still protected.
+Consider for example the Zˆ eigenstate “difficult” ini￾tialization of an X-cut qubit that appears in Fig. 14.
+Passing from panel a to panel b, we turn off a num￾ber of Xˆ stabilizers and convert some of the Zˆ stabiliz￾ers from four- to three-terminal measurements, isolating
+data qubits 1, 2 and 3 from the array. Passing from panel
+b to c, we perform data qubit ground state re-sets, and
+passing from panel c to d we turn the stabilizers back
+on. It would seem that errors could occur on the isolated
+data qubits 1, 2 or 3, or on the data qubits bordering the
+long cut in panels b and c.

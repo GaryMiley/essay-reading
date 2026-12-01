@@ -1,0 +1,101 @@
+53
+physical qubits are required to generate a sufficiently pu￾rified |ALi state, which takes about 500 surface code cy￾cles. The surface code footprint used to generate this
+one state is active in a volume comprising a square pyra￾mid in space-time, with a large base for the first stage of
+distillation, reduced by a factor of about three in the sub￾sequent stage. The total space-time volume of the two
+stages is 170 × 8 × 105 + 340 × 2.4 × 105 ∼ 2.2 × 108
+. The
+space-time volume available when using the full footprint
+for the full duration is 500 × 8 × 105 ∼ 4 × 108
+. The full
+footprint can thus be used to generate approximately two
+|ALi states in the same number of surface code cycles,
+forming what we call the “AA factory”.
+Each surface code cycle involves single physical qubit
+resets and gates, physical qubit CNOTs, and readout of
+the measure qubits; as discussed in Sect. XVII, we be￾lieve a 200 ns time for this cycle is not unreasonable,
+limited mostly by the measurement time tM, which we
+take as 100 ns, but also in part by microwave technology
+as well as by classical processing speeds. Hence an AA
+factory can produce two |ALi states every 500 × 200 ns
+≈ 100 µs, and can generate 2×109
+states in the 26.7 hour
+factoring time. The 280N3 ≈ 2.2 × 1012 required |ALi
+states translates to then needing about 1200 AA factories
+working in parallel, and thus 1200 × 8 × 105 ≈ 109 phys￾ical qubits. The remainder of Shor’s algorithm requires
+about 2N = 4000 logical qubits, which in a d2 = 34 dis￾tance surface code takes about 4000 × 14500 ≈ 5.6 × 107
+additional physical qubits, adding a fairly negligible 6%
+to the AA factory footprint, for a total of about a billion
+physical qubits.
+Improving the performance of the surface code can
+reduce these numbers somewhat. Eliminating the first
+stage of |ALi distillation (so we only did one round of
+distillation) would require a state injection error rate
+pI . (PA/35)1/3 ≈ 2 × 10−5
+, which is probably not re￾alizable. Improving the physical qubit error rate by a
+factor of ten, to p = 10−4
+, would reduce the distance
+d at the top level, allowing a d2 = 16 top-level surface
+code, with PL2 ≈ 3 × 10−19. The first stage of distilla￾tion with 240 logical qubits could be run using a d1 = 8
+code with PL1 ≈ 3 × 10−15, with an output error rate of
+≈ 4 × 10−11. The total footprint for a AA factory would
+then be 240 × 2.5 × 1.25 × (2d1)
+2 ≈ 2 × 105 physical
+qubits, and would produce |ALi states at twice the rate
+due to the reduction in the code distance, so only half
+the number of factories would be needed, for a total of
+about 120 million physical qubits. The 2N = 4000 com￾putational qubits in a d2 = 16 surface code would take
+4000×3200 ≈ 12 million qubits. The overall surface code
+could thus be implemented with about 130 million physi￾cal qubits, albeit with no change in the overall execution
+time.
+[1] N. D. Mermin, Quantum Computer Science: An Intro￾duction (Cambridge University Press, 2007).
+[2] M. A. Nielsen and I. L. Chuang, Quantum Computation
+and Quantum Information (Cambridge University Press,
+2000).
+[3] P. W. Shor, in Algorithmic Number Theory: First Inter￾national Symposium ANTS-I (1994) p. 289.
+[4] L. K. Grover, Phys. Rev. Lett. 79, 325 (1997).
+[5] L. K. Grover, in Proc. 28th Annual ACM Symposium on
+the Theory of Computing (STOC) (1996) pp. 212–219.
+[6] T. D. Ladd, F. Jelezko, R. Laflamme, Y. Nakamura,
+C. Monroe, and J. L. O’Brien, Nature 464, 45 (2010),
+arXiv:1009.2267.
+[7] I. Buluta, S. Ashhab, and F. Nori, Rep. Prog. Phys. 74,
+104401 (2011), arXiv:1002.1871.
+[8] S. B. Bravyi and A. Y. Kitaev, “Quantum codes on a
+lattice with boundary,” (1998), arXiv:quant-ph/9811052,
+http://arxiv.org/abs/quant-ph/9811052.
+[9] E. Dennis, A. Y. Kitaev, A. Landahl, and J. Preskill, J.
+Math. Phys. 43, 4452 (2002), http://arxiv.org/abs/
+quant-ph/0110143.
+[10] D. Gottesman, Stabilizer Codes and Quantum Error Cor￾rection, Ph.D. thesis, Caltech (May 1997), arXiv:quant￾ph/9705052.
+[11] A. Y. Kitaev, “Quantum communication, computing and
+measurement,” (Plenum Publishing Corporation, 1997)
+Chap. Quantum error correction with imperfect gates.
+[12] A. Y. Kitaev, Russian Math Surveys 52, 1191 (1997).
+[13] A. Y. Kitaev, “Fault-tolerant quantum computation by
+anyons,” (1997), arXiv:quant-ph/9707021.
+[14] A. Y. Kitaev, Annals of Physics 303, 2 (2003), http:
+//arxiv.org/abs/quant-ph/9707021.
+[15] M. H. Freedman and D. A. Meyer, Foundations of Com￾putational Mathematics 1, 325 (2001), http://arxiv.
+org/abs/quant-ph/9810055.
+[16] C. Wang, J. Harrington, and J. Preskill, Annals
+of Physics 303, 31 (2003), http://arxiv.org/abs/
+quant-ph/0207088.
+[17] R. Raussendorf, J. Harrington, and K. Goyal, Annals
+of Physics 321, 2242 (2006), http://arxiv.org/abs/
+quant-ph/0510135.
+[18] R. Raussendorf and J. Harrington, Phys. Rev. Lett.
+98, 190504 (2007), http://arxiv.org/abs/quant-ph/
+0610082.
+[19] R. Raussendorf, J. Harrington, and K. Goyal, New Jour￾nal of Physics 9, 199 (2007), http://arxiv.org/abs/
+quant-ph/0703143.
+[20] A. G. Fowler, A. M. Stephens, and P. Groszkowski,
+Phys. Rev. A 80, 052312 (2009), http://arxiv.org/
+abs/0803.0272.
+[21] A. G. Fowler, D. S. Wang, and L. C. L. Hollen￾berg, Quant. Info. Comput. 11, 8 (2011), arXiv:quant￾ph/1004.0255.
+[22] D. S. Wang, A. G. Fowler, and L. C. L. Hollenberg, Phys.
+Rev. A 83, 020302(R) (2011), arXiv:quant-ph/1009.3686.
+[23] A. G. Fowler, A. C. Whiteside, and L. C. L. Hollenberg,
+Phys. Rev. Lett. 108, 180501 (2012), arXiv:1110.5133.
+[24] G. Duclos-Cianci and D. Poulin, Physical Review Letters
+104, 050504 (Feb. 2010), arXiv:quant-ph/0911.0581.
+[25] G. Duclos-Cianci and D. Poulin, “A renormalization

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "source_pages": 9,
+  "body_blocks": 37,
+  "figures": 9,
+  "captions": 9,
+  "references": 57,
+  "math_formulas": 502,
+  "local_font_files": 20,
+  "browser_desktop_mobile": "passed",
+  "numeric_crosschecks": {
+    "k_eff_m-1": 15408990.09697447,
+    "v_rms_m_s": 0.0535728729511459,
+    "doppler_Hz": 131383.0212563368,
+    "optimal_scattering_MHz": 0.8277027027027027,
+    "red_coupling_at_2MHz_MHz": 84.57142857142857,
+    "alpha_as_printed": -0.17771823347107438
+  }
+}

@@ -1,0 +1,630 @@
+[
+  {
+    "key": "ABD+09",
+    "original": "P. Aliferis, F. Brito, D.P. DiVincenzo, J. Preskill, M. Steﬀen, and B.M. Terhal. Fault-Tolerant Computing With Biased-Noise Superconducting Qubits. New. J. Phys., 11:013061, 2009."
+  },
+  {
+    "key": "ABKMD12",
+    "original": "R.S. Andrist, H. Bombin, H.G. Katzgraber, and M.A. Martin-Delgato. Optimal error correction in topological subsystem codes. Phys. Rev. A. , 85:050302(R), 2012."
+  },
+  {
+    "key": "ABO97",
+    "original": "D. Aharonov and M. Ben-Or. Fault-tolerant Quantum Computation with constant error. Proceedings of 29th Annual ACM Symposium on Theory of Computing , page 46, 1997."
+  },
+  {
+    "key": "ABO08",
+    "original": "D. Aharonov and M. Ben-Or. Fault-tolerant Quantum Computation with constant error rate.SIAM J. Comput.,, 38:1207–1282, 2008."
+  },
+  {
+    "key": "AC07",
+    "original": "P. Aliferis and A.W. Cross. Subsystem fault tolerance with the Bacon-Shor code. Phys. Rev. Lett. , 98:220502, 2007."
+  },
+  {
+    "key": "AG04",
+    "original": "S. Aaronson and D. Gottesman. Improved Simulation of Stabilizer Circuits. Phys. Rev. A. , 70:052328, 2004."
+  },
+  {
+    "key": "AGP08",
+    "original": "P. Aliferis, D. Gottesman, and J. Preskill. Accuracy threshold for Quantum Computation. Quant. Inf. Proc. , 8:181–244, 2008."
+  },
+  {
+    "key": "AHHH10",
+    "original": "R. Alicki, M. Horodecki, P. Horodecki, and R. Horodecki. On thermal Stability of topological qubit in Kitaev’s 4D Model. Open Syst. Inf. Dyn. , 17:1, 2010."
+  },
+  {
+    "key": "AJW+01",
+    "original": "A. Aassime, G. Johansson, G. Wendin, R.J. Schoelkopf, and P. Delsing. Radio-Frequency Single- Electron Transistor as Readout Device for Qubits: Charge Sensitivity and Backaction. Phys. Rev. Lett. , 86:3376, 2001."
+  },
+  {
+    "key": "Ali07",
+    "original": "P. Aliferis. PhD Thesis (Caltech), 2007."
+  },
+  {
+    "key": "ALKH02",
+    "original": "D. Ahn, J. Lee, M.S. Kim, and S.W. Hwang. Self- Consistent non-Markovian theory of a quantum-state evolution for quantum-information-processing. Phys. Rev. A., 66:012302, 2002."
+  },
+  {
+    "key": "AP08",
+    "original": "P. Aliferis and J. Preskill. Fault-Tolerant quantum computation against biased noise. Phys. Rev. A. , 78:052331, 2008."
+  },
+  {
+    "key": "APN+05",
+    "original": "O. Astaﬁev, Yu. A. Pashkin, Y. Nakamura, T. Yamamoto, and J.S. Tsai. Quantum Noise in the Josephson Charge Qubit. Phys. Rev. Lett., 93:267007, 2005."
+  },
+  {
+    "key": "ATK+09",
+    "original": "T. Aoki, G. Takahashi, T. Kajiya, J. Yoshikawa, S.L. Braunstein, P. van Loock, and A. Furusawa. Quantum Error Correction Beyond Qubits. Nature Physics (London), 5:541, 2009."
+  },
+  {
+    "key": "Avi87",
+    "original": "A. Avizienis. The Evolution of Fault-Tolerant Computing. Springer -Verlag, New York, 1987."
+  },
+  {
+    "key": "Bac06",
+    "original": "D. Bacon. Operator Quantum Error-Correcting Subsystems for self-correcting quantum memories. Phys. Rev. A., 73:012340, 2006."
+  },
+  {
+    "key": "BAO+12",
+    "original": "H. Bombin, R.S. Andrist, M. Ohzeki, H.G. Katzgraber, and M.A. Martin-Delgato. Strong Resilience of Topological Codes to Depolarization. Phys. Rev. X. , 2:021004, 2012."
+  },
+  {
+    "key": "BBK03",
+    "original": "A. Bririd, S.C. Benjamin, and A. Kay. Quantum error correction in globally controlled arrays. quantph/0308113, 2003."
+  },
+  {
+    "key": "BHC04",
+    "original": "K. R. Brown, A.W. Harrow, and I.L. Chuang. Arbitrarily accurate composite pulse sequences. Phys. Rev. A., 70:052318, 2004."
+  },
+  {
+    "key": "BHPC03",
+    "original": "N. Boulant, T.F. Havel, M.A. Pravia, and D.G. Cory. Robust Method for Estimating the Lindblad operators of a dissipative quantum process from measurements of the density operator at multiple time points. Phys. Rev. A., 67:042322, 2003."
+  },
+  {
+    "key": "BK98",
+    "original": "S. Bravyi and A. Kitaev. Quantum codes on a lattice with boundary. quant-ph/9811052, 1998."
+  },
+  {
+    "key": "BK01",
+    "original": "S.B. Bravyi and A.Y. Kitaev. Quantum codes on a lattice with boundary. Quant. Computers and Computing, 2:43, 2001."
+  },
+  {
+    "key": "BKD04",
+    "original": "G. Burkard, R.H. Koch, and D.P. DiVincenzo. Multilevel quntum description of decoherence in superconducting qubits. Phys. Rev. B. , 69:064503, 2004."
+  },
+  {
+    "key": "BKSO05",
+    "original": "S. Balensiefer, L. Kregor-Stickles, and M. Oskin. An Evaluation Framework and Instruction Set Architecture for Ion-Trap based Quantum Micro-architectures. SIGARCH Comput. Archit. News , 33:186, 2005."
+  },
+  {
+    "key": "BLWZ05",
+    "original": "M.S. Byrd, D.A. Lidar, L.-A. Wu, and P. Zanardi. Universal leakage elimination. Phys. Rev. A. , 71:052301, 2005."
+  },
+  {
+    "key": "BM03",
+    "original": "S.D. Barrett and G.J. Milburn. Measuring the Decoherence rate in a semiconductor charge qubit. Phys. Rev. B., 68:155307, 2003."
+  },
+  {
+    "key": "BMD06",
+    "original": "H. Bombin and M.A. Martin-Delgato. Topological Quantum Distillation. Phys. Rev. Lett., 97:180501, 2006."
+  },
+  {
+    "key": "BMD07a",
+    "original": "H. Bombin and M.A. Martin-Delgato. Optimal Resources for Topological 2D Stabilizer Codes: Comparative Study. Phys. Rev. A. , 76:012305, 2007."
+  },
+  {
+    "key": "BMD07b",
+    "original": "H. Bombin and M.A. Martin-Delgato. Topological Computation without Braiding. Phys. Rev. Lett. , 98:160502, 2007."
+  },
+  {
+    "key": "BMD08",
+    "original": "H. Bombin and M.A. Martin-Delgato. Statistical Mechanical Models and Topological Color Codes. Phys. Rev. A., 77:042322, 2008."
+  },
+  {
+    "key": "Bom11",
+    "original": "H. Bombin. Cliﬀord Gates by Code Deformation. New. J. Phys. , 13:043005, 2011."
+  },
+  {
+    "key": "BR01",
+    "original": "H.-J. Briegel and R. Raussendorf. Persistent Entanglement in Arrays of Interacting Particles. Phys. Rev. Lett., 86:910, 2001."
+  },
+  {
+    "key": "Bra98",
+    "original": "S.L. Braunstein. Error Correction for continuous quantum variables. Phys. Rev. Lett., 80:4084, 1998."
+  },
+  {
+    "key": "BSW96",
+    "original": "C.H. Bennett, D.P. DiVincenzo J.A. Smolin, and W.K. Wooters. Mixed State Entanglement and Quantum Error Correction. Phys. Rev. A. , 54:3824, 1996."
+  },
+  {
+    "key": "BT09",
+    "original": "S. Bravyi and B.M. Terhal. A no-go theorem for a two-dimensional self-correcting quantum memory based on stabilizer codes. New. J. Phys. , 11:043029, 2009."
+  },
+  {
+    "key": "CG97",
+    "original": "R. Cleve and D. Gottesman. Eﬃcient Computations of Encodings for Quantum Error Correction. Phys. Rev. A., 56:76, 1997."
+  },
+  {
+    "key": "CGJH05",
+    "original": "V.I. Conrad, A.D. Greentree, D.N. Jamieson, and L.C.L. Hollenberg. Analysis and Geometric Optimization of Single Electron Transistors for Read-Out in Solid-State Quantum Computing. Journal of Computational and Theoretical Nanoscience, 2:214, 2005."
+  },
+  {
+    "key": "CR99",
+    "original": "W. Cook and A. Rohe. Computing minimum-weight perfect matchings. INFORMS Journal on Computing, , 11:138, 1999."
+  },
+  {
+    "key": "CRSS98",
+    "original": "A.R. Calderbank, E.M. Rains, P.W. Shor, and N.J.A. Sloane. Quantum Error Correction via Codes Over GF(4). IEEE Trans. Inform. Theory , 44:1369, 1998."
+  },
+  {
+    "key": "CS96",
+    "original": "A.R. Calderbank and P.W. Shor. Good Quantum Error-Correcting codes exist. Phys. Rev. A. , 54:1098, 1996."
+  },
+  {
+    "key": "CSG+05",
+    "original": "J.H. Cole, S.G. Schirmer, A.D. Greentree, C.J. Wellard, D.K.L. Oi, and L.C.L. Hollenberg. Identifying an experimental two-state Hamiltonian to arbitrary accuracy. Phys. Rev. A. , 71:062312, 2005."
+  },
+  {
+    "key": "DA07",
+    "original": "D.P. DiVincenzo and P. Aliferis. Eﬀective Fault- Tolerant Quantum Computation with slow measurement. Phys. Rev. Lett., 98:020501, 2007."
+  },
+  {
+    "key": "DFS+09",
+    "original": "S.J. Devitt, A.G. Fowler, A.M. Stephens, A.D. Greentree, L.C.L. Hollenberg, W.J. Munro, and K. Nemoto. Architectural design for a topological cluster state quantum computer. New. J. Phys. , 11:083032, 2009."
+  },
+  {
+    "key": "DG97",
+    "original": "L.-M. Duan and G.-C. Guo. Preserving Coherence in Quantum Computation by Pairing quantum Bits. Phys. Rev. Lett., 79:1953, 1997."
+  },
+  {
+    "key": "DG98a",
+    "original": "L.-M. Duan and G.-C. Guo. Prevention of dissipation with two particles. Phys. Rev. A. , 57:2399, 1998."
+  },
+  {
+    "key": "DG98b",
+    "original": "L.-M. Duan and G.-C. Guo. Reducing decoherence in quantum computer-memory with all quantum bits coupling to the same environment. Phys. Rev. A. , 57:737, 1998."
+  },
+  {
+    "key": "DKLP02",
+    "original": "E. Dennis, A. Kitaev, A. Landahl, and J. Preskill. Topological Quantum Memory. J. Math. Phys. , 43:4452, 2002."
+  },
+  {
+    "key": "DMN11",
+    "original": "S.J. Devitt, W.J. Munro, and K. Nemoto. High Performance Quantum Computing. Prog. Informatics, 8:1–7, 2011."
+  },
+  {
+    "key": "DN06",
+    "original": "C.M. Dawson and M.A. Nielsen. The Solovay-Kitaev Algorithm. Quant. Inf. Comp. , 6:81, 2006."
+  },
+  {
+    "key": "DS96",
+    "original": "D.P. DiVincenzo and P.W. Shor. Fault-Tolerant error correction with eﬃcient quantum codes. Phys. Rev. Lett., 77:3260, 1996."
+  },
+  {
+    "key": "DS00",
+    "original": "M.H. Devoret and R.J. Schoelkopf. Amplifying Quantum Signals with the Single-Electron Transistor. Nature (London), 406:1039, 2000."
+  },
+  {
+    "key": "DSO+07",
+    "original": "S.J. Devitt, S.G. Schirmer, D.K.L. Oi, J.H. Cole, and L.C.L. Hollenberg. Subspace Conﬁnement: How good is your Qubit? New. J. Phys. , 9:384, 2007."
+  },
+  {
+    "key": "DWM03",
+    "original": "S. Daﬀer, K. W´ odkiewicz, and J.K. McIver. Quantum Markov Channels for Qubits. Phys. Rev. A. , 67:062312, 2003."
+  },
+  {
+    "key": "EJ96",
+    "original": "A. Ekert and R. Jozsa. Quantum Computation and Shor’s Factoring Algorithm. Rev. Mod. Phys. , 68:733, 1996."
+  },
+  {
+    "key": "EK09",
+    "original": "B. Eastin and E. Knill. Restrictions on Transversal Encoded Quantum Gate Sets. Phys. Rev. Lett. , 102:110502, 2009."
+  },
+  {
+    "key": "FG09",
+    "original": "A.G. Fowler and K. Goyal. Topological cluster state quantum computing. Quant. Inf. Comp. , 9:721, 2009."
+  },
+  {
+    "key": "FLP04",
+    "original": "P. Facchi, D.A. Lidar, and S. Pascazio. Uniﬁcation of dynamical decoupling and the quantum Zeno eﬀect. Phys. Rev. A., 69:032314, 2004."
+  },
+  {
+    "key": "Fow05",
+    "original": "A.G. Fowler. PhD Thesis (Melbourne). quantph/0506126, 2005."
+  },
+  {
+    "key": "Fow12",
+    "original": "A.G. Fowler. Low Overhead surface code Logical H. Quant. Inf. Comp. , 12:970, 2012."
+  },
+  {
+    "key": "FSG09",
+    "original": "A.G. Fowler, A.M. Stephens, and P. Groszkowski. High threshold universal quantum computation on the surface code. Phys. Rev. A. , 80:052312, 2009."
+  },
+  {
+    "key": "FTY+07",
+    "original": "A.G. Fowler, W.F. Thompson, Z. Yan, A.M. Stephens, B.L.T Plourde, and F. K. Wilhelm. Longrange coupling and scalable architecture for superconducting ﬂux qubits. Phys. Rev. B. , 76:174507, 2007."
+  },
+  {
+    "key": "G´83",
+    "original": "P. G´ acs. Reliable computation with cellular automata. Proc. ACM Symp. Th. Comput. , 15:32, 1983."
+  },
+  {
+    "key": "Gar91",
+    "original": "C.W. Gardiner. Quantum Noise , volume 56 of Springer Series in Synergetics . Springer -Verlag, Berlin ; New York, 1991."
+  },
+  {
+    "key": "GBP97",
+    "original": "M. Grassl, Th. Beth, and T. Pellizzari. Codes for the quantum erasure channel. Phys. Rev. A., 56:33, 1997."
+  },
+  {
+    "key": "GC99",
+    "original": "D. Gottesman and I.L. Chuang. Demonstrating the viability of Universal Quantum Computation using teleportation and single qubit operations. Nature (London), 402:390, 1999."
+  },
+  {
+    "key": "GHSZ90",
+    "original": "D.M. Greenberger, M.A. Horne, A. Shimony, and A. Zeilinger. Bell’s theorem without inequalities. Am. J. Physics, 58:1131, 1990."
+  },
+  {
+    "key": "GHZ89",
+    "original": "D.M. Greenberger, M.A. Horne, and A. Zeilinger. Bell’s theorem, Quantum, and Conceptions of the Universe. Kluwer Academic, Dordrecht, 1989."
+  },
+  {
+    "key": "Got96",
+    "original": "D. Gottesman. A Class of Quantum Error-Correcting Codes Saturating the Quantum Hamming Bound. Phys. Rev. A., 54:1862, 1996."
+  },
+  {
+    "key": "Got97",
+    "original": "D. Gottesman. PhD Thesis (Caltech). quantph/9705052, 1997."
+  },
+  {
+    "key": "Got98",
+    "original": "D. Gottesman. A theory of Fault-Tolerant quantum computation. Phys. Rev. A. , 57:127, 1998."
+  },
+  {
+    "key": "Got00",
+    "original": "D. Gottesman. Fault-Tolerant Quantum Computation with Local Gates. J. Mod. Opt. , 47:333, 2000."
+  },
+  {
+    "key": "Got02",
+    "original": "D. Gottesman. An Introduction to Quantum Error Correction. Quantum Computation: A Grand Mathematical Challenge for the Twenty-First Century and the Millennium, S. J. Lomonaco, Jr. ed, pp. 221-235 (American Mathematical Society, Providence, Rhode Island), quantph/0004072, 2002."
+  },
+  {
+    "key": "Got09",
+    "original": "D. Gottesman. An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation. arXiv:0904.2557, 2009."
+  },
+  {
+    "key": "HMCS00",
+    "original": "J.J. Hope, G.M. Moy, M.J. Collett, and C.M. Savage. Steady-State quantum statistics of a non-Markovian atom laser. Phys. Rev. A. , 61:023603, 2000."
+  },
+  {
+    "key": "IFI+02",
+    "original": "L.B. Ioﬀe, M.V. Feigel’man, A. Ioselevich, D. Ivanov, M. Troyer, and G. Blatter. Topologically protected quantum bits from Josephson junction arrays. Nature (London), 415:503, 2002."
+  },
+  {
+    "key": "IHY85",
+    "original": "N. Imoto, H.A. Haus, and Y. Yamamoto. Quantum nondemolition measurement of the photon number via the optical Kerr eﬀect. Phys. Rev. A. , 32:2287, 1985."
+  },
+  {
+    "key": "JFS06",
+    "original": "S.P. Jordan, E. Farhi, and P.W. Shor. Error correcting codes for adiabatic quantum computation. Phys. Rev. A., 74:052322, 2006."
+  },
+  {
+    "key": "JMF+12",
+    "original": "N. Cody Jones, R. Van Meter, A.G. Fowler, P.L. McMahon, J. Kim, T.D. Ladd, and Y. Yamamoto. A Layered Architecture for Quantum Computing Using Quantum Dots. Phys. Rev. X. , 2:031007, 2012."
+  },
+  {
+    "key": "Jon09",
+    "original": "J. A. Jones. Composite pulses in NMR quantum computation. J. Ind. Inst. Sci. , 89:303, 2009."
+  },
+  {
+    "key": "Kan98",
+    "original": "B.E. Kane. A Silicon-Based nuclear spin Quantum Computer. Nature (London), 393:133, 1998."
+  },
+  {
+    "key": "KBAMD10",
+    "original": "H.G. Katzgraber, H. Bombin, R.S. Andrist, and M.A. Martin-Delgato. Topological color codes on Union Jack Lattices: A Stable Implementation of the whole Clifford Group. Phys. Rev. A. , 81:012319, 2010."
+  },
+  {
+    "key": "KBMD09",
+    "original": "H.G. Katzgraber, H. Bombin, and M.A. Martin- Delgato. Error Threshold for Color Codes and Random 3-Body Ising Models. Phys. Rev. Lett., 103:090501, 2009."
+  },
+  {
+    "key": "KC08",
+    "original": "A. Kay and R. Colbeck. Quantum Self-Correcting Stabilizer Codes. arxiv:0810.3557, 2008."
+  },
+  {
+    "key": "Kit97",
+    "original": "A.Y. Kitaev. Quantum Computations: algorithms and error correction. Russ. Math. Serv. , 52:1191, 1997."
+  },
+  {
+    "key": "KL97",
+    "original": "E. Knill and R. Laﬂamme. Theory of quantum errorcorrecting codes. Phys. Lett. A , 55:900, 1997."
+  },
+  {
+    "key": "KL00",
+    "original": "E. Knill and R. Laﬂamme. A Theory of Quantum Error-Correcting Codes. Phys. Rev. Lett., 84:2525, 2000."
+  },
+  {
+    "key": "KL05",
+    "original": "K. Khodjasteh and D.A. Lidar. Fault-Tolerant Quantum Dynamical Decoupling. Phys. Rev. Lett. , 95:180501, 2005."
+  },
+  {
+    "key": "KLA+02",
+    "original": "E. Knill, R. Laﬂamme, A. Ashikhmin, H. Barnum, L. Viola, and W.H. Zurek. Introduction To Quantum Error Correction. Los Alamos Science, 27:188, 2002."
+  },
+  {
+    "key": "KLM01",
+    "original": "E. Knill, R. Laﬂamme, and G.J. Milburn. A Scheme for Eﬃcient Quantum Computation with linear optics. Nature (London), 409:46, 2001."
+  },
+  {
+    "key": "KLP05",
+    "original": "D. Kribs, R. Laﬂamme, and D. Poulin. Uniﬁed and Generalized Approach to Quantum Error Correction. Phys. Rev. Lett., 94:180501, 2005."
+  },
+  {
+    "key": "KLPL06",
+    "original": "D. Kribs, R. Laﬂamme, D. Poulin, and M. Lesosky. Operator Quantum Error Correction. Quant. Inf. Comp. , 6:383, 2006."
+  },
+  {
+    "key": "KLV00",
+    "original": "E. Knill, R. Laﬂamme, and L. Viola. Theory of Quantum Error Correction for General Noise. Phys. Rev. Lett., 84:2525, 2000."
+  },
+  {
+    "key": "KLZ96",
+    "original": "E. Knill, R. Laﬂamme, and W.H. Zurek. Accuracy threshold for Quantum Computation. quant-ph/9610011, 1996."
+  },
+  {
+    "key": "KLZ98",
+    "original": "E. Knill, R. Laﬂamme, and W.H. Zurek. Resilient Quantum Computation. Science, 279:342, 1998."
+  },
+  {
+    "key": "Kni96",
+    "original": "E. Knill. Non-binary Unitary Error Bases and Quantum Codes. LANL report LAUR-96-2717, quantph/9608048, 1996."
+  },
+  {
+    "key": "Kni05",
+    "original": "E. Knill. Quantum computing with realistically noisy devices. Nature (London), 434:39, 2005."
+  },
+  {
+    "key": "Kol09",
+    "original": "V. Kolmogorov. Blossom V: A new implementation of a minimum cost perfect matching algorithm. Math. Prog. Comp., 1:43, 2009."
+  },
+  {
+    "key": "LCW98",
+    "original": "D.A. Lidar, I.L. Chuang, and K.B. Whaley. Decoherence-Free Subspaces for Quantum Computation. Phys. Rev. Lett., 81:2594, 1998."
+  },
+  {
+    "key": "Lev86",
+    "original": "M.H. Levitt. Composite Pulses. Prog. NMR Spectroscopy, 18:61, 1986."
+  },
+  {
+    "key": "LF79",
+    "original": "M.H. Levitt and R. Freeman. NMR Population Inversion Using a Composite Pulse. J. Magn. Reson. , 33(473), 1979."
+  },
+  {
+    "key": "LMPZ96",
+    "original": "R. Laﬂamme, C. Miquel, J.P. Paz, and W.H. Zurek. Perfect Quantum Error Correcting Code. Phys. Rev. Lett., 77:198, 1996."
+  },
+  {
+    "key": "LS98",
+    "original": "S. Lloyd and J. E. Slotine. Analog Quantum Error Correction. Phys. Rev. Lett., 80:4088, 1998."
+  },
+  {
+    "key": "LW03",
+    "original": "D.A. Lidar and K.B. Whaley. Decoherence-Free Subspaces and Subsystems. Irreverible Quantum Dynamics, F. Benatti and R. Floreanini, eds, pp.83-120 (Springer Lecture notes in Physics vol 622, Berlin), quantph/0301032, 2003."
+  },
+  {
+    "key": "MCM+05",
+    "original": "J.M. Martinis, K.B. Cooper, R. McDermott, M. Steﬀen, M. Ansmann, K.D. Osborn, K. Cicak, S. Oh, D.P. Pappas, R.W. Simmonds, and C.C. Yu. Decoherence in Josephson Qubits for Dielectric Loss. Phys. Rev. Lett., 95:210503, 2005."
+  },
+  {
+    "key": "MCT+04",
+    "original": "T. Metodiev, A. Cross, D. Thaker, K. Brown, D. Copsey, F.T. Chong, and I.L. Chuang. Preliminary Results on Simulating a Scalable Fault-Tolerant Ion Trap system for quantum computation. In 3rd Workshop on Non-Silicon Computing (NSC-3), online:www.csif.cs.ucdavis.edu/ metodiev/papers/NSC3- setso.pdf, 2004."
+  },
+  {
+    "key": "MLFY10",
+    "original": "R. Van Meter, T.D. Ladd, A.G. Fowler, and Y. Yamamoto. Distributed Quantum Computation Architecture Using Semiconductor Nanophotonics. Int. J. Quant. Inf., 8:295, 2010."
+  },
+  {
+    "key": "MNBS05",
+    "original": "W.J. Munro, K. Nemoto, R.G. Beausoleil, and T.P. Spiller. High-eﬀciency quantum-nondemolition single-photon-number-resolving detector. Phys. Rev. A. , 71:033819, 2005."
+  },
+  {
+    "key": "MW84",
+    "original": "G.J. Milburn and D.F. Walls. State reduction in quantum-counting quantum nondemolition measurements. Phys. Rev. A. , 30:56, 1984."
+  },
+  {
+    "key": "NC00",
+    "original": "M.A. Nielsen and I.L. Chuang. Quantum Computation and Information. Cambridge University Press, second edition, 2000."
+  },
+  {
+    "key": "Neu55",
+    "original": "J. Von Neumann. Probabilistic logics and the synthesis of reliable organisms from unreliable components. Automata Studies, 43, 1955."
+  },
+  {
+    "key": "NSS+08",
+    "original": "C. Nayak, S.H. Simon, A. Stern, M. Freedman, and S. Das Sarma. Non-Abelian anyons and topological quantum computation. Rev. Mod. Phys., 80:1083, 2008."
+  },
+  {
+    "key": "PCZ97",
+    "original": "J.F. Poyatos, J.I. Cirac, and P. Zoller. Complete Characterization of a quantum process; the two-bit quantum gate. Phys. Rev. Lett., 78:390, 1997."
+  },
+  {
+    "key": "POW+04",
+    "original": "G.J. Pryde, J.L. O’Brien, A.G. White, S.D. Bartlett, and T.C. Ralph. Measuring a photonic qubit without destroying it. Phys. Rev. Lett., 92:190402, 2004."
+  },
+  {
+    "key": "PR12",
+    "original": "A. Paetznick and B.W. Reichardt. Fault-tolerant ancilla preparation and noise threshold lower bound for the 23-qubit Golay code. Quant. Inf. Comp. , 12:1034, 2012."
+  },
+  {
+    "key": "Pre98",
+    "original": "J. Preskill. Introduction To Quantum Computation. Introduction to Quantum Computation, H.-K. Lo, S. Popescu, T. Spiller eds, pp. 213-270, (World Scientiﬁc, Singapore), quant-ph/9712048, 1998."
+  },
+  {
+    "key": "PSE96",
+    "original": "G. Massimo Palma, K-A. Suominen, and A.K. Ekert. Quantum Computers and Dissipation. Proc. Royal Society of London A. , 452:567–584, 1996."
+  },
+  {
+    "key": "PVK97",
+    "original": "M.B. Plenio, V. Vedral, and P.L. Knight. Quantum Error Correction in the Presence of Spontaneous Emission. Phys. Rev. A. , 55:67, 1997."
+  },
+  {
+    "key": "RB01",
+    "original": "R. Raussendorf and H.-J. Briegel. A One way Quantum Computer. Phys. Rev. Lett., 86:5188, 2001."
+  },
+  {
+    "key": "RH07",
+    "original": "R. Raussendorf and J. Harrington. Fault-tolerant quantum computation with high threshold in two dimensions. Phys. Rev. Lett., 98:190504, 2007."
+  },
+  {
+    "key": "RHG05",
+    "original": "T.C. Ralph, A.J.F. Hayes, and A. Gilchrist. Loss Tolerant Optical Qubits. Phys. Rev. Lett. , 95:100501, 2005."
+  },
+  {
+    "key": "RHG07",
+    "original": "R. Raussendorf, J. Harrington, and K. Goyal. Topological fault-tolerance in cluster state quantum computation. New J. Phys. , 9:199, 2007."
+  },
+  {
+    "key": "SBD09",
+    "original": "T.M. Stace, S.D. Barrett, and A.C. Doherty. Thresholds for topological codes in the presence of loss. Phys. Rev. Lett., 102:200501, 2009."
+  },
+  {
+    "key": "SBF+06",
+    "original": "T. Szkopek, P.O. Boykin, H. Fan, V.P. Roychowdhury, E. Yablonovitch, G. Simms, M. Gyure, and B. Fong. Threshold Error Penalty for Fault-Tolerant Computation with Nearest Neighbour Communication. IEEE Trans. Nano., 5:42, 2006."
+  },
+  {
+    "key": "SDT07",
+    "original": "K.M. Svore, D.P. DiVincenzo, and B.M. Terhal. Noise Threshold for a Fault-Tolerant Two-Dimensional Lattice Architecture. Quant. Inf. Comp. , 7:297, 2007."
+  },
+  {
+    "key": "SEDH08",
+    "original": "A. Stephens, Z. W. E. Evans, S. J. Devitt, and L.C.L. Hollenberg. Subsystem Code Conversion. Phys. Rev. A., 77:062335, 2008."
+  },
+  {
+    "key": "SFH08",
+    "original": "A. Stephens, A.G. Fowler, and L.C.L. Hollenberg. Universal Fault-Tolerant Computation on bilinear nearest neighbor arrays. Quant. Inf. Comp. , 8:330, 2008."
+  },
+  {
+    "key": "Sho95",
+    "original": "P.W. Shor. Scheme for reducing decoherence in quantum computer memory. Phys. Rev. A. , 52:R2493, 1995."
+  },
+  {
+    "key": "Sho96",
+    "original": "P.W. Shor. Fault-Tolerant quantum computation. Proc. 37th IEEE Symp. on Foundations of Computer Science., pages 56–65, 1996."
+  },
+  {
+    "key": "Sho97",
+    "original": "P.W. Shor. Polynomial-Time algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer. SIAM Journal of Sci. Statist. Comput. , 26:1484, 1997."
+  },
+  {
+    "key": "SI05",
+    "original": "A.M. Steane and B. Ibinson. Fault-Tolerant Logical Gate Networks for Calderbank-Shor-Steane codes. Phys. Rev. A., 72:052335, 2005."
+  },
+  {
+    "key": "SJ09",
+    "original": "R. Stock and D.F.V. James. A Scalable, high-speed measurement based quantum computer using trapped ions. Phys. Rev. Lett., 102:170501, 2009."
+  },
+  {
+    "key": "ST00",
+    "original": "J. Steinbach and J. Twamley. Motional Quantum Error Correction. J. Mod. Opt. , 47:453, 2000."
+  },
+  {
+    "key": "Ste96a",
+    "original": "A.M. Steane. Error Correcting Codes in Quantum Theory. Phys. Rev. Lett., 77:793, 1996."
+  },
+  {
+    "key": "Ste96b",
+    "original": "A.M. Steane. Multiple particle interference and quantum error correction. Proc. Royal Society of London A., 452:2551, 1996."
+  },
+  {
+    "key": "Ste96c",
+    "original": "A.M. Steane. Simple quantum error-correcting codes. Phys. Rev. A. , 54:4741, 1996."
+  },
+  {
+    "key": "Ste97a",
+    "original": "A.M. Steane. Active Stabilization, Quantum Computation and Quantum State Synthesis. Phys. Rev. Lett., 78:2252, 1997."
+  },
+  {
+    "key": "Ste97b",
+    "original": "A.M. Steane. The Ion Trap Quantum Information Processor. Appl. Phys. B , 64:623, 1997."
+  },
+  {
+    "key": "Ste01",
+    "original": "A.M. Steane. Quantum Computing and Error Correction. Decoherence and its implications in quantum computation and information transfer, Gonis and Turchi, eds, pp.284-298 (IOS Press, Amsterdam, 2001), quantph/0304016, 2001."
+  },
+  {
+    "key": "Ste02",
+    "original": "A.M. Steane. Fast Fault-Tolerant ﬁltering of quantum codewords. quant-ph/0202036, 2002."
+  },
+  {
+    "key": "Tof81",
+    "original": "T. Toﬀoli. Bicontinuous extension of reversible combinatorial functions. Math. Syst. Theory , 14:13–23, 1981."
+  },
+  {
+    "key": "Uhr07",
+    "original": "G.S. Uhrig. Keeping a Quantum Bit Alive by Optimized -Pulse Sequences. Phys. Rev. Lett. , 98:100504, 2007."
+  },
+  {
+    "key": "Unr95",
+    "original": "W.G. Unruh. Maintaining Coherence in Quantum Computers. Phys. Rev. A. , 51:992, 1995."
+  },
+  {
+    "key": "VK03",
+    "original": "L. Viola and E. Knill. Robust Dynamical Decoupling of Quantum Systems with Bounded Controls. Phys. Rev. Lett., 90:037901, 2003."
+  },
+  {
+    "key": "VK05",
+    "original": "L. Viola and E. Knill. Random Decoupling Schemes for Quantum Dynamical Control and Error Suppression. Phys. Rev. Lett., 94:060502, 2005."
+  },
+  {
+    "key": "VKL99",
+    "original": "L. Viola, E. Knill, and S. Lloyd. Dynamical Decoupling of Open Quantum Systems. Phys. Rev. Lett. , 82:2417, 1999."
+  },
+  {
+    "key": "VL98",
+    "original": "L. Viola and S. Lloyd. Dynamical suppression of decoherence in two-state quantum systems. Phys. Rev. A. , 58:2733, 1998."
+  },
+  {
+    "key": "vL08",
+    "original": "P. van Loock. A Note on Quantum Error Correction with Continuous Variables. arxiv:0811.3616, 2008."
+  },
+  {
+    "key": "VT99",
+    "original": "D. Vitali and P. Tombesi. Using parity kicks for decoherence control. Phys. Rev. A. , 59:4178, 1999."
+  },
+  {
+    "key": "VWW05",
+    "original": "J. Vala, K.B. Whaley, and D.S. Weiss. Quantum error correction of a qubit loss in an addressable atomic system. Phys. Rev. A. , 72:052318, 2005."
+  },
+  {
+    "key": "WBL02",
+    "original": "L.-A. Wu, M.S. Byrd, and D.A. Lidar. Eﬃcient Universal Leakage Elimination for Physical and Encoded Qubits. Phys. Rev. Lett., 89:127901, 2002."
+  },
+  {
+    "key": "WFSH10",
+    "original": "D.S. Wang, A.G. Fowler, A.M. Stephens, and L.C.L. Hollenberg. Threshold Error rates for the toric and surface codes. Quant. Inf. Comp. , 10:456, 2010."
+  },
+  {
+    "key": "WZ82",
+    "original": "W.K. Wooters and W.H. Zurek. A Single Quantum Cannot be Cloned. Nature (London), 299:802, 1982."
+  },
+  {
+    "key": "YJG+12",
+    "original": "N.Y. Yao, L. Jiang, A.V. Gorshkov, P.C. Maurer, G. Giedke, J.I. Cirac, and M.D. Lukin. Scalable Architecture for a Room Temperature Solid-State Quantum Information Processor. Nature Communications, 3:800, 2012."
+  },
+  {
+    "key": "YNM06",
+    "original": "F. Yamaguchi, K. Nemoto, and W.J. Munro. Quantum error correction via robust probe modes. Phys. Rev. A., 73:060302(R), 2006."
+  },
+  {
+    "key": "Zan99",
+    "original": "P. Zanardi. Symmetrizing evolutions. Phys. Lett. A , 258:77, 1999."
+  },
+  {
+    "key": "ZR97a",
+    "original": "P. Zanardi and M. Rasetti. Error Avoiding Quantum Codes. Mod. Phys. Lett. B. , 11:1085, 1997."
+  },
+  {
+    "key": "ZR97b",
+    "original": "P. Zanardi and M. Rasetti. Noisless Quantum Codes. Phys. Rev. Lett., 79:3306, 1997."
+  }
+]

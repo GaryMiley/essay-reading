@@ -1,0 +1,158 @@
+29
+ZL2
+ˆ
+ZL1
+ˆ
+L1 I
+ˆ
+ZL2
+ˆ
+(a) (b)
+(c) (d)
+Zs7
+Zs1 Zs2 Zs3
+Zs4
+Zs5
+Zs6
+‘
+ˆ ˆ ˆ
+ˆ
+ˆ
+ˆ ˆ
+Z-cut
+X-cut
+FIG. 23. (Color online) Braid transformation of IˆL1 ⊗ ZˆL2.
+(a) Prior to the move, displaying IˆL1 on qubit 1 and ZˆL2 on
+qubit 2. Data qubits are shown as open circles where relevant.
+(b) The ZˆL2 operator is extended by multiplying it by a set
+of stabilizers (dotted boxes), resulting in the heavy red (gray)
+line that is equivalent to the original ZˆL2, with the exception
+of possible sign changes. (c) Qubit 1’s hole is moved through
+the path opened up by extending ZˆL2. (d) ZˆL2 is moved back
+to its original form, leaving behind a loop of Zˆ physical qubit
+operators that comprise a ZˆL1 operator on qubit 1.
+tually identify the braid as a CNOT between two logical
+qubits.
+C. The CNOT gate
+The two-qubit CNOT gate is a fundamental gate for
+quantum computation. One of the two qubits in the
+CNOT serves as the control, and the other as the tar￾get. In the standard two-qubit basis |ggi, |gei, |egi, |eei,
+the CNOT is represented by the 4 × 4 real matrix
+Cˆ =
+
+
+1 0 0 0
+0 1 0 0
+0 0 0 1
+0 0 1 0
+
+ . (30)
+If the control qubit is in |gi, the target qubit state is
+unchanged, while if the control qubit is in |ei, the target
+qubit undergoes an Xˆ bit-flip, exchanging |gi and |ei.
+Note that Cˆ is Hermitian, Cˆ† = Cˆ, and unitary, CˆCˆ† =
+Cˆ†Cˆ = CˆCˆ = ˆI.
+One way to test an experimental CNOT gate is to
+perform the CNOT on each of the four two-qubit basis
+states, and then do projective measurements of the result
+onto each of the four basis states. These sixteen experi￾ments can be compared to the matrix in Eq. (30) to verify
+that the CNOT has been implemented correctly. This is
+essentially a Schr¨odinger picture test of the CNOT.
+An equivalent method is to use the Heisenberg picture,
+by examining the transformation of the various two-qubit
+operators due to the action of the CNOT. This would
+seem to involve showing that the CNOT performs the
+correct transformation for all sixteen outer products of
+pairs of the four single qubit operators, ˆI, Xˆ, Yˆ and
+Zˆ. It turns out you only need to show that the CNOT
+transforms four of these outer products correctly:
+Cˆ†
+
+ˆI ⊗ Xˆ
+
+Cˆ = ˆI ⊗ X, ˆ (31)
+Cˆ†
+
+Xˆ ⊗ ˆI
+
+Cˆ = Xˆ ⊗ X, ˆ (32)
+Cˆ†
+
+ˆI ⊗ Zˆ
+
+Cˆ = Zˆ ⊗ Z, ˆ and (33)
+Cˆ†
+
+Zˆ ⊗ ˆI
+
+Cˆ = Zˆ ⊗ ˆI. (34)
+The other twelve relations are either trivial (ˆI ⊗ ˆI trans￾forms to itself), or can be written in terms of these four
+transformations. Hence Cˆ†
+(Xˆ ⊗Xˆ)Cˆ = Xˆ ⊗ ˆI is the same
+as Eq. (32), as can be seen by multiplying both sides of
+Eq. (32) by Cˆ† on the left and by Cˆ on the right, and
+using the fact that Cˆ is unitary. Combinations such as
+Xˆ ⊗ Zˆ transform according to
+Cˆ†
+
+Xˆ ⊗ Zˆ
+
+Cˆ = Cˆ†
+
+Xˆ ⊗ ˆI
+ ˆI ⊗ Zˆ
+
+Cˆ
+= Cˆ†
+
+Xˆ ⊗ ˆI
+
+CˆCˆ†
+
+ˆI ⊗ Zˆ
+
+Cˆ
+=
+
+Xˆ ⊗ Xˆ
+ Zˆ ⊗ Zˆ
+
+= XˆZˆ ⊗ XˆZˆ
+= Yˆ ⊗ Y . ˆ
+(35)
+Other combinations involving Yˆ can be worked out using
+the identity Yˆ = ZˆXˆ; hence
+Cˆ†
+
+Yˆ ⊗ ˆI
+
+Cˆ = Cˆ†
+
+ZˆXˆ ⊗ ˆI
+
+Cˆ
+= Cˆ†
+
+Zˆ ⊗ ˆI
+ Xˆ ⊗ ˆI
+
+Cˆ
+= Cˆ†
+
+Zˆ ⊗ ˆI
+
+CˆCˆ†
+
+Xˆ ⊗ ˆI
+
+Cˆ
+=
+
+Zˆ ⊗ ˆI
+ Xˆ ⊗ Xˆ
+
+= ZˆXˆ ⊗ ˆIXˆ
+= Yˆ ⊗ X. ˆ
+(36)
+We can therefore validate a CNOT implementation
+by verifying that it satisfies the four relations given by

@@ -1,0 +1,327 @@
+
+[S0697 p.43 body]
+input state |gei−|egi. Hence, as promised, the stabilizer circuit returns the same measurement outcomes and the same data qubit state.
+
+[S0698 p.43 body]
+An alternative, and much more compact, way to see this result is to realize that we can perform the same calculation using stabilizers to identify the qubit states rather than using state notation itself (this assumes you have read the discussion of the Heisenberg representation of the CNOT transformation in Sect. XIV C.) We
+
+[S0699 p.43 body]
+write the stabilizers in the form QˆX ⊗ Qˆ a ⊗ Qˆ b ⊗ QˆZ = QˆXQˆ aQˆ bQˆZ with subscripts corresponding to the qubit labeling in Fig. 34, and Qˆ j represents either Xˆ j or Zˆ j on the jth qubit. The initial state of the system, after initialization of the X and Z qubits, is given by the two stabilizers XˆX ˆIa ˆIb ˆIZ and ˆIX ˆIa ˆIbZˆZ; this means that the system is in an eigenstate of these two operator products, and we actually know what the eigenvalue is for each stabilizer (+1 for each, as the X qubit is initialized in |+i and the Z qubit is initialized in |gi). Now, the first CNOT, between X and a, transforms the first stabilizer to XˆXXˆ a ˆIb ˆIZ, using the Heisenberg transformation rule for the CNOT (XˆX ⊗ ˆIa → XˆX ⊗ Xˆ a). It does nothing to the second stabilizer, as ˆIX ⊗ ˆIa is trivially unchanged. The second CNOT, between X and b, takes the first stabilizer to XˆXXˆ aXˆ b ˆIZ, using the same rule, and again does nothing to the second stabilizer. The third CNOT, between a and Z, takes the first stabilizer to XˆXXˆ aXˆ bXˆZ and the second stabilizer to ˆIXZˆ a ˆIbZˆZ, using the CNOT transformation ˆIa ⊗ZˆZ → Zˆ a ⊗ZˆZ. Finally, the fourth CNOT between b and Z, takes the first stabilizer to XˆXXˆ aXˆ b ˆIZ, using Xˆ b ⊗XˆZ → Xˆ b ⊗ ˆIZ, and the second stabilizer to ˆIXZˆ aZˆ bZˆZ. Note that the stabilizers commute as they each have operators on the two qubits a and b. Now, the Xˆ measurement of the X qubit at the end gives us the product Xˆ aXˆ b, and does not interfere with the second stabilizer, as XˆX commutes with that stabilizer. The Zˆ measurement of Z likewise commutes with the first stabilizer, and gives us the product Zˆ aZˆ b. These two measurements thus completely identify the states of these two qubits.
+
+[S0700 p.43 body]
+We note that the sequence of CNOT operations in Fig. 34 is critical for properly producing the measurement stabilizers Xˆ aXˆ b and Zˆ aZˆ b. If instead of using the sequence as given in Fig. 1b and c (top, left, right, bottom) the clockwise sequence is used (top, right, bottom, left), then you can work out the sequence of stabilizer transformations as was done in the preceding paragraph. The result is the pair of stabilizers XˆXXˆ
+
+[S0701 p.43 body]
+aXˆ bXˆZ and ZˆXZˆ aZˆ bZˆZ. These two stabilizers no longer commute with the single qubit measurements of XˆX and ZˆZ, so the final measurements will just give random results. Likewise, the sequence of CNOTs given in Fig. 1b and c produces the correct stabilizers for data-qubit pairs on both the up and down diagonals.
+
+[S0702 p.43 heading]
+Appendix C: X-cut qubit initialization in a Zˆ eigenstate
+
+[S0703 p.43 body]
+In this appendix we give the detailed steps for the “difficult” initialization of an X-cut qubit in the |gLi state,
+
+[S0704 p.43 body]
+as illustrated in Fig. 14. 1. We start with a nominally infinite lattice with no qubit cuts (Fig. 14a). 2. A column of four measure-X qubits is turned off, opening a rectangular cut, and the six measure-Z qubits adjacent to the cut are switched to threeterminal stabilizer measurements. In order to maintain error tracking, we perform a Zˆ measurement on the three data qubits 1, 2 and 3 inside the cut (Fig. 14b); this could be done by direct measurement of the data qubits, if the hardware implementation allows this, or by measuring with the idle measure-X qubits in the cut. The combination of the three-terminal measure-Z stabilizers and these three single-qubit Zˆ measurements maintains error detection, as each three-terminal measure-Z result can be multiplied with the corresponding single data qubit Zˆ measurement to compare to the prior four-terminal Zˆ stabilizer measurements. 3. The data qubits inside the cut are reset to |gi (Fig. 14c). This operation will result in the logical qubit being initialized to |gLi.
+
+[S0705 p.43 body]
+4. The two measure-X qubits in the middle of the cut are turned back on, and all the measure-Z qubits are switched back to four-terminal measurements. The measure-Z outcomes can be compared with the previous cycle three-terminal measure-Z outcomes to maintain error detection, accounting of course for the fact that the internal data qubits were set to |gi. As the internal data qubits were in |gi prior to the measure-X qubits being turned on, the two measure-X qubits will return random outcomes; however, the projective measurement of the measure-X qubits keeps the data qubits in an eigenstate of ZˆL = Zˆ 1Zˆ 2Zˆ 3, as ZˆL commutes with all the stabilizers in the array. The ground-state initialization of the three data qubits thus ensures that the X-cut qubit is left in the |gLi eigenstate of ZˆL. The third step can be omitted if the measurements in step 2 are nondestructive and leave the data qubits in the measured eigenstates. In this case, the eigenvalue and corresponding eigenstate of ZˆL will equal the product of the Zˆ measurements for these qubits; if a different initial state is desired, an XˆL bit-flip can be performed in software.
+
+[S0706 p.44 heading]
+Appendix D: Measuring an X-cut qubit in the ZˆL basis
+
+[S0707 p.44 body]
+Here we give the procedure for the “difficult” measurement of an X-cut qubit in the ZˆL basis, using Fig. 15 in the main text. 1. We start with the logical X-cut qubit in some state (Fig. 15a). 2. We turn off the two measure-X qubits between the two cuts, and also switch the neighboring measure-Z qubits from four-terminal to three-terminal measurements. We measure the three data qubits inside the rectangular cut in the Zˆ basis (Fig. 15b);
+
+[S0708 p.44 body]
+the product of these measurements is the value of ZˆL. By combining the three-terminal measure-Z outcomes with the single data qubit Zˆ measurements, we can maintain the surface code error tracking. 3. We reset the three data qubits to their ground states |gi. This step is not strictly necessary if the Zˆ measurement in the prior step has a high fidelity for projecting to the Zˆ eigenstates. 4. We “destroy” the logical qubit by resuming full four-terminal Zˆ stabilization and turning all the measure-X qubits back on, leaving us with the original 2D array (Fig. 15d). Because the data qubits were set to |gi, the measure-X qubits will report random outcomes on this step. Note that the measurement MZ of the individual qubits in step 2 projects the data qubits onto a product eigenstate of Zˆ a, Zˆ b and Zˆ c of the three individual qubits, which was not the state prior to this measurement; however, as ZˆL commutes with the individual Zˆ j data qubit operators, this projection commutes with ZˆL, so the product of the individual measurement outcomes ZaZbZc is equal to the eigenvalue ZL of ZˆL.
+
+[S0709 p.44 heading]
+Appendix E: Making a larger qubit
+
+[S0710 p.44 body]
+Here we describe how to make a distance d = 8 logical qubit, twice the distance of the logical qubits we have been discussing, in which only one stabilizer was turned off per qubit hole. Figure 16, which accompanies this description, can be found in the main text.
+
+[S0711 p.44 body]
+We first define the the logical operator ZˆL as the chain ZˆL = Zˆ 1Zˆ 2Zˆ 3Zˆ 4Zˆ 5Zˆ 6Zˆ 7Zˆ 8. (E1) This is shown outlined in red (gray) in Fig. 16; the analogous XˆL chain, that links the two larger-distance qubits, is not shown. 1. In one surface code cycle, we stop measuring the four Zˆ stabilizers Zˆ s1, Zˆ s2, Zˆ s3 and Zˆ s4 inside the
+
+[S0712 p.44 body]
+ZˆL loop. Note we are using a shorthand notation for the stabilizers, where Zˆ s1 represents the fourelement stabilizer Zˆ s1 = Zˆ 1aZˆ 1bZˆ 1cZˆ 1d; Zˆ 1a is the first Zˆ physical qubit operator in the Zˆ stabilizer loop, etc. The ZˆL operator is the product of these four Zˆ stabilizers, ZˆL = Zˆ s1Zˆ s2Zˆ s3Zˆ s4, so the initial qubit logical state will be either |gLi or |eLi, as determined by the product of the stable outcomes Zs1Zs2Zs3Zs4 = ±1. 2. In the same surface code cycle, we turn off the one Xˆ stabilizer Xˆ s1 inside the ZˆL loop, and we also turn the Xˆ stabilizers bordering the qubit hole from four-terminal to three-terminal measurements. We perform Xˆ measurements of the four internal data qubits, projecting them onto a product of Xˆ eigenstates. This can be done either by direct measurements of these data qubits, if the hardware allows
+
+[S0713 p.44 body]
+this, or by using the now-idle measure-Z qubits to perform the measurement. This measurement allows us to continue to track errors, by combining these measurements with the three-terminal Xˆ stabilizer measurements bordering the hole.
+
+[S0714 p.44 heading]
+Appendix F: One-cell qubit move
+
+[S0715 p.44 body]
+This appendix describes the details in moving a Z-cut logical qubit by one cell in the surface code array. The figure that relates to this process, Fig. 17, is in the main text. The move involves the following four steps: 1. We extend the logical operator ZˆL by multiplying it by the set of single-qubit Zˆ operators Zˆ 6Zˆ 7Zˆ 8Zˆ 9 that comprise the Zˆ stabilizer just below the lower Z-cut hole, as shown in Fig. 17a: Zˆe L ≡ (Zˆ 6Zˆ 7Zˆ 8Zˆ 9)ZˆL = Zˆ 3Zˆ 4Zˆ 5Zˆ 7Zˆ 8Zˆ 9.
+
+[S0716 p.44 body]
+(F1)
+
+[S0717 p.44 body]
+Zˆe L now encircles two cells, as illustrated in Fig. 17b. The result of operating with Zˆe L on a quiescent state |ψi is the same as ZˆL, other than a possible sign change from the stabilizer outcome Z6789 = ±1. 2. We turn off the Zˆ stabilizer Zˆ 6Zˆ 7Zˆ 8Zˆ 9. We also switch the two Xˆ stabilizers that neighbor data qubit 6 from four-terminal to three-terminal measurements, so that they no longer measure data qubit 6. This data qubit is now not stabilized by any measurements; we therefore perform an Xˆ measurement of data qubit 6, projecting it to |+i or |−i with the eigenvalue outcome X6 = ±1. This measurement is either performed directly on the data qubit, if allowed by the physical implementation, or by the idle measure-Z qubit just below data
+
+[S0718 p.44 body]
+qubit 6 (see Fig. 17a). The product of this measurement outcome with the adjacent three-terminal Xˆ
+
+[S0719 p.45 body]
+stabilizer measurements is compared with the prior four-terminal Xˆ stabilizer measurements to maintain error detection.
+
+[S0720 p.45 body]
+We extend XˆL to Xˆ′ L by multiplying it by Xˆ 6: Xˆ′ L = Xˆ 6XˆL = Xˆ 1Xˆ 2Xˆ 3Xˆ 6. (F2) 3. As the distance d here is only three, we do not need to wait to stabilize the result. If we perform this process with a larger distance logical qubit, we would at this point have to wait d/4 (rounded up) surface code cycles to ensure no chain can wrap around a qubit hole. 4. We turn on the Zˆ stabilizer Zˆ 3Zˆ 4Zˆ 5Zˆ 6. We also switch the two Xˆ stabilizers that neighbor data qubit 6 back to four-terminal measurements, so data qubit 6 is now fully stabilized. A single measurement of each of these stabilizers is not sufficient to protect against errors, so we wait a minimum of d cycles to properly establish their values. We define the new logical operator Zˆ′ L as the product of Zˆe L and the Zˆ stabilizer we just turned on, Zˆ 3Zˆ 4Zˆ 5Zˆ 6: Zˆ′ L = (Zˆ 3Zˆ 4Zˆ 5Zˆ 6)Zˆe L = Zˆ 6Zˆ 7Zˆ 8Zˆ 9.
+
+[S0721 p.45 body]
+(F3)
+
+[S0722 p.45 body]
+Clearly Zˆ′ L is the loop shown in Fig. 17c, and Xˆ′ L is the extended chain shown in the same figure.
+
+[S0723 p.45 body]
+Byproduct operators
+
+[S0724 p.45 body]
+One problem that is created in the move transformation is that the extension of XˆL through multiplication by Xˆ
+
+[S0725 p.45 body]
+6 can yield an extended Xˆ′ L that differs in sign from XˆL; this will occur if the measurement outcome X6 = −1. Similarly the final Zˆ′ L can differ in sign from ZˆL, by the product of the two Zˆ stabilizer measurement outcomes involved in the move, Z6789 and Z3456. In order to prevent these unwanted sign changes from occurring, we could multiply Xˆ′ L by X6 and Zˆ′ L by Z6789Z3456, which would correct for any sign changes (note these multipliers would be stable measurement outcomes, not the operators). However, a more efficient way to account for this is to instead modify the quiescent state |ψi by using logical bit- and phase-flips. It is convenient to define two
+
+[S0726 p.45 body]
+parameters pX and pZ, using (−1)pX ≡ X6, (F4) and (−1)pZ ≡ Z3456Z6789. (F5) With these definitions, pX = 0(1) if the stable X6 measurement is +1(−1), that is, if Xˆ′ L does (does not) have
+
+[S0727 p.45 body]
+the same sign as XˆL. Similarly, pZ = 0(1) if the product Z3456Z6789 = +1(−1), that is, if Zˆ′ L does (does not) have the same sign as ZˆL.
+
+[S0728 p.45 body]
+Prior to performing any of the steps in the logical qubit move, the quiescent state is |ψi, which we will write as |ψ prei. The various operations and measurements in the move transform this to the post-move state, which in the ideal case would be |ψ ′ i. Due to sign changes in the XˆL and ZˆL operators during the move, the transformation instead gives |ψi → Xˆ′pZ L Zˆ′pX L |ψ ′ i. (F6) These additional operators are called “byproduct” operators. The expression Eq. (F6) looks complicated but is in fact quite simple: If pX = 0(1), then Xˆ′ L has the same (opposite) sign as XˆL, so Zˆ′ L does not (does) appear in Eq. (F6). Similarly, if pZ = 0(1), then Zˆ′ L has the same (opposite) sign as ZˆL, and Xˆ′ L does not (does) appear. The way the byproduct operators account for the sign change is through the anti-commutation of XˆL and ZˆL, as can be seen by operating with XˆL on the byproduct adjusted |ψ ′ i:
+
+[S0729 p.45 body]
+Xˆ′ L
+
+[S0730 p.45 body]
+Xˆ′pZ L Zˆ′pX L |ψ ′ i = (−1)pX Xˆ′pZ L Zˆ′pX L Xˆ′ L |ψ ′ i (F7) If Xˆ′ L has the same (opposite) sign as XˆL, then pX = 0(1) and the sign change is canceled by the factor +1(−1). Similarly, the presence of the byproduct operator Xˆ′pZ L will guarantee that Zˆ′ L has the same sign when operating on Xˆ′pZ L Zˆ′pX L |ψ ′ i, through their anti-commutation.
+
+[S0731 p.45 body]
+The byproduct operators are just XˆL and ZˆL, the bitand phase-flip logical operators, and are handled by the
+
+[S0732 p.45 body]
+software control system, by changing the signs of any logical measurements of that qubit in the appropriate fashion: If pX = 0(1), then a ZˆL measurement will not have (will have) its sign reversed, and similarly for pZ. The byproduct operators are never actually applied to the logical qubits directly.
+
+[S0733 p.45 body]
+A more complete description and formal theory for the byproduct (byproduct) operators can be found in Ref. [66].
+
+[S0734 p.45 heading]
+Appendix G: Multi-cell moves
+
+[S0735 p.45 body]
+A multi-cell qubit shift is performed using the following steps (Fig. 18 is in the main text): 1. We extend ZˆL to Zˆe L by defining Zˆe L as Zˆe L = (Zˆ s2Zˆ s3 . . .Zˆ sn)ZˆL. (G1) Here Zˆ sj is the jth Zˆ stabilizer, i.e. Zˆ sj = Zˆ jaZˆ jbZˆ jcZˆ jd, the product of the four neighboring data qubit Zˆ operators. By writing out each
+
+[S0736 p.46 body]
+Zˆ sj in terms of its Zˆ operators, you can easily convince yourself that Zˆe L is the chain of Zˆ operators that forms the extended loop in Fig. 18b. Note that Zˆe L can differ in sign from ZˆL, depending on the value of the product of the pre-move stabilizer values Z i s2Z i s3 . . . Zi s,n = ±1; the byproduct operators will be corrected as described above. 2. We turn off the Zˆ stabilizers Zˆ sj now enclosed by Zˆe L , and also turn all the four-terminal Xˆ stabilizers that border Zˆe L to three-terminal stabilizers, leaving all the internal data qubits disconnected from the surface. In the same surface code cycle, we measure all the disconnected data qubits along Xˆ, either directly or using the now-idle neighboring measure-Z qubits to perform this measurement. This yields the measurement outcomes X1, X2 . . . Xn−1, each equal to ±1, which when multiplied by the appropriate three-terminal Xˆ stabilizers can be compared to the prior values of the corresponding four-terminal Xˆ stabilizers. We define the new Xˆ′ L operator as Xˆ′ L = (Xˆ 1 . . . Xˆ n−1)XˆL. (G2) You can easily see that Xˆ′ L is the chain of Xˆ operators shown in Fig. 18c. Any sign change from the
+
+[S0737 p.46 body]
+product of measurement outcomes X1 . . . Xn−1 = ±1 will be accounted for with a byproduct operator, and corrected for in any subsequent measurement.
+
+[S0738 p.46 body]
+3. We define the new logical operator Zˆ′ L by Zˆ′ L = (Zˆ s1Zˆ s2 . . .Zˆ s,n−1)Zˆe L = (Zˆ s1 . . .Zˆ s,n−1)(Zˆ s2 . . .Zˆ s,n)ZˆL = Zˆ s1Zˆ s,nZˆL = Zˆ s,n.
+
+[S0739 p.46 body]
+(G3)
+
+[S0740 p.46 body]
+You can easily convince yourself that Zˆ′ L is just the loop of physical Zˆ operators surrounding the lower Z-cut hole shown in Fig. 18c, which is algebraically the same as the nth stabilizer Zˆ s,n. We turn on the Zˆ stabilizers Zˆ s1, . . ., Zˆ s,n−1, and wait at least d surface code cycles to establish the values of these stabilizers. The product of the stable post-move values, Z f s1Z
+
+[S0741 p.46 body]
+f s2 . . . Zf s,n−1 = ±1, will be used to determine the byproduct operators. 4. We correct the logical wavefunction for any byproduct operators. We define the byproduct powers in the same way as for the one-cell move, (−1)pX = X1X2 . . . Xn, (G4)
+
+[S0742 p.46 body]
+and (−1)pZ = (Z f s1Z
+
+[S0743 p.46 body]
+f s2 . . . Zf s,n−1 ) × (Z i s2Z i s3 . . . Zi s,n).
+
+[S0744 p.46 body]
+(G5)
+
+[S0745 p.46 body]
+Using these, we multiply the (ideal) post-move state |ψ ′ i by byproduct operators to obtain the sign-corrected post-move logical state: Zˆ′pX L Xˆ′pZ L |ψ ′ i. (G6)
+
+[S0746 p.46 heading]
+Appendix H: Single qubit braid transformation
+
+[S0747 p.46 body]
+This appendix gives a more detailed explanation of the sign changes involved in the braid transformation of a single qubit. In Fig. 19a through f (Fig. 20a through e), shown in the main text, we show how the XˆL (ZˆL) operator is transformed by the two moves in the braid. After the extension for the first move is closed up in Fig. 19c, XˆL is extended to Xˆ′ L by multiplying XˆL by all the data qubits isolated in the first move: XˆL → Xˆ′ L =
+
+[S0748 p.46 body]
+Xˆ 1 . . . Xˆ 8
+
+[S0749 p.46 body]
+XˆL. (H1)
+
+[S0750 p.46 body]
+The second move extends Xˆ′ L to Xˆ′′ L (Fig. 19e), again by multiplying Xˆ′ L by all the data qubits isolated in the second move: Xˆ′ L → Xˆ′′ L =
+
+[S0751 p.46 body]
+Xˆ 9 . . . Xˆ 12 Xˆ′ L. (H2) These transformations may involve a sign change from XˆL to Xˆ′′ L , as with the one-cell and multi-cell moves, depending on the stable measurement outcomes of the data qubits used in the extension of XˆL, which were all measured along Xˆ. The sign change is captured by the power pX, (−1)pX = (Xe 1 . . . Xe 8 )(Xe 9 . . . Xe 12), with each parenthetical set the product of measurement outcomes from one of the two moves. The power pX is equal to 0(1) if Xˆ′′
+
+[S0752 p.46 body]
+L has the same (different) sign from XˆL. Now, the loop of physical qubit operators encloses only fully-stabilized cells, as shown in Fig. 19e, and the surface code ensures that the wavefunction |ψi is an eigenstate of this loop of operators. Hence the measurement product giving pX has to be equal to the product of all the Xˆ stabilizers enclosed by the loop: (−1)pX = (Xe 1 . . . Xe 8 )(Xe 9 . . . Xe 12) = X f s1X
+
+[S0753 p.46 body]
+f s2 . . . Xf s9 ,
+
+[S0754 p.46 body]
+(H3)
+
+[S0755 p.46 body]
+the product of the stable measure-X stabilizers X f s,j = ±1 enclosed by the loop. A way to see this is to write out each of the stabilizers Xˆ s1 through Xˆ s9 in terms of their four data qubit Xˆ j operators, and then multiply these all together to get the product Xˆ s1Xˆ s2 . . . Xˆ s9. All the data qubits shared by any two stabilizers appear twice in this product, and thus cancel as Xˆ 2 j = ˆI, leaving only
+
+[S0756 p.47 body]
+the data qubits on the periphery of this set of stabilizers. The product (Xe 1 . . . Xe 8 )(Xe 9 . . . Xe 12) that determines pX is precisely the measurement outcome of these peripheral data qubits.
+
+[S0757 p.47 body]
+The ZˆL loop operator is similarly transformed by the braid to Zˆ′′ L , using two sets of expansions followed by contractions, and any sign change is determined by the Zˆ stabilizers that are enclosed in the two expansions. The sign change is equal to (−1)pZ , where pZ is equal to 0(1) if Zˆ′′ L has the same (opposite) sign as ZˆL. In terms of all the stabilizer values in the move, we have (−1)pZ = (Z f s9 . . . Zf s12)(Z i s10 . . . Zi s13) × (Z f s1 . . . Zf s8 )(Z i s2 . . . Zi s9 ).
+
+[S0758 p.47 body]
+(H4)
+
+[S0759 p.47 body]
+The braid transforms the 2D array wavefunction |ψi in the two move operations, ending up after the second move with the wavefunction |ψ ′′i. Any sign changes indicated by the powers pX and pZ are accounted for by modifying the post-braid state |ψ ′′i using byproduct operators that are tracked, and corrected for, in the control software: Zˆ′′pX L Xˆ′′pZ L |ψ ′′i. (H5) The notation reminds us that |ψ ′′i is the ideal result, with no sign changes, but that because of move-induced sign changes, we need to keep track of these sign changes with the additional byproduct operators appearing in Eq. (H5). Hence we see that other than sign changes and byproduct operators, determined by projective measurements during the move and thus accountable in software, the braid transformation around a fully stabilized part of the array leaves the two logical operators of the Z-cut qubit unchanged.
+
+[S0760 p.47 heading]
+Appendix I: Two-qubit braid transformation
+
+[S0761 p.47 body]
+Here we work through braiding a Z-cut qubit hole through an X-cut qubit, as shown in Figs. 21, 22 and 23 (main text). We want to show that the braid between these two qubit types is equivalent to a logical CNOT, with the Z-cut qubit as the control and the X-cut qubit the target. The same result holds when braiding an Xcut qubit through a Z-cut, with the X-cut qubit still the target of the CNOT with the Z-cut as the control, but braiding two Z-cut qubits or two X-cut qubits requires other logic circuitry, as discussed in Sect. XIV D.
+
+[S0762 p.47 body]
+As we discuss in the main text, it turns out we only need to show that the braid transforms a total of four of the sixteen two-qubit operator combinations correctly in order to prove a braid is a CNOT: XˆL ⊗ ˆIL, ˆIL ⊗ XˆL, ZˆL⊗ ˆIL and ˆIL⊗ZˆL. We consider each of these in turn, in addition to working out the transformation of XˆL ⊗ XˆL, providing an example of how two sequential braids are equivalent to an identity operation.
+
+[S0763 p.47 body]
+XˆL ⊗ ˆIL → XˆL ⊗ XˆL: We first consider the effect of the braid on the two-qubit operator XˆL ⊗ ˆIL = XˆL1 ˆIL2,
+
+[S0764 p.47 body]
+as shown in Fig. 21. The XˆL1 bit-flip is directed at the first, Z-cut qubit, and ˆIL2 is directed at the second, X-cut qubit (the subscripts 1 and 2 indicate on which logical qubit the operator acts). In the first move for the braid, we have XˆL1 ˆIL2 → Xˆ 1 . . . Xˆ 8XˆL1
+
+[S0765 p.47 body]
+ˆIL2
+
+[S0766 p.47 body]
+= Xˆ′ L1 ˆIL2.
+
+[S0767 p.47 body]
+(I1)
+
+[S0768 p.47 body]
+Note we are mixing logical and physical qubit operators, but as the logical operators are constructed from products of physical qubit operators, this is formally acceptable.
+
+[S0769 p.47 body]
+In the second move, we have Xˆ′ L1 ˆIL2 → Xˆ 9 . . . Xˆ 12Xˆ′ L1
+
+[S0770 p.47 body]
+ˆIL2
+
+[S0771 p.47 body]
+= Xˆ′′ L1 ˆIL2.
+
+[S0772 p.47 body]
+(I2)
+
+[S0773 p.47 body]
+As shown in Fig. 21e, the combination of the two moves of XˆL1 generates an operator Xˆ′′ L2 that comprises the original XˆL1 chain along with a closed loop of data qubit operators, with the loop enclosing the upper hole of the X-cut qubit 2, as well as a number of fully stabilized cells. We can re-write this as Xˆ′′ L1 ˆIL2 = Xˆ loopXˆ′′′ L1 ˆIL2
+
+[S0774 p.47 body]
+= Xˆ s1 . . . Xˆ s4XˆL2Xˆ s6 . . . Xˆ s9
+
+[S0775 p.47 body]
+Xˆ′′′ L1 → Xˆ′′′ L1XˆL2.
+
+[S0776 p.47 body]
+(I3)
+
+[S0777 p.47 body]
+To obtain this result, we have deformed the closed loop Xˆ loop from the transformed Xˆ′ L1 through each of the enclosed Xˆ stabilizers Xˆ sj , including a loop of physical Xˆ bit-flips that wrap tightly around the upper hole of X-cut qubit 2, which is precisely an XˆL2 bit-flip. The Xˆ stabilizers resolve to measurement eigenvalues ±1, leaving the outer product of logical operators XˆL2Xˆ′′′ L1 = Xˆ′′′ L1XˆL2, as in the last line of Eq. (I3).
+
+[S0778 p.47 body]
+There are a number of sign changes that can occur, depending on the stabilizer outcomes. We again use powers pX and pZ to capture these sign changes. The braid of the first logical qubit generates a sign change (−1)pX1 ≡ (Xe 1 . . . Xe 8 )(Xe 9 . . . Xe 12) = ±1, equal to the product of the stable single data qubit measurements in the two moves. This is the same sign change as for an empty-loop braid.
+
+[S0779 p.47 body]
+The braid also generates sign changes on the second qubit, as in the braid we have transformed the identity operator on that qubit to an XˆL2 logical operator. The sign change is very similar to that for the first
+
+[S0780 p.47 body]
+qubit, where we define a power pX2 given by (−1)pX2 ≡ X f s1 . . . Xf s4X
+
+[S0781 p.47 body]
+f s6 . . . Xf s9 = ±1, the product of the Xˆ stabilizers involved in deforming the loop Xˆ loop surrounding the second qubit’s upper hole to the loop that is the XˆL2 operator.
+
+[S0782 p.47 body]
+To account for the sign changes from the two logical qubits, we modify the post-braid wavefunction |ψ ′′i with
+
+[S0783 p.48 body]
+two byproduct operators ZˆpX1 L1 and ZˆpX2 L2 , such that we end up with ZˆpX1 L1 ZˆpX2 L2 |ψ ′′i. (I4) This is not yet the whole story, as we still need to determine the byproduct operators associated with any braidinduced sign changes of the ZˆL1 and ZˆL2 operators; see
+
+[S0784 p.48 body]
+Eq. (I8) for the complete expression.
+
+[S0785 p.48 body]
+Ignoring any byproduct operators, the braid therefore generates the transformation XˆL ⊗ ˆIL → XˆL ⊗ XˆL. (I5)
+
+[S0786 p.48 body]
+XˆL ⊗ XˆL → XˆL ⊗ ˆIL: Here we apply the braid transformation to the outer product of two XˆL operators
+
+[S0787 p.48 body]
+on the two logical qubits. This is thus a braid transformation of the result of the braid we just discussed, XˆL ⊗ ˆIL → XˆL ⊗ XˆL. A braid is not a reversible process, as there are projective measurements involved during the moves, but as we will see, the braid transformation of XˆL ⊗ XˆL reverses the braid transformation of
+
+[S0788 p.48 body]
+XˆL ⊗ ˆIL. The simple argument is the following: When we start with XˆL ⊗ XˆL, the braid process “wraps” the XˆL chain from the Z-cut qubit 1 around the loop representing XˆL for the X-cut qubit 2, just as with XˆL ⊗ ˆIL. We can again deform the loop in Z-cut qubit 1’s transformed XˆL through the enclosed Xˆ stabilizers, so that it wraps tightly around the X-cut qubit 2, giving us the equivalent of two XˆL bit-flips on the X-cut qubit 2; these however cancel out (Xˆ 2 L = ˆIL), leaving us with ˆIL as the resulting operation on qubit 2. Note there is no net modification of the Z-cut qubit 1 XˆL operator during this process, other than byproduct operations on the wavefunction. Hence we find XˆL ⊗ XˆL → XˆL ⊗ ˆIL under the braid transformation.
+
+[S0789 p.48 body]
+We write out the detailed process. For the first move, just as with XˆL1 ⊗ ˆIL2, we have XˆL1XˆL2 → Xˆ 1 . . . Xˆ 8XˆL1
+
+[S0790 p.48 body]
+XˆL2
+
+[S0791 p.48 body]
+= Xˆ′ L1XˆL2.
+
+[S0792 p.48 body]
+(I6)
+
+[S0793 p.48 body]
+In the second move, we have
+
+[S0794 p.48 body]
+Xˆ′ L1XˆL2 →
+
+[S0795 p.48 body]
+Xˆ 9 . . . Xˆ 12Xˆ′ L1
+
+[S0796 p.48 body]
+XˆL2
+
+[S0797 p.48 body]
+→ Xˆ s1 . . . Xˆ s4XˆL2Xˆ s6 . . . Xˆ s9
+
+[S0798 p.48 body]
+Xˆ′′ L1XˆL2 → Xˆ′′ L1Xˆ′′ L2XˆL2 → Xˆ′′ L1 ˆIL2, (I7) where we use the double primes on Xˆ′′ L2 to distinguish the second XˆL2 logical operator on qubit 2 from the original XˆL2. However the product of these XˆL2 operators is the identity, as in the last line of this equation.
+
+[S0799 p.48 body]
+In general, performing the same braid operation twice is equivalent to an identity, other than the appearance of byproduct operators.
+
+[S0800 p.48 body]
+ˆIL ⊗ XˆL → ˆIL ⊗ XˆL: Consider now a braid involving ˆIL1 directed at the Z-cut qubit 1, and XˆL2 directed at the X-cut qubit 2; this is shown in Fig. 22a through d. The XˆL2 operator is a loop of Xˆ bit-flips on the data qubits surrounding the X-cut qubit’s upper hole. The braid has no effect on the identity ˆIL1, as the identity involves no operations, so dragging the upper qubit hole around a closed loop does not leave a trail of operators from the moving qubit that can interact with the X-cut qubit 2, and vice versa. Hence the braid leaves these two operators unchanged, as in Fig. 22d, and ˆIL ⊗XˆL → ˆIL ⊗ XˆL (other than byproduct operators not shown here). ˆIL ⊗ZˆL → ZˆL ⊗ZˆL: Consider now the braid involving ˆIL1 directed at the Z-cut qubit 1, and ZˆL2 directed at the X-cut qubit 2; this is shown in Fig. 23a. This is completely analogous to XˆL ⊗ ˆIL but with the roles of the Zand X-cut qubits exchanged. We deform the X-cut qubit
+
+[S0801 p.48 body]
+2 ZˆL2 operator so that it has the form shown in Fig. 23b. The qubit 1 hole is moved through this path until it returns to its original location, shown in Fig. 23c. We can then multiply the ZˆL2 operator by all the Zˆ stabilizers shown in the dashed boxes in Fig. 23d, Zˆ s1,Zˆ s2 . . .Zˆ s7, whose stable measurement outcomes are all known, using the identity ZˆL2 = ZˆL1Zˆ s1 . . .Zˆ s7Zˆ′ L2 , where ZˆL1 is the loop of Zˆ data qubit operators surrounding the lower qubit 1 hole, thus corresponding to ZˆL on that qubit, and Zˆ′ L2 is the original ZˆL2 chain, as shown in Fig. 23d. We have thus generated a ZˆL1 phase-flip operation on Z-cut qubit 1. Other than possible byproduct operators, the ZˆL2 operation on the X-cut qubit 2 is not modified by the braid. Hence we see that ˆIL ⊗ZˆL transforms to ZˆL ⊗ZˆL. Performing this braid a second time, i.e. starting now with ZˆL ⊗ ZˆL, will generate a second ZˆL1 operation on the Z-cut qubit 1, so this will transform back to the original pair of operators, i.e. to (ZˆL ·ZˆL)⊗ZˆL = ˆIL ⊗ZˆL, in
+
+[S0802 p.48 body]
+a manner completely analogous to XˆL ⊗ XˆL → XˆL ⊗ ˆIL.
+
+[S0803 p.48 body]
+ZˆL ⊗ ˆIL → ZˆL ⊗ ˆIL: Finally, consider the braid transformation involving a ZˆL1 operation on the Z-cut qubit 1, and ˆIL2 directed at the X-cut qubit 2. This situation is completely analogous to ˆIL ⊗ XˆL: ZˆL1 is a loop of Zˆ phase-flips of the data qubits surrounding the Z-cut hole, and during the braid the wavefunction acquires byproduct operators. The loop however does not enclose the X-cut qubit 2 in a way that interacts with that qubit, so the braid does nothing to X-cut qubit 2. Hence we see that other than byproduct operators, ZˆL ⊗ ˆIL transforms to ZˆL ⊗ ˆIL.
+
+[S0804 p.48 body]
+Byproduct operators for two-qubit transformations
+
+[S0805 p.48 body]
+When discussing the XˆL ⊗ ˆIL → XˆL ⊗ XˆL transformation, we gave expressions for the powers pX1 and pX2 that determine whether there is a sign change associated with the final XˆL1XˆL2 operators that must be corrected with phase-flips ZˆL1 and ZˆL2. Braid transformations that result in ZˆL1 or ZˆL2 operators must similarly be corrected

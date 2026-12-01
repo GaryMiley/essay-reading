@@ -1,0 +1,66 @@
+Surface codes: Towards practical large-scale quantum computation
+Austin G. Fowler
+Centre for Quantum Computation and Communication Technology,
+School of Physics, The University of Melbourne, Victoria 3010, Australia
+Matteo Mariantoni
+Department of Physics, University of California, Santa Barbara, CA 93106-9530, USA and
+California Nanosystems Institute, University of California, Santa Barbara, CA 93106-9530, USA
+John M. Martinis and Andrew N. Cleland
+California Nanosystems Institute, University of California, Santa Barbara, CA 93106-9530, USA
+(Dated: October 26, 2012)
+This article provides an introduction to surface code quantum computing. We first estimate the
+size and speed of a surface code quantum computer. We then introduce the concept of the stabilizer,
+using two qubits, and extend this concept to stabilizers acting on a two-dimensional array of physical
+qubits, on which we implement the surface code. We next describe how logical qubits are formed
+in the surface code array and give numerical estimates of their fault-tolerance. We outline how
+logical qubits are physically moved on the array, how qubit braid transformations are constructed,
+and how a braid between two logical qubits is equivalent to a controlled-NOT. We then describe
+the single-qubit Hadamard, Sˆ and Tˆ operators, completing the set of required gates for a universal
+quantum computer. We conclude by briefly discussing physical implementations of the surface code.
+We include a number of appendices in which we provide supplementary information to the main
+text.
+PACS numbers: 03.67.Lx
+In this article we describe the surface code approach
+to quantum computing. We have attempted to max￾imize clarity and simplicity, while perhaps sacrificing
+some rigor. The article is targeted at an audience with
+a good grounding in basic quantum mechanics, but as￾sumes no additional knowledge regarding surface codes,
+error correction, or topological information processing.
+We do however assume some prior knowledge of the ba￾sics of qubits and quantum computing, including famil￾iarity with single qubit operations such as Xˆ bit-flips
+and Zˆ phase-flips, the Hadamard gate, and the two-qubit
+controlled-NOT (CNOT) gate as well as the multi-qubit
+Toffoli gate. We also assume a working understanding
+of quantum circuits and their terminology. We refer the
+uninitiated reader to one of the excellent texts on this
+topic, e.g. Ref. [1] or [2].
+I. BACKGROUND
+Quantum computers provide a means to solve certain
+problems that cannot be solved in a reasonable period
+of time using a conventional, classical computer. These
+problems include factoring very large numbers into their
+primes, which on a quantum computer can be accom￾plished relatively quickly using Shor’s algorithm [3], and
+searching large, unstructured data sets, which can be
+done on a quantum computer using Grover’s search al￾gorithm [4, 5]. A number of physical systems are being
+explored for their use in quantum computing, including
+ions, spins in semiconductors, and superconducting cir￾cuits [6, 7]. However, none of these systems perform suf￾ficiently well to serve directly as computational qubits. It
+is however possible to construct a logical qubit from a col￾lection of physical qubits, such that the logical qubit per￾forms much better than the individual physical qubits.
+One approach to building a quantum computer is
+based on surface codes [8, 9], operated as stabilizer codes
+[10]. The surface codes evolved from an invention of
+Alexei Kitaev known as toric codes [11–14], which arose
+from his efforts to develop simple models for topological
+order, using qubits distributed on the surface of a toroid.
+The toroidal geometry employed by Kitaev turned out
+to be unnecessary, and planar versions (thus “surface
+codes”) were developed by Bravyi and Kitaev as well as
+Freedman and Meyer [8, 15].
+One of the significant advantages of surface codes is
+their relative tolerance to local errors, as was first de￾scribed by Preskill and co-workers [16]. In this pub￾lication, the critical logical CNOT operation was im￾plemented using stacked layers of surfaces, a three￾dimensional structure that significantly complicates po￾tential physical implementations, but the ability of the
+surface codes to withstand large error rates was appar￾ent: These authors showed that the surface codes could
+handle error rates of almost 3% per surface code clock
+cycle, assuming the ability to measure a four-qubit oper￾ator.
+Raussendorf and co-workers then discovered that the
+logical CNOT operation could be implemented by braid
+transformations on a single surface, a highly significant
+simplification [17–19]. These authors also evaluated error
+tolerances for a fully planar implementation using only
+one- and two-qubit nearest-neighbor gates, arriving at an

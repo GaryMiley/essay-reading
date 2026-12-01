@@ -1,0 +1,141 @@
+5
+certain applications purifying samples can be advanta￾geous in improving algorithmic performance.) Finally,
+fault-tolerantly measuring all 256 logical Pauli strings,
+we perform full GHZ state tomography (Fig. 3e).
+The use of the zoned architecture directly allows scal￾ing circuits to larger numbers, without increasing the
+number of controls, by encoding and operating on log￾ical qubits, moving them to storage, and then access￾ing storage as appropriate. This process is illustrated in
+Figs. 4a,b, where ten color codes are made and operated
+on with parallel transversal CNOTs, moved to storage,
+and then more qubits are accessed from storage. Repeat￾ing this process four times, we create 40 color codes with
+280 physical qubits, at the cost of slow idling errors of
+∼ 1% logical decoherence per additional encoding step
+(Fig. 4c). These storage idling errors primarily originate
+from global Raman π pulses applied for dynamical de￾coupling of atoms in the entangling zone, which could be
+significantly reduced with zone-specific Raman controls.
+Since mid-circuit readout [10–15] is an important com￾ponent of logical algorithms, we next demonstrate a fault￾tolerant entanglement teleportation circuit. We first cre￾ate a three-logical-qubit GHZ state |0L0L0L⟩ + |1L1L1L⟩
+(Figs. 4d,e) from fault-tolerantly prepared color codes.
+Mid-circuit X-basis measurement of the middle logi￾cal creates |0L0L⟩ + |1L1L⟩ if measured as |+L⟩, and
+|0L0L⟩ − |1L1L⟩ if measured as |−L⟩. One recovers
+|0L0L⟩ + |1L1L⟩ by applying a logical S gate to the first
+and third logicals conditioned real-time on the state of
+the middle logical, akin to the magic state teleportation
+circuit [24]. Measurements in Fig. 4e indicate that while
+⟨XLXL⟩ and ⟨YLYL⟩ indeed vanish without the feedfor￾ward step, applying the feedforward correction we recover
+a Bell state fidelity of 77(2)%, limited by imperfections in
+the original underlying GHZ state. By repeating this ex￾periment without mid-circuit readout and instead post￾selecting on the middle logical being in |+L⟩, we find
+a similar Bell fidelity of 75(2)%, indicating high-fidelity
+performance of the readout and feedforward operations.
+Complex logical circuits using 3D codes
+One important challenge in realizing complex algo￾rithms with logical qubits is that universal computa￾tion cannot be implemented transversally [42]. For in￾stance, when using 2D codes such as the surface code,
+non-Clifford operations cannot be easily performed [37],
+and relatively expensive techniques are required for non￾trivial computation [24, 43] as Clifford circuits can be eas￾ily simulated [44]. In contrast, 3D codes can transversally
+realize non-Clifford operations, but lose the transversal
+H [37]. However, these constraints do not imply that clas￾sically hard or useful quantum circuits cannot be realized
+transversally or efficiently. Motivated by these consider￾ations, we explore efficient realization of classically hard
+algorithms that are co-designed with a particular error￾correcting code. Specifically, we implement fast scram￾a
+d
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+H
+S
+S
+e
+c
+Entangling zone
+Storage zone
+Readout zone
+S S
+Feedforward
+Entangling zone
+Storage zone
+b
+Access storage
+Move to storage
+Additional encoded groups
+Logical decoherence
+Total number of color codes
+0
+0.02
+Feedforward
+No feedforward
+No mid-cirucit
+10 20 30 40
+0 1 2 3
+Physical
+Detection
+Correction
+Measured logical parity 0.5
+0
+-0.5
+XX
+YY
+XX
+YY
+XX
+YY
+FIG. 4. Zoned logical processor: scaling and mid￾circuit feedforward. a, Atoms in storage and entangling
+zones, and approach for creating and entangling 40 color codes
+with 280 physical qubits. b,c, 40 color codes are prepared
+with an nFT circuit, and then 20 transversal CNOTs are
+used to fault-tolerantly prepare 20 of the 40 codes, whose
+fidelity is plotted. Logical decoherence is smaller than the
+physical idling decoherence experienced during the encoding
+steps. d, Mid-circuit measurement and feedforward for log￾ical entanglement teleportation. The middle of three logical
+qubits is measured in the X-basis, and by applying a mid￾circuit conditional, locally pulsed logical S rotation on the
+other two logical qubits, the state |0L0L⟩ + |1L1L⟩ is pre￾pared. e, Measured logical qubit parity with and without
+feedforward, showing that feedforward recovers the intended
+state with Bell fidelity of 77(2)% (ZZ parities of 83(4)% not
+plotted, Methods). No mid-circuit refers to turning off the
+mid-circuit readout, and postselecting on the middle logical
+being in state |+L⟩ in the final readout. By postselecting on
+perfect stabilizers of only the two computation logicals (error
+detection in the final measurement) the feedforward Bell fi￾delity is 92(2)% (not plotted). In d three of the additional
+blocks are flag qubits and the other four are prepared but un￾used for this circuit.
+bling circuits using small 3D codes, which are used for
+native non-Clifford operations (CCZ).
+We focus on small 3-dimensional [[8,3,2]] codes
+(Fig. 5a) [16, 17, 26, 27], which have various appealing
+features. They encode three logicals per block, feature
+d = 2 (d = 4) in the Z basis (X basis), implying error de￾tection (correction) capabilites for Z (X) errors, and can
+realize a transversal CNOT between blocks. Most impor-

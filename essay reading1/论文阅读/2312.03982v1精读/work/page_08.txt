@@ -1,0 +1,56 @@
+8
+XEB being a good proxy for the final state fidelity. De￾spite postselection overhead, we find error detection sig￾nificantly improves signal-to-noise here, as near-zero en￾tropies are exponentially faster to measure (ED Fig. 9).
+Two-copy measurements can also be used to simultane￾ously extract information about all 4N Pauli strings [22].
+Using this property and an analysis technique known as
+Bell difference sampling [52] we experimentally evaluate
+and directly verify the amount of additive Bell magic [52]
+in our circuits as a function of number of applied logi￾cal CCZs (Fig. 6c). This measurement of magic, associ￾ated with non-Clifford operations, quantifies the number
+of T gates (assuming decomposition into T) required to
+realize the quantum state by observing the probability
+that sampled Pauli strings commute with each other (see
+Methods). Moreover, combining encoded qubits and two￾copy measurement allows for additional error mitigation
+techniques. As an example, Fig. 6d shows the measured
+absolute expectation values of all 412 logical Pauli strings
+with sliding-scale error detection. Since in the two-copy
+measurements, for each error detection threshold we also
+measure the overall system purity, we can extrapolate
+our expectation values to the case of unit-purity (zero￾noise) [53]. This procedure evaluates the averaged Pauli
+expectation values to ≈ 10% relative precision of the ideal
+theoretical values spanning several orders of magnitude
+(Methods).
+Outlook
+These experiments demonstrate key ingredients of scal￾able error correction and quantum information process￾ing with logical qubits. In addition to implementing the
+key elements of logical processing, our approach demon￾strates practical utility of encoding methods for improv￾ing sampling and quantum simulations of complex scram￾bling circuits. Future work can explore if these methods
+can be generalized e.g. to more robust, higher-distance
+codes and if such highly entangled, non-Clifford states
+could be utilized in practical algorithms. We note the
+demonstrated logical circuits are approaching the edge
+of exact simulation methods (Fig. 5d), and can readily
+be used for exploring error-corrected quantum advantage.
+These examples demonstrate that the use of novel encod￾ing schemes, co-designed with efficient implementations,
+can allow one to implement particular logical algorithms
+at reduced cost.
+Our observations open the door for exploration of
+large-scale logical qubit devices. A key future milestone
+would be to perform repetitive error correction [6] dur￾ing a logical quantum algorithm to greatly extend its
+accessible depth. This repetitive correction can be di￾rectly realized using the tools demonstrated here by re￾peating the stabilizer measurement (Fig. 2) in combina￾tion with mid-circuit readout (Fig. 4). The use of the
+zoned architecture and logical-level control should allow
+our techniques to be readily scaled to over 10000 physical
+qubits by increasing laser power and optimizing control
+methods, while QEC efficiency can be improved by reduc￾ing two-qubit gate errors to 0.1% [8]. Deep computation
+will further require continuous reloading of atoms from a
+reservoir source [11, 15]. Continued scaling will benefit
+from improving encoding efficiency, e.g. by using quan￾tum low-density-parity-check (qLDPC) codes [54, 55],
+utilizing erasure conversion [13, 33, 56] or noise bias [35],
+and optimizing the choice of (possibly multiple) atomic
+species [11, 14], as well as advanced optical controls [34].
+Further advances could be enabled by connecting proces￾sors together in a modular fashion using photonic links
+or transport [10, 57], or more power-efficient trapping
+schemes such as optical lattices [58]. Although we do not
+expect clock speed to limit medium-scale logical systems,
+approaches to speed up processing in hardware [59] or
+with nonlocal connectivity [60] should also be explored.
+We expect that such experiments with early-generation
+logical devices will enable experimental and theoretical
+advances that dramatically reduce anticipated costs of
+large-scale error-corrected systems, accelerating develop￾ment of practical applications of quantum computers.

@@ -1,0 +1,102 @@
+7
+are overwhelmed by noise. Consistent with Fig. 5b, the
+12-logical-qubit circuit XEB increases from 0.156(2) to
+0.616(7) upon applying error detection (Fig. 5e). We
+note that XEB should be a good fidelity benchmark for
+IQP circuits (Methods).
+We next explore scaling to larger systems and circuit
+depths. To ensure high complexity of our logical cir￾cuits, we use nonlocal connections to entangle the logical
+triplets on up to 4D hypercube graphs (see supplemen￾tary movie), which results in fast scrambling [19]. Ex￾ploring entangled systems of 3, 6, 12, 24, and 48 logical
+qubits, in all cases we find a finite XEB score which im￾proves with increased error detection (Figs. 5e,f). The
+finite XEB indicates successful sampling, and the im￾provement with error detection shows the benefit of using
+logical qubits. While this improvement comes at the cost
+of measurement time due to error detection, improving
+the sample quality cannot be replaced by simply gen￾erating more samples. Thus, improving the XEB score
+yields significant practical gains. We obtain an XEB of
+≈ 0.1 for 48 logical qubits and hundreds of nonlocal logi￾cal entangling gates, up to roughly an order of magnitude
+higher than previous physical qubit implementations of
+similar complexity [18, 47], showing the benefits of a log￾ical encoding for this application.
+Assuming our best measured physical fidelities, the es￾timated upper-bound for an optimized physical qubit im￾plementation in our system is also significantly below
+the measured logical XEB (blue line in Fig. 5f, Meth￾ods). In attempting to run these complex physical cir￾cuits, in practice we find that realising non-vanishing
+XEB is significantly more challenging; we confirm with
+small physical instances that we measure values well be￾low this upper-bound (Methods). In addition to the
+error-detecting benefits, it appears the logical circuit is
+significantly more tolerant to coherent errors, exhibiting
+operation that is inherently digital, just with imperfect
+fidelity (see e.g. ED Fig. 7a), consistent with theoret￾ical predictions [48]. We also note that for the logical
+algorithms we optimize performance by optimizing the
+stabilizer expectation values (rather than the complex
+sampling output), providing further advantage for logi￾cal implementations.
+Our 48-logical circuit, corresponding to a physical
+qubit connectivity of a 7D hypercube, contains up to 228
+logical two-qubit gates and 48 logical CCZ gates. Sim￾ulation of such logical circuits is challenging due to the
+high connectivity (rendering tensor networks inefficient)
+and large numbers of non-Cliffords [49]. To benchmark
+our circuits, we structure them such that we can leverage
+an efficient simulation method (Methods) which takes ≈
+2 seconds to calculate the probability of each bitstring
+(Fig. 5d). Modeling noise in our logical circuits is even
+more complicated, as they are composed from 128 physi￾cal qubits and 384 T gates, thereby making experimenta￾tion with logical algorithms necessary to understand and
+optimize performance.
+c d Scrambling circuit Scrambling circuit
+Bell basis measurement
+X
+Z
+a b
+0 2 4 6 8 10 12
+Logical subsystem size
+0
+2
+4
+6
+8
+10
+Logical entanglement entropy
+0 0.2 0.4 0.6 0.8 1
+Logical purity
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+Logical Pauli string exp. value 
+0 1 2 3
+Number of logical CCZ gates
+0
+4
+8
+Additive Bell magic
+Experiment
+Theory
+Increasing
+error detection
+Increasing error detection
+FIG. 6. Logical two-copy measurement. a, Identical
+scrambling circuits are performed on two copies of 12 logical
+qubits, and then measured in the Bell basis to extract infor￾mation about the state. Z basis measurements are corrected
+with an [[8,3,2]] decoder (when full error detection is not ap￾plied). b, Measured entanglement entropy as a function of
+subsystem size, showing expected Page-curve behavior [19]
+for the highly scrambled state, improving with increased er￾ror detection. c, Measured and simulated magic (associated
+with non-Clifford operations) as a function of number of CCZ
+gates applied, performed on two copies of scrambled 6-logical￾qubit systems. d, Pauli string measurement and zero-noise
+extrapolation using logical qubits. Plot shows the absolute
+values of all 412 Pauli string expectation values, which only
+have five discrete values for our digital circuit; Pauli strings
+with the same theory value are grouped. By analyzing with
+sliding-scale error detection we improve toward the theoreti￾cal expectation values (squares) while also improving toward
+a purity of 1. By extrapolating to perfect purity, we extrapo￾late the expectation values and better-approximate the ideal
+values (shaded regions are statistical fit uncertainty).
+Quantum simulations with logical qubits
+Finally, we explore the use of logical qubits as a tool in
+quantum simulation, probing entanglement properties of
+our fast scrambling circuits, potentially related to com￾plex systems such as black holes [19, 50]. In particular,
+we utilize a Bell-basis measurement made on two copies
+of the quantum state (Fig. 6a), which is a powerful tool
+that can efficiently extract many properties of an un￾known state [21, 22, 51]. With this two-copy technique,
+in Fig. 6b we plot the measured entanglement entropy in
+the scrambled system. We observe a characteristic Page
+curve [50] associated with a maximally entangled, highly
+scrambled, but globally pure state. These measurements
+also reveal a final state purity of 0.74(3), compared to
+the measured XEB of 0.616(7) in Fig. 5f, consistent with

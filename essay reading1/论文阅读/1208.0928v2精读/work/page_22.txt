@@ -1,0 +1,100 @@
+22
+XL
+ZL
+MX
+MX
+Zs1
+Zs2 Zs3
+Zs4
+Xs1
+1
+2
+3
+4 5
+6
+7
+8
+MX MX
+FIG. 16. (Color online) Z-cut qubit with a five-stabilizer hole,
+showing only the upper qubit multi-cell hole. The logical op￾erator ZˆL is the chain ZˆL = Zˆ1Zˆ2Zˆ3Zˆ4Zˆ5Zˆ6Zˆ7Zˆ8, shown in
+red (gray). The four Zˆ stabilizers Zˆs1, Zˆs2, Zˆs3 and Zˆs4 are
+turned off along with the Xˆ stabilizer Xˆs1, and the four in￾ternal data qubits measured along X for error tracking. The
+initial value of ZˆL is equal to the product of the four Zˆ sta￾bilizer measurements just prior to turning the stabilizers off
+(note this stabilizer product commutes with each of the indi￾vidual data qubit measurements MX).
+adjacent Xˆ stabilizers from four- to three-terminal mea￾surements, and measure each of the isolated data qubits
+along Xˆ.
+20 The resulting Xˆ eigenvalues of each data
+qubit are multiplied together, and their product is the
+value of XL. Finally, we reset these data qubits to their
+ground states |gi, and turn all the stabilizers back on,
+destroying the logical qubit.
+XIII. MOVING QUBITS
+We have shown how to create and initialize logical
+qubits in the surface code array. We will discuss later how
+the single logical qubit gates SˆL, TˆL and the Hadamard
+HˆL, all required to perform quantum algorithms, can be
+performed on these logical qubits. We turn now to the
+very interesting method used to entangle logical qubits.
+This can be done in a very elegant way by moving the
+logical qubit holes around on the 2D array, providing a
+central functionality of the surface code. By moving one
+logical qubit hole between the two holes of a second logi￾cal qubit, thus “braiding” the logical qubits together, we
+can perform a logical CNOT. We first however need to
+learn how to move a logical qubit hole.
+Moving a logical qubit is best described in two stages,
+first outlining what we physically do to the surface code
+20 In our initial description, we only required the ability to measure
+qubits along Zˆ; an Xˆ measurement in addition would be useful
+here, but the equivalent can be performed by first performing a
+Hadamard operation on the qubit, followed by a Zˆ measurement.
+array, and second describing how we transform the logical
+operators XˆL and ZˆL, in a way that preserves their iden￾tity while matching what is happening to the data qubits
+in the array. The transformations of the logical operators
+are described in the context of the Heisenberg represen￾tation, so we start by briefly reviewing the Heisenberg
+representation of quantum mechanics (see e.g. [48] for a
+more complete introduction, and [47] in relation to quan￾tum computing).
+In quantum mechanics, many processes can be de￾scribed by unitary transformations Uˆ, with UˆUˆ † =
+Uˆ †Uˆ = ˆI. These include for example changes of basis,
+changes of representation, and the temporal evolution of
+the system. In the Schr¨odinger representation, these uni￾tary transformations are applied to the wavefunction, so
+that |ψi → Uˆ|ψi, with the operators kept static. Hence
+for example wavefunctions are time-dependent, arising
+from the application of the evolution operator Uˆ(t), while
+operators are not. Inner products are invariant under a
+unitary transformation, since
+hφ|ψi → hφ|Uˆ †Uˆ|ψi
+= hφ|ψi.
+(15)
+However for the matrix elements of an operator Aˆ we
+have
+hφ|Aˆ|ψi → 
+hφ|Uˆ †
+
+Aˆ
+
+Uˆ|ψi
+
+= hφ|
+
+Uˆ †AˆUˆ
+
+|ψi.
+(16)
+As in general Aˆ 6= Uˆ †AˆUˆ, the matrix elements can
+change under a unitary transformation. The second line
+in Eq. (16) provides the basis for the Heisenberg repre￾sentation: We can equivalently assume the wavefunction
+|ψi does not change under the unitary transformation
+Uˆ, and instead modify the operator Aˆ → Aˆ′ = Uˆ †AˆUˆ.
+Hence for example in the Heisenberg picture, operators
+rather than wavefunctions are modified under a change
+of basis, and operators are time-dependent. The evo￾lution of any measurable quantity will be the same in
+the Heisenberg representation as in the Schr¨odinger rep￾resentation, so there is no detectable difference between
+the two pictures.
+In the surface code, moving and braiding qubits are
+transformations that affect both the physical array of
+qubits as well as the logical operators. The physical
+transformations are not unitary, as these involve projec￾tive measurements of the data qubits, but the transfor￾mations of the logical operators are unitary, and are best
+described using the Heisenberg representation. We will
+assume for this discussion that no errors occur on the
+physical qubits or during measurements; we discuss er￾ror handling after we have worked through the error-free
+description.

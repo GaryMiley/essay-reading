@@ -1,0 +1,176 @@
+23
+A. One-cell logical qubit move
+In Fig. 17 we illustrate how to move a logical Z-cut
+qubit hole downwards by one cell in the 2D array. We
+remind the reader that a logical Z-cut qubit is created
+by turning off a pair of Zˆ stabilizers, creating two Z￾cut holes. The logical qubit has the logical operators
+XˆL = Xˆ
+1Xˆ
+2Xˆ
+3 and ZˆL = Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6, where we define
+ZˆL as the loop of Zˆ operators surrounding the lower Z￾cut hole. A detailed step-by-step description of the move
+process is given in Appendix F.
+We first describe the physical operations involved in
+the move, which take two complete surface code cycles.
+To begin, we wait for the current surface code cycle to
+finish over the entire array. Before starting the next cy￾cle, we instruct the control software not to measure the Zˆ
+stabilizer just below the qubit hole that we are moving,
+that is, the control circuitry will turn off that measure-Z
+qubit in the next surface code cycle. This means that
+data qubit 6 will not be measured by a Zˆ stabilizer (see
+Fig. 17). We also convert the two measure-X qubits adja￾cent to data qubit 6 from four-terminal to three-terminal
+measurements, that is, these measure-X qubits will not
+include data qubit 6 in their CNOTs in the next surface
+code cycle. We then perform the next surface code cy￾cle, during which we measure data qubit 6 along Xˆ and
+obtain its eigenvalue X6; this measurement is used for
+tracking errors, as discussed below, and for monitoring
+the sign of the redefined XˆL operator, also discussed be￾low. After completing this cycle, we turn on the measure￾Z qubit in the original lower Z-cut hole, so it begins to
+perform a normal CNOT cycle. We also convert the two
+measure-X qubits that monitor data qubit 6 back to four￾terminal measurements, so they again include data qubit
+6 in their CNOT cycles. We perform the next surface
+code cycle, which completes the physical operations for
+the move. To establish all stabilizer values in time, we
+then wait an additional d − 1 surface code cycles. Alto￾gether this one-cell move takes 1 + d surface code cycles.
+While performing the physical operations, we also need
+to manipulate the definitions of the two logical operators
+ZˆL and XˆL to preserve their functionality. Before we
+perform any physical operations, we redefine ZˆL so that
+it encloses two stabilizer cells, its original cell plus the
+one below it, by multiplying ZˆL by the four Zˆ operators,
+Zˆ
+6Zˆ
+7Zˆ
+8Zˆ
+9, that make up the Zˆ stabilizer below the qubit
+hole. We term the new extended operator Zˆe
+L
+, which is
+given by
+Zˆe
+L = (Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6) × (Zˆ
+6Zˆ
+7Zˆ
+8Zˆ
+9)
+= Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+7Zˆ
+8Zˆ
+9,
+(17)
+as shown in Fig. 17a. We complete the first surface code
+cycle of the move, turning off the lower Zˆ stabilizer and
+measuring data qubit 6. We redefine the XˆL operator by
+multiplying it by Xˆ
+6, giving
+Xˆ′
+L = Xˆ
+1Xˆ
+2Xˆ
+3Xˆ
+6; (18)
+Z4
+Z3
+Z6
+Z5
+X2
+X3
+X6
+Z7
+Z8
+7 Z9
+8
+9
+X1
+X2
+X3
+X1
+Z4
+Z3
+Z5
+X2
+X3
+X1
+X6
+Z7
+Z8
+Z9
+Z6
+ZL
+XL
+ZL
+XL
+’
+’
+ZL
+e
+(a) (b) (c)
+FIG. 17. (Color online) Process for moving a Z-cut logical
+qubit hole vertically down by one cell in the 2D array. (a)
+Logical qubit with XˆL = Xˆ1Xˆ2Xˆ3 and ZˆL = Zˆ3Zˆ4Zˆ5Zˆ6. (b)
+We extend the ZˆL operator by multiplying it by the Zˆ stabi￾lizer just below the lower qubit hole: Zˆe
+L = (Zˆ6Zˆ7Zˆ8Zˆ9)ZˆL =
+Zˆ3Zˆ4Zˆ5Zˆ7Zˆ8Zˆ9. We next turn off this Zˆ stabilizer, and also
+turn the surrounding four-terminal Xˆ stabilizers into three￾terminal stabilizers, leaving data qubit 6 without any sta￾bilizer measurements. We perform an Xˆ measurement of
+data qubit 6 (using either an idle measure-Z qubit, or di￾rectly measuring the data qubit, as shown). (c) We de￾fine the extended operator Xˆ′
+L by multiplying XˆL by Xˆ6:
+Xˆ′
+L = Xˆ6XˆL = Xˆ1Xˆ2Xˆ3Xˆ6. We now turn on the Zˆ stabilizer
+just above qubit 6; we wait d surface code cycles in order to
+properly establish the value of this stabilizer. We define Zˆ′
+L
+as the product of this Zˆ stabilizer and Zˆe
+L: Zˆ′
+L = Zˆ6Zˆ7Zˆ8Zˆ9.
+see Fig. 17b.
+We next complete the second surface code cycle of the
+move, turning the original qubit hole stabilizer back on.
+We redefine Zˆe
+L by multiplying it by the four Zˆ opera￾tors that make up the stabilizer that was just turned on,
+Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6, giving
+Zˆ′
+L = (Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6) × Zˆe
+L
+= (Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6) × (Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+7Zˆ
+8Zˆ
+9)
+= Zˆ
+6Zˆ
+7Zˆ
+8Zˆ
+9.
+(19)
+The two new logical operators Zˆ′
+L
+and Xˆ′
+L
+are now as
+drawn in Fig. 17c. Note the new logical operators still
+share a single data qubit and commute with all the sta￾bilizers, so these continue to define a logical qubit. The
+process of moving the qubit hole involves operations sim￾ilar to those used for the “easy” and “difficult” initializa￾tions, so error processes are as discussed in Sect. XI.

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "F001",
+    "page": 7,
+    "caption": "FIG. 1 (from Ref. (Ste97b)) Energy level structure for the\n43Ca+ investigated by the Oxfor",
+    "bottom": 505.35148160000006
+  },
+  {
+    "id": "F002",
+    "page": 8,
+    "caption": "FIG. 2 Quantum Circuit to prepare the |0⟩L state for the 3-\nqubit code where an arbitrary ",
+    "bottom": 479.95265440000003
+  },
+  {
+    "id": "F003",
+    "page": 8,
+    "caption": "FIG. 3 Circuit required to encode and correct for a single\nσx-error. We assume that after ",
+    "bottom": 296.98765440000005
+  },
+  {
+    "id": "F004",
+    "page": 10,
+    "caption": "FIG. 4 Circuit required to encode a single qubit with Shor’s\nnine qubit code.",
+    "bottom": 442.0734816
+  },
+  {
+    "id": "F005",
+    "page": 11,
+    "caption": "FIG. 5 Circuit required to perform Z-error correction for the 9-qubit code.",
+    "bottom": 367.7674816
+  },
+  {
+    "id": "F006",
+    "page": 13,
+    "caption": "FIG. 6 Circuit required to detect errors in the 4-qubit error detection code. If both anci",
+    "bottom": 311.25048159999994
+  },
+  {
+    "id": "F007",
+    "page": 15,
+    "caption": "FIG. 7 Quantum Circuit required to project an arbitrary\nstate,|ψ⟩I into a ±1 eigenstate of",
+    "bottom": 251.39848160000008
+  },
+  {
+    "id": "F008",
+    "page": 15,
+    "caption": "FIG. 8 Quantum circuit to prepare the [[7 , 1, 3]] logical |0⟩\nstate. The input state |0⟩⊗",
+    "bottom": 478.5344815999998
+  },
+  {
+    "id": "F009",
+    "page": 17,
+    "caption": "FIG. 9 Quantum circuit to to correct for a single X and/or Z error using the [[7 , 1, 3]] ",
+    "bottom": 290.8254816
+  },
+  {
+    "id": "F010",
+    "page": 20,
+    "caption": "FIG. 10 Error propagation due to measurement error. If the\nmeasurement result for qubit on",
+    "bottom": 280.9444816
+  },
+  {
+    "id": "F011",
+    "page": 21,
+    "caption": "FIG. 11 Illustration explaining the concept of concatenation with the [[7 , 1, 3]] code. 4",
+    "bottom": 355.4746544
+  },
+  {
+    "id": "F012",
+    "page": 22,
+    "caption": "FIG. 12 Two circuits to implement the transformation |111⟩| 000⟩→| 111⟩| 111⟩. Subﬁgure a)",
+    "bottom": 321.2394816
+  },
+  {
+    "id": "F013",
+    "page": 25,
+    "caption": "FIG. 13 Bit-wise application of single qubit gates in the [[7 , 1, 3]] code. Logical X, Z ",
+    "bottom": 471.3494816
+  },
+  {
+    "id": "F014",
+    "page": 26,
+    "caption": "FIG. 14 Bit-wise application of a CNOT gate between two\nlogical qubits. Since each CNOT on",
+    "bottom": 445.0354816
+  },
+  {
+    "id": "F015",
+    "page": 28,
+    "caption": "FIG. 15 Three circuits which measure the stabilizer K 1. Subﬁgure a) represents a generic ",
+    "bottom": 491.8914816
+  },
+  {
+    "id": "F016",
+    "page": 29,
+    "caption": "FIG. 16 Circuit required to measure the stabilizer K 1, fault-tolerantly. A four qubit GHZ",
+    "bottom": 333.2124816
+  },
+  {
+    "id": "F017",
+    "page": 30,
+    "caption": "FIG. 17 Circuit required to prepare the [[7 , 1, 3]] logical|0⟩ state fault-tolerantly. Ea",
+    "bottom": 731.5484816000001
+  },
+  {
+    "id": "F018",
+    "page": 32,
+    "caption": "FIG. 18 Stabilizer structure for the C(3,3) code. Subﬁgure a)\ngives two of the four stabil",
+    "bottom": 441.1684816
+  },
+  {
+    "id": "F019",
+    "page": 33,
+    "caption": "FIG. 19 (From Ref. (AC07)) Circuits for measuring the\ngauge operators and hence performing",
+    "bottom": 389.3294816
+  },
+  {
+    "id": "F020",
+    "page": 35,
+    "caption": "FIG. 20 General structure of the surface code. The edges\nof the lattice correspond to phys",
+    "bottom": 389.65748160000004
+  },
+  {
+    "id": "F021",
+    "page": 36,
+    "caption": "FIG. 21 The surface code imbeds two self similar lattices that are interlaced, generally r",
+    "bottom": 323.22348159999996
+  },
+  {
+    "id": "F022",
+    "page": 36,
+    "caption": "FIG. 22 Examples of error chains and their eﬀect on the eigenvalues for each plaquette sta",
+    "bottom": 511.13248159999995
+  },
+  {
+    "id": "F023",
+    "page": 37,
+    "caption": "FIG. 23 Subﬁgure a). Lattice structure to check the parity\nof a surface plaquette. An addi",
+    "bottom": 364.37948159999996
+  },
+  {
+    "id": "F024",
+    "page": 37,
+    "caption": "FIG. 24 Example of a chain of errors which do not cause any\neigenvalue changes in the surf",
+    "bottom": 610.9674816
+  },
+  {
+    "id": "T001",
+    "page": 8,
+    "caption": "TABLE I Final state of the ﬁve qubit system prior to the\nsyndrome measurement for no error",
+    "bottom": 549.8394816
+  },
+  {
+    "id": "T002",
+    "page": 9,
+    "caption": "TABLE II Ancilla measurements for a single σx error with\nthe 3-qubit code. Each of the fou",
+    "bottom": 177.98048159999996
+  },
+  {
+    "id": "T003",
+    "page": 9,
+    "caption": "TABLE III Ambiguity of syndrome results when multiple er-\nrors occur.",
+    "bottom": 328.6144816
+  },
+  {
+    "id": "T004",
+    "page": 9,
+    "caption": "TABLE IV Resulting logical state after a round of error cor-\nrection with the 3-qubit code",
+    "bottom": 385.1504816
+  },
+  {
+    "id": "T005",
+    "page": 12,
+    "caption": "TABLE V Qubit and ancilla state, just prior to measurement\nfor the 4-qubit error detection",
+    "bottom": 422.80648160000004
+  },
+  {
+    "id": "T006",
+    "page": 14,
+    "caption": "TABLE VI The eight stabilizers for the 9-qubit Shor code,\nencoding nine physical qubits in",
+    "bottom": 394.8064816
+  },
+  {
+    "id": "T007",
+    "page": 14,
+    "caption": "TABLE VII The four stabilizers for the [[5,1,3]] quantum\ncode, encoding ﬁve physical qubit",
+    "bottom": 572.4344816
+  },
+  {
+    "id": "T008",
+    "page": 24,
+    "caption": "TABLE VIII Various threshold estimates, associated geometric constraints and architectural",
+    "bottom": 338.2804815999998
+  },
+  {
+    "id": "T009",
+    "page": 26,
+    "caption": "TABLE IX Transformations of the [[7 , 1, 3]] stabilizer generators under the gate operatio",
+    "bottom": 201.91948160000004
+  }
+]

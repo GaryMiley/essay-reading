@@ -1,0 +1,193 @@
+47
+the data qubits on the periphery of this set of stabilizers.
+The product (Xe
+1
+. . . Xe
+8
+)(Xe
+9
+. . . Xe
+12) that determines pX
+is precisely the measurement outcome of these peripheral
+data qubits.
+The ZˆL loop operator is similarly transformed by the
+braid to Zˆ′′
+L
+, using two sets of expansions followed by
+contractions, and any sign change is determined by the
+Zˆ stabilizers that are enclosed in the two expansions. The
+sign change is equal to (−1)pZ , where pZ is equal to 0(1)
+if Zˆ′′
+L has the same (opposite) sign as ZˆL. In terms of all
+the stabilizer values in the move, we have
+(−1)pZ = (Z
+f
+s9
+. . . Zf
+s12)(Z
+i
+s10 . . . Zi
+s13)
+× (Z
+f
+s1
+. . . Zf
+s8
+)(Z
+i
+s2
+. . . Zi
+s9
+).
+(H4)
+The braid transforms the 2D array wavefunction |ψi in
+the two move operations, ending up after the second move
+with the wavefunction |ψ
+′′i. Any sign changes indicated
+by the powers pX and pZ are accounted for by modifying
+the post-braid state |ψ
+′′i using byproduct operators that
+are tracked, and corrected for, in the control software:
+Zˆ′′pX
+L Xˆ′′pZ
+L
+|ψ
+′′i. (H5)
+The notation reminds us that |ψ
+′′i is the ideal result,
+with no sign changes, but that because of move-induced
+sign changes, we need to keep track of these sign changes
+with the additional byproduct operators appearing in
+Eq. (H5). Hence we see that other than sign changes and
+byproduct operators, determined by projective measure￾ments during the move and thus accountable in software,
+the braid transformation around a fully stabilized part
+of the array leaves the two logical operators of the Z-cut
+qubit unchanged.
+Appendix I: Two-qubit braid transformation
+Here we work through braiding a Z-cut qubit hole
+through an X-cut qubit, as shown in Figs. 21, 22 and
+23 (main text). We want to show that the braid between
+these two qubit types is equivalent to a logical CNOT,
+with the Z-cut qubit as the control and the X-cut qubit
+the target. The same result holds when braiding an X￾cut qubit through a Z-cut, with the X-cut qubit still the
+target of the CNOT with the Z-cut as the control, but
+braiding two Z-cut qubits or two X-cut qubits requires
+other logic circuitry, as discussed in Sect. XIV D.
+As we discuss in the main text, it turns out we only
+need to show that the braid transforms a total of four of
+the sixteen two-qubit operator combinations correctly in
+order to prove a braid is a CNOT: XˆL ⊗ ˆIL,
+ˆIL ⊗ XˆL,
+ZˆL⊗ ˆIL and ˆIL⊗ZˆL. We consider each of these in turn, in
+addition to working out the transformation of XˆL ⊗ XˆL,
+providing an example of how two sequential braids are
+equivalent to an identity operation.
+XˆL ⊗ ˆIL → XˆL ⊗ XˆL: We first consider the effect of
+the braid on the two-qubit operator XˆL ⊗ ˆIL = XˆL1
+ˆIL2,
+as shown in Fig. 21. The XˆL1 bit-flip is directed at the
+first, Z-cut qubit, and ˆIL2 is directed at the second, X-cut
+qubit (the subscripts 1 and 2 indicate on which logical
+qubit the operator acts). In the first move for the braid,
+we have
+XˆL1
+ˆIL2 →
+
+Xˆ
+1 . . . Xˆ
+8XˆL1
+
+ˆIL2
+= Xˆ′
+L1
+ˆIL2.
+(I1)
+Note we are mixing logical and physical qubit operators,
+but as the logical operators are constructed from prod￾ucts of physical qubit operators, this is formally accept￾able.
+In the second move, we have
+Xˆ′
+L1
+ˆIL2 →
+
+Xˆ
+9 . . . Xˆ
+12Xˆ′
+L1
+
+ˆIL2
+= Xˆ′′
+L1
+ˆIL2.
+(I2)
+As shown in Fig. 21e, the combination of the two moves
+of XˆL1 generates an operator Xˆ′′
+L2
+that comprises the
+original XˆL1 chain along with a closed loop of data qubit
+operators, with the loop enclosing the upper hole of the
+X-cut qubit 2, as well as a number of fully stabilized cells.
+We can re-write this as
+Xˆ′′
+L1
+ˆIL2 = Xˆ
+loopXˆ′′′
+L1
+ˆIL2
+=
+
+Xˆ
+s1 . . . Xˆ
+s4XˆL2Xˆ
+s6 . . . Xˆ
+s9
+
+Xˆ′′′
+L1
+→ Xˆ′′′
+L1XˆL2.
+(I3)
+To obtain this result, we have deformed the closed loop
+Xˆ
+loop from the transformed Xˆ′
+L1
+through each of the en￾closed Xˆ stabilizers Xˆ
+sj , including a loop of physical Xˆ
+bit-flips that wrap tightly around the upper hole of X-cut
+qubit 2, which is precisely an XˆL2 bit-flip. The Xˆ stabi￾lizers resolve to measurement eigenvalues ±1, leaving the
+outer product of logical operators XˆL2Xˆ′′′
+L1 = Xˆ′′′
+L1XˆL2,
+as in the last line of Eq. (I3).
+There are a number of sign changes that can occur,
+depending on the stabilizer outcomes. We again use
+powers pX and pZ to capture these sign changes. The
+braid of the first logical qubit generates a sign change
+(−1)pX1 ≡ (Xe
+1
+. . . Xe
+8
+)(Xe
+9
+. . . Xe
+12) = ±1, equal to the
+product of the stable single data qubit measurements in
+the two moves. This is the same sign change as for an
+empty-loop braid.
+The braid also generates sign changes on the second
+qubit, as in the braid we have transformed the iden￾tity operator on that qubit to an XˆL2 logical opera￾tor. The sign change is very similar to that for the first
+qubit, where we define a power pX2 given by (−1)pX2 ≡
+X
+f
+s1
+. . . Xf
+s4X
+f
+s6
+. . . Xf
+s9 = ±1, the product of the Xˆ stabi￾lizers involved in deforming the loop Xˆ
+loop surrounding
+the second qubit’s upper hole to the loop that is the XˆL2
+operator.
+To account for the sign changes from the two logical
+qubits, we modify the post-braid wavefunction |ψ
+′′i with

@@ -1,0 +1,317 @@
+9
+one measure-Z qubit. Then we have
+Zˆ
+aZˆ
+bZˆ
+cZˆ
+d
+
+Xˆ
+aXˆ
+b|ψi
+
+= (−1)2Xˆ
+aXˆ
+b
+
+Zˆ
+aZˆ
+bZˆ
+cZˆ
+d|ψi
+
+= Zabcd 
+Xˆ
+aXˆ
+b|ψi
+
+.
+(6)
+In other words, the product of two Xˆ operations com￾mutes with a single Zˆ stabilizer: [Zˆ
+aZˆ
+bZˆ
+cZˆ
+d, Xˆ
+aXˆ
+b] = 0.
+Consider now Fig. 3, in particular the operation Xˆ
+1
+on the left boundary. This operation is detected by the
+measure-Z qubit just to the right of the flipped data
+qubit, but we can at the same time perform an Xˆ
+2
+operation on the data qubit on the other side of that
+measure-Z. The first Zˆ stabilizer now commutes with
+the product of these two operations, but the measure￾Z qubit to the right of Xˆ
+2 still reports a change; hence
+we add a third operation Xˆ
+3 to the set, and so on, un￾til we have created a product of concurrent Xˆ opera￾tions XˆL = Xˆ
+1Xˆ
+2Xˆ
+3Xˆ
+4Xˆ
+5, which connects the two X
+boundaries on the left and right sides of the array. Every
+measure-Z qubit now interacts with pairs of data qubits
+appearing in the XˆL operator, so by construction the
+product chain XˆL commutes with all the Zˆ stabilizers
+in the array (note XˆL trivially commutes with the Xˆ
+stabilizers). Hence, if the XˆL operator is applied to a
+quiescent state |ψi, generating the state |ψXi = XˆL|ψi,
+the new state |ψXi will be a quiescent state with iden￾tical measurement outcomes to |ψi. Note that |ψXi is
+not equal to |ψi, as we have bit-flipped five data qubits
+in going from |ψi to |ψXi, and as XˆL cannot be written
+as a product of stabilizers, |ψXi is not trivially related
+to |ψi (unless |ψi is an eigenstate of XL, namely |+Li or
+|−Li). The XˆL operator thus manipulates one of the two
+degrees of freedom of the array in Fig. 3.
+The other degree of freedom in the array can be manip￾ulated by constructing a ZˆL operator using a completely
+analogous product of Zˆ data qubit operations: We again
+build a chain of operations using Zˆ operators that are
+paired across each measure-X qubit that would otherwise
+report a measurement change. The chain of paired Zˆ op￾erators must cross the entire array, and further must start
+and end on a Z-boundary (rather than the X-boundaries
+on either end of the XˆL chain). An example of such a
+chain is ZˆL = Zˆ
+6Zˆ
+7Zˆ
+3Zˆ
+8Zˆ
+9 in Fig. 3. This ZˆL opera￾tor chain commutes with all the stabilizers in the array,
+and thus when operating on a quiescent state, generates
+a new quiescent state |ψZi = ZˆL|ψi with the same mea￾surement outcomes as |ψi. The state |ψZi clearly differs
+from |ψi, as we have phase-flipped five data qubits, and
+as ZˆL cannot be written as a product of stabilizers, |ψZi
+is not trivially related to |ψi; ZˆL thus manipulates a sec￾ond degree of freedom in the array. We show below that
+XˆL and ZˆL do not commute, so they manipulate two in￾dependent degrees of freedom just as for a physical qubit.
+It may seem that we could choose other chains of sin￾gle qubit operator products to define different XˆL or
+ZˆL operators. Consider for example the chain Xˆ′
+L =
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+d=5
+Z7
+Z3
+Z8
+Z9
+X1
+X2
+X3
+X4
+X5
+ZL
+XL
+X10
+X11
+X12
+Z6
+FIG. 3. (Color online) A square 2D array of data qubits, with
+X boundaries on the left and right, and Z boundaries on the
+top and bottom. The array has 41 data qubits, but only 40
+Xˆ and Zˆ stabilizers. A product chain XˆL = Xˆ1Xˆ2Xˆ3Xˆ4Xˆ5
+of Xˆ operators connects the two X boundaries, commutes
+with all the array stabilizers and changes the array state
+from the quiescent state |ψi to |ψXi = XˆL|ψi with the
+same measurement outcomes as |ψi. A second product chain
+ZˆL = Zˆ6Zˆ7Zˆ3Zˆ8Zˆ9 connects the two Z boundaries and com￾mutes with the array stabilizers; it changes the array state
+from |ψi to |ψZ i = ZˆL|ψi. The operator chains XˆL and
+ZˆL anti-commute. A modification of the XˆL chain to the
+chain Xˆ′
+L = Xˆ1Xˆ10Xˆ11Xˆ12Xˆ3Xˆ4Xˆ5 generates a quiescent
+state |ψX′ i = X2,10,11,12|ψXi, related to |ψXi by the result of
+the measurement X2,10,11,12 = ±1 of the encircled measure-X
+qubit (outlined in black).
+Xˆ
+1Xˆ
+10Xˆ
+11Xˆ
+12Xˆ
+3Xˆ
+4Xˆ
+5, also shown in Fig. 3. This chain
+of Xˆ operators satisfies the same conditions as XˆL, as the
+Xˆ data qubit operators are paired so as to bracket each
+measure-Z qubit. Hence Xˆ′
+L
+commutes with all the stabi￾lizers, and will generate a quiescent state |ψX′ i = Xˆ′
+L
+|ψi
+with the same measurement outcomes as |ψi and |ψXi.
+However the state |ψX′ i is actually linearly related to
+|ψXi: First, note that we can manipulate the set of op￾erators appearing in Xˆ′
+L
+, as
+Xˆ′
+L = Xˆ
+1Xˆ
+10Xˆ
+11Xˆ
+12Xˆ
+3Xˆ
+4Xˆ
+5
+=
+
+Xˆ
+2Xˆ
+10Xˆ
+11Xˆ
+12 Xˆ
+1Xˆ
+2Xˆ
+3Xˆ
+4Xˆ
+5
+
+=
+
+Xˆ
+2Xˆ
+10Xˆ
+11Xˆ
+12
+XˆL,
+(7)
+where we have used Xˆ 2
+2 = ˆI in going from the first to
+the second line in Eq. (7). Now, the operator product in
+parentheses in the third line of Eq. (7) is just the stabi￾lizer outlined in black in Fig. 3: In other words, we have
+simply multiplied XˆL by an operator product that is sta￾bilized to a ±1 eigenvalue by the surface code. If we
+operate on a quiescent state |ψi with Xˆ′
+L
+, we can simply

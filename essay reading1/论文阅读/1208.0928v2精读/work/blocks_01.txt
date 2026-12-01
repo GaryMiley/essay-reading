@@ -1,0 +1,318 @@
+
+[S0001 p.1 metadata]
+Surface codes: Towards practical large-scale quantum computation
+
+[S0002 p.1 metadata]
+Austin G. Fowler Centre for Quantum Computation and Communication Technology, School of Physics, The University of Melbourne, Victoria 3010, Australia
+
+[S0003 p.1 metadata]
+Matteo Mariantoni Department of Physics, University of California, Santa Barbara, CA 93106-9530, USA and California Nanosystems Institute, University of California, Santa Barbara, CA 93106-9530, USA
+
+[S0004 p.1 metadata]
+John M. Martinis and Andrew N. Cleland California Nanosystems Institute, University of California, Santa Barbara, CA 93106-9530, USA (Dated: October 26, 2012)
+
+[S0005 p.1 metadata]
+This article provides an introduction to surface code quantum computing. We first estimate the
+
+[S0006 p.1 abstract]
+size and speed of a surface code quantum computer. We then introduce the concept of the stabilizer, using two qubits, and extend this concept to stabilizers acting on a two-dimensional array of physical qubits, on which we implement the surface code. We next describe how logical qubits are formed in the surface code array and give numerical estimates of their fault-tolerance. We outline how logical qubits are physically moved on the array, how qubit braid transformations are constructed, and how a braid between two logical qubits is equivalent to a controlled-NOT. We then describe the single-qubit Hadamard, Sˆ and Tˆ operators, completing the set of required gates for a universal quantum computer. We conclude by briefly discussing physical implementations of the surface code. We include a number of appendices in which we provide supplementary information to the main text.
+
+[S0007 p.1 abstract]
+PACS numbers: 03.67.Lx
+
+[S0008 p.1 abstract]
+In this article we describe the surface code approach to quantum computing. We have attempted to maximize clarity and simplicity, while perhaps sacrificing
+
+[S0009 p.1 abstract]
+some rigor. The article is targeted at an audience with a good grounding in basic quantum mechanics, but assumes no additional knowledge regarding surface codes, error correction, or topological information processing. We do however assume some prior knowledge of the basics of qubits and quantum computing, including familiarity with single qubit operations such as Xˆ bit-flips
+
+[S0010 p.1 body]
+and Zˆ phase-flips, the Hadamard gate, and the two-qubit controlled-NOT (CNOT) gate as well as the multi-qubit Toffoli gate. We also assume a working understanding of quantum circuits and their terminology. We refer the uninitiated reader to one of the excellent texts on this topic, e.g. Ref. [1] or [2].
+
+[S0011 p.1 heading]
+I. BACKGROUND
+
+[S0012 p.1 body]
+Quantum computers provide a means to solve certain problems that cannot be solved in a reasonable period of time using a conventional, classical computer. These problems include factoring very large numbers into their primes, which on a quantum computer can be accomplished relatively quickly using Shor’s algorithm [3], and searching large, unstructured data sets, which can be done on a quantum computer using Grover’s search algorithm [4, 5]. A number of physical systems are being
+
+[S0013 p.1 abstract]
+explored for their use in quantum computing, including ions, spins in semiconductors, and superconducting circuits [6, 7]. However, none of these systems perform sufficiently well to serve directly as computational qubits. It is however possible to construct a logical qubit from a collection of physical qubits, such that the logical qubit performs much better than the individual physical qubits.
+
+[S0014 p.1 body]
+One approach to building a quantum computer is based on surface codes [8, 9], operated as stabilizer codes [10]. The surface codes evolved from an invention of Alexei Kitaev known as toric codes [11–14], which arose from his efforts to develop simple models for topological order, using qubits distributed on the surface of a toroid. The toroidal geometry employed by Kitaev turned out to be unnecessary, and planar versions (thus “surface codes”) were developed by Bravyi and Kitaev as well as Freedman and Meyer [8, 15].
+
+[S0015 p.1 body]
+One of the significant advantages of surface codes is their relative tolerance to local errors, as was first described by Preskill and co-workers [16]. In this publication, the critical logical CNOT operation was implemented using stacked layers of surfaces, a threedimensional structure that significantly complicates potential physical implementations, but the ability of the
+
+[S0016 p.1 body]
+surface codes to withstand large error rates was apparent: These authors showed that the surface codes could handle error rates of almost 3% per surface code clock cycle, assuming the ability to measure a four-qubit operator.
+
+[S0017 p.1 body]
+Raussendorf and co-workers then discovered that the logical CNOT operation could be implemented by braid transformations on a single surface, a highly significant simplification [17–19]. These authors also evaluated error tolerances for a fully planar implementation using only one- and two-qubit nearest-neighbor gates, arriving at an
+
+[S0018 p.2 body]
+error threshold of 0.75% per operation.
+
+[S0019 p.2 body]
+The literature on surface codes is somewhat opaque. Increasingly accessible descriptions have appeared in more recent publications [20, 21], including thorough analyses of errors and their propagation [21, 22] and the ongoing development of efficient classical control software [23]. A number of authors are working on improving the classical processing associated with the surface code [24– 28], as well as other two-dimensional topological codes [29–32].
+
+[S0020 p.2 body]
+The tolerance of surface codes to errors, with a peroperation error rate as high as about 1% [22, 23], is far less stringent than that of other quantum computational approaches. For example, calculations of error tolerances of the Steane and Bacon-Shor codes, implemented on two-dimensional lattices with nearest-neighbor coupling, find per-step thresholds of about 2 × 10−5 [33, 34], thus requiring three orders of magnitude lower error rate than the surface code. The error tolerance of the surface code, along with a simple two-dimensional physical layout with only nearest-neighbor coupling, makes a surface code architecture one of the most realistic approaches to building a solid-state quantum computer.
+
+[S0021 p.2 body]
+As the reader will discover, the price paid for the high error tolerance is that implementations of the surface code involve large numbers of physical qubits — as do most other approaches to quantum computing [33, 34]. It takes a minimum of thirteen physical qubits to implement a single logical qubit. A reasonably fault-tolerant logical qubit that can be used effectively in a surface code takes of order 103 to 104 physical qubits.1 The number of physical qubits needed to find a number’s prime factors, using Shor’s algorithm [3], depends on a tradeoff between physical size and time of computation. These trade-offs are apparent in Table I, where we display the approximate number of computational logical qubits, the number of sequential Toffoli gates, and the number of total Toffoli gates needed to factor an N-bit number, for different types of factoring circuits.2 In general, while the computational time gets smaller as one moves down the table, the spatial extent of the circuit becomes larger, as the number of logical qubits (the circuit “footprint”) scales with the ratio of the total number of Toffoli gates to the number of sequential Toffoli gates.
+
+[S0022 p.2 body]
+We can make a rough estimate of the time and circuit size needed to factor a number with N = 2, 000 bits (600
+
+[S0023 p.2 body]
+1 This number depends strongly on the rate that errors occur on the physical qubits. 2 A Toffoli gate is a three-qubit gate, with two controls determining the result on one target. The Toffoli can be described as a “controlled-controlled NOT”: If both controls are “true”, the target is flipped, “false”→“true” or “true”→“false”, while otherwise the target is unchanged. This reversible gate can be implemented in quantum logic using a combination of two-qubit controlled-NOTs and single qubit gates, and can be used to construct any arithmetical operation. The Toffoli is needed to implement Shor’s algorithm; see Ref. [1, 2].
+
+[S0024 p.2 caption]
+TABLE I. Trade-off between number of computational logical qubits and number of sequential and total Toffoli gate operations for factoring an N-bit number into its primes using Shor’s algorithm. Each line in the table corresponds to a different quantum circuit implementing the algorithm. The physical size of a circuit scales with the ratio of the total number of Toffoli gates to the number of sequential Toffoli gates.
+
+[S0025 p.2 body]
+decimal digits), using a circuit size scaling as in the first line of Table I, and making assumptions about the physical qubit error rates and gate times; more details on this
+
+[S0026 p.2 body]
+estimate are provided in Appendix M.3 This Shor’s algorithm implementation is constructed from ideas in Ref. [35–37], and involves a resource-intensive modular exponentiation that requires approximately 40N3 ≈ 3 × 1011
+
+[S0027 p.2 body]
+sequential Toffoli gates. The modular exponentiation thus determines the total execution time for the factoring algorithm. A highly optimized version of this circuit [41] can complete each Toffoli gate in approximately three physical qubit measurement cycles. If we assume a physical qubit measurement time of 100 ns, it will take about 26.7 hours to complete the exponentiation.
+
+[S0028 p.2 body]
+The spatial extent of the circuit is determined in part by the number of computational logical qubits, which for this circuit is about 2N = 4,000. A much larger part of the surface code is however needed to generate and purify the special ancilla |ALi states that are used in the Toffoli gates. Each Toffoli gate consumes seven |ALi states [37]. In total, the exponentiation circuit therefore requires approximately 280N3 ≈ 2.2 × 1012 |ALi states. The surface code must be able to generate these states at a rate sufficient to keep pace with the exponentiation circuit.
+
+[S0029 p.2 body]
+The number of physical qubits needed to define a logical qubit is strongly dependent on the error rate in the
+
+[S0030 p.2 body]
+physical qubits. Error rates just below the threshold require larger numbers of physical qubits per logical qubit, while error rates substantially smaller than the threshold allow smaller numbers of physical qubits. Here we assume an error rate approximately one-tenth the threshold rate, which implies that we need about 14,500 physical qubits per logical qubit to give a sufficiently low logical error rate to successfully execute the algorithm.
+
+[S0031 p.2 body]
+We can now estimate the number of physical qubits
+
+[S0032 p.2 body]
+3 We look at this circuit in detail, as it has the smallest footprint, albeit with the longest factoring time.
+
+[S0033 p.3 body]
+needed for our factoring problem. The 4,000 computational logical qubits require a total of about 4000 × 14, 500 = 58 million physical qubits. As discussed in Appendix M, generating and purifying one |ALi state takes
+
+[S0034 p.3 body]
+a surface code area of about 800,000 physical qubits, and takes about 100 µs. Generating the full set of 2.2 × 1012 |ALi states over the 26.7 hours of execution takes about a billion physical qubits. The computational qubits, which are separate from those used to generate the |ALi states, therefore comprise less than 6% of the quantum computer footprint, so in total we see that with the assumed error rate, the full quantum computer needs about a billion physical qubits, operating for about one day.
+
+[S0035 p.3 body]
+The size of the quantum computer is quite sensitive to the error rate in the physical qubits. For example, improving the overall error rate by about a factor of ten, as detailed in Appendix M, can reduce the number of physical qubits by about an order of magnitude, to about 130
+
+[S0036 p.3 body]
+million, although leaving the execution time unchanged.
+
+[S0037 p.3 body]
+Further reduction of the qubit overhead can in principle be achieved by speeding up the surface code operation. Faster operation means fewer qubits are needed to
+
+[S0038 p.3 body]
+generate |ALi states at the necessary rate. Note however that the algorithm execution time is set by the modular exponentiation, and can only be reduced by reducing the measurement time. However, as will be clear later, operating a surface-code-based quantum computer requires intimate classical monitoring and control of the physical qubits, with the control circuitry driven by classical logic. Reducing the logical gate time will then put severe demands on this classical control hardware. Given the current speed of digital logic, logical gate times for the quantum computer in the range of 0.1-10 microseconds are probably realistic. Longer logical gate times can be used, however this requires more qubits one keeps the overall execution time constant. The number of qubits can be reduced by slowing down the modular exponentiation, as then the rate of |ALi consumption is reduced, resulting in a smaller footprint for the |ALi production. This may, however, lead to unacceptably long factoring times. We return to this question, and the issue of physical implementations, in a brief discussion at the end of this article.
+
+[S0039 p.3 heading]
+II. INTRODUCTION
+
+[S0040 p.3 body]
+Quantum computation relies on the use of qubits, which are two-level quantum systems. The prototypical two-level system is an electron spin in a magnetic field, from which much of the terminology originates; all of the quantum properties of an electron spin are captured by the algebra of the Pauli operators ˆσx, ˆσy, ˆσz and the identity ˆI. In keeping with the literature on quantum computation, we will be using the qubit operators Xˆ, Yˆ and Zˆ, defined in terms of the Pauli operators by Xˆ = ˆσx, Yˆ = −iσˆy, and Zˆ = ˆσz (see Appendix A). The algebra of the qubit operators is almost identical to that of the
+
+[S0041 p.3 body]
+Pauli operators: Xˆ 2 = −Yˆ 2 = Zˆ2 = ˆI, XˆZˆ = −ZˆX, ˆ h X, ˆ Yˆ i ≡ XˆYˆ − Yˆ Xˆ = −2Z, ˆ
+
+[S0042 p.3 body]
+(1)
+
+[S0043 p.3 body]
+where the last relation holds for cyclic permutations of Xˆ, Yˆ and Zˆ, except for [Z, ˆ Xˆ] = +2Yˆ .
+
+[S0044 p.3 body]
+Any two-level quantum system that satisfies the relations (1) can in principle be used as a qubit. In fact, any
+
+[S0045 p.3 body]
+system in which one can define Xˆ and Zˆ operators that satisfy the relations (1) can be used as a qubit, even if the system has more than two degrees of freedom.4 Just having Xˆ and Zˆ operators on a qubit is not sufficient, as a quantum computer needs a few more single-qubit gates as well as an entangling two-qubit gate. The Solovay-Kitaev theorem [2, 12] implies that one set of operators sufficient to implement an arbitrary quantum algorithm comprises the single-qubit operators Xˆ, Zˆ, the Hadamard Hˆ , the Sˆ and Sˆ† phase gates, and the Tˆ and Tˆ† gates, as well as a two-qubit controlled-NOT (CNOT) gate (any twoqubit gate from which a CNOT can be constructed is of course acceptable).5 The matrix representations of these operators are given in Appendix A.
+
+[S0046 p.3 body]
+In the surface code, physical qubits are entangled together using a sequence of physical qubit CNOT operations, with subsequent measurements of the entangled
+
+[S0047 p.3 body]
+states providing a means for error correction and error detection. A set of physical qubits entangled in this way is used to define a logical qubit, which due to the entanglement and measurement has far better performance than the underlying physical qubits. We will describe how logical qubits are constructed in the surface code, and also show how the complete set of single logical qubit gates and the two-qubit logical CNOT are constructed, allowing us to implement quantum algorithms based on these logical qubits.
+
+[S0048 p.3 body]
+The qubit Zˆ eigenstates are called the ground state |gi and the excited state |ei. The ground state is the +1 eigenstate of Zˆ, with Zˆ|gi = + |gi, and the excited state is the −1 eigenstate, with Zˆ|ei = − |ei. 6 It is tempting to think of the qubit as a kind of quantum transistor, with the ground state corresponding to “off” and the excited state to “on”. However, in distinct contrast to a classical logic element, a qubit can exist in a superposition of its eigenstates, |ψi = α|gi + β|ei, so a qubit can
+
+[S0049 p.3 body]
+4 Note that we are defining a qubit to have two real degrees of freedom. 5 Note this is not a minimal set, which would be Tˆ, the Hadamard
+
+[S0050 p.3 body]
+Hˆ and the CNOT, as we have the identities Tˆ2 = Sˆ, Tˆ4 = Zˆ,
+
+[S0051 p.3 body]
+Hˆ ZˆHˆ = Xˆ, ZˆSˆ = Sˆ† , and Tˆ7 = Tˆ† . 6 Typically Zˆ serves as the energy quantization axis, from which the names originate; the larger eigenvalue for the ground with respect to the excited state is because the Hamiltonian is proportional to −Zˆ.
+
+[S0052 p.4 body]
+be both “off” and “on” at the same time. A measurement MZ of the qubit will however return only one of two possible measurement outcomes, +1 with the qubit state projected to |gi, or −1 with the qubit state projected to |ei. A quantum state is furthermore relatively delicate, easily perturbed by interactions with the outside world. These interactions can be intentional, or can
+
+[S0053 p.4 body]
+arise from errors, energy decay from |ei to |gi, or from fluctuations in the energy difference between the qubit eigenstates, i.e. fluctuations in the qubit transition frequency. When unintended, these changes to the qubit state comprise quantum errors, and present one of the largest challenges in quantum computing.
+
+[S0054 p.4 body]
+Qubit errors can be modeled by introducing random Xˆ bit-flip and Zˆ phase-flip operators in the evolution of the qubit state (we note that the Yˆ operator is the combination Yˆ = ZˆXˆ, and is thus a combined bit- and phaseflip). If these errors are rare, the amplitudes for these
+
+[S0055 p.4 body]
+operators will be correspondingly small. This modeling of errors can describe a quite wide range of single-qubit errors; see e.g. Ref. [42].
+
+[S0056 p.4 body]
+The operator model for single-qubit errors implies that these errors can, in principle, be undone by quantum correction gates: An erroneous Zˆ can be canceled by subsequently applying an intentional Zˆ, since Zˆ2 = ˆI. If
+
+[S0057 p.4 body]
+we detect all the errors, we can correct them by repeatedly applying quantum correction gates. However, one feature of the surface code is that errors only need to be corrected when they affect measurement outcomes, and thus one merely needs to identify errors, and then correct any measurements that are affected by these errors. This can be done entirely in the classical system used to control the surface code, as we describe in Section IX. For example, a Zˆ phase-flip error that is detected immediately can be corrected by changing the sign of any subsequent Xˆ measurements, whereas an Xˆ error will have
+
+[S0058 p.4 body]
+no effect on the same Xˆ measurement; any subsequent Zˆ measurements would similarly have to be corrected for an Xˆ error but not for a Zˆ error. This means that as long as errors can be detected promptly, they can be undone in classical software. One of the important aspects of the surface code is therefore a focus on error detection rather than error correction.
+
+[S0059 p.4 body]
+As errors occur from the random and unpredictable appearance of Xˆ and Zˆ operations, they must be detected by repeatedly measuring each qubit, which can be done with combined Xˆ and Zˆ measurements. However, because [X, ˆ Zˆ] 6= 0, sequential measurements of Xˆ and Zˆ on the same qubit conflict with one another, causing random projections of the qubit state onto these operators’ respective eigenstates, completely destroying the quantum state. Specifically, a Zˆ measurement MZ probabilistically projects the qubit state onto |gi or |ei, yielding the corresponding +1 or −1 eigenvalues respectively, with complete loss of the initial state’s amplitude and phase (unless it was originally in a Zˆ eigenstate). A subsequent measurement MX of Xˆ will project the qubit state onto the Xˆ eigenstates |+i = (|gi + |ei) / √ 2
+
+[S0060 p.4 body]
+or |−i = (|gi − |ei) / √ 2, with +1 and −1 measurement outcomes, respectively, again destroying the state amplitude and phase. This again is in contrast with classical logic, in which a logic element has only bit-flip errors between “off” and “on”, and measurement of the logic state does not perturb that state.
+
+[S0061 p.4 body]
+The projective measurement problem can however be avoided by measuring more than one qubit at a time, making non-destructive quantum error detection possible. Consider a two-qubit system, with qubits a and b, which we measure using the two-qubit operators Xˆ aXˆ b and Zˆ aZˆ b. These operators, even though they represent separate Xˆ and Zˆ measurements, actually commute: h
+
+[S0062 p.4 body]
+Xˆ aXˆ b,Zˆ aZˆ b
+
+[S0063 p.4 body]
+i = Xˆ aXˆ b
+
+[S0064 p.4 body]
+Zˆ aZˆ b
+
+[S0065 p.4 body]
+−
+
+[S0066 p.4 body]
+Zˆ aZˆ b
+
+[S0067 p.4 body]
+Xˆ aXˆ b
+
+[S0068 p.4 body]
+= Xˆ aZˆ aXˆ bZˆ b − Zˆ aXˆ aZˆ bXˆ b = −Zˆ aXˆ a
+
+[S0069 p.4 body]
+−Zˆ bXˆ b
+
+[S0070 p.4 body]
+− Zˆ aXˆ aZˆ bXˆ b = 0. (2) We have used the fact that operators on different qubits always commute, so e.g. [Xˆ a,Zˆ b] = 0. Measurements of these two-qubit operators are thus compatible, so a twoqubit state can actually be a simultaneous eigenstate of both Xˆ aXˆ b and Zˆ aZˆ b. 7
+
+[S0071 p.4 body]
+In Table II we display the four simultaneous eigenstates of Xˆ aXˆ b and Zˆ aZˆ b, with their corresponding eigenvalues. We see that these states are actually the four Bell states. We note that each qubit has two degrees of freedom (ignoring the overall phase), so the pair has four degrees of freedom. Specifying the two-operator eigenvalues, which are by definition real and thus impose two constraints on the qubits, restricts the system to only one quantum state. The operators Xˆ aXˆ b and Zˆ aZˆ b therefore form a complete set for this two-qubit system.
+
+[S0072 p.4 body]
+Any of the eigenstates in Table II can be repeatedly measured by Xˆ aXˆ b and Zˆ aZˆ b, and these measurements will not change the state. If there is an externallyinduced Xˆ or Zˆ error on one of the qubits, then the twoqubit measurements will project the qubit state onto one
+
+[S0073 p.4 body]
+of the other two-qubit eigenstates, and the measurement eigenvalues will change, signaling that an error has occurred. For example, consider the state (|ggi+|eei)/ √ 2, with eigenvalues (+1, +1), in the first line of Table II. An
+
+[S0074 p.4 body]
+7 The careful reader may be confused by our notation: When we use a qubit operator product such as XˆZˆ without subscripts on the operators, the two operators act on the same qubit; the
+
+[S0075 p.4 body]
+2 × 2 matrix representations of each operator are multiplied together to give a 2 × 2 matrix representation for the product.
+
+[S0076 p.4 body]
+When we instead have subscripts, such as XˆaXˆ b, the operators act on different qubits, so formally we should write this as an outer product Xˆa ⊗ Xˆ b; this outer product operator acts on a 4- dimensional Hilbert space, so its matrix representation is a 4 × 4 matrix formed by the outer product of the two 2 × 2 representations of Xˆa and Xˆ b.
+
+[S0077 p.5 caption]
+TABLE II. Eigenstates of the two-qubit operators ZˆaZˆb and XˆaXˆb. The four eigenstates are the Bell states for this system.
+
+[S0078 p.5 body]
+Xˆ b error on the second qubit will transform this state to (|gei + |egi)/ √ 2, which is also an eigenstate but with eigenvalues (−1, +1); the change in the first eigenvalue will signal this error. Note however that this error cannot be distinguished from an Xˆ a error, which yields the same final state and final eigenvalues. By contrast, a Zˆ a error on the first qubit will transform (|ggi+|eei)/ √ 2 to (|ggi − |eei)/ √ 2, which is an eigenstate with eigenvalues (+1, −1), changing the second eigenvalue (a Zˆ b error will give the same outcome as Zˆ a). Hence, while errors can always be detected, they cannot be uniquely identified: A more complex system is needed to achieve that, the surface code being one example.
+
+[S0079 p.5 body]
+The operator products Xˆ aXˆ b and Zˆ aZˆ b are called stabilizers. Stabilizers are very important in preserving quantum states: By repeatedly measuring a quantum system using a complete set of commuting stabilizers, the system is forced into a simultaneous and unique eigenstate of all the stabilizers. One can measure the stabilizers without perturbing the system; when the measurement outcomes change, this corresponds to one or more
+
+[S0080 p.5 body]
+qubit errors, and the quantum state is projected by the measurements onto a different stabilizer eigenstate.
+
+[S0081 p.5 heading]
+III. THE SURFACE CODE
+
+[S0082 p.5 body]
+The two-qubit stabilizer example demonstrates a simple form of error detection. More complex circuits can detect and precisely identify errors in much larger assemblies of qubits; the surface code is such an example. We implement the surface code on a two-dimensional array of physical qubits, as shown in Fig. 1. The qubits are either data qubits, represented by open circles in Fig. 1a, in which the computational quantum states are stored, or measurement qubits, represented by filled circles. All of the data and measurement qubits must meet the basic requirements for quantum computation: Initialization, single-qubit rotations, and a two-qubit controlled-NOT (CNOT) between nearest neighbors. In addition, in order to perform a topological version of the Hadamard transformation, the data qubits and measurement qubits must be able to exchange their quantum states (a SWAP operation). A method to measure Zˆ for each qubit is also required.
+
+[S0083 p.5 body]
+The measurement qubits are used to stabilize and manipulate the quantum state of the data qubits. There are
+
+[S0084 p.5 body]
+two types of measurement qubits, “measure-Z” qubits, colored green (dark) in Fig. 1a, and “measure-X” qubits, colored orange (light); these are called Z syndrome and X syndrome qubits in the surface code literature; see e.g. Ref. [20]. Each data qubit is coupled to two measure-Z and to two measure-X qubits, and each measurement
+
+[S0085 p.5 body]
+qubit is coupled to four data qubits. A measure-Z qubit is used to force its neighboring data qubits a, b, c and d into an eigenstate of the operator product Zˆ aZˆ bZˆ cZˆ d: Each measure-Z qubit therefore measures a Zˆ stabilizer. A measure-X qubit likewise forces its neighboring data qubits into an eigenstate of Xˆ aXˆ bXˆ cXˆ d, and therefore measures an Xˆ stabilizer.
+
+[S0086 p.5 heading]
+IV. QUIESCENT STATE OF THE SURFACE CODE
+
+[S0087 p.5 body]
+The measure-Z and measure-X qubits that stabilize the surface code are operated in a very particular sequence, with one complete cycle shown in Fig. 1b and c, for a single measure-Z and measure-X qubit, respectively. After initializing each measure qubit in its ground state |gi, the heart of the sequence comprises four CNOT operations followed by a projective measurement. For the
+
+[S0088 p.5 body]
+measure-Z qubit, the CNOTs target the measure qubit with the four nearest-neighbor data qubits as the controls, with the projective measurement yielding an eigenstate of Zˆ
+
+[S0089 p.5 body]
+aZˆ bZˆ cZˆ d (see Appendix B, as well as [2]; eigenstates are listed in Table III). For the measure-X qubit, the four CNOTs target the nearest-neighbor data qubits using the measure qubit as the control, and the sequence also includes a Hadamard applied to the measure qubit before and after the CNOTs; the projective measurement yields an eigenstate of Xˆ aXˆ bXˆ cXˆ d. Hence, after the projective measurement of all the measure qubits in the array, the state |ψi of all the data qubits simultaneously satisfies Zˆ aZˆ bZˆ cZˆ d|ψi = Zabcd|ψi, with eigenvalues Zabcd = ±1, and Xˆ aXˆ bXˆ cXˆ d|ψi = Xabcd|ψi with eigenvalues Xabcd = ±1. Following measurement, the cycle is repeated.8 The measure qubits in Fig. 1b and c all operate in lock-step, so that every step in the cycle shown in the figure is completed over the entire 2D array before the next step begins. We note that the zig-zag sequence
+
+[S0090 p.5 body]
+8 A capital roman letter with a “hat”, e.g. Xˆ, designates an operator, while a capital roman letter by itself, X, represents the outcome of a measurement of that operator, which must be an eigenvalue of the operator. A stabilizer XˆaXˆ bXˆcXˆ d is the outer product of four physical qubit Xˆ j operators, so would be represented by a 24 × 2 4 = 16 × 16 matrix; its measurement outcome
+
+[S0091 p.5 body]
+Xabcd is an eigenvalue of this matrix. Note measuring the product XˆaXˆ bXˆcXˆ d does not yield the same result as measuring each individual Xˆa, Xˆ b, Xˆc and Xˆ d, as the qubits are in general not in a product eigenstate of the individual Xˆ j operators, so measuring the individual Xˆ j would cause undesirable projections.
+
+[S0092 p.6 caption]
+FIG. 1. (Color online)(a) A two-dimensional array implementation of the surface code. Data qubits are open circles (◦), measurement qubits are filled circles (•), with measure-Z qubits colored green (dark) and measure-X qubits colored orange (light). Away from the boundaries, each data qubit contacts four measure qubits, and each measure qubit contacts
+
+[S0093 p.6 body]
+four data qubits; the measure qubits perform four-terminal measurements. On the boundaries, the measure qubits contact only three data qubits and perform three-terminal measurements, and the data qubits contact either two or three
+
+[S0094 p.6 body]
+measure qubits. The solid line surrounding the array indicates the array boundary. (b) Geometric sequence of operations (left), and quantum circuit (right) for one surface code
+
+[S0095 p.6 body]
+cycle for a measure-Z qubit, which stabilizes ZˆaZˆbZˆcZˆd. (c) Geometry and quantum circuit for a measure-X qubit, which stabilizes XˆaXˆbXˆcXˆd. The two identity Iˆ operators for the measure-Z process, which are performed by simply waiting, ensure that the timing on the measure-X qubit matches that of the measure-Z qubit, the former undergoing two Hadamard Hˆ operations. The identity operators come at the beginning and end of the sequence, reducing the impact of any errors during these steps.
+
+[S0096 p.6 body]
+abcd followed by each of the measure qubits is quite particular, and cannot be easily modified while preserving the stabilizer property (see Appendix B).
+
+[S0097 p.6 body]
+Stabilizer codes have the remarkable property that they do not operate from the system ground state, but instead from the state |ψi that results from the concurrent measurement of all the stabilizers; we call this the
+
+[S0098 p.6 body]
+quiescent state. The quiescent state |ψi is randomly selected by completing one full surface code cycle, which is the sequence shown in Fig. 1b and c, starting for exam-Eigenvalue ZˆaZˆbZˆcZˆd XˆaXˆbXˆcXˆd
+
+[S0099 p.6 caption]
+TABLE III. Eigenstates for the four-qubit stabilizers ZˆaZˆbZˆcZˆd and XˆaXˆbXˆcXˆd.
+
+[S0100 p.6 body]
+ple with all data and measurement qubits in their ground states |gi.
+
+[S0101 p.6 body]
+Once selected, in the absence of errors, the same state |ψi will be maintained by each subsequent cycle of the sequence, with each measure qubit yielding a measurement outcome Xabcd or Zabcd equal to that of the previous cycle. This occurs because all Xˆ and Zˆ stabilizers
+
+[S0102 p.6 body]
+commute with one another. This is trivial for stabilizers that do not have any qubits in common, as Xˆ and Zˆ operators on different qubits always commute. Stabilizers that have qubits in common will always share two such qubits, so every Xˆ stabilizer shares two data qubits with each neighboring Zˆ stabilizer and vice versa.9 Hence we have, for an Xˆ and Zˆ stabilizer that measure data qubits a and b in common, [Xˆ aXˆ bXˆ cXˆ d , Zˆ aZˆ bZˆ eZˆ f ] = (Xˆ aZˆ a)(Xˆ bZˆ b)Xˆ cXˆ dZˆ eZˆ f − (Zˆ aXˆ a)(Zˆ bXˆ b)Xˆ cXˆ dZˆ eZˆ f = 0,
+
+[S0103 p.6 body]
+(3)
+
+[S0104 p.6 body]
+as we get a minus sign from commuting Xˆ a through Zˆ a as well as one from commuting Xˆ b through Zˆ b. Note the similarity of this four-qubit stabilizer commutator with the two-qubit stabilizer example in Eq. (2).
+
+[S0105 p.6 body]
+There are an enormous number of quiescent states that can be selected by the stabilizer measurements: If there are N measure qubits in the array, there are 2N measurement outcomes. The measurements at the end of each surface code cycle randomly project the data qubits onto one of these quiescent states. For the array in Fig. 1, with
+
+[S0106 p.6 body]
+9 Note this is true both for qubits in the interior of the array as well as for qubits on the array boundaries.

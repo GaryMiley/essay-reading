@@ -1,0 +1,19 @@
+30
+Extended Data Fig. 7. Additional [[8,3,2]] circuit sampling data. a, Overlap of error-detected 12-qubit sampling data
+with the theoretical distribution (same data as fully error-detected case in Fig. 5b). Progressive zoom-in’s show the agreement
+between theory and experiment, down to the level of 10−4 probability per bit string. This error-detected data set is composed
+of 23,545 shots (raw data set is 138,626 shots). Note that we simultaneously measure on two groups of 12 logical qubits; plotted
+here is only one of the two 12-logical groups with an XEB of 0.69(1), while in plots Figs. 5e,f and ED Fig. 7b we average the
+two logical groups, which gives a measured XEB of 0.616(7). b, Same data as Fig. 5f of Main Text but with purity (orange), as
+measured by two-copy measurement, additionally plotted. The measured XEB is slightly below the measured purity, providing
+evidence that XEB is a faithful fidelity proxy. We further note that under error detection, the logical XEB for these IQP
+circuits should be a good fidelity proxy. Interestingly, the behavior can be different for the raw, uncorrected data, as the circuit
+we apply on the physical level is not IQP. Without applying error detection, not all errors are logical errors and therefore
+the circuit differs from IQP behavior and can lend itself to a different scaling. For systems of 3, 6, and 12 logical qubits,
+multiple systems are measured in parallel and their results are averaged together. We note that although our preparation of
+[[8,3,2]] code states makes these states on a cube, it does not have CNOTs between two pairs of qubits in the first step and,
+therefore, does not have the full gate connectivity of a cube. Instead, one can interpret these CNOTs as having been included
+but then compiled away as they commute with the state. We neglect this in plotting our physical qubit connectivity, which
+is derived from entangling 3D cubes on a 4D hypercube connectivity, realizing a 7D hypercube. c, 48-qubit XEB sliding-scale
+error-detection data. The point with full postselection on all stabilizers being perfect returned only 8 samples, so we omit this
+point from the Main Text plot for clarity.

@@ -1,0 +1,204 @@
+46
+Zˆ
+sj in terms of its Zˆ operators, you can easily con￾vince yourself that Zˆe
+L
+is the chain of Zˆ operators
+that forms the extended loop in Fig. 18b. Note that
+Zˆe
+L
+can differ in sign from ZˆL, depending on the
+value of the product of the pre-move stabilizer val￾ues Z
+i
+s2Z
+i
+s3
+. . . Zi
+s,n = ±1; the byproduct operators
+will be corrected as described above.
+2. We turn off the Zˆ stabilizers Zˆ
+sj now enclosed by
+Zˆe
+L
+, and also turn all the four-terminal Xˆ stabilizers
+that border Zˆe
+L
+to three-terminal stabilizers, leav￾ing all the internal data qubits disconnected from
+the surface.
+In the same surface code cycle, we measure all the
+disconnected data qubits along Xˆ, either directly or
+using the now-idle neighboring measure-Z qubits to
+perform this measurement. This yields the mea￾surement outcomes X1, X2 . . . Xn−1, each equal
+to ±1, which when multiplied by the appropriate
+three-terminal Xˆ stabilizers can be compared to the
+prior values of the corresponding four-terminal Xˆ
+stabilizers.
+We define the new Xˆ′
+L
+operator as
+Xˆ′
+L = (Xˆ
+1 . . . Xˆ
+n−1)XˆL. (G2)
+You can easily see that Xˆ′
+L
+is the chain of Xˆ oper￾ators shown in Fig. 18c. Any sign change from the
+product of measurement outcomes X1 . . . Xn−1 =
+±1 will be accounted for with a byproduct opera￾tor, and corrected for in any subsequent measure￾ment.
+3. We define the new logical operator Zˆ′
+L by
+Zˆ′
+L = (Zˆ
+s1Zˆ
+s2 . . .Zˆ
+s,n−1)Zˆe
+L
+= (Zˆ
+s1 . . .Zˆ
+s,n−1)(Zˆ
+s2 . . .Zˆ
+s,n)ZˆL
+= Zˆ
+s1Zˆ
+s,nZˆL
+= Zˆ
+s,n.
+(G3)
+You can easily convince yourself that Zˆ′
+L
+is just the
+loop of physical Zˆ operators surrounding the lower
+Z-cut hole shown in Fig. 18c, which is algebraically
+the same as the nth stabilizer Zˆ
+s,n.
+We turn on the Zˆ stabilizers Zˆ
+s1, . . ., Zˆ
+s,n−1, and
+wait at least d surface code cycles to establish the
+values of these stabilizers. The product of the sta￾ble post-move values, Z
+f
+s1Z
+f
+s2
+. . . Zf
+s,n−1 = ±1, will
+be used to determine the byproduct operators.
+4. We correct the logical wavefunction for any byprod￾uct operators. We define the byproduct powers in
+the same way as for the one-cell move,
+(−1)pX = X1X2 . . . Xn, (G4)
+and
+(−1)pZ = (Z
+f
+s1Z
+f
+s2
+. . . Zf
+s,n−1
+)
+× (Z
+i
+s2Z
+i
+s3
+. . . Zi
+s,n).
+(G5)
+Using these, we multiply the (ideal) post-move
+state |ψ
+′
+i by byproduct operators to obtain the
+sign-corrected post-move logical state:
+Zˆ′pX
+L Xˆ′pZ
+L
+|ψ
+′
+i. (G6)
+Appendix H: Single qubit braid transformation
+This appendix gives a more detailed explanation of the
+sign changes involved in the braid transformation of a
+single qubit. In Fig. 19a through f (Fig. 20a through e),
+shown in the main text, we show how the XˆL (ZˆL) oper￾ator is transformed by the two moves in the braid. After
+the extension for the first move is closed up in Fig. 19c,
+XˆL is extended to Xˆ′
+L by multiplying XˆL by all the data
+qubits isolated in the first move:
+XˆL → Xˆ′
+L =
+
+Xˆ
+1 . . . Xˆ
+8
+
+XˆL. (H1)
+The second move extends Xˆ′
+L
+to Xˆ′′
+L
+(Fig. 19e), again
+by multiplying Xˆ′
+L by all the data qubits isolated in the
+second move:
+Xˆ′
+L → Xˆ′′
+L =
+
+Xˆ
+9 . . . Xˆ
+12
+Xˆ′
+L. (H2)
+These transformations may involve a sign change from
+XˆL to Xˆ′′
+L
+, as with the one-cell and multi-cell moves, de￾pending on the stable measurement outcomes of the data
+qubits used in the extension of XˆL, which were all mea￾sured along Xˆ. The sign change is captured by the power
+pX, (−1)pX = (Xe
+1
+. . . Xe
+8
+)(Xe
+9
+. . . Xe
+12), with each paren￾thetical set the product of measurement outcomes from
+one of the two moves. The power pX is equal to 0(1) if
+Xˆ′′
+L has the same (different) sign from XˆL. Now, the loop
+of physical qubit operators encloses only fully-stabilized
+cells, as shown in Fig. 19e, and the surface code ensures
+that the wavefunction |ψi is an eigenstate of this loop
+of operators. Hence the measurement product giving pX
+has to be equal to the product of all the Xˆ stabilizers
+enclosed by the loop:
+(−1)pX = (Xe
+1
+. . . Xe
+8
+)(Xe
+9
+. . . Xe
+12)
+= X
+f
+s1X
+f
+s2
+. . . Xf
+s9
+,
+(H3)
+the product of the stable measure-X stabilizers X
+f
+s,j = ±1
+enclosed by the loop. A way to see this is to write out
+each of the stabilizers Xˆ
+s1 through Xˆ
+s9 in terms of their
+four data qubit Xˆ
+j operators, and then multiply these
+all together to get the product Xˆ
+s1Xˆ
+s2 . . . Xˆ
+s9. All the
+data qubits shared by any two stabilizers appear twice
+in this product, and thus cancel as Xˆ 2
+j = ˆI, leaving only

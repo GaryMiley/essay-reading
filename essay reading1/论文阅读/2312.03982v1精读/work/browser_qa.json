@@ -1,0 +1,14 @@
+{
+  "desktop": {
+    "width": 1680,
+    "scrollWidth": 1680,
+    "blocks": 250,
+    "brokenImages": 0,
+    "missingAnchors": []
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390
+  },
+  "errors": []
+}

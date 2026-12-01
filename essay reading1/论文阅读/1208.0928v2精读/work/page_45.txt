@@ -1,0 +1,177 @@
+45
+stabilizer measurements is compared with the prior
+four-terminal Xˆ stabilizer measurements to main￾tain error detection.
+We extend XˆL to Xˆ′
+L by multiplying it by Xˆ
+6:
+Xˆ′
+L = Xˆ
+6XˆL = Xˆ
+1Xˆ
+2Xˆ
+3Xˆ
+6. (F2)
+3. As the distance d here is only three, we do not
+need to wait to stabilize the result. If we perform
+this process with a larger distance logical qubit, we
+would at this point have to wait d/4 (rounded up)
+surface code cycles to ensure no chain can wrap
+around a qubit hole.
+4. We turn on the Zˆ stabilizer Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6. We also
+switch the two Xˆ stabilizers that neighbor data
+qubit 6 back to four-terminal measurements, so
+data qubit 6 is now fully stabilized. A single mea￾surement of each of these stabilizers is not sufficient
+to protect against errors, so we wait a minimum of
+d cycles to properly establish their values.
+We define the new logical operator Zˆ′
+L
+as the prod￾uct of Zˆe
+L
+and the Zˆ stabilizer we just turned on,
+Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6:
+Zˆ′
+L = (Zˆ
+3Zˆ
+4Zˆ
+5Zˆ
+6)Zˆe
+L
+= Zˆ
+6Zˆ
+7Zˆ
+8Zˆ
+9.
+(F3)
+Clearly Zˆ′
+L
+is the loop shown in Fig. 17c, and Xˆ′
+L
+is the extended chain shown in the same figure.
+Byproduct operators
+One problem that is created in the move transforma￾tion is that the extension of XˆL through multiplication by
+Xˆ
+6 can yield an extended Xˆ′
+L
+that differs in sign from XˆL;
+this will occur if the measurement outcome X6 = −1.
+Similarly the final Zˆ′
+L
+can differ in sign from ZˆL, by
+the product of the two Zˆ stabilizer measurement out￾comes involved in the move, Z6789 and Z3456. In order to
+prevent these unwanted sign changes from occurring, we
+could multiply Xˆ′
+L by X6 and Zˆ′
+L by Z6789Z3456, which
+would correct for any sign changes (note these multipliers
+would be stable measurement outcomes, not the opera￾tors). However, a more efficient way to account for this
+is to instead modify the quiescent state |ψi by using log￾ical bit- and phase-flips. It is convenient to define two
+parameters pX and pZ, using
+(−1)pX ≡ X6, (F4)
+and
+(−1)pZ ≡ Z3456Z6789. (F5)
+With these definitions, pX = 0(1) if the stable X6 mea￾surement is +1(−1), that is, if Xˆ′
+L does (does not) have
+the same sign as XˆL. Similarly, pZ = 0(1) if the product
+Z3456Z6789 = +1(−1), that is, if Zˆ′
+L does (does not) have
+the same sign as ZˆL.
+Prior to performing any of the steps in the logical qubit
+move, the quiescent state is |ψi, which we will write as
+|ψ
+prei. The various operations and measurements in the
+move transform this to the post-move state, which in the
+ideal case would be |ψ
+′
+i. Due to sign changes in the XˆL
+and ZˆL operators during the move, the transformation
+instead gives
+|ψi → Xˆ′pZ
+L Zˆ′pX
+L
+|ψ
+′
+i. (F6)
+These additional operators are called “byproduct” oper￾ators. The expression Eq. (F6) looks complicated but is
+in fact quite simple: If pX = 0(1), then Xˆ′
+L has the same
+(opposite) sign as XˆL, so Zˆ′
+L does not (does) appear in
+Eq. (F6). Similarly, if pZ = 0(1), then Zˆ′
+L has the same
+(opposite) sign as ZˆL, and Xˆ′
+L does not (does) appear.
+The way the byproduct operators account for the sign
+change is through the anti-commutation of XˆL and ZˆL,
+as can be seen by operating with XˆL on the byproduct
+adjusted |ψ
+′
+i:
+Xˆ′
+L
+
+Xˆ′pZ
+L Zˆ′pX
+L
+|ψ
+′
+i
+
+= (−1)pX Xˆ′pZ
+L Zˆ′pX
+L Xˆ′
+L
+|ψ
+′
+i
+(F7)
+If Xˆ′
+L has the same (opposite) sign as XˆL, then pX = 0(1)
+and the sign change is canceled by the factor +1(−1).
+Similarly, the presence of the byproduct operator Xˆ′pZ
+L
+will guarantee that Zˆ′
+L has the same sign when operating
+on Xˆ′pZ
+L Zˆ′pX
+L
+|ψ
+′
+i, through their anti-commutation.
+The byproduct operators are just XˆL and ZˆL, the bit￾and phase-flip logical operators, and are handled by the
+software control system, by changing the signs of any
+logical measurements of that qubit in the appropriate
+fashion: If pX = 0(1), then a ZˆL measurement will not
+have (will have) its sign reversed, and similarly for pZ.
+The byproduct operators are never actually applied to
+the logical qubits directly.
+A more complete description and formal theory for the
+byproduct (byproduct) operators can be found in Ref.
+[66].
+Appendix G: Multi-cell moves
+A multi-cell qubit shift is performed using the following
+steps (Fig. 18 is in the main text):
+1. We extend ZˆL to Zˆe
+L by defining Zˆe
+L
+as
+Zˆe
+L = (Zˆ
+s2Zˆ
+s3 . . .Zˆ
+sn)ZˆL. (G1)
+Here Zˆ
+sj is the jth Zˆ stabilizer, i.e. Zˆ
+sj =
+Zˆ
+jaZˆ
+jbZˆ
+jcZˆ
+jd, the product of the four neighbor￾ing data qubit Zˆ operators. By writing out each

@@ -1,0 +1,82 @@
+25
+iterate
+Iteration number
+Fitted power scale factor
+5S1/2
+γB/2π = 24 MHz
+2 MHz
+Raman
+Z
+Raman
+Z
+F = 1
+F = 2
+Raman
+X
+Tone vertical displacement 
+Qubit state
+3.2 µm
+0
+1
+0
+1
+0
+1
+0
+1
+c
+a d
+Number of local gates
+Return probability
+AOD deflection 
+efficiency 
+correction
+Calibrate y 
+position of 
+rows
+Calibrate x 
+position of 
+each site
+Calibrate tone 
+power at each 
+site
+Y(-π/2)
+Z(π/2) Z(π/2)
+Y(π) Y(-π/2)
+Z(π/2) Z(π/2)
+Global Raman
+Local Raman
+AOD waveform
+Row 1 Row 2 Row n-1 Row n
+b
+0 C1 Z(π/2) C2 Z(π/2) Z(π/2) Cf
+0 C1 Z(π/2) C2 Z(π/2) Z(π/2) Cf
+Cn = Random global Clifford
+Z(π/2) = Local gate
+5µs 3µs 5µs
+Non-addressed site
+Addressed site
+2
+3
+4
+1
+Extended Data Fig. 2. Single-qubit Raman addressing. a, 5S1/2 hyperfine level diagram illustrating the two possible
+implementations of local single-qubit gates: resonant X(θ) (purple) and off-resonant Z(θ) (turquoise) rotations with two￾photon Rabi frequencies ΩRaman. In this work, we use the Z rotation scheme and are blue-detuned by 2 MHz from the
+two-photon resonance. Due to Clebsch-Gordan coefficients, ΩeZ
+Raman = −
+√
+3ΩZ
+Raman. b, Schematic showing the conversion of
+local Z(π/2) into local X(±π/2) gates, where the pulses before (after) the central Y (π) have positive (negative) sign, while
+leaving non-addressed qubit states unchanged. The Gaussian-smoothed local pulses have duration 2.5 µs for π/4 pulses and
+5 µs for π/2 pulses, and are performed on single rows at a time with a 3 µs gap between subsequent gates to allow the RF
+tones in the AODs to be changed (including this, duration is 5-8 µs per row). In this way, arbitrary patterns of qubits, such
+as the example drawn, can be addressed. c, Calibration procedure used to homogenize the Rabi frequency over a 220 µm
+× 35 µm array. The position calibration is illustrated for 80 sites: approximate X(π/2) gates are locally performed and the
+horizontal/vertical position of all tones is scanned in parallel such that a Gaussian fit returns the optimal alignment. After this,
+powers are iteratively calibrated until the fitted scale factors for the individual RF tones converge to unity. d, Single-qubit
+randomized benchmarking of local Z(π/2) gates. The local gates are interleaved with random global single-qubit Clifford gates
+and the final operation Cf is chosen to return to the initial state. Each data point is the average of 100 random sets of Clifford
+gates, and fitting an exponential decay to the return probability quantifies the fidelity F per local gate. Note that we apply
+all 51 global Clifford gates for each data point, such that errors from the global Clifford gates (in addition to SPAM errors) do
+not contribute to the fitted value.

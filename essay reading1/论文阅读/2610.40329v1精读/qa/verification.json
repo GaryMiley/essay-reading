@@ -1,0 +1,11 @@
+{
+  "bilingual_source_blocks": 73,
+  "figure_assets": 5,
+  "table_assets": 1,
+  "bibliography_entries": 70,
+  "all_links_exist": true,
+  "source_map_valid": true,
+  "translation_complete": true,
+  "model_reproduced": false,
+  "browser_preview": "qa/reader-preview.png"
+}

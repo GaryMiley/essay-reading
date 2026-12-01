@@ -1,0 +1,173 @@
+7
+N = 38 measure qubits, there are 238 ≈ 3×1011 possible
+quiescent states. We also note that the rapid, single-cycle
+projection onto a quiescent state implies that the quies￾cent state is not a fully entangled state of the entire array,
+but instead comprises local collections of highly entan￾gled data qubits, with a smaller degree of entanglement
+between more distant groups of qubits. This is in some
+way analogous to the ground state of a superconductor,
+with Cooper-paired electrons strongly correlated over size
+scales small compared to the superconducting correlation
+length, less strongly correlated over larger length scales,
+yet still described by a single macroscopic order param￾eter.
+V. SINGLE QUBIT ERRORS
+Once selected, a quiescent state remains unchanged ex￾cept when disturbed by errors, for example erroneous
+single-qubit Xˆ bit-flip or Zˆ phase-flip operations. These
+errors will be indicated by changes in the measurement
+outcomes. Consider for example a single data qubit error,
+represented by the erroneous ˆIa + ǫZˆ
+a operating on data
+qubit a; |ǫ| ≪ 1 is a small number equal to the prob￾ability amplitude for the Zˆ phase-flip, and we neglect
+normalization. This error transforms the wavefunction
+|ψi → |ψ
+′
+i = (ˆIa + ǫZˆ
+a)|ψi. Following this error, when
+the next surface code measurement cycle is completed,
+the state |ψ
+′
+i will be projected to an eigenstate of all
+the Xˆ
+aXˆ
+bXˆ
+cXˆ
+d and Zˆ
+aZˆ
+bZˆ
+cZˆ
+d operator products. This
+projects |ψ
+′
+i either back to the original state |ψi, which
+occurs with near unit probability and erases the error, or
+projects it to Zˆ
+a|ψi, with probability |ǫ|
+2
+; the latter state
+is an eigenstate of all the stabilizers, as we will see in a
+moment. In the first case the measurement outcomes are
+the same as before the error, while in the second case the
+signs of the two measure-X qubits adjacent to data qubit
+a will change. This is apparent from the following:
+Xˆ
+aXˆ
+bXˆ
+cXˆ
+d
+
+Zˆ
+a|ψi
+
+= −Zˆ
+a
+
+Xˆ
+aXˆ
+bXˆ
+cXˆ
+d|ψi
+
+= −Xabcd 
+Zˆ
+a|ψi
+ (4)
+(recall that Xabcd is the measurement outcome of the
+measure-X qubit). This shows that Zˆ
+a|ψi is an eigenstate
+of this Xˆ stabilizer, but with the opposite sign from |ψi.
+The same result applies to the other measure-X qubit
+adjacent to a: Zˆ
+a|ψi is an eigenstate of that stabilizer,
+with opposite sign compared to |ψi. The data qubit er￾ror will not change the outcomes of the two neighbor￾ing measure-Z qubits, as the Zˆ operators all commute:
+[Zˆ
+aZˆ
+bZˆ
+cZˆ
+d,Zˆ
+a] = 0. In terms of the quiescent state,
+Zˆ
+aZˆ
+bZˆ
+cZˆ
+d
+
+Zˆ
+a|ψi
+
+= Zˆ
+a
+
+Zˆ
+aZˆ
+bZˆ
+cZˆ
+d|ψi
+
+= Zabcd 
+Zˆ
+a|ψi
+
+,
+(5)
+clearly again an eigenstate but with unchanged sign.
+Hence, in this second case, the state |ψ
+′
+i = (ˆIa +ǫZˆ
+a)|ψi
+is projected to Zˆ
+a|ψi, which is a different eigenstate of
+all the stabilizers in the array.
+The erroneous phase-flip Zˆ
+a causes sign changes in the
+measurement outcomes of the two measure-X qubits ad￾jacent to qubit a, allowing us to detect and localize the
+phase-flip error. We could then apply a second Zˆ
+a op￾erator to this qubit, correcting the error (using the fact
+that Zˆ2
+a = ˆIa); however this phase-flip cannot be applied
+with 100% fidelity, so this could introduce more errors
+into the surface code state. It is safer to instead handle
+this phase-flip error in software, by recording on which
+qubit the phase-flip error occurred. The classical con￾trol software simply changes the sign of every subsequent
+measurement of that data qubit’s two adjacent measure￾X qubits, thus correcting for the effects of the error. The
+two neighboring measure-Z qubits are not affected by the
+error, so their measurement outcomes do not need to be
+corrected. Both bit- and phase-flip errors are handled
+in this way, with bit-flip errors corrected by changing the
+sign of the affected qubit’s neighboring measure-Z qubits,
+leaving the measure-X outcomes unchanged. A second
+bit-flip error would cancel the first bit-flip error, and a
+second phase-flip error would cancel the first phase-flip,
+and any measurement corrections would then end.
+Error detection requires that we locate and identify er￾rors. A single data qubit Zˆ
+a error is signaled by changes
+in the measurement outcomes of the two measure-X
+qubits adjacent to the affected data qubit, with the
+changes occurring in one surface code cycle. Single qubit
+Xˆ
+a errors, projecting to the state Xˆ
+a|ψi, will generate
+sign changes in the two measure-Z outcomes neighbor￾ing the data qubit, while the two neighboring measure-X
+outcomes will be unchanged. A Yˆ
+a = Zˆ
+aXˆ
+a error, pro￾jecting to the eigenstate Zˆ
+aXˆ
+a|ψi, will be signalled by
+sign changes in both of the neighboring measure-X and
+measure-Z qubits. These types of errors with their corre￾lated signals are shown in Fig. 2. Once such an error has
+occurred, the state resulting from the projective measure￾ments is again a quiescent state, with the difference from
+the original |ψi reported by the measurement outcomes.
+Errors occurring in the measurement process itself
+must also be considered; one such error will yield a sign
+change for that measure qubit only. On the next cycle,
+this measurement error will likely vanish, so this error
+will typically be signaled by a pair of sequential mea￾surement changes occurring on a single measure qubit.
+Note that a measurement error could of course recur on
+the subsequent measurement, with a lower probability,
+and on the measurement following that, with an even
+lower probability, and so on. Establishing the value of a
+particular measurement therefore requires several surface
+code cycles, in order to catch single as well as sequential
+measurement errors.
+The signal from a measurement error, as it is typically
+isolated on a single measure qubit, is distinct from that
+of a data qubit error, which is reported by two or more

@@ -1,0 +1,18 @@
+23
+Hertz Foundation, the Paul and Daisy Soros Fellowship, and
+NDSEG. M.J.G. and D.H. acknowledge support from NSF
+QLCI (award No. OMA-2120757). The commercial equip￾ment used in this work does not reflect endorsement by NIST.
+Author contributions D.B., S.J.E, A.A.G., S.H.L., H.Z.,
+T.M., S.E., and G.S. contributed to the building of the
+experimental setup, performed the measurements, and
+analyzed the data. M.C., M.K., D.H., J.P.B.A., N.M., I.C.,
+and X.G. performed theoretical analysis. P.S.R. and T.K.
+developed the FPGA electronics. All work was supervised
+by M.J.G., M.G., V.V., and M.D.L. All authors contributed
+to the logical processor vision, discussed the results, and
+contributed to the manuscript.
+Competing interests: M.G., V.V., M.D.L. are co-founders
+and shareholders and H.Z., P.S.R., T.K. are employees of
+QuEra Computing.
+Correspondence and requests for materials should be
+addressed to M.D.L.

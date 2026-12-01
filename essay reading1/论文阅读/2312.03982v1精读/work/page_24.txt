@@ -1,0 +1,104 @@
+24
+Vacuum 
+chamber
+Trapping 
+objective
+Imaging 
+objective
+CMOS
+camera
+FPGA
+2D local 
+Raman AOD
+2D Moving AOD traps
+PBS Static SLM traps
+Dichroic
+Global 
+Raman
+beam
+Local 
+imaging
+beam 1013-nm 
+Rydberg beam
+420-nm 
+Rydberg beam
+Dichroic PBS
+a
+Atoms
+Rearrangement
+AWG (FIFO)
+Moving AWG Raman AWG Rydberg AWG 
+& TTL generator
+Raman AOD AWG
+switch
+Global
+AOM
+Local
+AOM
+x
+AOD
+traps
+SLM
+traps
+y
+420-nm
+AOM
+1013-nm
+AOM
+TTL TTL
+b
+c x y
+Readout zone
+Storage zone
+Entangling zone
+230 um
+35 um
+30 um
+100 um
+20 um
+20 um
+6.8 GHz
+signal
+2 um 10 um
+2-6 um
+80 total parallel gate sites (up to 160 qubits in parallel)
+d
+0 
+5S 1 1/2
+5P1/2
+6P3/2
+53S1/2
+Raman
+795 nm
+Rydberg
+420 nm
+Rydberg
+1013 nm
+r
+Local imaging
+780 nm
+5P3/2
+6.8 GHz
+Hyperfine
+qubit
+T2 > 1s
+Rydberg
+state
+Extended Data Fig. 1. Neutral atom quantum computer architecture. a, Experimental layout, featuring optical tools
+including static SLM and 2D moving AOD traps, global and local Raman single-qubit laser beams, 420-nm and 1013-nm
+Rydberg beams, and imaging system for both global and local imaging. b, Level structure for 87Rb atoms, with the relevant
+atomic transitions employed in this work. c, Control infrastructure used for programming quantum circuits, featuring several
+arbitrary waveform generators (AWGs). In particular, the moving and Raman 2D AODs are each controlled by two waveforms
+(one for x axis and one for y axis). An additional AWG is used in first-in-first-out (FIFO) mode for rearrangement before
+the circuit begins, and then the moving AOD control is switched to the Moving AWG. See Ref. [30] for additional SLM and
+pre-circuit rearrangement details, Ref. [8] for additional Rydberg AWG details and Rydberg excitation details, Refs. [7, 62]
+for additional Raman laser and microwave control infrastructure details, and Ref. [7] for additional moving AWG details. All
+AWGs (other than rearrangement AWG) are synchronized to < 10 ns jitter. During Rydberg gates the traps are briefly pulsed
+off by a TTL. The FPGA processes images from the camera real-time and in this work sends control signals to the Raman 2D
+AOD for local single-qubit control. d, Example array layout featuring entangling, storage, and readout zones. Zones can be
+directly reprogrammed and repositioned for different applications, as well as specific tweezer site locations. Tweezer beams and
+local Raman control are projected from out-of-plane. The entire objective field-of-view is 400-µm diameter, and consequently
+we do not expect or observe substantial tweezer deformation near the edges of our processor. During two-qubit Rydberg gates,
+we place atoms ≲ 2 µm apart within a gate site, and gate sites are separated such that atoms in different gate sites are no
+closer than 10 µm during the gate. At our present n = 53 and two-photon Rabi frequency of 4.6 MHz, the blockade radius is
+roughly 4.3 µm, such that adjacent atoms are well-within blockade and distant atoms are well-outside blockade.

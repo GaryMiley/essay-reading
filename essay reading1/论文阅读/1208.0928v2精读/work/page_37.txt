@@ -1,0 +1,96 @@
+37
+Input Output Measurement
+|ψLi TˆL|ψLi MZ = +1
+XˆLZˆLTˆL|ψLi MZ = −1
+ZˆL|ψLi ZˆLTˆL|ψLi MZ = +1
+XˆLTˆL|ψLi MZ = −1
+XˆL|ψLi XˆLZˆLTˆL|ψLi MZ = +1
+TˆL|ψLi MZ = −1
+TABLE IV. TˆL logic circuit outcomes and commutation rela￾tions for TˆL with ZˆL and XˆL. The measurement MZ indicates
+which state is output from the circuit.
+.
+B. Short qubits and state distillation
+The ancilla |YLi and |ALi states used in the SˆL and
+TˆL gates are XˆL rotations of |gLi by 90◦ and 45◦
+, re￾spectively, which are not easy to perform in the sur￾face code. Consider a distance d = 3 Z-cut qubit, with
+XˆL = Xˆ
+1Xˆ
+2Xˆ
+3 the operator chain connecting the two
+Z-cut holes. There is no obvious way to perform an ar￾bitrary rotation of this logical qubit. For example, how
+would we perform a differential rotation of the state |ψLi
+using ǫXˆL, with the desired final state (ˆIL + ǫXˆL)|ψLi?
+You cannot perform this rotation by operating with
+ˆI + ǫXˆ
+j on each of the j = 1, 2, 3 data qubits, as this
+will give the result (ˆI + ǫXˆ
+1 + ǫXˆ
+2 + ǫXˆ
+3))|ψLi, to first
+order in ǫ, which is not what we want. To get around
+this problem, we need to create a qubit in which the XˆL
+chain is just one qubit in length; such a “short qubit”
+would of course be error-prone, but if we minimize the
+number of surface code cycles in which the qubit remains
+small, these errors will not accumulate significantly.
+We can create and initialize a short X-cut qubit using
+the procedure shown in Fig. 31, which is known as “state
+injection”; details are in Appendix K.
+The state injected in the short qubit is necessarily im￾precise; even the best possible classically-controlled state
+preparation will have insufficient precision to achieve er￾ror rates below 10−14, needed for our example Shor’s al￾gorithm problem. The two target states we are interested
+in, |YLi and |ALi, can however be made significantly
+more precise through distillation. This is a probabilistic
+process in which an imperfect input state can be puri￾fied by multiple executions of a particular logic circuit,
+with the output state from each execution rapidly ap￾proaching the perfect desired result. Circuits for distill￾ing the |YLi and |ALi ancilla states are shown in Figs. 32
+and 33, which implement the 7-qubit Steane [50] and the
+15-qubit Reed-Muller encodings [17], respectively. These
+circuits may look very complicated, but the reader should
+note that these circuits only involve single-control, multi￾target logical CNOTs, and as discussed in Sect. XIV E,
+these CNOTs take the same number of surface code cy￾cles as a single-target logical CNOT. Hence, to complete
+the |YLi distillation, only six logical CNOT cycles are
+4
+(a) (b)
+(c) (d)
+6
+7
+MX
+2 3
+5
+9
+8
+1
+gL
++e
+is eL
+FIG. 31. (Color online) Sequence to generate a short X-cut
+qubit. (a) Surface code array, with the array extending indef￾initely outside the region shown here. (b) Two Xˆ stabilizers
+are turned off, creating a short X-cut qubit, with a single data
+qubit separating the two holes. (c) In the next surface code
+cycle, the central data qubit (qubit 5) is measured along Xˆ
+simultaneously with the measurement of the four-terminal Zˆ
+stabilizers adjacent to it; the remainder of the array has the
+standard surface code cycle for all stabilizers. This creates
+a logical qubit initialized in either |+Li (X5 = +1) or |−Li
+(X5 = −1). Prior to starting the next surface code cycle,
+the central data qubit is rotated using RˆZ (θ) to the desired
+final state |gLi + e
+iθ|eLi. (d) The surface code stabilization
+is restarted. After this the short qubit is enlarged to protect
+against errors.
+needed, and for the |ALi distillation, at most eight such
+cycles are needed. Hence the temporal overhead to com￾plete a distillation is actually relatively small; the surface
+code can implement these circuits very efficiently.
+In the circuit shown in Fig. 32, a logical Bell pair is cre￾ated, and one logical qubit from the pair is entangled with
+six other logical qubits using the Steane code. Each of
+the seven encoded qubits is then rotated with an approx￾imate SˆL gate, each of these gates using an approximate
+|YˆLi states as an ancilla. In the first stage of distilla￾tion, each of these ancilla states is directly produced by
+state injection in a short qubit, while in later distilla￾tion stages the ancillae will be purified versions of these
+states. The distillation circuit generates one output state
+|ψLi in the other logical qubit of the Bell pair, and per￾forms seven XˆL measurements of the other qubits. The
+measurement outcomes are used to interpret the output
+state |ψLi, by evaluating the three Steane code Xˆ stabi￾lizers Xˆ
+S1 = XˆL3XˆL4XˆL5XˆL6, Xˆ
+S2 = XˆL2XˆL5XˆL6XˆL7
+and Xˆ
+S3 = XˆL1XˆL4XˆL6XˆL7 (numbering as in Fig. 32).
+These products are evaluated by taking the appropriate

@@ -1,0 +1,86 @@
+32
+XL
+ZL
+FIG. 26. (Color online) Initial 2D array for the logical
+Hadamard example. The spacing and size of the Z-cut qubit
+holes corresponds to a distance d = 7. The two holes in the
+center of the array form the logical qubit that is the target
+for the logical Hadamard, and for which we display the XˆL
+and ZˆL logical operators. The dashed box outlines the limits
+for what is shown in Figs. 27 and 28.
+data qubit to measure qubit, then from measure qubit
+to data qubit, shifting the patch by one stabilizer cell
+and realigning the stabilizers (Fig. 27f). The two Z-cut
+holes are then recreated (Fig. 28g), positioned so that the
+Hadamard-transformed XˆL chain ends on the internal
+boundary of each hole, and the ZˆL chain is multiplied
+by a set of stabilizers that returns it to a loop around
+one of the qubit holes. The qubit holes are then moved
+to realign them with their original positions (Fig. 28h-j),
+a move that is split into two steps to preserve the array
+distance d. In the final step, the qubits are rejoined with
+the main array (as in Fig. 26).
+The surface code is used to correct and stabilize any
+errors that occur in this process, including potential er￾rors from the physical Hadamards. This will maintain
+error correction as long as the distance d of the “patch
+qubit” that undergoes the Hadamard is sufficiently large,
+and errors in the physical Hadamards sufficiently rare.
+The distance d determines the number of times some
+of the stabilizer measurements need to be repeated in
+the Hadamard process, as noted in the figure captions.
+These repeat numbers are therefore specific to this dis￾tance d = 7 geometry [49], and larger distance codes will
+require more repetitions.
+In this process, we performed physical Hadamards on
+the data qubits, and then did two swaps to realign the
+stabilizers. A completely equivalent process is to first
+perform a data qubit-measure qubit swap, then perform
+a physical Hadamard on all the measure qubits, which
+now store the data qubit states. The process is completed
+by swapping the Hadamard-transformed measure qubit
+states to the appropriate data qubits, after which the
+measure qubits regain their original Xˆ or Zˆ stabilizer
+roles.
+XVI. SINGLE QUBIT SˆL AND TˆL OPERATORS
+To complete our set of logical gates, we need surface￾code implementations of the SˆL and TˆL operators and
+their adjoints. These operators are represented in the
+standard |gLi, |eLi basis by the 2 × 2 matrices
+SˆL =
+
+1 0
+0 i
+
+, (39)
+and
+TˆL =
+
+1 0
+0 e
+iπ/4
+
+. (40)
+The SˆL gate is also sometimes called the P or phase gate,
+and TˆL is also called the π/8 gate.23
+We note the important identities
+TˆLTˆL = SˆL (41)
+and
+SˆLSˆL = ZˆL. (42)
+We also have the identities
+TˆL = SˆLTˆ†
+L
+, (43)
+and correspondingly
+Tˆ†
+L = Sˆ†
+L
+TˆL = ZˆLSˆLTˆL. (44)
+As we will see, the circuit used to implement TˆL is prob￾abilistic, and half the time generates Tˆ†
+L
+. From Eq. (43),
+when this occurs Tˆ†
+L
+can be converted to TˆL by applica￾tion of an SˆL gate. TˆL can be similarly converted to Tˆ†
+L
+23 The π/8 name originates from defining TˆL by the matrix in Eq.
+(40) multiplied by an overall (and unimportant) phase factor of
+e−iπ/8
+.

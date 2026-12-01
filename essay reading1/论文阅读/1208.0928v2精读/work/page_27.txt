@@ -1,0 +1,201 @@
+27
+X L
+ˆ
+e
+X1
+e
+X2
+e
+X3
+e
+X4
+e
+X5
+e
+X6
+e
+X7
+e
+X8
+XL
+ˆ
+e
+X9
+e
+X10
+e
+X11
+e
+X12
+(a) (b) (c) (d) (e)
+XL
+’ ˆ ’’
+f
+Xs2
+f
+Xs3
+f
+Xs4
+f
+Xs5
+f
+Xs6
+f
+Xs7
+f
+Xs8
+f
+Xs9
+f
+Xs1
+(f)
+XL
+ˆ’’’
+FIG. 19. (Color online) Braid transformation of a single Z-cut qubit in a fully-stabilized array, showing steps affecting the
+XˆL operator (delineated in blue (dark)). (a) Double Z-cut qubit with the logical operator XˆL, showing the three data qubits
+(open circles) that define the logical operator. (b) Extended opening (heavy grey) for first move in the braid. Data qubits
+isolated by the extension are measured in Xˆ with outcomes X
+e
+1 , . . . , Xe
+8 . (c) The XˆL operator (blue, dark) is extended to
+Xˆ′
+L = Xˆ1 . . . Xˆ8XˆL. (d) Second move in the braid, which again involves measuring isolated data qubits in Xˆ. (e) The Xˆ′
+L
+operator is extended to Xˆ′′
+L and now includes the original chain linking the two qubit holes, and in addition a closed loop of
+operators. (f) The closed loop is completely stabilized by the nine Xˆ stabilizers Xˆs1 . . . Xˆs9 (blue (dark) squares). We can thus
+reduce the operator chain Xˆ′′
+L to a chain Xˆ′′′
+L that is identical to the original XˆL, other than possible sign changes. The sign
+changes are captured as in the multi-cell move by defining the power pX through (−1)pX ≡ X
+f
+s1X
+f
+s2
+. . . Xf
+s9 = ±1, given by the
+product of all the Xˆ stabilizer measurement outcomes enclosed by the Xˆ′′
+L loop. The power pX = 0(1) determines whether a
+ZˆL byproduct operator does not (does) appear, multiplying the final wavefunction.
+7
+Z
+ZL
+ˆ
+i
+s
+Z 2
+i
+s
+Z 3
+i
+Zs 4
+i
+Zs5
+i
+Zs 6
+i
+Zs
+i
+Zs 8
+i
+s 9 ZL
+ˆ
+i Zs10
+i Zs11
+i Zs12
+i Zs13 Z L
+ˆ
+ZL
+ˆ
+(a) (b) (c) (d) (e)
+e
+Z L
+ˆ e
+f
+Zs2
+f
+Zs3
+f
+Zs4
+f
+Zs5
+f
+Zs 6 Z
+Z
+f
+s8
+f
+s7
+f
+s
+Z 10
+f
+s
+Z 11
+f
+Zs12
+f
+s
+Z 9
+f
+Zs1
+’
+’
+’’
+FIG. 20. (Color online) Braid transformation of a ZˆL operator on a single Z-cut qubit in a fully-stabilized array. (a) Double
+Z-cut qubit with ZˆL in red (gray); data qubits are open circles; dashed line linking the two qubit holes does not represent
+an operator. (b) Extended opening (solid red (gray) loop) for first move in the braid. The pre-move Zˆ stabilizer outcomes
+Z
+i
+s2, . . . , Zi
+s9 are all equal to ±1. The Zˆe
+L operator (solid red (gray) loop) is extended from ZˆL, Zˆe
+L ≡ Zˆs2 . . .Zˆs9ZˆL. (c) The
+extended opening is closed up by turning on the stabilizers Zˆs1, . . . , Zˆs8, and waiting d surface code cycles to obtain the
+error-corrected outcomes Z
+e
+s1, . . . , Ze
+s8. The new Zˆ′
+L operator is the red (gray) loop formed by four data qubit Zˆ operators, equal
+to Zˆ′
+L = (Zˆs1 . . .Zˆs8)(Zˆs2 . . .Zˆs9)ZˆL. (d) Second move in the braid, which involves extending Zˆ′
+L to Zˆe
+′
+L , using the associated Zˆ
+stabilizer outcomes. (e) The final Zˆ′′
+L is a closed loop of four data qubit operators identical to the original ZˆL. Zˆ′′
+L may differ in
+sign with respect to ZˆL, captured by defining (−1)pZ ≡ (Z
+f
+s9
+. . . Zf
+s12)(Z
+i
+s10 . . . Zi
+s13)(Z
+f
+s1
+. . . Zf
+s8
+)(Z
+i
+s2 . . . Zi
+s9) = ±1. The power
+pZ determines whether an XˆL byproduct operator appears, multiplying the final wavefunction.
+with details provided in Appendix I.
+ˆIL1 ⊗ XˆL2 → ˆIL1 ⊗ XˆL2: Figure 22 shows the braid
+transformation of ˆIL1 on the first Z-cut qubit with XˆL2
+on the second X-cut qubit. Braiding the Z-cut qubit hole
+through the X-cut qubit does not generate any chains of
+operators from either qubit that wrap around or other￾wise interact with the other qubit, so the braid trans￾formation in this case does nothing (other than sign
+changes). Hence we find
+ˆIL1 ⊗ XˆL2 → ˆIL1 ⊗ XˆL2 (27)
+(details and sign changes in Appendix I).
+ˆIL1 ⊗ ZˆL2 → ZˆL1 ⊗ ZˆL2: Figure 23 shows the trans￾formation of ˆIL1 on the first Z-cut qubit and ZˆL2 on
+the second X-cut qubit. In Fig. 23b, ZˆL2 is extended as
+shown in the figure, by multiplying it by the Zˆ stabiliz￾ers outlined by the dashed boxes. The first qubit’s hole
+is then moved through the path left open by the exten￾sion of ZˆL2 (Fig. 23c). ZˆL2 is then multiplied by all the
+stabilizers shown in the dashed boxes (Fig. 23d), leaving
+behind a loop of Zˆ operators surrounding the first qubit’s
+hole, a loop that is exactly a ZˆL1 operation on the first
+Z-cut qubit, as well as the original ZˆL2 on qubit 2, un￾changed from prior to the braid (other than possible sign

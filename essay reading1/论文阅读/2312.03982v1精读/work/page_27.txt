@@ -1,0 +1,107 @@
+27
+1 24 48
+48
+24
+1
+Stabilizer index
+0.00
+0.05
+0.10
+0.15
+0.20
+Covariance
+Stabilizer index
+1 24 48
+48
+24
+1 0.00
+0.05
+0.10
+0.15
+0.20
+Covariance
+XX basis ZZ basis
+d = 7
+X basis logical 1
+X basis logical 2
+Z basis logical 1
+Z basis logical 2
+c
+e
++L
+L
+X/Z
+X/Z
+a
+Data
+Theory Probability Stabilizer = +10
+1
+X
+X X
+Z
+Z Z
+Transversal CNOT and physical error propagation X X
+X X
+X stabilizer
+Z Z
+Z Z
+Z stabilizer
+X X X X X X X XL
+ZL
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+b
+3 5 7 9 11 13
+Surface code distance d
+0.03
+0.05
+0.07
+0.09
+0.11
+Logical Bell pair error
+Data
+Theory
+0.3
+0.4
+0.5
+3 5 7
+Surface code distance d
+0.1
+0.12
+0.14
+ Logical Bell pair infidelity upper bound
+26 74 146
+Number of physical qubits per Bell pair
+Infidelity upper bound
+Correlated decoding
+Conventional decoding
+Stabilizer correlations (data)
+Logical 1 Logical 2
+Stabilizers in 
+other logical block
+f
+d
+Logical 2 Logical 1
+Logical 1 Logical 2
+Logical 2 Logical 1
+Data Ancilla X stab. Z stab.
+Extended Data Fig. 4. Additional surface code data. a, Depiction of Bell state circuit and d = 7 surface codes. b, Diagram
+showing the transversal CNOT and physical error propagation rules. c, Covariance of the 48 measured stabilizers in both bases.
+The correlations near the diagonal corresponds to adjacent stabilizers within each block. Strong correlations are also observed
+with the stabilizers of the other block due to the error propagation in the transversal CNOT. d, Bell pair infidelity upper bound
+(as opposed to estimated Bell pair error in Fig. 2d of Main Text, see Methods text), showing improvement with increasing
+code distance. e, Probability of no detected error for each of the 96 measured stabilizers, showing agreement when compared
+to the theoretical values from empirically chosen error rates (experiment average = 77%, theory average = 82%). Note that
+X basis logical 1 and Z basis logical 2 have higher stabilizer error probability due to the error propagation in the transversal
+CNOT (reducing expectation values relative to if the transversal CNOT is not performed). f, Using the empirical error rates
+that correspond to data-theory agreement for the measured stabilizers in e, our simulations for improvement in Bell pair error,
+as a function of code distance, are in good agreement with experiments. The empirical error rates used are consistent with the
+99.3% two-qubit gate fidelity, measured for this larger array, as well as the roughly 4% data qubit decoherence error (integrated
+over the entire circuit and measured by Ramsey method). These dephasing error rates are dominated by a complex moving
+sequence as we prepare the two surface codes in a serial fashion (see Supplementary Movie), and would be significantly smaller
+for a repetitive error correction experiment.

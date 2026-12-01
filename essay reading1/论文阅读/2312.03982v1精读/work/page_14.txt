@@ -1,0 +1,112 @@
+14
+Gaussian-smoothed pulses are used throughout this work.
+Although we realize both the π and σ
+± versions above,
+in the present experiments we use the off-resonant σ
+± dress￾ing procedure due to reduced polarization sensitivity, since
+our polarization homogeneity was affected by the sharp wave￾length edge of a dichroic after the AOD. Furthermore, as for
+most circuits we perform local rotations row-by-row (only 1 Y
+tone at a time); this enables arbitrary fine-tuning of X coordi￾nates and powers at each site for homogenizing and calibrat￾ing rotations (ED Fig. 2b). We calibrate using the procedure
+in ED Fig. 2c and find these calibrations are stable on month
+timescales.
+To quantify the fidelity, we perform randomized bench￾marking using 0, 10, 20, 30, 40, and 50 local Z(π/2)
+rotations (per site) on 16 sites, obtaining F = 99.912(7)%
+as shown in ED Fig. 2d (note that the single-qubit gates
+we execute globally have fidelity closer to 99.99% [7, 8]).
+This approaches the Raman scattering limit for our σ
+±
+scheme (error of ∼ 7 × 10−4 per π/2 pulse), but when not
+well-calibrated is limited by inhomogeneity, in particular,
+associated with distortions of the y position of the rows. In
+the future, the performance can be further improved by using
+X(θ) gates, which enables robust composite sequences such
+as BB1 [66], has an improved Raman scattering contribution,
+and is faster (∼ 1 µs duration).
+Midcircuit readout and feedforward
+To perform midcircuit readout [10–15] of selected qubits with￾out affecting the others, we use a local imaging beam focused
+on the readout zone which is roughly 100 µm spatially sep￾arated from the entangling zone [7, 35]. The local imaging
+beam consists of 780-nm circularly polarized light, with a
+near-resonant component from F = 2 to F
+′ = 3 and a small
+repump component. This beam is sent through the side of our
+glass vacuum cell, co-propagating with the global Raman and
+1013-nm Rydberg beams (ED Fig. 1a). We use cylindrical
+lenses to shape the beam with focused beam waists of 30 µm
+in the plane of the atom array and 80 µm out of the plane.
+After moving some of the atoms to this readout zone, we first
+perform local pushout of population in the F = 2 ground
+state manifold (by turning off the repump laser frequency),
+followed by local imaging of the remaining F = 1 population.
+As depicted in ED Fig. 3a, we collect an average of about
+50 photons per imaged atom. To avoid losing the atoms too
+quickly during mid-circuit imaging (which, unlike our global
+imaging scheme, does not have multi-axis cooling), we use
+deep (roughly 5-mK) traps (helping retain the atoms), and
+stroboscopically pulse them on and off out of phase of the lo￾cal imaging light to avoid deleterious effects of the deep traps
+such as inhomogeneous light shifts and fluctuating dipole force
+heating (ED Fig. 3b) [70]. From a double-Gaussian fit to the
+two distributions in Fig. 3a, we extract an imaging fidelity
+of over 99.9%. Because this fit can lead to an overestimate
+of the imaging fidelity (for example due to atom loss during
+imaging), we compare the total SPAM error (measured by
+amplitude of Ramsey fringe) with local imaging versus with
+global imaging for the same state preparation sequence, ex￾tracting 0.14(5)% higher error with local imaging; with these
+considerations we conservatively estimate a local imaging fi￾delity of around 99.8%.
+A number of design considerations facilitate local imaging
+in the readout zone while preserving coherence of the data
+qubits in the entangling zone (ED Fig. 3e-g) [35]. The main
+sources of decoherence are rescattering of photons from the
+locally imaged atoms as well as beam reflections and tails of
+the local imaging beam hitting the data qubits. As shown in
+Fig. 1c, for the 500-µs midcircuit imaging used in this work,
+we are able to achieve unchanged coherence (identical within
+the errorbars) of the data qubits with the local imaging light
+on as without it. To understand these effects more quantita￾tively, we measure the error probability of the data qubits in
+the entangling zone while the local imaging beam is on in the
+readout zone for up to 20 ms and with higher intensities than
+used for local imaging in this work. We suppress decoherence
+by light shifting the data qubits’ 780-nm transition to be dif￾ferent from that of the locally imaged qubits by several 10s of
+MHz, as studied in ED Fig. 3f-g. Data qubit decoherence is
+further suppressed by the large spatial separation between the
+readout zone and the entangling zone, where intensity from
+the local imaging beam’s Gaussian tail should theoretically
+fall off rapidly. Even at large separations, we find that stray
+beam reflections (e.g. from the glass cell window and other
+optical elements) can hit the data qubit region. To mitigate
+this effect, we displace reflections away from the atom array
+by angling the local imaging beam as it hits the glass cell win￾dow. The estimated effects of re-scattered photons from the
+imaged atoms, especially with the added relative detuning, is
+negligible. With all these considerations, we find that we are
+able to suppress data qubit decoherence rates to ≲ 0.1% per
+500 µs of local imaging exposure, as illustrated in ED Fig. 3h.
+The full mid-circuit readout and feedforward cycle occurs
+in slightly less than 1 ms, including local pushout, local
+imaging, readout of the camera pixels, decoding of the logical
+qubit state on the FPGA, and a local Raman pulse which
+is gated on or off by a conditional trigger (ED Fig. 3d). In
+future work, this approach to midcircuit readout and feed￾forward can be considerably improved to enable mid-circuit
+readout close to 100-µs scale [71]. This method can directly
+be extended to perform many rounds of measurement and
+feedforward, where groups of ancilla atoms are consecutively
+brought to the readout zone throughout a deep quantum
+circuit.
+Correlated decoding
+During transversal CNOT operations, physical CNOT gates
+are applied between the corresponding data qubits of two log￾ical qubits. These physical CNOT gates propagate errors be￾tween the data qubits in a deterministic way: X errors on
+the control qubit are copied to the target qubit, and Z errors
+on the target qubit are copied to the control qubit (see ED
+Fig. 4b). As a result, the syndrome of a particular logical
+qubit can contain information about the errors that have oc￾cured on another logical qubit, at the point in time in which
+the pair underwent a transversal CNOT operation. We can
+leverage the information about these correlations and improve
+the circuit fidelity by jointly decoding the logical qubits in￾volved in the algorithm. We note that this is closely related
+to other recent developments in decoding entire circuits, or
+so-called space-time decoding [72–75]. It is also related to
+Steane error correction [76], where errors are intentionally
+propagated from a data logical qubit onto an ancilla logical
+qubit, which is then projectively measured to extract the syn￾drome of the data logical qubit.
+To perform correlated decoding, we solve the problem of
+finding the most likely error given the measured syndrome.
+We start by constructing a decoding hypergraph based on
+a description of the logical algorithm, which describes how
+each physical error mechanism (e.g. a Pauli-error channel

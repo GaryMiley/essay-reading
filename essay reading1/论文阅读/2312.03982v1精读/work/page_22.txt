@@ -1,0 +1,150 @@
+22
+culate the purity or entanglement entropy of the resulting
+state [7, 21, 51, 110, 111]. Measuring the occurrences of the
+singlet state |01⟩−|10⟩
+√
+2
+(|11⟩ outcome for our measurements af￾ter applying the final pair-wise entangling operations) probes
+the eigenvalue of the SWAP operator ˆsi at a given pair of
+sites i. This is in turn related to the purity of the state
+by observing that Tr[ρ
+2
+A] = Tr[Πi∈AsˆiρA ⊗ ρA] for any sub￾system A. Thus, the average purity can be estimated by
+the average parity Tr[ρ
+2
+A] = ⟨(−1)#observed singlets⟩ within A,
+and thus also the second-order Renyi entanglement entropy
+S2(A) = − log2 Tr[ρ
+2
+A].
+The entanglement entropy calculation only involves the sin￾glet outcomes. By making use of the full outcome distri￾bution, we can also evaluate the absolute value of all 4N
+Pauli strings, from a single data set, where N is the num￾ber of qubits involved in each copy of the state [22]. More
+concretely, consider a given Pauli string O =
+Q
+i Pi, where
+Pi ∈ {Xi, Yi, Zi, Ii} are individual Pauli operators on site
+i (and the identity), and a given observed bit string {⃗a,⃗b},
+where ⃗a,
+⃗b label the outcomes in the control and target copy.
+The rules of reconstructing the Pauli strings through these
+Bell basis bit strings can be worked out through considering
+the computational states that the Bell states are mapped to
+and considering which operators of XX, Y Y, ZZ have +1 or
+-1 eigenvalue for the various Bell states. We explicitly list
+the analysis procedure: for Pauli term Xi, we assign parity
++1 if ai = 0 and −1 otherwise; for Pauli term Yi, we assign
+parity +1 if ai ̸= bi and −1 otherwise; for Pauli term Zi, we
+assign parity +1 if bi = 0 and −1 otherwise; for Ii we assign
+parity +1 always. The contribution of the bit string {⃗a,⃗b}
+to |tr(Oρ)|
+2
+is then given by the product of the individual
+parities.
+We can perform the same analysis as a function of the
+amount of error detection applied. As shown in ED Fig. 9a,
+as more error detection is applied, the distribution of Pauli
+expectation values that are expected to be zero and nonzero
+separate apart further. This also provides a natural method to
+perform error mitigation via zero noise extrapolation: by per￾forming sliding-scale error detection, we can extract the Pauli
+expectation value squared for groups of Pauli strings with the
+same expected value, as a function of the logical purity. We
+perform a linear fit of the Pauli expectation value squared
+vs. the logical purity, and extrapolate to purity tr(ρ
+2
+) = 1,
+corresponding to the case of zero noise, to estimate the error￾mitigated values. The choice of a linear fit is motivated by
+the fact that both |tr(Oρ)|
+2
+and |tr(ρ
+2
+)| scale with power 2 of
+the density matrix. We expect that more detailed consider￾ations of the noise model, using knowledge about the weight
+of each operator, as well as whether detected errors in each
+shot overlap with a given Pauli operator, can further improve
+the error mitigation results.
+We can also compute measures of distance from stabi￾lizer states, also known as “magic”, using the additive Bell
+magic measure in Ref. [52], which only requires O(1) num￾ber of samples and O(N) classical post-processing time. To
+do so, we randomly sample subsets of 4 measured Bell ba￾sis bit strings r, r
+′
+, q, q
+′
+and calculate their contribution to
+the Bell magic using the check-commute method of Ref. [52]:
+B =
+P
+r,r
+′
+,q,q
+′
+∈{0,1}
+2N
+P(r)P (r
+′
+) P(q)P (q
+′
+) ∥[σr⊕r
+′ , σq⊕q′ ]∥∞, with
+∥[σr⊕r
+′ , σq⊕q′ ]∥∞ being 0 when the two Pauli strings com￾mute and 2 otherwise. r ⊕ r
+′ denotes bitwise XOR between
+the two bitstrings. P(r) is the probability of observing bit￾string r. The Pauli string σr is of length N, and the ith
+element is I, X, Z, Y when the target and control qubit at
+site i read 00, 01, 10, 11, respectively. We convert this result
+to additive Bell magic via the formula Ba = − log2
+(1−B). We
+use approximately 107
+samples to estimate the additive Bell
+magic for each dataset. The results for the estimated additive
+Bell magic as a function of the number of non-Clifford gates
+applied (circuits shown in ED Fig. 9f) are shown in Fig. 6c.
+These results additionally leverage the purity estimates in the
+same dataset, which is used for error mitigation as described
+in Eq. (13-15) of Ref. [52]. All additive Bell magic data shown
+is with full error detection applied.
+The same experiments we perform here can also be
+interpreted as a physical Bell basis measurement. Using this
+insight, in ED Fig. 9c,d, we show the entanglement entropy
+for different subsystem sizes, when analyzing the data as
+physical Bell pair measurements, and applying different
+levels of stabilizer-based postselection. Interestingly, the
+full-system parity when postselecting on all stabilizers being
+correct is identical when analyzing the outcomes as either
+a physical or logical circuit. This is because in this limit,
+the results of the physical circuit analysis can be viewed as
+taking the (imperfect) logical state and running a perfect
+encoding circuit, hence giving identical results.
+Data Availability
+The data that supports the findings of this study are available
+from the corresponding author on request.
+Acknowledgements We thank A. Kubica for pointing us
+to the connection between our transversal gate set and IQP
+circuits, J. Campo, S. Haney, T. Wong, T. T. Wang, P.
+Stroganov, and especially J. Amato-Grill for contributions in
+the development of the FPGA technology and fast CMOS
+readout. We gratefully acknowledge useful discussions with
+B. Braverman, H. Briegel, S. Cantu, S. Choi, J. Cong,
+M. Devoret, H.-Y. Huang, A. Keesling, H. Levine, A.
+Lukin, K. V. Kirk, N. Meister, H. Pichler, H. Poulsen, J.
+Ramette, J. Sinclair, D. Tan and all members of the Lukin
+group. We acknowledge financial support from the DARPA
+ONISQ program (grant number W911NF2010021), the US
+Department of Energy (DOE Quantum Systems Accelerator
+Center, contract number 7568717 and DE-SC0021013),
+the Center for Ultracold Atoms (an NSF Physics Frontier
+Center), the National Science Foundation, the Army Re￾search Office MURI (grant number W911NF-20-1-0082), the
+Army Research Office (award number W911NF2320219),
+and QuEra Computing. D.B. acknowledges support from
+the NSF Graduate Research Fellowship Program (grant
+DGE1745303) and The Fannie and John Hertz Foundation.
+S.J.E. acknowledges support from the National Defense Sci￾ence and Engineering Graduate (NDSEG) fellowship. T.M.
+acknowledges support from the Harvard Quantum Initiative
+Postdoctoral Fellowship in Science and Engineering. M.C.
+acknowledges support from Department of Energy Compu￾tational Science Graduate Fellowship under Award Number
+DE-SC0020347. D.H. acknowledges support from the US
+Department of Defense through a QuICS Hartree fellowship.
+J.P.B.A. acknowledges support from the Generation Q G2
+fellowship and the Ramsay Centre for Western Civilisation.
+N.M. acknowledges support by the Department of Energy
+Computational Science Graduate Fellowship under award
+number DE-SC0021110. I.C. acknowledges support from
+the Alfred Spector and Rhonda Kost Fellowship of the

@@ -1,0 +1,161 @@
+52
+Appendix M: Estimating the time and size of a
+factoring circuit
+We provide here a few more details on the surface
+code quantum computer size and execution time that are
+needed to factor a N = 2000 bit number into its primes.
+We use the general Shor circuit as described in Ref.
+[35], using the addition circuit described in Ref. [37].
+The most resource-intensive part of Shor’s algorithm is
+the modular exponentiation circuit, which is the back￾bone of the factoring algorithm; in this implementation,
+modular exponentiation involves 40N3
+sequential Toffoli
+gates, where each Toffoli gate uses a total of seven TˆL
+non-Clifford gates, using three in parallel, then one, then
+three in parallel again. The TˆL gate sequence is essen￾tially incompressible, and is the most resource-intensive
+part of the modular exponentiation circuit, because each
+TˆL gate uses up one highly-distilled |ALi ancilla state.
+A highly time-optimized version of the TˆL circuit from
+Ref. [41] indicates that each TˆL gate can be completed in
+one measurement time tM, a fraction of the surface code
+cycle time, so each Toffoli gate requires a time 3tM to
+complete. The total time for the exponentiation circuit
+is thus 120N3
+tM. With a target measurement time of
+tM = 100 ns (see Sect. XVII), this implies 26.7 hours to
+factor a N = 2000 bit number. The remainder of the
+surface code must be designed to supply this circuit with
+sufficient resources to allow execution in this time.
+Each of the TˆL gates consumes one ancilla |ALi
+state, so in total the exponentiation circuit consumes
+7 × 40N3 = 280N3 ≈ 2 × 1012 |ALi states. These states
+must be generated at a rate sufficient to keep pace with
+the exponentiation circuit, and generated with a logical
+error rate sufficiently small that the exponentiation cir￾cuit makes a negligible number of errors; we would like
+the rate of errors in the final |ALi states to be much
+less than PA = (280N3
+)
+−1 ≈ 4 × 10−13 to ensure good
+fidelity.
+With a state injection error rate pI = 0.005 (meaning
+Input |Ai Zˆ|Ai Xˆ|Ai Yˆ |Ai
+θ π/4 −3π/4 −π/4 3π/4
+M′
+Z = M′
+X[SˆTˆ] M′
+X[SˆSˆ†Tˆ†
+] M′
+X[SˆTˆ†
+] M′
+X[SˆSˆTˆ]
++1 = −M′
+X[Tˆ†
+] = +M′
+X[Tˆ†
+] = M′
+X[Tˆ] = −M′
+X[Tˆ]
+= −M′
+X[Tˆ†
+] = +M′
+X[Tˆ†
+]
+∨ + M′
+X[Tˆ†
+] ∨ − M′
+X[Tˆ†
+]
+M′
+Z = M′
+X[XˆTˆ†
+] M′
+X[XˆSˆTˆ] M′
+X[XˆTˆ] M′
+X[XˆSˆ†Tˆ†
+]
+−1 = +M′
+X[Tˆ†
+] = −M′
+X[Tˆ†
+] = M′
+X[Tˆ] = −M′
+X[Tˆ]
+= +M′
+X[Tˆ†
+] = −M′
+X[Tˆ†
+]
+∨ − M′
+X[Tˆ†
+] ∨ + M′
+X[Tˆ†
+]
+TABLE VII. Table of measurement outcomes for the Tˆ oper￾ation and M′
+Z and M′
+X measurements. Columns show ideal
+input state |Ai and after application of Zˆ, Xˆ, or Yˆ errors.
+Entries with ∨ (“or”) yield one entry or the other, so approx￾imately half the time succeed and the other half fail.
+a 0.5% error rate in the |ALi states injected in short
+qubits), the first stage of distillation will yield |ALi states
+with an error rate p1 = 35p
+3
+I ≈ 4 × 10−6
+, assuming the
+distillation circuit is error-free; the second stage will yield
+states with an error rate p2 = 35p
+3
+1 ≈ 3 × 10−15. As this
+error rate is below the target rate PA for errors in the
+|ALi state, two stages of distillation are sufficient with
+this injection error rate.
+The distillation circuits are of course not flawless;
+given a per-surface code step physical qubit error rate of
+p = 10−3
+, we must find the surface code distance d that
+yields a sufficiently low logical error rate. The second and
+last stage of distillation for an |ALi state takes 16 logical
+qubits (15 ancillae plus one logical qubit for the Bell pair)
+and is executed in 8 × 1.25 × d2 surface code cycles, in￾cluding the various CNOTs in a compressed format and
+sufficient distance d2 in time, as we perform this distil￾lation with a surface code distance d2. The prior (first)
+stage of distillation requires more logical qubits, using
+15×16 logical qubits (15 sets of distillation circuits, each
+with 16 logical qubits), operated with a surface code dis￾tance d1 in 10d1 surface code cycles. We want to reduce
+the distance d in the first stage of distillation over that
+in the second stage, as this reduces the required surface
+code footprint; the distance reduction will concomitantly
+increase the logical error rate over that of the following
+stage, but these errors will be distilled out.
+For the second and final stage of distillation, an error
+rate PL2 per surface code cycle with a distance d2 surface
+code will yield an |ALi error rate of about 16 × 2 × 3 ×
+1.25d2 × PL2 = 120d2PL2 (16 logical qubits, 2 types of
+logical qubits, multiplier of 3 kinds of error chains, and
+5d2/4 surface code cycles). We need d2 sufficient to keep
+this error rate below PA. With an error rate p = 10−3
+,
+a distance d2 = 34 code yields PL2 ≈ 3 × 10−19, with
+120d2PL ≈ 1 × 10−15 < PA, just below the target error
+rate. For the first stage of distillation, a logical error
+rate PL1 with a distance d1 surface code will generate
+states with an error rate 15×16×2×3×1.25d1 ×PL1 =
+1800d1PL1. This rate can be higher than PA as we distill
+the output, so we actually only need 35(1800d1PL1)
+3 <
+PA. A distance d1 = 17 code will give PL1 ≈ 1 × 10−10
+,
+so |ALi states will be output with an error rate of about
+3×10−6
+. The following distillation stage will reduce this
+to 1 × 10−15, again just below the target rate.
+The first stage of distillation occupies the largest foot￾print in the surface code, since to generate one final pu￾rified |ALi state we need 16×15 = 240 logical qubits. In
+a distance d1 = 17 code, a logical qubit takes 2.5×1.25×
+(2d1)
+2 ≈ 3600 physical qubits. Hence the first stage of
+distillation will take 240×3600 ≈ 8×105 physical qubits,
+with the distillation taking 10d1 = 170 surface code cy￾cles. The second and final stage uses a d2 = 34 code, so
+one logical qubit takes 2.5×1.25×(2d2)
+2 ≈ 14500 physical
+qubits. The distillation then takes 16×14500 ≈ 2.4×105
+physical qubits and about 340 surface code cycles. The
+surface code footprint occupied by the first stage can be
+re-used in the second stages, so in total about 800,000

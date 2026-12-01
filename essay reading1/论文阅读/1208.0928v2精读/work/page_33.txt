@@ -1,0 +1,35 @@
+33
+XL
+ZL
+(a) (b)
+(c)
+(e) (f)
+(d)
+MX
+MX
+XL
+ZL
+XL
+ZL
+XL
+ZL
+XL
+ZL
+XL
+ZL
+FIG. 27. (Color online) (a) In the first surface code cycle for the Hadamard, a ring of Xˆ stabilizers surrounding the target
+logical qubit is turned off, and the four-terminal Zˆ stabilizers on the ring’s borders are reduced to three- and two-terminal
+measurements. The data qubits isolated within the ring itself are measured in the Zˆ basis to maintain error tracking with
+the reduced-size Zˆ stabilizers. This stabilizer measurement pattern is applied three times (three is specific to the distance-7
+qubits used here; see Ref. [49]). (b) The ZˆL operator (dashed red line) is multiplied by all the black outline Zˆ stabilizers,
+transforming ZˆL to a chain of operators (solid red line) going from left to right. (c) In the next surface code cycle, all Xˆ and
+Zˆ stabilizers in 2D patch outside the dashed box are turned off, widening the ring into a “moat” as in (d), eliminating the two
+qubit holes. In the same cycle, all isolated data qubits are measured in the Zˆ basis, except those colored blue (light), which
+are measured in the Xˆ basis to preserve error tracking with the adjacent three-terminal Xˆ stabilizers. Note that the other
+un-stabilized data qubits do not need to be measured, as changes in their quantum states will be accounted for once their
+respective stabilizers are turned back on. (e) Before the next surface code cycle starts, a physical Hadamard is performed on
+all data qubits, swapping XˆL and ZˆL and the stabilizer identities. (f) Following the Hadamard, a pair of swap operations is
+performed between each patch data qubit and its neighboring measure qubits, first between each data qubit and the measure
+qubit above it, then between each measure qubit and the data qubit to its left. This shifts the patch by one stabilizer cell in
+the array, aligning the measure qubits in the patch with those in the larger array. The dashed box shows the location of the
+patch prior to these swaps. This sequence continues in Fig. 28.

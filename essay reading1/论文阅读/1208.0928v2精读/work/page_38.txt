@@ -1,0 +1,170 @@
+38
++
+g 〉
+〉
++ 〉
+g
+〉
++ 〉
+〉
+g 〉
++
+SL
+g 〉
+1
+2
+3
+4
+5
+6
+7
+SL
+SL
+SL
+SL
+SL
+SL
+FIG. 32. (Color online) Distillation circuit for the |YLi ancilla
+state. A logical Bell pair is created (dashed box, bottom left),
+and one qubit from the pair is encoded with 6 ancilla logical
+qubits using the Steane code [17, 51]. The seven encoded
+qubits are then each rotated with an SˆL gate (dotted blue);
+the ancilla states used by the SˆL gates are precisely the |YLi
+states that are being purified, produced in the first round of
+distillation by state injection in a short qubit, or are from a
+prior round of distillation. The output from each SˆL gate is
+then measured along XˆL, and the results indicate whether the
+output state |ψLi in the other qubit of the Bell pair should be
+discarded, or is a purified version of |YLi, possibly involving
+a ZˆL phase-flip (in software) as discussed in the main text.
+products of the individual XˆLj measurements.24 If each
+of the stabilizer measurement outcomes {XS1, XS2, XS3}
+is equal to {+1, +1, +1}, then the output state |ψLi is a
+purified version of |YLi and will be kept (otherwise the
+state is discarded). If the product of all the individual
+logical measurements is XL1XL2 . . . XL7 = −1, nothing
+additional is needed, but if this product is +1, then the
+output will include a ZˆL byproduct operator.
+If the ancilla |YLi states used in the SˆL gates in Fig. 32
+are perfect, and the circuit is operated flawlessly, the out￾put state |ψLi will always be a perfect |YLi. The ancilla
+|YLi states can however suffer from errors; a YˆL error does
+nothing, as YˆL|YLi = i|YLi, while ZˆL|YLi = |Y
+⋆
+L
+i and
+XˆL|YLi = −i|Y
+⋆
+L
+i. If there is a probability p of having
+an XˆL or ZˆL error, and the circuit is operated flawlessly,
+then the output state will have a probability 7p
+3 ≪ p of
+having an error. The output will be successfully distilled
+with a probability 1 − 7p.
+Clearly the distillation converges rapidly to a nearly
+perfect output state. If one cycle of distillation does not
+result in a sufficiently accurate output, more cycles can
+be added. To run the circuit twice, one needs to prepare
+24 Note that the Steane code stabilizers XˆSj are formed from prod￾ucts of logical operators, and are not to be confused with the
+surface code stabilizers!
+g
++
+g
+g
++
++
+g 〉
+g 〉
+g 〉
+g 〉
+g 〉
+〉
+〉
+g 〉
+〉
+〉
+〉
+g 〉
+〉
++ 〉
+〉
+g 〉
++
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+TL 15 †
+(a)
+(b)
+AL TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+TL
+†
+SL
+eL
+eL
+XL
+ZL
+FIG. 33. (Color online) Distillation circuit for the |ALi ancilla
+state [19, 51]. (a) A logical Bell pair is created (dashed box,
+bottom left), and one qubit from the pair encoded with 14 an￾cilla logical qubits using the Reed-Muller code [17, 51]. The
+fifteen encoded logical qubits are then each rotated with a Tˆ†
+L
+gate (dotted blue). The ancillae for the Tˆ†
+L gates are the |ALi
+states that are being purified, prepared either by state injec￾tion in a short qubit or are produced in a previous distillation
+round. Following the Tˆ†
+L gates, fifteen XˆL measurements MX
+are made, with the measurement pattern indicating whether
+to discard the output state |ψLi of the other qubit of the Bell
+pair, or indicating that |ψLi is a purified |ALi state, possibly
+with an additional ZˆL byproduct operator. (b) Diagram for
+the Tˆ†
+L gate, which is similar to the TˆL gate in Fig. 30, with
+a CNOT using the imperfect |ALi (blue, light) as the control
+on the input state |χLi. When the measurement MZ = −1,
+the output is XˆLTˆ†
+L|χLi; the XˆL has no effect when the MX
+measurement is made in panel (a). When the measurement
+MZ = +1, the output is TˆL|χLi, and must be corrected (up
+to byproduct operators) using the SˆL circuit in Fig. 29, giving
+SˆLTˆL|χLi = ZˆLTˆ†
+L|χLi. The byproduct operator ZˆL will re￾verse the sign of the measurement MX that occurs after this
+gate in panel (a).

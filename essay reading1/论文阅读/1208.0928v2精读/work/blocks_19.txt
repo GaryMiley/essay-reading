@@ -1,0 +1,279 @@
+
+[S0291 p.19 caption]
+FIG. 13. (Color online) Easy initialization of an X-cut logical qubit. Using the logical qubit’s upper hole, the stable measure-X outcome just prior to creating the qubit hole by turning off the measure-X qubit is equal to the initial logical eigenvalue of the qubit.
+
+[S0292 p.19 body]
+the strip will serve as one of the qubit holes. In addition, the Zˆ stabilizers that border the strip are switched from measuring four adjacent data qubits to measuring just three (by simply excluding one data qubit from the surface code CNOT cycle in Fig. 1). There are six Zˆ stabilizers that are switched from four- to three-terminal operation in Fig. 14b.17 The three isolated data qubits (numbered 1, 2 and 3 in Fig. 14) are measured once along Zˆ to
+
+[S0293 p.19 body]
+maintain error correction, and then set to the ground |gi state as in Fig. 14c.18 Setting these three qubits to their ground state ensures that the quiescent state |ψi will be in the logical ground state of the ZˆL = Zˆ 1Zˆ 2Zˆ 3 operator. Finally the two Xˆ stabilizers internal to the strip are turned back on, and the three-terminal Zˆ stabilizers switched back to four-terminal measurements, completing the process.19 Details are given in Appendix C.
+
+[S0294 p.19 body]
+Note that the projective measurements of the two Xˆ stabilizers that were turned back on at the end of the initialization will leave the three data qubits in a +1 eigenstate of ZˆL, in other words a |gLi eigenstate, even
+
+[S0295 p.19 body]
+17 Note that even though these stabilizers only measure three data qubits, the geometry of the array ensures that two pairs of the three data qubits are also measured by Xˆ stabilizers, so the stabilizer measurements still all commute: If e.g. the Zˆ stabilizer measures data qubits a, b and c, one adjacent measure-X qubit will measure a and b, and the other will measure b and c. 18 It might seem that the isolated data qubits need to be measured d times along Zˆ to maintain error detection in time, but the single measurements in this step are combined with the concurrent three-terminal measurements of the adjacent Zˆ stabilizers, and compared to the prior four-terminal Zˆ stabilizer measurements, to provide sufficient distance (continuity) in time. 19 It turns out that easy initialization is never used in practice, as
+
+[S0296 p.19 body]
+X-cut (Z-cut) logical qubits always need to be initialized in the
+
+[S0297 p.19 body]
+ZˆL (XˆL) basis; see for example the discussion of logical CNOTs between logical qubits of the same type in Sect. XIV D.
+
+[S0298 p.19 body]
+though the data qubits themselves will no longer be in their individual ground states |gi. We can see this as follows: After the ground state re-set, the quiescent state |ψi is transformed to |ψ ′ i = |gggi|φi, where |gggi is the state of the three data qubits, and |φi the state of all the other data qubits in the array. The state |ψ ′ i is a +1 eigenstate of ZˆL, but is not an eigenstate of all the Xˆ stabilizers, as you can easily verify. However, we know that ZˆL commutes with all the Xˆ stabilizers, so there are common eigenstates of both ZˆL and these stabilizers. The state |ψ ′ i can be written as a superposition of Xˆ stabilizer eigenstates, where all these eigenstates are still +1 eigenstates of ZˆL, so the logical qubit remains in |gLi. The Xˆ stabilizer measurements will project |ψ ′ i onto one of these eigenstates, leaving us with a state |ψ ′′i that is still a +1 eigenstate of ZˆL but is also an eigenstate of all the Xˆ (and Zˆ) stabilizers in the array.
+
+[S0299 p.19 body]
+Initializing a Z-cut qubit is completely analogous to the X-cut qubit initialization. Initializing in a ZˆL eigenstate is easy, because the Zˆ stabilizers that are turned off to create the qubit holes ensure the logical qubit is in a ZˆL eigenstate. Initializing in an XˆL eigenstate is “difficult:” A strip of Zˆ stabilizers is turned off, and the isolated data qubits then initialized to the Xˆ eigenstates |+i or |−i, so that the state |ψi is then in an eigenstate of XˆL = Xˆ 1Xˆ 2Xˆ 3. The stabilizers are then turned back on, projecting the data qubits to an eigenstate of all the stabilizers, while maintaining it in an eigenstate of XˆL.
+
+[S0300 p.19 heading]
+B. Measurement
+
+[S0301 p.19 body]
+Measuring a logical qubit uses a procedure nearly the reverse of that used for initialization. As with initialization, measurement can be classified as “easy” or “difficult”. For an easy measurement, the measure qubits in
+
+[S0302 p.19 body]
+the qubit holes are simply turned on, with the stabilizer measurement projecting the logical qubit onto a stabilizer eigenstate, with the stabilizer eigenvalue equal to the logical qubit measurement outcome (determined in a fault-tolerant manner by completing d surface code cycles). If this is done for the X-cut qubit shown in Fig. 15a,
+
+[S0303 p.19 body]
+we turn on the two measure-X qubits in the holes, whose measurement projects the data qubits adjacent to them into an Xˆ aXˆ bXˆ cXˆ d product eigenstate. This constitutes an XˆL measurement of the logical qubit, with the XˆL eigenvalue equal to the stable value of Xabcd. If there is a pending XˆL operator on that qubit, nothing happens, while if there is a pending ZˆL operator, the sign of the measurement outcome is reversed. Note that this process destroys the logical qubit, which must be re-initialized to be used again.
+
+[S0304 p.19 body]
+For a difficult measurement, which would be used to e.g. measure the X-cut qubit in the ZˆL basis, we use the measurement process illustrated in Fig. 15. Details are given in Appendix D.
+
+[S0305 p.19 body]
+A completely analogous process is used to perform an
+
+[S0306 p.20 caption]
+FIG. 14. (Color online) Zˆ eigenstate (“difficult”) initialization of an X-cut logical qubit. The process steps are as follows: (a) Starting with a fully stabilized array, we (b) turn off a column of four measure-X qubits, switch the adjacent measure-Z qubits from 4- to 3-terminal measurements, and perform
+
+[S0307 p.20 body]
+Zˆ measurements of the data qubits numbered 1, 2 and 3, to maintain error tracking. (c) We reset (re-initialize) the data qubits 1, 2 and 3 to |gi, and (d) turn two of the measure-X qubits back on, switch the adjacent measure-Z qubits back to 4-terminal measurements, leaving us with a logical qubit initialized in |gLi due to step (c).
+
+[S0308 p.20 body]
+“easy” measurement of ZˆL or a “difficult” measurement of XˆL for a Z-cut qubit.
+
+[S0309 p.20 heading]
+XI. ERRORS DURING STABILIZER MANIPULATIONS
+
+[S0310 p.20 body]
+Our initialization and measurement procedures, especially the “difficult” ones, involve turning stabilizers
+
+[S0311 p.20 body]
+on and off, switching stabilizers from four- to threeterminal measurements and back, measuring individual data qubits, and re-setting (re-initializing) data qubits to eigenstates of Xˆ or Zˆ. These processes are not used just for initialization and measurement, but also form the heart of the topologically-implemented CNOT operation as well as the logical Hadamard. These manipulations would seem to allow errors to occur in some undetectable
+
+[S0312 p.20 caption]
+FIG. 15. (Color online) Z-axis (“difficult”) measurement process for an X-cut logical qubit. We start (a) with an X-cut qubit, for which we display the logical operators XˆL and ZˆL, and begin the measurement (b) by turning off the measure-X qubits between the two qubit cuts while also switching the neighboring measure-Z qubits from four- to three-terminal measurements. We measure the un-stabilized data qubits along Zˆ. The product of the measurement outcomes is the measurement of ZˆL. A pending ZˆL operator would have no effect, while a pending XˆL would be used to reverse the sign of this measurement outcome. We then (c) reset the qubits to their ground states |gi and (d) destroy the logical qubit by turning on all the stabilizers.
+
+[S0313 p.20 body]
+fashion, as we are manipulating the very structure that stabilizes the quiescent states. However, as long as this kind of manipulation is done in the appropriate way, it turns out the quiescent state is still protected.
+
+[S0314 p.20 body]
+Consider for example the Zˆ eigenstate “difficult” initialization of an X-cut qubit that appears in Fig. 14. Passing from panel a to panel b, we turn off a number of Xˆ stabilizers and convert some of the Zˆ stabilizers from four- to three-terminal measurements, isolating
+
+[S0315 p.20 body]
+data qubits 1, 2 and 3 from the array. Passing from panel b to c, we perform data qubit ground state re-sets, and passing from panel c to d we turn the stabilizers back on. It would seem that errors could occur on the isolated data qubits 1, 2 or 3, or on the data qubits bordering the long cut in panels b and c.
+
+[S0316 p.21 body]
+Consider first the isolated data qubits: Zˆ errors on these data qubits will have no effect, as these data qubits are measured along Zˆ in panel b of Fig. 15, a measurement that is not affected by Zˆ errors, and are then re-set to |gi in panel c, a process that is also immune to Zˆ errors. These data qubits are then re-joined with the array and fully stabilized in panel d, with Zˆ errors taken care of in the usual way. An Xˆ error on one of these data qubits will however have an effect: If this occurs between panel a and b, the Xˆ error will reverse the measurement MZ of the affected data qubit, but by computing the product of this Zˆ measurement with the two three-terminal Zˆ measurements adjacent to that data qubit, and comparing these products with the corresponding four-terminal measurements that occurred prior to panel b, this error can be detected and localized, and we can correct the data qubit Zˆ measurement outcome. An Xˆ error between panel b and c will be erased by the ground-state
+
+[S0317 p.21 body]
+re-set of the data qubit, and an Xˆ error between panels c and d will be detected by the usual stabilizer cycle, given that we know the data qubit state prior to the stabilizers being turned on.
+
+[S0318 p.21 body]
+Now consider the data qubits bordering the cut: Xˆ errors will be detected in the usual way, as each of these data qubits is stabilized by two Zˆ stabilizers, which is sufficient to detect and locate these kinds of errors. A Zˆ error on one of these qubits will generate a change of sign in the one Xˆ stabilizer that monitors that data qubit; this could then be interpreted either as a measurement error on that stabilizer (as it is an isolated error), or as a data qubit error. A measurement error would however disappear as the surface code cycle continues, so by comparing results in time, the error can be identified as a data qubit error, and any measurements then corrected.
+
+[S0319 p.21 body]
+In summary, maintaining the surface code error detection is done by careful combinations of measurements before and after a stabilizer manipulation, sometimes involving measurements of individual isolated qubits that
+
+[S0320 p.21 body]
+are combined with three-terminal stabilizers, sometimes by slightly modifying the error locating algorithms when errors occur on only partly-stabilized data qubits (such as those on the edge of a cut). This can however be done with the same fault tolerance as in the rest of the surface code array, and this means that these manipulations, as long as they respect the distances needed for fault tolerance, both in space and in time, do not affect the stabilization required for proper operation.
+
+[S0321 p.21 heading]
+XII. LARGER LOGICAL QUBITS
+
+[S0322 p.21 body]
+We can create logical qubits by turning off e.g. two Zˆ stabilizers some distance apart, creating two small holes with X boundaries. As shown in Fig. 11a, ZˆL is a chain of Zˆ operators surrounding one of the holes, involving only four physical qubit Zˆ operators, equal to the number of data qubits on the boundary of the hole. Similarly the XˆL operator is a chain of three Xˆ operators linking the two Z-cut holes. We could put the holes further
+
+[S0323 p.21 body]
+apart, increasing the distance for XˆL, but this would of course not increase the length of the ZˆL loop. An error chain with the same length as ZˆL or XˆL can emulate these logical operators, corrupting the logical qubit in an undetectable manner; this therefore sets the distance d that determines the relation between the physical qubit error rate p and the resulting logical error rate PL emerging from the matching algorithm, as discussed in Section
+
+[S0324 p.21 heading]
+VII. For the logical qubits in Fig. 11 we have d = 3, and if we separate the holes further, d = 4 is the limit, determined by number of data qubits bordering a qubit hole.
+
+[S0325 p.21 body]
+The error-handling ability is significantly improved if we increase the size and spacing of the two holes, as this will increase the number of physical qubits involved in ZˆL and XˆL. Here we describe how to create a five-stabilizer Z-cut hole, increasing the number of physical qubit operators in the ZˆL loop from four to eight, significantly improving the error tolerance. The two larger holes that now make up the logical qubit can also be moved further apart, lengthening the operator chain for XˆL, and improving its stability as well; if the XˆL chain is increased to eight physical qubit operators, then we have a distance d = 8 logical qubit. This distance must be preserved in all logical qubit operations, and operations that involve turning stabilizers on or off must also be spaced in time by at least d = 8 surface code cycles, in order to preserve the temporal spacing needed for error matching of e.g. measurement errors. Even larger qubits can of course be created; turning off sixteen Zˆ stabilizers and nine Xˆ stabilizers in a square pattern would create a d = 16 Z-cut logical qubit (the identity of the qubit is determined by whether it is a loop of Zˆ operators that encloses the qubit holes or a loop of XˆL operators, the former corresponding to a Z-cut qubit and the latter an X-cut).
+
+[S0326 p.21 body]
+The process to make a larger Z-cut qubit is outlined in Fig. 16; a completely analogous process is used to make larger X-cut qubits. Details are given in the figure caption and in Appendix E.
+
+[S0327 p.21 body]
+The process shown in Fig. 16 initializes the qubit in an eigenstate of ZˆL, with an eigenvalue equal to the product of the stable measurement outcomes of the four Zˆ stabilizers in the cut. Initializing the qubit instead in an XˆL eigenstate can be done using a procedure analogous to that described in Section X.
+
+[S0328 p.21 body]
+Measuring a larger qubit is also similar to the procedure for measuring small qubits. If we want to measure the logical qubit in Fig. 16 along ZˆL, an “easy” measurement, we turn on the four Zˆ and the one Xˆ stabilizer in the hole; the ZˆL eigenvalue is equal to the stable product of the four Zˆ stabilizers, Zs1Zs2Zs3Zs4 = ±1 (where e.g. Zs1 = Z1,abcd is the measurement outcome of the stabilizer Zˆ s1). If we want instead to measure the logical qubit along XˆL, a “difficult” measurement, we follow a procedure analogous to that for the difficult measurement of a small qubit, shown in Fig. 15: We open the strip of Zˆ stabilizers through which the XˆL chain passes, turn the
+
+[S0329 p.22 caption]
+FIG. 16. (Color online) Z-cut qubit with a five-stabilizer hole, showing only the upper qubit multi-cell hole. The logical operator ZˆL is the chain ZˆL = Zˆ1Zˆ2Zˆ3Zˆ4Zˆ5Zˆ6Zˆ7Zˆ8, shown in red (gray). The four Zˆ stabilizers Zˆs1, Zˆs2, Zˆs3 and Zˆs4 are turned off along with the Xˆ stabilizer Xˆs1, and the four internal data qubits measured along X for error tracking. The initial value of ZˆL is equal to the product of the four Zˆ stabilizer measurements just prior to turning the stabilizers off (note this stabilizer product commutes with each of the individual data qubit measurements MX).
+
+[S0330 p.22 body]
+adjacent Xˆ stabilizers from four- to three-terminal measurements, and measure each of the isolated data qubits along Xˆ. 20 The resulting Xˆ eigenvalues of each data qubit are multiplied together, and their product is the value of XL. Finally, we reset these data qubits to their ground states |gi, and turn all the stabilizers back on, destroying the logical qubit.
+
+[S0331 p.22 heading]
+XIII. MOVING QUBITS
+
+[S0332 p.22 body]
+We have shown how to create and initialize logical qubits in the surface code array. We will discuss later how the single logical qubit gates SˆL, TˆL and the Hadamard HˆL, all required to perform quantum algorithms, can be performed on these logical qubits. We turn now to the very interesting method used to entangle logical qubits. This can be done in a very elegant way by moving the logical qubit holes around on the 2D array, providing a central functionality of the surface code. By moving one logical qubit hole between the two holes of a second logical qubit, thus “braiding” the logical qubits together, we
+
+[S0333 p.22 body]
+can perform a logical CNOT. We first however need to learn how to move a logical qubit hole.
+
+[S0334 p.22 body]
+Moving a logical qubit is best described in two stages, first outlining what we physically do to the surface code
+
+[S0335 p.22 body]
+20 In our initial description, we only required the ability to measure qubits along Zˆ; an Xˆ measurement in addition would be useful here, but the equivalent can be performed by first performing a
+
+[S0336 p.22 body]
+Hadamard operation on the qubit, followed by a Zˆ measurement.
+
+[S0337 p.22 body]
+array, and second describing how we transform the logical operators XˆL and ZˆL, in a way that preserves their identity while matching what is happening to the data qubits in the array. The transformations of the logical operators are described in the context of the Heisenberg representation, so we start by briefly reviewing the Heisenberg representation of quantum mechanics (see e.g. [48] for a more complete introduction, and [47] in relation to quantum computing).
+
+[S0338 p.22 body]
+In quantum mechanics, many processes can be described by unitary transformations Uˆ, with UˆUˆ † = Uˆ †Uˆ = ˆI. These include for example changes of basis, changes of representation, and the temporal evolution of the system. In the Schr¨odinger representation, these unitary transformations are applied to the wavefunction, so that |ψi → Uˆ|ψi, with the operators kept static. Hence for example wavefunctions are time-dependent, arising from the application of the evolution operator Uˆ(t), while operators are not. Inner products are invariant under a unitary transformation, since hφ|ψi → hφ|Uˆ †Uˆ|ψi = hφ|ψi.
+
+[S0339 p.22 body]
+(15)
+
+[S0340 p.22 body]
+However for the matrix elements of an operator Aˆ we have hφ|Aˆ|ψi → hφ|Uˆ † Aˆ Uˆ|ψi
+
+[S0341 p.22 body]
+= hφ| Uˆ †AˆUˆ |ψi.
+
+[S0342 p.22 body]
+(16)
+
+[S0343 p.22 body]
+As in general Aˆ 6= Uˆ †AˆUˆ, the matrix elements can change under a unitary transformation. The second line in Eq. (16) provides the basis for the Heisenberg representation: We can equivalently assume the wavefunction |ψi does not change under the unitary transformation Uˆ, and instead modify the operator Aˆ → Aˆ′ = Uˆ †AˆUˆ. Hence for example in the Heisenberg picture, operators rather than wavefunctions are modified under a change of basis, and operators are time-dependent. The evolution of any measurable quantity will be the same in the Heisenberg representation as in the Schr¨odinger representation, so there is no detectable difference between the two pictures.
+
+[S0344 p.22 body]
+In the surface code, moving and braiding qubits are transformations that affect both the physical array of qubits as well as the logical operators. The physical transformations are not unitary, as these involve projective measurements of the data qubits, but the transformations of the logical operators are unitary, and are best
+
+[S0345 p.22 body]
+described using the Heisenberg representation. We will assume for this discussion that no errors occur on the physical qubits or during measurements; we discuss error handling after we have worked through the error-free description.
+
+[S0346 p.23 heading]
+A. One-cell logical qubit move
+
+[S0347 p.23 body]
+In Fig. 17 we illustrate how to move a logical Z-cut qubit hole downwards by one cell in the 2D array. We remind the reader that a logical Z-cut qubit is created by turning off a pair of Zˆ stabilizers, creating two Zcut holes. The logical qubit has the logical operators XˆL = Xˆ 1Xˆ 2Xˆ 3 and ZˆL = Zˆ 3Zˆ 4Zˆ 5Zˆ 6, where we define ZˆL as the loop of Zˆ operators surrounding the lower Zcut hole. A detailed step-by-step description of the move
+
+[S0348 p.23 body]
+process is given in Appendix F.
+
+[S0349 p.23 body]
+We first describe the physical operations involved in the move, which take two complete surface code cycles. To begin, we wait for the current surface code cycle to finish over the entire array. Before starting the next cycle, we instruct the control software not to measure the Zˆ
+
+[S0350 p.23 body]
+stabilizer just below the qubit hole that we are moving, that is, the control circuitry will turn off that measure-Z qubit in the next surface code cycle. This means that data qubit 6 will not be measured by a Zˆ stabilizer (see Fig. 17). We also convert the two measure-X qubits adjacent to data qubit 6 from four-terminal to three-terminal
+
+[S0351 p.23 body]
+measurements, that is, these measure-X qubits will not include data qubit 6 in their CNOTs in the next surface code cycle. We then perform the next surface code cycle, during which we measure data qubit 6 along Xˆ and obtain its eigenvalue X6; this measurement is used for tracking errors, as discussed below, and for monitoring the sign of the redefined XˆL operator, also discussed below. After completing this cycle, we turn on the measure-Z qubit in the original lower Z-cut hole, so it begins to
+
+[S0352 p.23 body]
+perform a normal CNOT cycle. We also convert the two measure-X qubits that monitor data qubit 6 back to fourterminal measurements, so they again include data qubit 6 in their CNOT cycles. We perform the next surface code cycle, which completes the physical operations for the move. To establish all stabilizer values in time, we then wait an additional d − 1 surface code cycles. Altogether this one-cell move takes 1 + d surface code cycles.
+
+[S0353 p.23 body]
+While performing the physical operations, we also need to manipulate the definitions of the two logical operators ZˆL and XˆL to preserve their functionality. Before we perform any physical operations, we redefine ZˆL so that it encloses two stabilizer cells, its original cell plus the one below it, by multiplying ZˆL by the four Zˆ operators, Zˆ 6Zˆ 7Zˆ 8Zˆ 9, that make up the Zˆ stabilizer below the qubit hole. We term the new extended operator Zˆe L , which is given by Zˆe L = (Zˆ 3Zˆ 4Zˆ 5Zˆ 6) × (Zˆ 6Zˆ 7Zˆ 8Zˆ 9) = Zˆ 3Zˆ 4Zˆ 5Zˆ 7Zˆ 8Zˆ 9,
+
+[S0354 p.23 body]
+(17)
+
+[S0355 p.23 body]
+as shown in Fig. 17a. We complete the first surface code cycle of the move, turning off the lower Zˆ stabilizer and measuring data qubit 6. We redefine the XˆL operator by multiplying it by Xˆ 6, giving Xˆ′ L = Xˆ 1Xˆ 2Xˆ 3Xˆ 6; (18)
+
+[S0356 p.23 caption]
+FIG. 17. (Color online) Process for moving a Z-cut logical qubit hole vertically down by one cell in the 2D array. (a) Logical qubit with XˆL = Xˆ1Xˆ2Xˆ3 and ZˆL = Zˆ3Zˆ4Zˆ5Zˆ6. (b) We extend the ZˆL operator by multiplying it by the Zˆ stabilizer just below the lower qubit hole: Zˆe L = (Zˆ6Zˆ7Zˆ8Zˆ9)ZˆL = Zˆ3Zˆ4Zˆ5Zˆ7Zˆ8Zˆ9. We next turn off this Zˆ stabilizer, and also turn the surrounding four-terminal Xˆ stabilizers into threeterminal stabilizers, leaving data qubit 6 without any stabilizer measurements. We perform an Xˆ measurement of
+
+[S0357 p.23 body]
+data qubit 6 (using either an idle measure-Z qubit, or directly measuring the data qubit, as shown). (c) We define the extended operator Xˆ′
+
+[S0358 p.23 body]
+L by multiplying XˆL by Xˆ6: Xˆ′
+
+[S0359 p.23 body]
+L = Xˆ6XˆL = Xˆ1Xˆ2Xˆ3Xˆ6. We now turn on the Zˆ stabilizer just above qubit 6; we wait d surface code cycles in order to properly establish the value of this stabilizer. We define Zˆ′ L as the product of this Zˆ stabilizer and Zˆe L: Zˆ′ L = Zˆ6Zˆ7Zˆ8Zˆ9.
+
+[S0360 p.23 body]
+see Fig. 17b.
+
+[S0361 p.23 body]
+We next complete the second surface code cycle of the move, turning the original qubit hole stabilizer back on. We redefine Zˆe L by multiplying it by the four Zˆ operators that make up the stabilizer that was just turned on, Zˆ 3Zˆ 4Zˆ 5Zˆ 6, giving Zˆ′ L = (Zˆ 3Zˆ 4Zˆ 5Zˆ 6) × Zˆe L = (Zˆ 3Zˆ 4Zˆ 5Zˆ 6) × (Zˆ 3Zˆ 4Zˆ 5Zˆ 7Zˆ 8Zˆ 9) = Zˆ 6Zˆ 7Zˆ 8Zˆ 9.
+
+[S0362 p.23 body]
+(19)
+
+[S0363 p.23 body]
+The two new logical operators Zˆ′ L and Xˆ′ L are now as drawn in Fig. 17c. Note the new logical operators still share a single data qubit and commute with all the stabilizers, so these continue to define a logical qubit. The process of moving the qubit hole involves operations similar to those used for the “easy” and “difficult” initializations, so error processes are as discussed in Sect. XI.
+
+[S0364 p.24 heading]
+B. Byproduct operators
+
+[S0365 p.24 body]
+One problem that is created in the move transformation is that the extension of XˆL through multiplication by Xˆ
+
+[S0366 p.24 body]
+6 can yield an extended Xˆ′ L that differs in sign from XˆL; this will occur if the measurement outcome X6 = −1. Similarly the final Zˆ′ L can differ in sign from ZˆL, depending on the product of the two Zˆ stabilizer measurement outcomes involved in the move. Given the initial state |ψi prior to the transformation, the transformation coupled with these sign changes results in
+
+[S0367 p.24 body]
+|ψi → Xˆ′pZ L Zˆ′pX L |ψ ′ i, (20) where |ψ ′ i is the desired state, which would result if there were no sign changes in the logical operators. Hence we must operate on the resulting state with the operator product Zˆ′pX L Xˆ′pZ L to regain the desired state |ψ ′ i.
+
+[S0368 p.24 body]
+The additional bit- and phase-flip operators appearing in Eq. (20) are called “byproduct operators”. The
+
+[S0369 p.24 body]
+power pX appearing in Eq. (20) is determined by whether a sign change occurred in XˆL during the move, with pX = 0(1) if a sign change did not (did) occur; the power pZ is determined similarly for sign changes in ZˆL. The byproduct operator Zˆ′ L corrects the sign of the transformed Xˆ′ L through their anti-commutation relation, and the byproduct operator Xˆ′ L similarly corrects Zˆ′ L .
+
+[S0370 p.24 body]
+We do not actually apply the byproduct operators as explicit gates; instead, we simply track these additional XˆL and ZˆL operators in the control software, as discussed in Sect. IX. These corrective operators are thus
+
+[S0371 p.24 body]
+only applied when the logical qubit is measured, reversing the sign of a ZˆL measurement if that qubit has an XˆL byproduct operator, and reversing the sign of an XˆL measurement if that qubit has a ZˆL byproduct operator. Two corrective XˆLs or two corrective ZˆLs cancel, as Xˆ 2
+
+[S0372 p.24 body]
+L = Zˆ2 L = ˆIL.
+
+[S0373 p.24 body]
+We can also look at what happens to our description of the 2D array wavefunction |ψi in terms of the
+
+[S0374 p.24 body]
+stabilizer and logical qubit subspaces. Prior to the move, we have |ψi = |Qi|qLi; after the move, we have Xˆ′pZ
+
+[S0375 p.24 body]
+L Zˆ′pX L |ψ ′ i = Xˆ′pZ L Zˆ′pX L |Q′ i|q ′ L i, where |Q′ i|q ′ L i is the desired state. The byproduct operators only affect the logical state, so we can write the equivalent to Eq. (20) as |qLi → Xˆ′pZ L Zˆ′pX L |q ′ Li, (21) where |q ′ L i is the desired logical state.
+
+[S0376 p.24 heading]
+C. Multi-cell logical qubit move
+
+[S0377 p.24 body]
+We can easily generalize the one-cell move to a multicell move. A multi-cell move can be done in the same
+
+[S0378 p.24 body]
+number of surface code clock cycles as a one-cell move, and we can translate the logical qubit hole over an unlimited number of cells. Multi-cell moves are performed
+
+[S0379 p.24 caption]
+FIG. 18. (Color online) Process for moving a Z-cut logical qubit hole through multiple cells, using a simplified representation where the XˆL chain is a blue (light) line linking the logical qubit holes and passing through the data qubits (open circles), and the ZˆL loop is in red (gray). The upper (gray) and lower (white) Z-cut holes enclose idle Zˆ stabilizers; the outlines of these holes have measure-X qubits on
+
+[S0380 p.24 body]
+the vertices with data qubits on the edges. (a) Initial state, showing the logical operators XˆL and ZˆL, with the initial (pre-move) software-corrected Zˆ stabilizer measurement outcomes Z i s2, Zi s3 . . . Zi s,n. The Zˆ stabilizers involved in the next step are shown with thin black outlines; the jth stabilizer Zˆs,j is the stabilizer cell marked by that stabilizer’s initial measurement outcome Z i s,j . (b) Extension of ZˆL to Zˆe L, with Xˆ measurements of the isolated data qubits yielding the measurement eigenvalues X e 1 , Xe 2 , . . . Xe n−1 (data qubits filled in blue (light)). (c) Final state, with Zˆ′ L the shifted ZˆL logical operator and Xˆ′ L the extended chain for XˆL, with the Zˆ stabilizers (thin black outlines) turned back on; after waiting d surface code cycles, we establish the software-corrected final (post-move) measurement outcomes Z f s1 , Zf s2 , . . . Zf s,n−1 .
+
+[S0381 p.24 body]
+by extending the one-cell move to a contiguous strip of cells. A multi-cell move is shown in Fig. 18 for a Z-cut qubit hole, using a somewhat more abstract representation than we used in Fig. 17; we have mostly dropped identification of the individual physical qubits, but the analogy with Fig. 17 should be clear. Details for the multi-cell move are given in the figure caption and in Appendix G.
+
+[S0382 p.24 body]
+Briefly, ZˆL is extended by multiplying it by all the stabilizers through which the logical qubit is to be moved, giving the extended Zˆe L : Zˆe L = (Zˆ s2Zˆ s3 . . .Zˆ s,n)ZˆL. (22) Here each stabilizer operator Zˆ sj represents the product of the four Zˆ operators on the four data qubits surrounding the jth stabilizer cell. These stabilizers are then
+
+[S0383 p.24 body]
+turned off, and the four-terminal Xˆ stabilizers adjacent

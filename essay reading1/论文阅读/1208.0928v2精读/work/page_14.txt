@@ -1,0 +1,117 @@
+14
+10-4
+10-2
+10-3
+10-1
+Logical	X	error	rate	(
+PL
+) Logical	Z	error	rate	(
+PL
+)
+d=3
+d=5
+d=7
+d=9
+d=11
+d=15
+d=25
+d=35
+10-1 10-2
+Physical	qubit	error	rate	(p)
+10-4
+10-2
+10-3
+10-1
+Logical	X	error	rate	(
+PL
+)
+(a)	Class	0
+(b)	Class	1
+(c)	Class	2
+0.6
+0.4
+0.2
+0.1
+d=45
+d=55
+d=3
+d=5
+d=7
+d=9
+d=11
+d=15
+d=25
+d=35
+d=45
+d=55
+d=3
+d=5
+d=7
+d=9
+d=11
+d=15
+d=25
+d=35
+FIG. 7. (Color online) XˆL error rate PL per surface code cycle
+as a function of the per-step physical error rate p, consider￾ing only (a) class-0 (data qubit) errors, (b) class-1 (measure
+qubit) errors and (c) class-2 (CNOT) errors (see text for full
+definition). For the class-1 errors in (b), results are for ini￾tialization and measurement errors in measure-Z qubits, with
+two opportunities per surface code cycle, while the equivalent
+for measure-X qubits includes Hadamard errors, with four
+opportunities per cycle.
+with different thresholds for each class of error.
+The dependence of the overall logical error rate on the
+three classes of errors occurring concurrently is shown
+in Fig. 8, where we display the contours of error rates
+(p0, p1, p2) that give a total logical error rate PL = 0.02,
+approximately the value of PL at threshold. This figure
+shows that class 0 and 2 errors have roughly equal impact
+on PL, while PL is roughly five times less sensitive to class
+1 errors.
+0.02 0.01 0.003 0.001
+0 0.01 0.02
+0
+0.004
+0.008
+0.012
+Class-2	error	rate	p2
+Class-0	error	rate	p0
+Class-1	error	
+rate	p1
+p1=0.05
+FIG. 8. (Color online) Contours of the three error class error
+rates p0, p1 and p2 that combine to give the error threshold,
+corresponding to the total logical error rate PL = 0.02. Data
+are from a distance d = 9 numerical simulation, and lines are
+guides to the eye. The green dot (upper vertical axis) is the
+class-2 error rate giving PL = 0.02 with no class-0 or class-1
+errors.
+Returning to the general error rate discussion, we see
+that the surface code is able to handle a per-step physical
+qubit error rate up to the threshold pth = 0.57%, while
+still preserving the integrity of logical states in the array.
+This is achieved by identifying the sources of these errors
+and accounting for them. The error tolerance improves
+as the array distance d increases; larger values of d give
+lower logical error rates than do smaller d, as long as the
+error rate p is smaller than the threshold pth. We see
+that the array distance d is an important parameter in
+the implementation. In fact, as we will see, the critical
+parameter is not the size of the entire 2D array, but in￾stead the size of the logical qubits that are created within
+the array. We return to this topic in Section XII.
+At the fundamental level, we have physical qubits
+which are being projectively measured on every sur￾face code cycle, with errors being continuously detected
+and accounted for in software. Errors that are not
+erased through the surface code measurement cycle cause
+changes in the quiescent state |ψi, as indicated by
+changes in the stabilizer measurements. These errors do
+not affect the logical state |qLi, as they are restricted to
+the directly-stabilized part |Qi of |ψi = |Qi|qLi. When
+however the matching algorithm makes a mistake, a log￾ical error occurs, in which case typically both |Qi and
+|qLi are affected; however, for sufficiently small p, these
+errors are very rare, with the directly-stabilized |Qi and
+the matching algorithm protecting the logical subspace
+of |qLi from the vast majority of errors.
+When we build on this platform, we can often ignore
+the details of this error-accounting apparatus, and in￾stead discuss manipulating the physical qubits without
+worrying about errors. At this level of abstraction, we are

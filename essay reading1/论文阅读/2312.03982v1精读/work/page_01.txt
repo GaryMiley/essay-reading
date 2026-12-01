@@ -1,0 +1,82 @@
+Logical quantum processor based on reconfigurable atom arrays
+Dolev Bluvstein1
+, Simon J. Evered1
+, Alexandra A. Geim1
+, Sophie H. Li1
+, Hengyun Zhou1,2
+,
+Tom Manovitz1
+, Sepehr Ebadi1
+, Madelyn Cain1
+, Marcin Kalinowski1
+, Dominik Hangleiter3
+, J. Pablo Bonilla
+Ataides1
+, Nishad Maskara1
+, Iris Cong1
+, Xun Gao1
+, Pedro Sales Rodriguez2
+, Thomas Karolyshyn2
+,
+Giulia Semeghini4
+, Michael J. Gullans3
+, Markus Greiner1
+, Vladan Vuleti´c5
+, and Mikhail D. Lukin1
+1Department of Physics, Harvard University, Cambridge, MA 02138, USA
+2QuEra Computing Inc., Boston, MA 02135, USA
+3
+Joint Center for Quantum Information and Computer Science,
+NIST/University of Maryland, College Park, Maryland 20742, USA
+4
+John A. Paulson School of Engineering and Applied Sciences,
+Harvard University, Cambridge, MA 02138, USA
+5Department of Physics and Research Laboratory of Electronics,
+Massachusetts Institute of Technology, Cambridge, MA 02139, USA
+Suppressing errors is the central challenge for useful quantum computing [1], requiring quan￾tum error correction [2–6] for large-scale processing. However, the overhead in the realization of
+error-corrected “logical” qubits, where information is encoded across many physical qubits for redun￾dancy [2–4], poses significant challenges to large-scale logical quantum computing. Here we report
+the realization of a programmable quantum processor based on encoded logical qubits operating
+with up to 280 physical qubits. Utilizing logical-level control and a zoned architecture in recon￾figurable neutral atom arrays [7], our system combines high two-qubit gate fidelities [8], arbitrary
+connectivity [7, 9], as well as fully programmable single-qubit rotations and mid-circuit readout [10–
+15]. Operating this logical processor with various types of encodings, we demonstrate improvement
+of a two-qubit logic gate by scaling surface code [6] distance from d = 3 to d = 7, preparation
+of color code qubits with break-even fidelities [5], fault-tolerant creation of logical GHZ states and
+feedforward entanglement teleportation, as well as operation of 40 color code qubits. Finally, using
+three-dimensional [[8,3,2]] code blocks [16, 17], we realize computationally complex sampling cir￾cuits [18] with up to 48 logical qubits entangled with hypercube connectivity [19] with 228 logical
+two-qubit gates and 48 logical CCZ gates [20]. We find that this logical encoding substantially
+improves algorithmic performance with error detection, outperforming physical qubit fidelities at
+both cross-entropy benchmarking and quantum simulations of fast scrambling [21, 22]. These results
+herald the advent of early error-corrected quantum computation and chart a path toward large-scale
+logical processors.
+Quantum computers have the potential to significantly
+outperform their classical counterparts for solving certain
+problems [1]. However, executing large-scale, useful al￾gorithms on quantum processors requires very low gate
+error rates (generally below ∼ 10−10) [23] , far below
+those that will likely ever be achievable with any physical
+device [2]. The landmark development of quantum error
+correction (QEC) theory provides a conceptual solution
+to this challenge [2–4]. The key idea is to use entan￾glement to delocalize a logical qubit degree of freedom
+across many redundant physical qubits, such that if any
+given physical qubit fails, it does not corrupt the underly￾ing logical information. In principle, with sufficiently low
+physical error rates and sufficiently many qubits, a logi￾cal qubit can be made to operate with extremely high
+fidelity, providing a path to realizing large-scale algo￾rithms [4]. However, in practice useful QEC poses many
+challenges, ranging from significant overhead in physi￾cal qubit numbers [23] to highly complex gate operations
+between the delocalized logical degrees of freedom [24].
+Recent experiments have achieved milestone demonstra￾tions of two logical qubits and one entangling gate [5, 6],
+and explorations of novel encodings [25–28].
+One specific challenge for realizing large-scale logical
+processors involves efficient control. Unlike modern clas￾sical processors that can efficiently access and manipulate
+many bits of information [29], quantum devices are typi￾cally built such that each physical qubit requires multiple
+classical control lines. While suitable to the implemen￾tation of physical qubit processors, this approach poses
+a significant obstacle to the control of logical qubits re￾dundantly encoded over many physical qubits.
+Here, we describe the realization of a programmable
+quantum processor based on hardware-efficient control
+over logical qubits in reconfigurable neutral atom ar￾rays [7]. We use this logical processor to demonstrate key
+building blocks of QEC and realize programmable logi￾cal algorithms. In particular, we explore important fea￾tures of logical operations and circuits, including scaling
+to large codes, fault-tolerance, and complex non-Clifford
+circuits.
+Logical processor based on atom arrays
+Our logical processor architecture, illustrated in
+Fig. 1a, is segmented into three zones. The storage zone
+is used for dense qubit storage, free from entangling gate
+errors and featuring long coherence times. The entan￾gling zone is used for parallel logical qubit encoding, sta￾arXiv:2312.03982v1 [quant-ph] 7 Dec 2023

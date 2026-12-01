@@ -1,0 +1,137 @@
+29
+8
+2
+4
+6
+1
+3
+5
+7
+A CCZ-CZL1,L2-CZL2,L3-CZL1,L3
+-ZL1-ZL2-ZL3
+B CCZ-CZL2,L3-CZL1,L3-ZL3
+9
+11
+13
+15
+10
+12
+14
+16
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+L1
+L L3 2
+A
+B
+B
+B
+B
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+Local control:
+Local control:
+=
+=
+= T = T †
+Global T†
+Z
+Z
+Z
+Z
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+Storage zone Entangling zone
+2. Transversal CNOT 1 on group 1 5. Swap groups and encode group 2
+9. Transversal CNOT 4 between groups 10. Readout
+1. Encode group 1 3. Transversal CNOT 2 on group 1 4. Transversal CNOT 3 on group 1 
+6. Transversal CNOT 1 on group 2 7. Transversal CNOT 2 on group 2 8. Transversal CNOT 3 on group 2
+H
+H
+H
+H
+GHZ1357 GHZ2468
+Z X
+L1
+L L3 2
+2
+4
+6
+8
+1
+3
+5
+7
+Encoded state:
+Z
+Z
+a b
+c
+Extended Data Fig. 6. [[8,3,2]] and hypercube encoding. a, State preparation circuit for the [[8,3,2]] code, in which two
+4-qubit GHZ states are simultaneously prepared and subsequently entangled. This initializes an [[8,3,2]] code with logical states
+|−L1, +L2, −L3⟩. b, 4D hypercube circuit performed on 48 logical qubits (128 physical qubits). The circuit is drawn on the
+block-level, where each block consists of 3 logical qubits and 8 physical qubits. The first in-block gate layer is performed with
+a global T
+†
+. The local gate patterns, and the corresponding logical gates they execute within each code block, are illustrated
+in the inset. c, Diagram illustrating the code block movements and use of the processor’s zoned architecture throughout the
+circuit. Initially, eight [[8,3,2]] code blocks are prepared in the entangling zone and atoms for later state preparation of eight
+additional code blocks are loaded in the storage zone. The code blocks in the entangling zone are then picked up and interlaced
+with adjacent blocks to perform three transversal CNOT layers. The two groups of eight code blocks are then swapped and
+the same procedure is repeated with the second group of code blocks. The first group of code blocks are then moved back
+into the entangling zone and interleaved with the atoms of the first group to perform a final parallel transversal CNOT. The
+layers of CNOT gates connect the code blocks such that a 4D hypercube on 16 blocks of [[8,3,2]] codes is constructed. See also
+Supplementary Movie.

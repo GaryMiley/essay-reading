@@ -1,0 +1,136 @@
+35
+〉 〉
+FIG. 29. Logic circuit that implements the SˆL gate. The cir￾cuit uses the ancilla state |YLi = (|gLi + i|eLi)/
+√
+2, on which
+two controlled logical CNOTs and two logical Hadamards are
+performed, resulting in the input state |ψLi being transformed
+to SˆL|ψLi. Note that as Sˆ†
+L = ZˆLSˆL, the same circuit trans￾forms |ψLi to ZˆLSˆ†
+L|ψLi where ZˆL is a byproduct operator.
+tions. An input state |ψLi in one logical qubit is de￾terministically transformed into SˆL|ψLi by interacting
+with the ancilla qubit in the |YLi state. This can be
+most easily seen by testing the circuit with the input
+state |ψLi = α|gi + β|ei, where we drop the L sub￾script for simplicity. We consider the states |gi and
+|ei of |ψLi separately. For |gi, the CNOT does noth￾ing, so the |YLi ancilla state transforms according to
+Hˆ Hˆ |YLi = |YLi. For |ei, the CNOT performs an XˆL
+on the ancilla state, which then transforms according to
+Hˆ XˆHˆ Xˆ|YLi = ZˆXˆ|YLi = −|ei + i|gi, where we have
+dropped normalization. Writing the circuit state as |abi
+where a represents the input state and b the ancilla, the
+circuit produces the output
+α|gi(|gi + i|ei) + β|ei(−|ei + i|gi) (47)
+= α|ggi + iα|gei + iβ|egi − β|eei (48)
+= (α|gi + iβ|ei)(|gi + i|ei) (49)
+= (SˆL|ψLi)|YLi, (50)
+as desired.
+To instead apply Sˆ†
+L
+, we use the identity Sˆ†
+L = ZˆLSˆL,
+which means we use the circuit shown in Fig. 29 and have
+a byproduct ZˆL appear on the output, in other words
+|ψLi transforms to ZˆL(Sˆ†
+L
+|ψLi).
+The TˆL gate is implemented with the non-deterministic
+circuit shown in Fig. 30. Given the input ancilla state
+|θLi = |gLi + e
+iθ|eLi, the output |φLi of this circuit is
+|φLi = Xˆ pZ
+L RˆZ ((−1)pZ θ)|ψLi. (51)
+The first operator is a byproduct operator, whose power
+pZ is equal to 0(1) if the ZˆL measurement MZ of the
+logical qubit state is +1(−1). The second operator is a
+rotation by the angle θ,
+RˆZ(θ) = "
+1 0
+0 e
+iθ #
+. (52)
+For the TˆL gate, the rotation angle is θ = +π/4(−π/4)
+depending on the sign +1(−1) of the ZˆL measurement.
+We can test this circuit with the input state |ψi =
+α|gi + β|ei (dropping the L subscript) and the ancilla
+state with θ = π/4 (this is the state |ALi). Hence the
+initial state is
+(|gi + e
+iπ/4
+|ei)|ψi
+= α|ggi + β|gei + e
+iπ/4α|egi + e
+iπ/4β|eei.
+(53)
+The CNOT transforms this to
+α|ggi + β|gei + e
+iπ/4α|eei + e
+iπ/4β|egi =
+= (α|gi + e
+iπ/4β|ei)|gi + (β|gi + e
+iπ/4α|ei)|ei.
+(54)
+If we measure the second qubit in |gi, i.e. we have the
+outcome MZ = 1, the first qubit state is α|gi+e
+iπ/4β|ei,
+which is precisely TˆL|ψLi, so we have succeeded. If in￾stead we measure the second qubit in |ei, i.e. the mea￾surement outcome is MZ = −1, the first qubit state is
+β|gi + e
+iπ/4α|ei = Xˆ
+
+e
+iπ/4α|gi + β|ei
+
+= e
+iπ/4Xˆ
+
+α|gi + βe−iπ/4
+|ei
+
+,
+(55)
+which is XˆLTˆ†
+L
+|ψLi multiplied by an overall phase, which
+can be neglected.
+Hence approximately half of the times we run the cir￾cuit we will succeed in generating TˆL|ψLi, signaled by
+the measurement MZ = +1. However, the other times
+we run the circuit the measurement MZ = −1 will signal
+the output state
+|φLi = XˆLRˆZ(−π/4)|ψLi = XˆLTˆ†
+L
+|ψLi. (56)
+In this case, to achieve the desired result, we must fix the
+output using SˆLTˆ†
+L = TˆL. There is a slight complication
+if there are byproduct XˆL or ZˆL operators, which we
+discuss in the next section; here we assume there are no
+byproduct operators. The correction to the output is
+achieved by applying SˆL to |φLi:
+SˆL|φLi = SˆL(XˆLTˆ†
+L
+|ψLi)
+= XˆLSˆ†
+L
+Tˆ†
+L
+|ψLi
+= XˆL(ZˆLSˆL)Tˆ†
+L
+|ψLi
+= (XˆLZˆL)TˆL|ψLi,
+(57)
+where we use the identity SˆLXˆL = i XˆLSˆ†
+L
+and drop the
+unimportant phase factor of i. Hence passing the out￾put state |φLi through the SˆL circuit gives the result
+(XˆLZˆL)TˆL|ψLi, where XˆLZˆL are byproduct operators
+that are handled by the control software.
+If we need to perform Tˆ†
+L
+, we use the circuit in Fig. 30,
+and about half the time we will get the measurement
+outcome MZ = −1, which indicates the circuit produced
+XˆLTˆ†
+L
+, which is the desired output (with a byproduct
+operator XˆL). The other half of the time we get the
+measurement outcome MZ = +1, and we can correct

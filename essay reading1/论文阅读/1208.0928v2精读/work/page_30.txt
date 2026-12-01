@@ -1,0 +1,97 @@
+30
+Eqs. (31-34). However, these are precisely the four trans￾formations that we worked out for the braid, so indeed a
+braid is a CNOT.
+Note that the full braid transformation, including all
+the operations on the physical data qubits, involves a
+number of projective measurements and is therefore not
+unitary. However, if we consider the effect of the braid
+on the product |Qi|qLi, while the transformation of the
+stabilized state |Qi is not unitary, the transformation of
+the logical state |qLi is indeed a unitary one.
+D. CNOT between two Z-cut qubits
+We have only shown how to perform CNOTs using a
+braid with a Z-cut qubit as the control and an X-cut qubit
+as the target. We can extend this to a CNOT between
+two Z-cut qubits using the circuit shown in Fig. 24a-c.
+The circuit performs a CNOT of the logical Z-cut “target￾in” qubit using the logical Z-cut control qubit, with the
+Z-cut “target-out” qubit carrying the result. An ancillary
+X-cut qubit is the target for the three logical CNOTs in
+the circuit, so all the CNOTs are braid transformations
+between a Z-cut and an X-cut qubit. The circuit includes
+two logical measurements, with outcomes MZ and MX.
+If the target-in qubit is measured to be in |+Li (|−Li),
+with MX = +1(−1), then the target-out qubit does not
+(does) have a ZˆL applied to it prior to the CNOT. If
+the X-cut qubit is measured to be in |gLi (|eLi), with
+MZ = +1(−1), then the target does not (does) have an
+XˆL applied to it after the CNOT.
+You can verify that this circuit works properly by using
+operator transformations, or alternatively by testing it
+with the four input basis states |ggi, |gei, |egi and |eei
+for the control and target-in Z-cut qubits (dropping the
+logical subscript L for now). For example, consider |egi,
+where the control is in |ei and the target-in is in |gi. We
+write the four-qubit state |abcdi where a is the top, Z-cut
+control qubit, b the X-cut qubit, c the target-out and d
+the target-in qubit. The state is initially |eg+gi. This
+state is unchanged after the first CNOT in the circuit,
+while the second CNOT yields |ee+gi. The third CNOT
+generates the entangled state |eeggi + |egegi. We now
+measure the second (X-cut) qubit in Zˆ, which can yield
+two outcomes:
+1. If the Zˆ measurement of the second (X-cut) qubit
+yields MZ = +1 (meaning the second qubit was
+measured in |gi), the state is projected to |egegi
+with the target-out qubit in |ei; with MZ = +1
+we do not apply XˆL to this qubit. The outcome
+of the target-in qubit measurement has no effect (a
+ZˆL applied to the target doesn’t affect it), so we
+see that the target-out ends up in |ei, and we have
+the circuit performing the transformation |eLgLi →
+|eLeLi as desired.
+2. If instead the Zˆ measurement of the second qubit
+yields MZ = −1 (meaning projection of the sec￾ond qubit to |ei), after the measurement the state
+is |eeggi with the target-out in |gi. As we have
+MZ = +1, we need to apply an XˆL to the target￾out qubit, which transforms it to |ei. Hence the cir￾cuit performs the same transformation, |egi → |eei.
+We encourage the reader to test the other possible input
+states, to show that |ggi → |ggi, |gei → |gei, and |eei →
+|egi.
+There is an analogous circuit for performing a CNOT
+between two X-cut qubits, using a Z-cut qubit as an in￾termediate ancillary to perform the braid. This is shown
+in Fig. 24d-f, with a state transfer between the control-in
+and control-out qubits.
+E. Single-control, multi-target CNOTs
+It is frequently necessary to implement single-control,
+multi-target CNOTs; these appear for example in the
+distillation circuits used to purify imperfect states, as we
+shall see when we discuss the Sˆ and Tˆ gates. It turns out
+that these kinds of CNOTs are actually no more compli￾cated than a single-control, single-target CNOT, and in
+fact can be implemented in the same number of surface
+code cycles as a CNOT between two Z-cut or between two
+X-cut qubits. We display such a circuit in Fig. 25, imple￾menting a single-control, triple-target logical CNOT be￾tween X-cut qubits. This circuit uses a single Z-cut qubit
+as an intermediary to perform the braid transformation,
+and an X-cut control-out ancillary to which the control-in
+state is transferred during the circuit operation. The Z￾cut intermediary is braided through the control and the
+three target qubit holes, a process that can be performed
+in just 2d surface code cycles, followed by measurements
+that are used to interpret the result. This can of course
+be extended to any number of target qubits, without any
+additional surface code cycles needed to complete the op￾eration.
+XV. THE HADAMARD TRANSFORMATION
+The Hadamard transformation is a single-qubit gate
+that in the standard qubit |gi, |ei basis is represented by
+the 2 × 2 matrix
+Hˆ =
+1
+√
+2
+
+1 1
+1 −1
+
+. (37)
+In the Schr¨odinger picture, this unitary Hermitian oper￾ator22 takes the Zˆ eigenstates |gi and |ei and transforms
+22 There is an unfortunate collision between the notation for the
+Hadamard and the Hamiltonian operators, which both use Hˆ ;
+however, we have managed to avoid invoking the Hamiltonian at
+any point in this article, so this should not cause confusion.

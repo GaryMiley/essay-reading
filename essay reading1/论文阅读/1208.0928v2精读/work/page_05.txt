@@ -1,0 +1,138 @@
+5
+ZˆaZˆb XˆaXˆb |ψi
++1 +1 (|ggi + |eei) /
+√
+2
++1 −1 (|ggi − |eei) /
+√
+2
+−1 +1 (|gei + |egi) /
+√
+2
+−1 −1 (|gei − |egi) /
+√
+2
+TABLE II. Eigenstates of the two-qubit operators ZˆaZˆb and
+XˆaXˆb. The four eigenstates are the Bell states for this system.
+Xˆ
+b error on the second qubit will transform this state to
+(|gei + |egi)/
+√
+2, which is also an eigenstate but with
+eigenvalues (−1, +1); the change in the first eigenvalue
+will signal this error. Note however that this error can￾not be distinguished from an Xˆ
+a error, which yields the
+same final state and final eigenvalues. By contrast, a Zˆ
+a
+error on the first qubit will transform (|ggi+|eei)/
+√
+2 to
+(|ggi − |eei)/
+√
+2, which is an eigenstate with eigenvalues
+(+1, −1), changing the second eigenvalue (a Zˆ
+b error will
+give the same outcome as Zˆ
+a). Hence, while errors can
+always be detected, they cannot be uniquely identified:
+A more complex system is needed to achieve that, the
+surface code being one example.
+The operator products Xˆ
+aXˆ
+b and Zˆ
+aZˆ
+b are called sta￾bilizers. Stabilizers are very important in preserving
+quantum states: By repeatedly measuring a quantum
+system using a complete set of commuting stabilizers, the
+system is forced into a simultaneous and unique eigen￾state of all the stabilizers. One can measure the stabi￾lizers without perturbing the system; when the measure￾ment outcomes change, this corresponds to one or more
+qubit errors, and the quantum state is projected by the
+measurements onto a different stabilizer eigenstate.
+III. THE SURFACE CODE
+The two-qubit stabilizer example demonstrates a sim￾ple form of error detection. More complex circuits can
+detect and precisely identify errors in much larger assem￾blies of qubits; the surface code is such an example. We
+implement the surface code on a two-dimensional array
+of physical qubits, as shown in Fig. 1. The qubits are
+either data qubits, represented by open circles in Fig. 1a,
+in which the computational quantum states are stored,
+or measurement qubits, represented by filled circles. All
+of the data and measurement qubits must meet the basic
+requirements for quantum computation: Initialization,
+single-qubit rotations, and a two-qubit controlled-NOT
+(CNOT) between nearest neighbors. In addition, in or￾der to perform a topological version of the Hadamard
+transformation, the data qubits and measurement qubits
+must be able to exchange their quantum states (a SWAP
+operation). A method to measure Zˆ for each qubit is also
+required.
+The measurement qubits are used to stabilize and ma￾nipulate the quantum state of the data qubits. There are
+two types of measurement qubits, “measure-Z” qubits,
+colored green (dark) in Fig. 1a, and “measure-X” qubits,
+colored orange (light); these are called Z syndrome and
+X syndrome qubits in the surface code literature; see e.g.
+Ref. [20]. Each data qubit is coupled to two measure￾Z and to two measure-X qubits, and each measurement
+qubit is coupled to four data qubits. A measure-Z qubit
+is used to force its neighboring data qubits a, b, c and
+d into an eigenstate of the operator product Zˆ
+aZˆ
+bZˆ
+cZˆ
+d:
+Each measure-Z qubit therefore measures a Zˆ stabilizer.
+A measure-X qubit likewise forces its neighboring data
+qubits into an eigenstate of Xˆ
+aXˆ
+bXˆ
+cXˆ
+d, and therefore
+measures an Xˆ stabilizer.
+IV. QUIESCENT STATE OF THE SURFACE
+CODE
+The measure-Z and measure-X qubits that stabilize the
+surface code are operated in a very particular sequence,
+with one complete cycle shown in Fig. 1b and c, for a
+single measure-Z and measure-X qubit, respectively. Af￾ter initializing each measure qubit in its ground state
+|gi, the heart of the sequence comprises four CNOT op￾erations followed by a projective measurement. For the
+measure-Z qubit, the CNOTs target the measure qubit
+with the four nearest-neighbor data qubits as the con￾trols, with the projective measurement yielding an eigen￾state of Zˆ
+aZˆ
+bZˆ
+cZˆ
+d (see Appendix B, as well as [2]; eigen￾states are listed in Table III). For the measure-X qubit,
+the four CNOTs target the nearest-neighbor data qubits
+using the measure qubit as the control, and the sequence
+also includes a Hadamard applied to the measure qubit
+before and after the CNOTs; the projective measure￾ment yields an eigenstate of Xˆ
+aXˆ
+bXˆ
+cXˆ
+d. Hence, after
+the projective measurement of all the measure qubits in
+the array, the state |ψi of all the data qubits simultane￾ously satisfies Zˆ
+aZˆ
+bZˆ
+cZˆ
+d|ψi = Zabcd|ψi, with eigenvalues
+Zabcd = ±1, and Xˆ
+aXˆ
+bXˆ
+cXˆ
+d|ψi = Xabcd|ψi with eigen￾values Xabcd = ±1. Following measurement, the cycle is
+repeated.8 The measure qubits in Fig. 1b and c all op￾erate in lock-step, so that every step in the cycle shown
+in the figure is completed over the entire 2D array before
+the next step begins. We note that the zig-zag sequence
+8 A capital roman letter with a “hat”, e.g. Xˆ, designates an op￾erator, while a capital roman letter by itself, X, represents the
+outcome of a measurement of that operator, which must be an
+eigenvalue of the operator. A stabilizer XˆaXˆ
+bXˆcXˆ
+d is the outer
+product of four physical qubit Xˆ
+j operators, so would be repre￾sented by a 24 × 2
+4 = 16 × 16 matrix; its measurement outcome
+Xabcd is an eigenvalue of this matrix. Note measuring the prod￾uct XˆaXˆ
+bXˆcXˆ
+d does not yield the same result as measuring each
+individual Xˆa, Xˆ
+b, Xˆc and Xˆ
+d, as the qubits are in general not
+in a product eigenstate of the individual Xˆ
+j operators, so mea￾suring the individual Xˆ
+j would cause undesirable projections.

@@ -1,0 +1,114 @@
+21
+tensor-network [104] methods. It works best only when per￾forming all of the entangling gates of the hypercube a single
+time, and relies on the fact that the final round of CNOTs
+is immediately followed by a measurement, simplifying net￾work contraction. Concretely, for a D-dimensional logical hy￾percube, the two subsystems consisting of 2D−1 blocks are
+simulated independently and then the final layer of CNOTs
+and in-block operations is combined with the measurement
+outcomes (the bitstring of interest), which results in a con￾traction of two 82D−1
+tensors (see ED Fig. 8b). This is a
+square-root reduction in the memory requirement compared
+to the full wavefunction simulation which uses O(82D
+) space.
+The ideal XEB value is calculated by sampling bitstrings from
+the ideal output distribution and then averaging the corre￾sponding probabilities. The bitstrings are sampled using a
+marginal sampling algorithm, which utilizes the same con￾traction scheme described above.
+We next consider if the finite XEB scores in this prob￾lem can be easily “spoofed” by foregoing exact simulation of
+the implemented circuit and using a classical algorithm with
+fewer resources, similar in spirit to the algorithm introduced
+in Ref. [100]. For the circuits studied in Fig. 5 of the main
+text, containing only a single layer of gates on the hyper￾cube, there is only a single round of CNOTs connecting the
+two 2D−1
+-block partitions; thus, removing them from the cir￾cuit and sampling from the two independent halves might not
+decrease the XEB substantially while reducing the memory
+requirement to 82D−2
+. In ED Fig. 8c, we study the perfor￾mance of this spoofing attack and find that the obtained XEB
+rapidly decreases, once additional gate layers are introduced,
+for a particular extension of our circuit.
+The contraction scheme above, utilized both for the ideal
+simulation and the XEB spoofing, scales exponentially with
+the number of qubits. However, the exponent is significantly
+reduced, by utilizing the fact that the hypercube circuits can
+be naturally partitioned into smaller blocks, with only a single
+inter-partition layer of CNOT’s at the end of the circuit. This
+simulation method therefore becomes less efficient if we intro￾duce additional CNOT layers (within a single partition) after
+the inter-partition layer, as we estimate in Fig. 5d. Applying
+l = {0, ..., D−1} additional intra-partition CNOT layers forces
+the CNOT tensors in ED Fig. 8b to be blocked into groups
+of 2l
+, which results in the execution time to scale roughly as
+O(82
+l
+/2
+l
+), where the numerator comes from the tensor con￾traction complexity and the denominator accounts for the re￾duced number of contractions due to blocking. The explicit
+times quoted in Fig. 5d as a function of additional CNOT lay￾ers are based on the above matrix-multiplication estimate and
+fitted such that the depth-1 hypercube time matches 1.44 s,
+which corresponds to our implementation. In practice, the
+actual run-times might differ due to hardware and software
+optimization, and additional factors such as the cost of tensor
+permutations; however, we expect the general trend to hold.
+Finally, if the 2l blocked tensors were to be stored directly,
+the memory requirement of this approach would grow as 82
+l+1
+,
+recovering the full 82D
+memory complexity for l = D − 1.
+In this work, we use these circuits and XEB results
+for benchmarking our logical encoding, which requires the
+ability to simulate these circuits. Future logical algorithm
+experimentation can explore quantum-advantage [18, 47, 105–
+107] tests with encoded qubits, as will be detailed in Ref. [99].
+Physical qubit circuit implementations
+To compare our logical qubit algorithms with analogous cir￾cuits on physical qubits, we work out a concrete implementa￾tion of our sampling / scrambling circuits on physical qubits
+using the same physical gate set, Clifford + T, as used in the
+logical circuit, which we also then attempt to realize exper￾imentally. We replace each [[8,3,2]] block with a 3-physical￾qubit block, decomposing the “in-block” CCZ gates into 6
+CNOTs and 7 {T,T
+†
+} gates, and implement “transversal”
+CNOTs directly between the 3-qubit blocks. We note that
+the CZ can be compiled into the CCZ implementation, but
+this has minor effect on our analysis and estimates. These
+physical circuits are complex: 48 qubits with 48 CCZs and
+228 two-qubit gates (as realized with our logical qubits) de￾composes into an effective 516 two-qubit gates (384 if the CZ
+gates are compiled into the CCZs). In trying to implement
+these circuits in practice, the build-up of coherent errors re￾sulted in a vanishing XEB for our physical circuits. These
+experiments made it clear the logical circuit equivalent was
+greatly outperforming the physical circuit, thereby providing
+direct evidence that our logical algorithm outperforms our
+physical algorithm for this specific sampling circuit.
+More quantitatively, with a concrete physical implemen￾tation, we calculate an upper-bound by assuming optimistic
+performance. We assume our best-measured fidelities: SPAM
+of 99.4% [8], local single-qubit gate fidelity of 99.91% (ED
+Fig. 2), two-qubit gate fidelity of 99.55% [8], and T2 = 2s.
+We then count the total number of entangling gate pulses for
+the CZ gates, the total number of compiled local single-qubit
+gates, and the estimated circuit duration, and use this to cal￾culate the estimate presented in Fig. 5f. We further confirm
+this analysis for small-scale circuit implementations. For a
+short 3-qubit circuit, we benchmark the XEB for the physical
+circuit as ≈ 0.87, below the estimated 3-qubit upper-bound of
+≈ 0.92. We note that in Fig. 5f we plot estimates of physical
+qubit fidelity and not XEB, but we expect XEB and fidelity
+to be closely related as discussed previously.
+We note several observations made in comparing physical
+and logical implementations of these complex circuits. First,
+empirically it appears that the logical circuit is significantly
+more tolerant to coherent errors [48, 108, 109], and under￾standing the manifestations of this is a subject of ongoing
+investigation. Specifically, it appears that the logical circuit
+realizes inherently digital operation, where the small coher￾ent errors do not significantly shift / distort the bitstring
+distribution, but just reduce the overall fidelity [48, 108] (see
+e.g. the agreement in ED Fig. 7a). This is in contrast to
+the physical implementation, where coherent errors are seen
+to dramatically alter the shape of the bitstring distribution,
+e.g. changing relative amplitudes. Second, we note that we
+optimize our [[8,3,2]] circuits only by optimizing the stabi￾lizer expectation values and not by optimizing the XEB or
+two-copy result directly. When running complex circuits, the
+stabilizers serve as useful intermediate fidelity benchmarks,
+both for optimizing circuit design and ensuring proper
+execution, especially in regimes where output distributions
+or other observables cannot be calculated. Overall, we find
+that these complex circuits appear to perform significantly
+better with logical qubits than physical qubits.
+Two-copy measurements
+A powerful method to extract various quantities of interest
+are Bell basis measurements between two copies of the same
+state [21, 22, 51]. First, we use these measurements to cal-

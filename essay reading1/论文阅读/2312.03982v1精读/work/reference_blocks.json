@@ -1,0 +1,1224 @@
+[
+  {
+    "id": "R001",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[1] Preskill, J. Quantum Computing in the NISQ era and beyond. Quantum 2, 79 (2018).",
+    "translation": "[1] NISQ 时代及其后的量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R002",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[2] Shor, P. W. Fault-tolerant quantum computation. In Annual Symposium on Foundations of Computer Science - Proceedings, 56–65 (IEEE, 1996).",
+    "translation": "[2] 容错量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R003",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[3] Steane, A. Multiple-particle interference and quantum error correction. Proceedings of the Royal Society of London. Series A: Mathematical, Physical and Engineering Sciences 452, 2551–2577 (1996).",
+    "translation": "[3] 多粒子干涉与量子纠错。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R004",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[4] Dennis, E., Kitaev, A., Landahl, A. & Preskill, J. Topological quantum memory. Journal of Mathematical Physics 43, 4452–4505 (2002). arXiv:0110143 [quantph].",
+    "translation": "[4] 拓扑量子存储器。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R005",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[5] Ryan-Anderson, C. et al. Implementing Fault-tolerant Entangling Gates on the Five-qubit Code and the Color Code (2022). arXiv:2208.01863.",
+    "translation": "[5] 在五量子比特码和颜色码上实现容错纠缠门。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R006",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[6] Quantum, G. Suppressing quantum errors by scaling a surface code logical qubit. Nature 614, 676–681 (2023).",
+    "translation": "[6] 通过扩大表面码逻辑量子比特来抑制量子错误。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R007",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[7] Bluvstein, D. et al. A quantum processor based on coherent transport of entangled atom arrays. Nature 604, 451–456 (2022).",
+    "translation": "[7] 基于纠缠原子阵列相干输运的量子处理器。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R008",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[8] Evered, S. J. et al. High-fidelity parallel entangling gates on a neutral-atom quantum computer. Nature 622, 268–272 (2023).",
+    "translation": "[8] 中性原子量子计算机上的高保真并行纠缠门。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R009",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[9] Beugnon, J. et al. Two-dimensional transport and transfer of a single atomic qubit in optical tweezers. Nature Physics 3, 696–699 (2007).",
+    "translation": "[9] 光镊中单个原子量子比特的二维输运与转移。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R010",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[10] Deist, E. et al. Mid-Circuit Cavity Measurement in a Neutral Atom Array. Physical Review Letters 129, 203602 (2022).",
+    "translation": "[10] 中性原子阵列中的电路中途腔测量。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R011",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[11] Singh, K. et al. Mid-circuit correction of correlated phase errors using an array of spectator qubits. Science 380, 1265–1269 (2023).",
+    "translation": "[11] 使用旁观量子比特阵列在电路中途校正关联相位错误。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R012",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[12] Graham, T. M. et al. Mid-circuit measurements on a neutral atom quantum processor (2023). arXiv:2303.10051v2.",
+    "translation": "[12] 中性原子量子处理器上的电路中途测量。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R013",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[13] Ma, S. et al. High-fidelity gates and mid-circuit erasure conversion in an atomic qubit. Nature 622, 279–284 (2023).",
+    "translation": "[13] 原子量子比特中的高保真门与电路中途擦除转换。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R014",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[14] Lis, J. W. et al. Mid-circuit operations using the omg-architecture in neutral atom arrays (2023). arXiv:2305.19266.",
+    "translation": "[14] 利用中性原子阵列 omg 架构的电路中途操作。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R015",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[15] Norcia, M. A. et al. Mid-circuit qubit measurement and rearrangement in a 171 Yb atomic array (2023). arXiv:2305.19119v3.",
+    "translation": "[15] 171Yb 原子阵列中的电路中途量子比特测量与重排。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R016",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[16] Campbell, E. T. The smallest interesting colour code (2016). URL https://earltcampbell.com/2016/09/ 26/the-smallest-interesting-colour-code/.",
+    "translation": "[16] 最小的有趣颜色码。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R017",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[17] Vasmer, M. & Kubica, A. Morphing Quantum Codes. Physical Review Applied 10, 030319 (2022).",
+    "translation": "[17] 量子码形变。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R018",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[18] Arute, F. et al. Quantum supremacy using a programmable superconducting processor. Nature 574, 505–510 (2019).",
+    "translation": "[18] 使用可编程超导处理器实现量子优越性。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R019",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[19] Kuriyattil, S., Hashizume, T., Bentsen, G. & Daley, A. J. Onset of Scrambling as a Dynamical Transition in Tunable-Range Quantum Circuits. PRX Quantum 4, 030325 (2023).",
+    "translation": "[19] 可调作用范围量子电路中作为动力学相变的扰乱起始。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R020",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[20] Bremner, M. J., Montanaro, A. & Shepherd, D. J. Average-Case Complexity Versus Approximate Simulation of Commuting Quantum Computations. Physical Review Letters 117, 080501 (2016).",
+    "translation": "[20] 对易量子计算的平均情形复杂性与近似模拟。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R021",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[21] Daley, A. J., Pichler, H., Schachenmayer, J. & Zoller, P. Measuring Entanglement Growth in Quench Dynamics of Bosons in an Optical Lattice. Physical Review Letters 109, 020505 (2012).",
+    "translation": "[21] 测量光晶格中玻色子淬火动力学的纠缠增长。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R022",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[22] Huang, H. Y. et al. Quantum advantage in learning from experiments. Science 376, 1182–1186 (2022). arXiv:2112.00778.",
+    "translation": "[22] 从实验中学习的量子优势。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R023",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[23] Gidney, C. & Eker˚a, M. How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits. Quantum 5, 433 (2021).",
+    "translation": "[23] 用两千万个有噪声量子比特在八小时内分解 2048 位 RSA 整数。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R024",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[24] Fowler, A. G., Mariantoni, M., Martinis, J. M. & Cleland, A. N. Surface codes: Towards practical large-scale quantum computation. Physical Review A 86, 032324 (2012).",
+    "translation": "[24] 表面码：迈向实用的大规模量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R025",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[25] Self, C. N., Benedetti, M. & Amaro, D. Protecting Expressive Circuits with a Quantum Error Detection Code (2022). arXiv:2211.06703v1.",
+    "translation": "[25] 使用量子错误检测码保护具有表达能力的电路。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R026",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[26] Honciuc Menendez, D., Ray, A. & Vasmer, M. Implementing fault-tolerant non-Clifford gates using the [[8,3,2]] color code arXiv:2309.08663v1.",
+    "translation": "[26] 使用 [[8,3,2]] 颜色码实现容错非 Clifford 门。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R027",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[27] Wang, Y. et al. Fault-Tolerant One-Bit Addition with the Smallest Interesting Colour Code arXiv:2309.09893v1.",
+    "translation": "[27] 使用最小有趣颜色码实现容错一位加法。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R028",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[28] Andersen, T. I. et al. Non-Abelian braiding of graph vertices in a superconducting processor. Nature 618, 264–269 (2023).",
+    "translation": "[28] 超导处理器中图顶点的非阿贝尔编织。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R029",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[29] Patterson, D. A. & Hennessy, J. L. Computer Organization and Design: The Hardware Software Interface - RISC-V Edition (2018).",
+    "translation": "[29] 计算机组成与设计：硬件/软件接口，RISC-V 版。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R030",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[30] Ebadi, S. et al. Quantum phases of matter on a 256- atom programmable quantum simulator. Nature 595, 227–232 (2021).",
+    "translation": "[30] 256 原子可编程量子模拟器上的物质量子相。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R031",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[31] Scholl, P. et al. Quantum simulation of 2D antiferromagnets with hundreds of Rydberg atoms. Nature 595, 233–238 (2021).",
+    "translation": "[31] 使用数百个里德伯原子模拟二维反铁磁体。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R032",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[32] Jaksch, D. et al. Fast quantum gates for neutral atoms. Physical Review Letters 85, 2208–2211 (2000).",
+    "translation": "[32] 中性原子的快速量子门。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R033",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[33] Scholl, P. et al. Erasure conversion in a high-fidelity Rydberg quantum simulator. Nature 622, 273–278 (2023).",
+    "translation": "[33] 高保真里德伯量子模拟器中的擦除转换。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R034",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[34] Graham, T. M. et al. Multi-qubit entanglement and algorithms on a neutral-atom quantum computer. Nature 604, 457–462 (2022).",
+    "translation": "[34] 中性原子量子计算机上的多量子比特纠缠与算法。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R035",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[35] Cong, I. et al. Hardware-Efficient, Fault-Tolerant Quantum Computation with Rydberg Atoms. Physical Review X 12, 021049 (2022). arXiv:2105.13501.",
+    "translation": "[35] 基于里德伯原子的硬件高效容错量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R036",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[36] Beverland, M. E., Kubica, A. & Svore, K. M. Cost of Universality: A Comparative Study of the Overhead of State Distillation and Code Switching with Color Codes. PRX Quantum 2, 020341 (2021).",
+    "translation": "[36] 通用性的代价：颜色码态蒸馏与码切换开销的比较研究。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R037",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[37] Bomb´ın, H. Gauge color codes: optimal transversal gates and gauge fixing in topological stabilizer codes. New Journal of Physics 17, 083002 (2015).",
+    "translation": "[37] 规范颜色码：拓扑稳定子码中的最优横向门与规范固定。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R038",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[38] Goto, H. Minimizing resource overheads for faulttolerant preparation of encoded states of the Steane code. Scientific Reports 6, 19578 (2016).",
+    "translation": "[38] 最小化 Steane 码编码态容错制备的资源开销。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R039",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[39] Flammia, S. T. & Liu, Y. K. Direct fidelity estimation from few Pauli measurements. Physical Review Letters 106, 230501 (2011).",
+    "translation": "[39] 使用少量 Pauli 测量直接估计保真度。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R040",
+    "type": "reference",
+    "pages": [
+      9
+    ],
+    "section": "References / 参考文献",
+    "original": "[40] Egan, L. et al. Fault-tolerant control of an errorcorrected qubit. Nature 598, 281–286 (2021).",
+    "translation": "[40] 对纠错量子比特的容错控制。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R041",
+    "type": "reference",
+    "pages": [
+      9,
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[41] Postler, L. et al. Demonstration of fault-tolerant uni- versal quantum gate operations. Nature 605, 675–680 (2022).",
+    "translation": "[41] 容错通用量子门操作的演示。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R042",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[42] Eastin, B. & Knill, E. Restrictions on transversal encoded quantum gate sets. Physical Review Letters 102, 110502 (2009).",
+    "translation": "[42] 横向编码量子门集合的限制。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R043",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[43] Brown, B. J. A fault-tolerant non-clifford gate for the surface code in two dimensions. Science Advances 6 (2020).",
+    "translation": "[43] 二维表面码的容错非 Clifford 门。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R044",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[44] Aaronson, S. & Gottesman, D. Improved simulation of stabilizer circuits. Physical Review A 70, 052328 (2004).",
+    "translation": "[44] 稳定子电路的改进模拟。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R045",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[45] Mezher, R., Ghalbouni, J., Dgheim, J. & Markham, D. Fault-tolerant quantum speedup from constant depth quantum circuits. Physical Review Research 2, 033444 (2020). arXiv:2005.11539.",
+    "translation": "[45] 恒定深度量子电路的容错量子加速。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R046",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[46] Paletta, L., Leverrier, A., Sarlette, A., Mirrahimi, M. & Vuillot, C. Robust sparse IQP sampling in constant depth (2023). arXiv:2307.10729v1.",
+    "translation": "[46] 恒定深度下稳健的稀疏 IQP 采样。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R047",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[47] Wu, Y. et al. Strong Quantum Computational Advantage Using a Superconducting Quantum Processor. Physical Review Letters 127, 180501 (2021).",
+    "translation": "[47] 使用超导量子处理器实现强量子计算优势。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R048",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[48] Bravyi, S., Englbrecht, M., K¨onig, R. & Peard, N. Correcting coherent errors with surface codes. npj Quantum Information 4, 55 (2018).",
+    "translation": "[48] 使用表面码校正相干错误。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R049",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[49] Bravyi, S. et al. Simulation of quantum circuits by lowrank stabilizer decompositions. Quantum 3, 181 (2019).",
+    "translation": "[49] 通过低秩稳定子分解模拟量子电路。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R050",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[50] Sekino, Y. & Susskind, L. Fast scramblers. Journal of High Energy Physics 2008 (2008).",
+    "translation": "[50] 快速扰乱器。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R051",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[51] Hangleiter, D. & Gullans, M. J. Bell sampling from quantum circuits (2023). arXiv:2306.00083v2.",
+    "translation": "[51] 量子电路的 Bell 采样。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R052",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[52] Haug, T. & Kim, M. S. Scalable Measures of Magic Resource for Quantum Computers. PRX Quantum 4, 010301 (2023).",
+    "translation": "[52] 量子计算机魔性资源的可扩展度量。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R053",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[53] Kim, Y. et al. Evidence for the utility of quantum computing before fault tolerance. Nature 618, 500–505 (2023).",
+    "translation": "[53] 容错之前量子计算实用性的证据。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R054",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[54] Bravyi, S. et al. High-threshold and low-overhead faulttolerant quantum memory (2023). arXiv:2308.07915v1.",
+    "translation": "[54] 高阈值、低开销的容错量子存储器。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R055",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[55] Xu, Q. et al. Constant-Overhead Fault-Tolerant Quantum Computation with Reconfigurable Atom Arrays arXiv:2308.08648v1.",
+    "translation": "[55] 基于可重构原子阵列的恒定开销容错量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R056",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[56] Wu, Y., Kolkowitz, S., Puri, S. & Thompson, J. D. Erasure conversion for fault-tolerant quantum computing in alkaline earth Rydberg atom arrays. Nature Communications 13, 1–7 (2022). arXiv:2201.03540.",
+    "translation": "[56] 碱土金属里德伯原子阵列中用于容错量子计算的擦除转换。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R057",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[57] Dordevi´c, T. et al. Entanglement transport and a nanophotonic interface for atoms in optical tweezers. Science 373, 1511–1514 (2021).",
+    "translation": "[57] 光镊中原子的纠缠输运与纳米光子接口。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R058",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[58] Tao, R., Ammenwerth, M., Gyger, F., Bloch, I. & Zeiher, J. High-fidelity detection of large-scale atom arrays in an optical lattice (2023). arXiv:2309.04717v2.",
+    "translation": "[58] 光晶格中大规模原子阵列的高保真探测。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R059",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[59] Xu, W. et al. Fast Preparation and Detection of a Rydberg Qubit Using Atomic Ensembles. Physical Review Letters 127, 050501 (2021).",
+    "translation": "[59] 利用原子系综快速制备和探测里德伯量子比特。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R060",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[60] Litinski, D. & Nickerson, N. Active volume: An architecture for efficient fault-tolerant quantum computers with limited non-local connections (2022). arXiv:2211.15465v1.",
+    "translation": "[60] 活动体积：使用有限非局域连接的高效容错量子计算机架构。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R061",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[61] Barredo, D., De L´es´eleuc, S., Lienhard, V., Lahaye, T. & Browaeys, A. An atom-by-atom assembler of defectfree arbitrary two-dimensional atomic arrays. Science 354, 1021–1023 (2016).",
+    "translation": "[61] 逐原子组装无缺陷任意二维原子阵列。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R062",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[62] Levine, H. et al. Dispersive optics for scalable Raman driving of hyperfine qubits. Physical Review A 105, 032618 (2022).",
+    "translation": "[62] 用于可扩展超精细量子比特拉曼驱动的色散光学。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R063",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[63] Jandura, S. & Pupillo, G. Time-Optimal Two- And Three-Qubit Gates for Rydberg Atoms. Quantum 6, 712 (2022).",
+    "translation": "[63] 里德伯原子的时间最优双量子比特与三量子比特门。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R064",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[64] Levine, H. et al. Parallel Implementation of HighFidelity Multiqubit Gates with Neutral Atoms. Physical Review Letters 123, 170503 (2019).",
+    "translation": "[64] 使用中性原子并行实现高保真多量子比特门。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R065",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[65] Tan, D. B., Bluvstein, D., Lukin, M. D. & Cong, J. Compiling Quantum Circuits for Dynamically Field-Programmable Neutral Atoms Array Processors arXiv:2306.03487v3.",
+    "translation": "[65] 为动态现场可编程中性原子阵列处理器编译量子电路。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R066",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[66] Wimperis, S. Broadband, Narrowband, and Passband Composite Pulses for Use in Advanced NMR Experiments. Journal of Magnetic Resonance, Series A 109, 221–231 (1994).",
+    "translation": "[66] 用于先进核磁共振实验的宽带、窄带与通带复合脉冲。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R067",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[67] Cummins, H. K., Llewellyn, G. & Jones, J. A. Tackling systematic errors in quantum logic gates with composite rotations. Physical Review A 67, 042308 (2003).",
+    "translation": "[67] 使用复合旋转处理量子逻辑门中的系统误差。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R068",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[68] Barnes, K. et al. Assembly and coherent control of a register of nuclear spin qubits. Nature Communications 13, 2779 (2022).",
+    "translation": "[68] 核自旋量子比特寄存器的组装与相干控制。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R069",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[69] Le Kien, F., Schneeweiss, P. & Rauschenbeutel, A. Dynamical polarizability of atoms in arbitrary light fields: General theory and application to cesium. European Physical Journal D 67, 92 (2013).",
+    "translation": "[69] 任意光场中原子的动力学极化率：一般理论及其对铯的应用。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R070",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[70] Hutzler, N. R., Liu, L. R., Yu, Y. & Ni, K. K. Eliminating light shifts for single atom trapping. New Journal of Physics 19, 023007 (2017).",
+    "translation": "[70] 消除单原子俘获中的光移。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R071",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[71] Shea, M. E., Baker, P. M., Joseph, J. A., Kim, J. & Gauthier, D. J. Submillisecond, nondestructive, timeresolved quantum-state readout of a single, trapped neutral atom. Physical Review A 102, 053101 (2020).",
+    "translation": "[71] 单个俘获中性原子的亚毫秒、非破坏、时间分辨量子态读出。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R072",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[72] Gidney, C. Stim: a fast stabilizer circuit simulator. Quantum 5, 497 (2021).",
+    "translation": "[72] Stim：快速稳定子电路模拟器。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R073",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[73] Higgott, O., Bohdanowicz, T. C., Kubica, A., Flammia, S. T. & Campbell, E. T. Improved Decoding of Circuit Noise and Fragile Boundaries of Tailored Surface Codes. Physical Review X 13, 031007 (2023).",
+    "translation": "[73] 改进电路噪声解码与定制表面码的脆弱边界。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R074",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[74] Gottesman, D. Opportunities and Challenges in Fault-Tolerant Quantum Computation (2022). arXiv:2210.15844.",
+    "translation": "[74] 容错量子计算中的机遇与挑战。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R075",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[75] Delfosse, N. & Paetznick, A. Spacetime codes of Clifford circuits (2023). arXiv:2304.05943v2.",
+    "translation": "[75] Clifford 电路的时空码。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R076",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[76] Steane, A. M. Active stabilization, quantum computation, and quantum state synthesis. Physical Review Letters 78, 2252 (1997).",
+    "translation": "[76] 主动稳定、量子计算与量子态合成。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R077",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[77] McEwen, M., Bacon, D. & Gidney, C. Relaxing Hardware Requirements for Surface Code Circuits using Time-dynamics (2023). arXiv:2302.02192.",
+    "translation": "[77] 利用时间动力学放宽表面码电路的硬件要求。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R078",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[78] Gurobi Optimization, L. Gurobi Optimizer Reference Manual (2023).",
+    "translation": "[78] Gurobi 优化器参考手册。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R079",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[79] Landahl, A. J., Anderson, J. T. & Rice, P. R. Faulttolerant quantum computing with color codes (2011). arXiv:1108.5738v1.",
+    "translation": "[79] 使用颜色码进行容错量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R080",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[80] Cain, M. et al. Correlated decoding of logical qubit algorithms with transversal gates, in preparation (2023).",
+    "translation": "[80] 具有横向门的逻辑量子算法的关联解码（原文列为准备中）。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R081",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[81] Monz, T. et al. 14-qubit entanglement: Creation and coherence. Physical Review Letters 106, 130506 (2011).",
+    "translation": "[81] 14 量子比特纠缠：创建与相干性。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R082",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[82] Gottesman, D. Stabilizer Codes and Quantum Error Correction (1997).",
+    "translation": "[82] 稳定子码与量子纠错。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R083",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[83] Knill, E. Quantum computing with realistically noisy devices. Nature 434, 39–44 (2005).",
+    "translation": "[83] 使用真实有噪声器件进行量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R084",
+    "type": "reference",
+    "pages": [
+      10
+    ],
+    "section": "References / 参考文献",
+    "original": "[84] Shor, P. W. Scheme for reducing decoherence in quantum computer memory. Physical Review A 52, R2493 (1995).",
+    "translation": "[84] 降低量子计算机存储器退相干的方案。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R085",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[85] Krinner, S. et al. Realizing repeated quantum error correction in a distance-three surface code. Nature 605, 669–674 (2022).",
+    "translation": "[85] 在码距三表面码中实现重复量子纠错。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R086",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[86] Horsman, C., Fowler, A. G., Devitt, S. & Meter, R. V. Surface code quantum computing by lattice surgery. New Journal of Physics 14, 123011 (2012).",
+    "translation": "[86] 通过晶格手术实现表面码量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R087",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[87] T´oth, G. & G¨uhne, O. Entanglement detection in the stabilizer formalism. Physical Review A 72, 022340 (2005).",
+    "translation": "[87] 稳定子形式下的纠缠检测。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R088",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[88] Kubica, A., Yoshida, B. & Pastawski, F. Unfolding the color code. New Journal of Physics 17, 083026 (2015).",
+    "translation": "[88] 展开颜色码。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R089",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[89] Chamberland, C., Kubica, A., Yoder, T. J. & Zhu, G. Triangular color codes on trivalent graphs with flag qubits. New Journal of Physics 22, 023019 (2020).",
+    "translation": "[89] 带标志量子比特的三价图三角颜色码。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R090",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[90] Kubica, A. & Beverland, M. E. Universal transversal gates with color codes: A simplified approach. Physical Review A 91, 032330 (2015).",
+    "translation": "[90] 颜色码的通用横向门：一种简化方法。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R091",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[91] Mi, X. et al. Information scrambling in quantum circuits. Science 374, 1479–1483 (2021).",
+    "translation": "[91] 量子电路中的信息扰乱。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R092",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[92] Linke, N. M. et al. Fault-tolerant quantum error detection. Science Advances 3 (2017).",
+    "translation": "[92] 容错量子错误检测。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R093",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[93] Hashizume, T., Bentsen, G. S., Weber, S. & Daley, A. J. Deterministic Fast Scrambling with Neutral Atom Arrays. Physical Review Letters 126, 200603 (2021).",
+    "translation": "[93] 使用中性原子阵列实现确定性快速扰乱。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R094",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[94] Jia, Y. & Verbaarschot, J. J. Chaos on the hypercube. Journal of High Energy Physics 2020, 1–46 (2020).",
+    "translation": "[94] 超立方体上的混沌。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R095",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[95] Bremner, M. J., Jozsa, R. & Shepherd, D. J. Classical simulation of commuting quantum computations implies collapse of the polynomial hierarchy. In Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences, vol. 467 (2011).",
+    "translation": "[95] 对易量子计算的经典模拟蕴含多项式层级坍缩。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R096",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[96] Hangleiter, D., Bermejo-Vega, J., Schwarz, M. & Eisert, J. Anticoncentration theorems for schemes showing a quantum speedup. Quantum 2, 65 (2018).",
+    "translation": "[96] 具有量子加速方案的反集中定理。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R097",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[97] Bouland, A., Fefferman, B., Nirkhe, C. & Vazirani, U. On the complexity and verification of quantum random circuit sampling. Nature Physics 15, 159–163 (2019).",
+    "translation": "[97] 量子随机电路采样的复杂性与验证。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R098",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[98] Bremner, M. J., Montanaro, A. & Shepherd, D. J. Achieving quantum supremacy with sparse and noisy commuting quantum computations. Quantum 1, 8 (2017).",
+    "translation": "[98] 使用稀疏有噪声对易量子计算实现量子优越性。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R099",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[99] Kalinowski, M. et al. Quantum Advantage of Logical Qubits in Random Transversal Circuit Sampling, in preparation (2023).",
+    "translation": "[99] 随机横向电路采样中逻辑量子比特的量子优势（原文列为准备中）。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R100",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[100] Gao, X. et al. Limitations of Linear Cross-Entropy as a Measure for Quantum Advantage arXiv:2112.01657v1.",
+    "translation": "[100] 线性交叉熵作为量子优势度量的局限性。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R101",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[101] Morvan, A. et al. Phase transition in Random Circuit Sampling (2023). arXiv:2304.11119.",
+    "translation": "[101] 随机电路采样中的相变。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R102",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[102] Ware, B. et al. A sharp phase transition in linear crossentropy benchmarking arXiv:2305.04954v1.",
+    "translation": "[102] 线性交叉熵基准测试中的尖锐相变。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R103",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[103] Shepherd, D. & Bremner, M. J. Temporally unstructured quantum computation. Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences 465 (2009).",
+    "translation": "[103] 时间上无结构的量子计算。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R104",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[104] Pan, F. & Zhang, P. Simulation of Quantum Circuits Using the Big-Batch Tensor Network Method. Physical Review Letters 128, 030501 (2022).",
+    "translation": "[104] 使用大批次张量网络方法模拟量子电路。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R105",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[105] Boixo, S. et al. Characterizing quantum supremacy in near-term devices. Nature Physics 14, 595–600 (2018).",
+    "translation": "[105] 表征近期器件的量子优越性。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R106",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[106] Zhong, H.-S. et al. Quantum computational advantage using photons. Science 370, 1460–1463 (2020).",
+    "translation": "[106] 使用光子实现量子计算优势。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R107",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[107] Madsen, L. S. et al. Quantum computational advantage with a programmable photonic processor. Nature 606, 75–81 (2022).",
+    "translation": "[107] 使用可编程光量子处理器实现量子计算优势。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R108",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[108] Iverson, J. K. & Preskill, J. Coherence in logical quantum channels. New Journal of Physics 22, 073066 (2020).",
+    "translation": "[108] 逻辑量子通道中的相干性。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R109",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[109] Iyer, P. & Poulin, D. A Small Quantum Computer is Needed to Optimize Fault-Tolerant Protocols. Quantum Science and Technology 3, 030504 (2017).",
+    "translation": "[109] 优化容错协议需要一台小型量子计算机。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R110",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[110] Kaufman, A. M. et al. Quantum thermalization through entanglement in an isolated many-body system. Science 353, 794–800 (2016).",
+    "translation": "[110] 孤立多体系统中通过纠缠实现量子热化。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  },
+  {
+    "id": "R111",
+    "type": "reference",
+    "pages": [
+      11
+    ],
+    "section": "References / 参考文献",
+    "original": "[111] Brydges, T. et al. Probing R´enyi entanglement entropy via randomized measurements. Science 364, 260–263 (2019).",
+    "translation": "[111] 通过随机测量探测 Rényi 纠缠熵。作者、期刊、卷页及版本信息见左栏原始著录。",
+    "explanation": "文献题名译文；著录按用户提供的 v1 保留。"
+  }
+]
